@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, type MutableRefObject } from 'react'
 import * as THREE from 'three'
 import { useFrame, useThree } from '@react-three/fiber'
-import gsap from 'gsap'
+import { timeline, type Timeline } from '@/animation/tween'
 import {
   PHASE_EASES,
   PHASE_STOPS,
@@ -25,7 +25,7 @@ import type { ReactionData } from '@/types/reaction'
 /**
  * ChemViz · 反应动画器（方案 4.3 模块 2 ReactionAnimator）
  * ------------------------------------------------------------
- * 数据流（方案 4.4）：ControlPanel 写 progress → useReactionStore → 本组件读 → GSAP Timeline 插值
+ * 数据流（方案 4.4）：ControlPanel 写 progress → useReactionStore → 本组件读 → 内置时间轴插值
  * → 逐原子球 / 逐化学键棍的世界坐标与不透明度（命令式写实例矩阵，不走 React 重渲染）。
  *
  * 时间轴以「进度 0~1」为唯一单位，PHASE_STOPS 把方案六步流程铺在进度轴上：
@@ -56,7 +56,7 @@ const HIGHLIGHT_COLOR = '#67e8f9'
 /** 被拾中的原子稍微胀一点，高亮才不只是「换个色」 */
 const PICK_EXPAND = 1.16
 
-/** GSAP 补间的目标对象：原子带世界坐标与不透明度，键带不透明度与合拢度 */
+/** 时间轴补间的目标对象：原子带世界坐标与不透明度，键带不透明度与合拢度 */
 type AtomProxy = { x: number; y: number; z: number; o: number }
 type BondProxy = { o: number; g: number }
 
@@ -110,29 +110,16 @@ function detailOf(track: AtomTrack) {
 
 /** 在 time = PHASE_STOPS[i] 处插入一段 fromTo，终点值来自第 i+1 个关键帧 */
 function addPhase(
-  tl: gsap.core.Timeline,
+  tl: Timeline,
   target: object,
   keys: Record<string, number>[],
   i: number,
 ) {
-  tl.fromTo(
-    target,
-    keys[i],
-    {
-      ...keys[i + 1],
-      duration: PHASE_STOPS[i + 1] - PHASE_STOPS[i],
-      ease: PHASE_EASES[i],
-      overwrite: 'auto',
-      // fromTo 默认 immediateRender，最后创建的那段会把它的起点值盖到 proxy 上；
-      // 而进度 0 时 paused timeline 本来就在 0，progress(0) 不触发渲染，首帧就会停在 80% 姿态。
-      immediateRender: false,
-    },
-    PHASE_STOPS[i],
-  )
+  tl.fromTo(target, keys[i], keys[i + 1], PHASE_STOPS[i], PHASE_STOPS[i + 1] - PHASE_STOPS[i], PHASE_EASES[i])
 }
 
 function buildTimeline(atoms: AtomNode[], bonds: BondNode[], aggregates: AggregateNode[]) {
-  const tl = gsap.timeline({ paused: true })
+  const tl = timeline()
   for (const node of atoms) {
     const keys = stopKeys(node.track)
     for (let i = 0; i < PHASE_COUNT; i += 1) addPhase(tl, node.proxy, keys, i)

@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "description": "ChemViz - 初高中化学反应微观可视化平台 (Qoder 高校创造力大赛 Hack4Good 赛道)",
-  "license": "GPL-3.0-only",
+  "license": "MIT",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
@@ -21,7 +21,6 @@
   "dependencies": {
     "@react-three/drei": "^9.117.3",
     "@react-three/fiber": "^8.17.10",
-    "gsap": "^3.12.5",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.30.6",

@@ -6,7 +6,7 @@ import { BOND_COLOR, atomColorOf, phenomenonColorOf } from '@/engine/elements'
  * ChemViz · 反应动画关键帧（方案 4.3 模块 2 ReactionAnimator 的数据层）
  * ------------------------------------------------------------
  * 把 reaction JSON 的「反应物 / 生成物 + instances 摆放」摊平成逐原子的关键帧轨道：
- * 每个原子在 6 个阶段分界点上各有一个世界坐标，GSAP Timeline 只负责按进度插值。
+ * 每个原子在 6 个阶段分界点上各有一个世界坐标，内置时间轴只负责按进度插值。
  * 阶段划分（方案六步流程压缩进用户约定的四段进度带）：
  *   0-20%  反应物靠近 → 20-35% 旧键拉伸 → 35-50% 旧键断裂、原子飞散
  *   50-70% 原子重组   → 70-80% 新键形成 → 80-100% 生成物分离
@@ -121,7 +121,7 @@ export interface BondTrack {
 
 /**
  * 某个生成物物种在末端聚成什么宏观形态，由 JSON 的 species.aggregation 决定。
- * gather / opacity 与 PHASE_STOPS 等长，因此和原子、化学键共用同一条 GSAP Timeline，
+ * gather / opacity 与 PHASE_STOPS 等长，因此和原子、化学键共用同一条内置时间轴，
  * 拖进度条倒回去时气泡、液滴、沉淀也会按原路退回去。
  */
 export interface AggregateTrack {
@@ -548,7 +548,7 @@ interface Flight {
  * 两颗球沿直线同步飞行时的最近中心距离（解析解）。
  * 同一时间 t 下 A(t)-B(t) = P + t·Q，最小值就是 P 在 Q 上的垂足（夹到 [0,1]）。
  * 用采样会漏掉「正好在两个采样点之间对穿」的情况，而两球恰好就是这样擦肩而过。
- * 因为同一段路上所有原子共用一条 GSAP 缓动曲线，路径参数与进度单调对应，所以这个下界就是实际最近距离。
+ * 因为同一段路上所有原子共用一条内置缓动曲线，路径参数与进度单调对应，所以这个下界就是实际最近距离。
  */
 function closestApproach(a0: THREE.Vector3, a1: THREE.Vector3, b0: THREE.Vector3, b1: THREE.Vector3) {
   const p = new THREE.Vector3().subVectors(a0, b0)

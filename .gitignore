@@ -31,3 +31,6 @@ dist-ssr
 
 # TypeScript 增量构建缓存
 *.tsbuildinfo
+
+# 本地验收证据（日志与截图），不纳入公开仓库
+scripts/evidence/

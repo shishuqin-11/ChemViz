@@ -88,7 +88,7 @@ export interface AggregateTrack {
   radius: number
 }
 
-/** 由外部（GSAP Timeline）逐帧写入的两个量；组件只读，不自己起时钟 */
+/** 由外部时间轴逐帧写入的两个量；组件只读，不自己起时钟 */
 export interface AggregateProxy {
   /** 0 = 还没开始聚合，1 = 宏观形态已经成形 */
   gather: number

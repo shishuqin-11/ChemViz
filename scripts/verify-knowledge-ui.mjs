@@ -195,6 +195,16 @@ const ionThermal = JSON.parse(await js(`(async () => {
   const precipitation = buildTracks(reactionDataOf('cuso4-naoh')).atoms
   const sulfate = precipitation.filter((atom) => atom.speciesFormula === 'SO4-2' && atom.thermal)
   const sulfateGroups = [...new Set(sulfate.map((atom) => atom.thermal.group))]
+  const backgrounds = (atoms) => {
+    const groupsPerFormula = new Map()
+    for (const atom of atoms.filter((item) => item.key.includes(':bg-'))) {
+      const key = \`\${atom.speciesFormula}:\${atom.charge ?? 0}\`
+      const set = groupsPerFormula.get(key) ?? new Set()
+      set.add(atom.thermal ? atom.thermal.group : atom.key)
+      groupsPerFormula.set(key, set)
+    }
+    return [...groupsPerFormula].filter(([, set]) => set.size > 1).map(([key, set]) => \`\${key} → \${set.size} 团\`)
+  }
   return JSON.stringify({
     neutralizationIons: neutralization.filter((atom) => atom.thermal).length,
     neutralizationGroups: new Set(neutralization.filter((atom) => atom.thermal).map((atom) => atom.thermal.group)).size,
@@ -202,12 +212,15 @@ const ionThermal = JSON.parse(await js(`(async () => {
     sulfateAtoms: sulfate.length,
     sulfateGroups: sulfateGroups.length,
     sulfateGroupSizes: sulfateGroups.map((group) => sulfate.filter((atom) => atom.thermal.group === group).length),
+    duplicatedFormulas: [...backgrounds(neutralization), ...backgrounds(precipitation)],
   })
 })()`))
-check(ionThermal.neutralizationIons === 4, `中和终态热运动离子数 ${ionThermal.neutralizationIons} != 4`)
-check(ionThermal.neutralizationGroups === 4, `中和终态应各有独立热运动，实测 ${ionThermal.neutralizationGroups} 组`)
+// 2026-11-30 起旁观离子按「化学式 + 净电荷」各画 1 团结构示意，真实份数只写在图例里
+check(ionThermal.neutralizationIons === 2, `中和终态旁观离子应各留 1 团（Na⁺ + Cl⁻ 共 2 颗），实测 ${ionThermal.neutralizationIons} 颗`)
+check(ionThermal.neutralizationGroups === 2, `中和终态两种离子各有独立热运动组，实测 ${ionThermal.neutralizationGroups} 组`)
 check(!ionThermal.waterHasThermal, '中性水分子不应被标成离子热运动')
-check(ionThermal.sulfateAtoms === 10 && ionThermal.sulfateGroups === 2 && ionThermal.sulfateGroupSizes.every((size) => size === 5), `硫酸根每个副本应作为5原子整体热运动：${JSON.stringify(ionThermal)}`)
+check(ionThermal.sulfateAtoms === 5 && ionThermal.sulfateGroups === 1 && ionThermal.sulfateGroupSizes.every((size) => size === 5), `反应物与生成物的硫酸根应并成 1 团 5 原子整体热运动：${JSON.stringify(ionThermal)}`)
+check(!ionThermal.duplicatedFormulas.length, `同化学式同电荷的旁观离子被画成多团：${ionThermal.duplicatedFormulas.join('、')}`)
 
 await send('Page.navigate', { url: `${BASE}/knowledge?reaction=hcl-naoh-neutralization` })
 for (let attempt = 0; attempt < 100; attempt += 1) {
@@ -222,6 +235,10 @@ await js(`(async () => {
 await wait(700)
 const pausedProgress = await js(`document.querySelector('[role="slider"]').getAttribute('aria-valuenow')`)
 check(pausedProgress === '100', `电离终态验收进度应停在100%，实测${pausedProgress}%`)
+const spectatorLegend = await js(`document.querySelector('[data-chem="spectator-legend"]')?.textContent ?? ''`)
+const legendItems = spectatorLegend.replace(/^旁观离子\s*/, '').split(' · ')[0].split(' / ')
+check(spectatorLegend.includes('各1团示意') && legendItems.length === 2 && new Set(legendItems).size === 2,
+  `旁观离子图例应各写一次并标注单团示意：${spectatorLegend || '（页面缺少 spectator-legend）'}`)
 const playerClip = JSON.parse(await js(`(() => {
   const box = document.querySelector('[data-chem="process-player"]').getBoundingClientRect()
   return JSON.stringify({ x: Math.round(box.x), y: Math.round(box.y), width: Math.round(box.width), height: Math.round(box.height), scale: 1 })

@@ -1,5 +1,5 @@
 import { useEffect, useMemo } from 'react'
-import gsap from 'gsap'
+import { to } from '@/animation/tween'
 import { create } from 'zustand'
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import { OrbitControls } from '@react-three/drei'
@@ -23,7 +23,7 @@ import type { MoleculeData } from '@/types/molecule'
  * 这里不接新教学内容，只把重构后的底层能力单独摆出来：
  *   分子  → InstancedMesh 原子批 + 实线棍 + 虚线键（离子键 / 配位键）
  *   晶格  → 重复原子成批 + LineSegments 虚线晶胞骨架（配位数与晶胞内容数直接读数）
- *   聚态  → GSAP 驱动的液滴 / 沉淀 / 气泡，无物理引擎
+ *   聚态  → 内置补间驱动的液滴 / 沉淀 / 气泡，无物理引擎
  * 三种模式共用同一张名称卡片（PickCard 读 usePickingStore），但悬停有两条通道：
  * 分子页由 InstancedMesh 的实例事件报命中，晶格 / 聚态页由 PickingLayer 的射线求交报命中——
  * 一个页面只挂一条，鼠标落在哪颗原子上就高亮哪颗、点击才固定卡片。
@@ -322,7 +322,7 @@ function PerfProbe() {
   return null
 }
 
-/** 聚态进度：GSAP 只补间每个 proxy 的两个标量，粒子位置是它们的纯函数，来回拖都落在同一帧 */
+/** 聚态进度：补间只写每个 proxy 的两个标量，粒子位置是它们的纯函数，来回拖都落在同一帧 */
 function useAggregateProxies(gather: number, opacity: number) {
   const proxies = useMemo<AggregateProxy[]>(
     () => AGGREGATE_TRACKS.map(() => ({ gather: 0, opacity: 0 })),
@@ -330,7 +330,7 @@ function useAggregateProxies(gather: number, opacity: number) {
   )
   useEffect(() => {
     const tweens = proxies.map((p) =>
-      gsap.to(p, { gather, opacity, duration: 0.6, ease: 'power2.inOut', overwrite: 'auto' }),
+      to(p, { gather, opacity, duration: 0.6, ease: 'power2.inOut', overwrite: 'auto' }),
     )
     return () => tweens.forEach((t) => t.kill())
   }, [gather, opacity, proxies])
@@ -687,7 +687,7 @@ export default function EngineLabPage() {
               probe="slider-assemble"
               value={assemble}
               onChange={(v) => setParam('assemble', String(v))}
-              hint="0 = 散成球壳，1 = 回到严格格位；GSAP 只补间这一个标量。"
+              hint="0 = 散成球壳，1 = 回到严格格位；补间只写这一个标量。"
             />
             <label className="flex items-center gap-2 text-[11px] text-slate-400">
               <input

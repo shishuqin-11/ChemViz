@@ -26,7 +26,7 @@ ChemViz 面向初高中化学教学，通过可拖动的 3D 反应动画展示�
 | 框架 | React 18 + TypeScript |
 | 构建 | Vite 5 + Tailwind CSS 4 |
 | 3D 引擎 | Three.js + React Three Fiber + Drei |
-| 动画 | GSAP 3 |
+| 动画 | 内置补间引擎 `src/animation/tween.ts`（进度时间轴 + 墙钟标量补间，无第三方动画依赖） |
 | 状态 | React Hooks + Zustand |
 | 浏览器验收 | Node.js + Chrome DevTools Protocol（CDP） |
 | 部署 | Qoder Sites |
@@ -114,8 +114,6 @@ chemviz/
 
 ## License
 
-Copyright (C) 2026 shishuqin-11
+MIT © 2026 shishuqin-11
 
-本项目源码以 [GNU General Public License v3.0 only](LICENSE) 授权（SPDX：`GPL-3.0-only`）。任何修改版或再分发必须以同一许可公开对应源码。
-
-第三方组件仍按各自许可运行，GPL 授权范围不覆盖它们：其中动画依赖 gsap 采用 [GSAP Standard "no charge" License](https://gsap.com/standard-license)（免费但专有），因此本仓库作为整体再分发时不含 gsap 的开源授权；若需要纯净的 GPL 分发，应先将 `src/animation` 与 `src/engine` 中的 GSAP Timeline 替换为 MIT 许可实现。
+动画层已改为仓库自有的 `src/animation/tween.ts`，运行时依赖只剩 React / three / drei / react-three-fiber / react-router / zustand 这类宽松许可库。

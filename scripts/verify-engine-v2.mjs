@@ -1173,7 +1173,7 @@ console.log('\n== 4. 逐实例不透明度（材质系统） ==')
   else note(`${live.fadingCount}/${live.bondCount} 根键在 70%→80% 淡入（其中虚线键 ${live.fadingDashed}/${live.dashedTotal}）`)
 
   await mustOpen(`${BASE}/reaction/cuso4-naoh`)
-  /** 把进度推到 p，等 GSAP 的不透明度读数连续稳定；离子热运动只改位置，不能拿来当收敛条件 */
+  /** 把进度推到 p，等时间轴的不透明度读数连续稳定；离子热运动只改位置，不能拿来当收敛条件 */
   const progress = async (p) => {
     await readModule(`const S = await import('/src/store/useReactionStore.ts'); S.useReactionStore.getState().setProgress(${p}); return true`)
     let previous = ''
@@ -1187,7 +1187,7 @@ console.log('\n== 4. 逐实例不透明度（材质系统） ==')
       if (stable >= 3) break
       previous = signature
     }
-    if (stable < 3) bad(`进度 ${p}% 的 GSAP 不透明度读数未收敛`)
+    if (stable < 3) bad(`进度 ${p}% 的时间轴不透明度读数未收敛`)
     return { c, a: await atomsCall() }
   }
   const at = {}
@@ -1321,7 +1321,7 @@ console.log('\n== 4. 逐实例不透明度（材质系统） ==')
 }
 
 /* ================= 5. 聚合特效（无物理引擎的宏观形态） ================= */
-console.log('\n== 5. 聚合特效：液滴 / 沉淀罩 / 气泡（GSAP 标量驱动） ==')
+console.log('\n== 5. 聚合特效：液滴 / 沉淀罩 / 气泡（内置补间标量驱动） ==')
 {
   const base = await mustOpen(`${BASE}/engine?mode=aggregate&fx=0&gather=1&spin=0`)
   if (!(base.calls === 1 && base.instances === 0)) bad(`聚态全关的基线不是空的：calls ${base.calls} / instances ${base.instances}`)
@@ -1372,7 +1372,7 @@ console.log('\n== 5. 聚合特效：液滴 / 沉淀罩 / 气泡（GSAP 标量驱
     else if (!eq(f04a, f04b)) bad('0.4→1→0.4 像素相同但实例矩阵不同，读到的状态不可信')
     else ok(`gather 0.4→1→0.4 回到同一帧（色差 ${dBack.toFixed(4)} 即噪声底，${f04a.length} 个实例矩阵逐个相同）`)
     if (!(dGap > 10 * floor)) bad(`0.4 与 1 的色差 ${dGap.toFixed(3)} 不到噪声底 ${floor.toFixed(3)} 的 10 倍，聚合标量量不出画面`)
-    else if (eq(f04a, f1)) bad('gather 0.4 与 1 的实例矩阵完全相同：GSAP 补间没写进位置')
+    else if (eq(f04a, f1)) bad('gather 0.4 与 1 的实例矩阵完全相同：补间没写进位置')
     else ok(`0.4 与 1 的色差 ${dGap.toFixed(3)} = 噪声底的 ${(dGap / floor).toFixed(0)} 倍，${f04a.length} 个实例位置被标量重写了一遍`)
     // 反向对照：把两个不同的进度都当成「同一个 gather」读，读数必须不同
     const kinds = new Set([...f04a, ...f1].map((v) => v.join())).size
@@ -1409,7 +1409,7 @@ console.log('\n== 5b. 聚合语义：加速落体 / 水珠包住分子群 / 气�
   await mustOpen(`${BASE}/engine?mode=aggregate&gather=0.3&fx=1&spin=0`)
   /**
    * 稳帧尺这里不用截图差而用「读数自己不动」：这一节要连采 7 个进度，软件光栅下连续截图很慢，
-   * 拿截图当尺子会把整节拖成假死。位置与缩放都是 GSAP 写进实例矩阵 / mesh.scale 的终态，
+   * 拿截图当尺子会把整节拖成假死。位置与缩放都是补间写进实例矩阵 / mesh.scale 的终态，
    * 连着两次读数字节相同就是补间落位。
    */
   const stateSig = async () => {
@@ -2093,9 +2093,9 @@ console.log('\n== 7. 无物理引擎（依赖与源码双向扫描） ==')
   const pkg = JSON.parse(read('package.json'))
   const deps = { ...(pkg.dependencies ?? {}), ...(pkg.devDependencies ?? {}) }
   const found = Object.keys(deps).filter((d) => PHYSICS_TOKENS.some((t) => d.toLowerCase().includes(t)))
-  const selfCheck = ['gsap', 'three'].filter((d) => d in deps)
-  if (selfCheck.length !== 2) bad(`依赖扫描器读不到 gsap/three，说明它没在真跑：${JSON.stringify(Object.keys(deps))}`)
-  else ok(`扫描器阳性对照：在 ${Object.keys(deps).length} 个依赖里认出 gsap、three`)
+  const selfCheck = ['three', 'zustand'].filter((d) => d in deps)
+  if (selfCheck.length !== 2) bad(`依赖扫描器读不到 three/zustand，说明它没在真跑：${JSON.stringify(Object.keys(deps))}`)
+  else ok(`扫描器阳性对照：在 ${Object.keys(deps).length} 个依赖里认出 three、zustand`)
   if (found.length) bad(`依赖里出现物理引擎：${found.join('、')}`)
   else ok(`依赖里没有物理引擎（检查了 ${PHYSICS_TOKENS.join('/')}）`)
 

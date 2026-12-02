@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, type MutableRefObject } from 'react'
-import gsap from 'gsap'
+import { to } from '@/animation/tween'
 import * as THREE from 'three'
 import InstanceBatch, { type BatchWriter } from './InstanceBatch'
 import DashedSegments, { type SegmentWriter } from './DashedSegments'
@@ -14,7 +14,7 @@ import { highlightedKeysOf, usePickingStore } from '@/store/usePickingStore'
  * 重复原子一律成批：一个 3×3×3 的 NaCl 超胞有 100 多个离子，旧写法就是一百多个 mesh、
  * 一百多次 draw call；这里原子一批画完，晶胞骨架用一批虚线画完，总共两次提交。
  *
- * 组装动画不靠物理：散乱球壳与严格格位是一组静态端点，GSAP 只补间「组装进度 t」和
+ * 组装动画不靠物理：散乱球壳与严格格位是一组静态端点，内置补间只写「组装进度 t」和
  * 「整团绕 Y 轴的转角」，位置 = lerp(散, 聚, t) 再统一旋转，所以拖回去还是同一副姿态。
  *
  * 旋转作用在写入坐标上而不是 group 变换上：拾取层要对原子做球面求交，
@@ -52,7 +52,7 @@ interface LatticeState {
   sites: THREE.Vector3[]
   /** 组装前的散乱位：黄金角球壳，确定性的，不带随机数 */
   scattered: THREE.Vector3[]
-  /** GSAP 补间的两个量：组装进度与整团转角 */
+  /** 补间写入的两个量：组装进度与整团转角 */
   proxy: { t: number; angle: number }
   pickables: PickableAtom[]
 }
@@ -125,13 +125,13 @@ export default function LatticeBuilder({
     [pickables],
   )
 
-  // 组装进度：GSAP 只补间一个标量，位置由 t 反解，拖回去就是同一条路
+  // 组装进度：补间只写一个标量，位置由 t 反解，拖回去就是同一条路
   useEffect(() => {
     if (!animateAssemble) {
       proxy.t = THREE.MathUtils.clamp(assemble, 0, 1)
       return
     }
-    const tween = gsap.to(proxy, {
+    const tween = to(proxy, {
       t: THREE.MathUtils.clamp(assemble, 0, 1),
       duration: 0.55,
       ease: 'power2.out',
@@ -142,11 +142,11 @@ export default function LatticeBuilder({
     }
   }, [proxy, assemble, animateAssemble])
 
-  // 整团自转：GSAP 无限重复的角度补间，不是 requestAnimationFrame 手搓
+  // 整团自转：无限重复的角度补间，由内置补间的统一 rAF 推进，不在组件里手搓循环
   useEffect(() => {
     if (spinDegPerSec <= 0) return
     const turn = (Math.PI * 2 * spinDegPerSec) / 360
-    const tween = gsap.to(proxy, { angle: '+=6.2831853', duration: 6.2831853 / turn, repeat: -1, ease: 'none' })
+    const tween = to(proxy, { angle: '+=6.2831853', duration: 6.2831853 / turn, repeat: -1, ease: 'none' })
     return () => {
       tween.kill()
     }
