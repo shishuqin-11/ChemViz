@@ -1,0 +1,1028 @@
+{
+  "schemaVersion": 2,
+  "id": "cu-conc-h2so4",
+  "name": "铜与浓硫酸加热",
+  "equation": "Cu + 2H₂SO₄ → CuSO₄ + SO₂↑ + 2H₂O",
+  "wordEquation": "铜 + 浓硫酸 →（加热）硫酸铜 + 二氧化硫 + 水",
+  "thermochemicalEquation": "Cu(s) + 2H₂SO₄(l) = CuSO₄(s) + SO₂(g) + 2H₂O(l)  ΔH ≈ −37.1 kJ/mol",
+  "description": "铜片与浓硫酸混合后在加热条件下反应，铜片逐渐溶解，放出有刺激性气味的二氧化硫，生成硫酸铜并形成蓝色反应液。微观上，Cu 失去 2 个电子，由 0 价升为 +2 价；2 个 H₂SO₄ 分子中只有 1 个分子的 S 由 +6 价降为 +4 价，形成 SO₂，另一个硫酸根中的 S 仍为 +6 价并进入 CuSO₄。每 1 mol Cu 反应转移 2 mol 电子。浓硫酸主要以分子形式参与反应，不拆成 aq 离子，所以本反应不写离子方程式。CuSO₄ 中的 Cu 为 +2 价，但不意味着金属 Cu 单质也是 +2 价：单质中 Cu 为 0 价，这正是它被氧化的原因。",
+  "macroscopic": {
+    "reactants": "紫红色铜片浸入无色、油状的浓硫酸；常温时反应很慢，加热后铜片逐渐溶解，液体内出现气泡",
+    "products": "产生有刺激性气味的无色气体 SO₂，反应液因生成硫酸铜而呈蓝色，铜片逐渐变薄；加热后期液面附近可能出现白色酸雾"
+  },
+  "categories": [
+    "redox",
+    "other"
+  ],
+  "grade": "senior",
+  "tags": [
+    "铜与浓硫酸",
+    "氧化还原反应",
+    "浓硫酸的强氧化性",
+    "二氧化硫",
+    "加热",
+    "气体检验",
+    "量气装置",
+    "反应热"
+  ],
+  "conditions": {
+    "labels": [
+      "浓硫酸",
+      "加热"
+    ],
+    "temperatureText": "加热至明显反应，通常在 100 ℃以上；温度与铜片表面积会影响反应速率，但不改变方程式和转移电子数",
+    "concentration": "浓硫酸通常指质量分数约 98%、物质的量浓度约 18 mol/L 的硫酸；本数据按 H₂SO₄ 分子建模，不标 aq、不拆成 H⁺ 与 SO₄²⁻",
+    "note": "浓硫酸有强氧化性、吸水性、脱水性和腐蚀性。铜与浓硫酸反应产生 SO₂，不是 H₂。装置不能密封，应在通风橱中加热，尾气用 NaOH 溶液吸收。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "cu",
+      "coefficient": 1,
+      "state": "s",
+      "lattice": {
+        "preset": "cu-fcc",
+        "cells": [2, 2, 2],
+        "span": 1
+      },
+      "color": "紫红色",
+      "phenomena": "紫红色铜片在热浓硫酸中逐渐溶解、变薄；铜失去电子，是还原剂",
+      "scenePosition": [
+        -4.4,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "cu-a",
+          "position": [
+            -4.4,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            18
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-metal",
+        "name": "铜（金属单质）",
+        "formula": "Cu",
+        "description": "金属铜用面心立方晶格表示金属键，不画共价键。单质 Cu 的氧化数为 0、形式电荷为 0；反应时失去 2 个电子变为 CuSO₄ 中 +2 价的铜。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cu1",
+            "element": "Cu",
+            "label": "铜（0 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.56,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "h2so4",
+      "coefficient": 2,
+      "state": "l",
+      "color": "无色油状",
+      "phenomena": "无色油状浓硫酸，具有强氧化性；加热时氧化铜，自身被还原成 SO₂",
+      "scenePosition": [
+        -1.7,
+        1.25,
+        0
+      ],
+      "instances": [
+        {
+          "id": "h2so4-a",
+          "position": [
+            -1.7,
+            1.25,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            16,
+            8
+          ]
+        },
+        {
+          "id": "h2so4-b",
+          "position": [
+            -1.7,
+            -1.25,
+            0.35
+          ],
+          "rotationDeg": [
+            8,
+            -16,
+            -8
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfuric-acid",
+        "name": "硫酸分子（浓硫酸）",
+        "formula": "H2SO4",
+        "description": "取气相硫酸的四面体构型作分子示意：S 与 4 个 O 配位，其中 O1、O2 各连接 1 个 H。S—OH 键长取 1.574 埃，S=O 键长取 1.422 埃，O—H 键长取 0.970 埃，O—S—O 约 109.47°。S 的氧化数为 +6，H 为 +1，O 为 −2；形式电荷按两个 O—H 单键结构分摊为 H 各 +1、O1 与 O2 各 −1、S 与另外两个 O 均为 0，形式电荷之和为 0。浓硫酸中还存在分子间氢键与自电离，但中学反应模型不把它拆成 aq 离子。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "硫（+6 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 6,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "羟基氧 1",
+            "position": [
+              0.908749,
+              0.908749,
+              0.908749
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "羟基氧 2",
+            "position": [
+              0.908749,
+              -0.908749,
+              -0.908749
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "非羟基氧 1",
+            "position": [
+              -0.820992,
+              0.820992,
+              -0.820992
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "非羟基氧 2",
+            "position": [
+              -0.820992,
+              -0.820992,
+              0.820992
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "羟基氢 1",
+            "position": [
+              1.468779,
+              1.468779,
+              1.468779
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 1
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "羟基氢 2",
+            "position": [
+              1.468779,
+              -1.468779,
+              -1.468779
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.574,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.574,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O3",
+            "atoms": [
+              "S1",
+              "O3"
+            ],
+            "order": 2,
+            "length": 1.422,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O4",
+            "atoms": [
+              "S1",
+              "O4"
+            ],
+            "order": 2,
+            "length": 1.422,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O2-H2",
+            "atoms": [
+              "O2",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "cuso4",
+      "coefficient": 1,
+      "state": "s",
+      "color": "白色",
+      "phenomena": "硫酸铜使实际反应液呈蓝色；本结构用无水 CuSO₄ 中性化学式单元表示，不拆成 Cu²⁺(aq) 与 SO₄²⁻(aq)",
+      "testMethod": "反应液稀释后仍呈蓝色；蘸取少量溶液灼烧可得到白色无水硫酸铜，遇水又变蓝",
+      "scenePosition": [
+        2.3,
+        1.25,
+        0
+      ],
+      "instances": [
+        {
+          "id": "cuso4-a",
+          "position": [
+            2.3,
+            1.25,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            18,
+            12
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper(II)-sulfate",
+        "name": "硫酸铜（中性化学式单元）",
+        "formula": "CuSO4",
+        "description": "用 1 个 Cu²⁺ 与 1 个 SO₄²⁻ 组成的中性化学式单元展示。S 位于四面体中心，4 个 S—O 键长均取 1.490 埃，S 为 +6 价；Cu 位于 O1 下方 1.990 埃，以一条 Cu—O 虚线和最邻近 O 表示离子接触，真实晶体中 Cu²⁺ 周围有多个配位氧，本团簇只画一个。Cu 的形式电荷为 +2、氧化数为 +2；4 个 O 的形式电荷各为 −0.5，S 为 0，形式电荷与氧化数代数和都为 0。晶格中实际的水合铜物种使溶液呈蓝色，不能用这个中性团簇冒充 aq 离子模型。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cu1",
+            "element": "Cu",
+            "label": "铜（+2 价）",
+            "position": [
+              0,
+              0,
+              -1.99
+            ],
+            "radius": 0.56,
+            "oxidationState": 2,
+            "charge": 2
+          },
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "硫（+6 价）",
+            "position": [
+              0,
+              0,
+              1.49
+            ],
+            "radius": 0.5,
+            "oxidationState": 6,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "与铜最近的氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "硫酸根氧 2",
+            "position": [
+              1.404785,
+              0,
+              1.986667
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "硫酸根氧 3",
+            "position": [
+              -0.702393,
+              1.216062,
+              1.986667
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "硫酸根氧 4",
+            "position": [
+              -0.702393,
+              -1.216062,
+              1.986667
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Cu1-O1",
+            "atoms": [
+              "Cu1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.99,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O3",
+            "atoms": [
+              "S1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O4",
+            "atoms": [
+              "S1",
+              "O4"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "so2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色、有刺激性气味的有毒气体，从热酸液中逸出；能使品红溶液褪色，加热后品红又恢复红色",
+      "testMethod": "通入品红溶液，红色褪去；加热褪色后的溶液，红色复现。不可用闻气味的方法检验",
+      "scenePosition": [
+        3.8,
+        -1.25,
+        0.2
+      ],
+      "instances": [
+        {
+          "id": "so2-a",
+          "position": [
+            3.8,
+            -1.25,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            -12
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfur-dioxide",
+        "name": "二氧化硫分子",
+        "formula": "SO2",
+        "description": "SO₂ 是 V 形分子，O—S—O 键角取 119.5°，两个 S=O 键长均取 1.431 埃。S 由浓硫酸中的 +6 价降为 +4 价，两个 O 仍为 −2 价；各原子的形式电荷均为 0，净电荷为 0。键角小于 120° 是因为硫上孤对电子的排斥，不能用平面三角形描述。",
+        "units": "angstrom",
+        "bondAngleDegrees": 119.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "硫（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧 1",
+            "position": [
+              -1.235976,
+              0.7208,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧 2",
+            "position": [
+              1.235976,
+              0.7208,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.431,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.431,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h2o",
+      "coefficient": 2,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "生成的水进入热酸液层；反应后冷却稀释，可闻到酸雾，液面附近可见微小水滴",
+      "scenePosition": [
+        2.3,
+        -1.25,
+        1
+      ],
+      "instances": [
+        {
+          "id": "h2o-a",
+          "position": [
+            2.3,
+            -1.25,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "h2o-b",
+          "position": [
+            4.2,
+            1.25,
+            -0.6
+          ],
+          "rotationDeg": [
+            0,
+            24,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水分子",
+        "formula": "H2O",
+        "description": "V 形水分子，O—H 键长取 0.9572 埃，H—O—H 键角取 104.5°。H 为 +1 价、O 为 −2 价，两个 H 的形式电荷均为 0，分子净电荷为 0。两个硫酸分子提供的 4 个 H 与 2 个 O 组成 2 个水分子。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢 1",
+            "position": [
+              -0.756602,
+              0.586518,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢 2",
+            "position": [
+              0.756602,
+              0.586518,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.9572,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.9572,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "六阶段依次为：approach 反应物靠近 → stretch 加热并使旧键伸长 → break 硫酸分子中的 O—H 与部分 S—O 键断裂 → rearrange 电子转移、原子重新配对，S 的化合价发生 +6→+4 和 0→+2 的变化 → form 形成 SO₂ 的两个 S=O 键、2 个水分子的 O—H 键以及 CuSO₄ 的离子接触 → separate SO₂ 逸出，硫酸铜进入液相，水留在酸液中。原子核对：Cu 1、S 2、O 8、H 4，两侧完全相等；Cu 失 2e⁻，1 个 S 得 2e⁻。浓硫酸不拆成 aq 离子，因此没有可删去的旁观离子。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "approach：铜片靠近两个硫酸分子",
+        "description": "铜从金属晶格界面靠近热浓硫酸中的两个 H₂SO₄ 分子。此时没有键断裂，也没有离子方程式：浓硫酸按分子参与反应。",
+        "bondRefs": [],
+        "atomRefs": [
+          "cu:Cu1",
+          "h2so4:S1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "rearrange",
+        "title": "stretch：加热使 O—H、S—O 键伸长",
+        "description": "加热提高分子能量，硫酸分子中的 O—H 键与被还原那个分子的 S—O 键逐渐伸长，为后续断裂和电子转移创造条件。升温加快反应，但不改变 ΔH。",
+        "bondRefs": [
+          "h2so4:O1-H1",
+          "h2so4:O2-H2",
+          "h2so4:S1-O1"
+        ],
+        "atomRefs": [
+          "h2so4:O1",
+          "h2so4:O2",
+          "h2so4:S1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "break：旧键断裂并发生电子转移",
+        "description": "两个硫酸分子的 O—H 键与 S—O 骨架在动画中整体重排。Cu 失去 2 个电子：Cu − 2e⁻ → Cu²⁺；其中一个 S 得到电子，由 +6 价降为 +4 价。断键需要吸热，电子转移与后续水合、成键的能量统一并入生成焓账，不能只用键能估算净反应热。",
+        "bondRefs": [
+          "h2so4:S1-O1",
+          "h2so4:S1-O2",
+          "h2so4:S1-O3",
+          "h2so4:S1-O4",
+          "h2so4:O1-H1",
+          "h2so4:O2-H2"
+        ],
+        "atomRefs": [
+          "cu:Cu1",
+          "cuso4:Cu1",
+          "h2so4:S1",
+          "so2:S1"
+        ],
+        "durationMs": 1300
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "rearrange：原子重排为硫酸根、SO₂ 和水",
+        "description": "一个硫保持 +6 价，与 4 个氧组成硫酸根；另一个硫降为 +4 价，与 2 个氧组成 V 形 SO₂；余下 2 个氧与 4 个氢组成 2 个水分子。这里只重排原子，不新增或删除任何一种原子。",
+        "bondRefs": [],
+        "atomRefs": [
+          "cuso4:S1",
+          "so2:S1",
+          "so2:O1",
+          "so2:O2",
+          "h2o:O1",
+          "h2o:H1",
+          "h2o:H2"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "form：形成新键与 Cu²⁺—硫酸根接触",
+        "description": "形成 SO₂ 的 2 个 S=O 键、2 个水分子的 4 个 O—H 键；硫酸根的 4 根 S—O 键重新长合，Cu²⁺ 与最邻近 O 以离子接触结合。CuSO₄ 中 Cu 为 +2 价、S 为 +6 价；SO₂ 中 S 为 +4 价。",
+        "bondRefs": [
+          "cuso4:Cu1-O1",
+          "cuso4:S1-O1",
+          "cuso4:S1-O2",
+          "cuso4:S1-O3",
+          "cuso4:S1-O4",
+          "so2:S1-O1",
+          "so2:S1-O2",
+          "h2o:O1-H1",
+          "h2o:O1-H2"
+        ],
+        "atomRefs": [
+          "cuso4:Cu1",
+          "cuso4:S1",
+          "so2:S1",
+          "h2o:O1"
+        ],
+        "durationMs": 1400
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "separate：SO₂ 逸出，铜盐与水进入酸液",
+        "description": "SO₂ 作为气体从液面逸出并聚成气泡；硫酸铜使反应液呈蓝色，水进入液相。因为反应物中本来就有固体 Cu，硫酸铜不标沉淀符号 ↓；只有反应前没有气体、反应后生成 SO₂，才在 SO₂ 后标 ↑。",
+        "bondRefs": [],
+        "atomRefs": [
+          "so2:S1",
+          "cuso4:Cu1",
+          "h2o:O1"
+        ],
+        "durationMs": 1000
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-mechanism",
+      "title": "六阶段微观过程：从靠近到 SO₂ 逸出",
+      "body": "approach：铜与硫酸分子在界面靠近；stretch：加热使旧键伸长；break：O—H 与 S—O 骨架断裂，Cu 失电子；rearrange：一个 S 保持 +6 价，另一个 S 降为 +4 价，原子重组为 SO₄²⁻、SO₂ 和 H₂O；form：形成新键与 Cu²⁺—硫酸根接触；separate：SO₂ 逸出，铜盐和水进入液相。\n全程 Cu 1、S 2、O 8、H 4，原子不增不减。浓硫酸不拆成 aq 离子，离子方程式留空不是遗漏，而是本反应按分子模型书写。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-concentrated",
+        "k-energy"
+      ],
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "铜片靠近硫酸分子；此时尚未断键，也没有拆成 aq 离子"
+        },
+        {
+          "phase": "stretch",
+          "text": "加热使 O—H、S—O 旧键伸长，为断裂和电子转移做准备"
+        },
+        {
+          "phase": "break",
+          "text": "Cu 失 2e⁻，一个 S 由 +6 价降为 +4 价；断键吸热"
+        },
+        {
+          "phase": "rearrange",
+          "text": "一个 S 保持 +6 价，另一个变为 +4 价；原子重新配对"
+        },
+        {
+          "phase": "form",
+          "text": "生成 S=O、O—H 与 Cu²⁺—硫酸根接触；形成新键放热"
+        },
+        {
+          "phase": "separate",
+          "text": "SO₂ 逸出标 ↑；硫酸铜进入液相，水留在酸液中"
+        }
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "氧化剂与还原剂：为什么是 1∶2",
+      "body": "Cu：0 → +2，失去 2e⁻，被氧化，是还原剂。S：2 个 H₂SO₄ 中只有 1 个 S 为 +6 → +4，得到 2e⁻，被还原；另 1 个 S 在 CuSO₄ 中仍为 +6。\n每 1 mol Cu 与 2 mol H₂SO₄ 反应，转移 2 mol 电子，生成 1 mol SO₂。不能因为硫酸计量数是 2，就误写转移 4 mol 电子；也不能把 CuSO₄ 中的 Cu²⁺ 当成反应物单质铜的价态。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-mechanism",
+        "k-trap"
+      ]
+    },
+    {
+      "id": "k-concentrated",
+      "title": "浓硫酸为什么不写离子方程式",
+      "body": "本反应按中学分子模型书写：Cu + 2H₂SO₄ →(Δ) CuSO₄ + SO₂↑ + 2H₂O。浓硫酸不标 aq，不拆成 H⁺、SO₄²⁻；生成的硫酸铜也不在本数据中拆成自由水合离子，因此没有自由离子与旁观离子，ionicEquation 不填。\n不能套用铜与稀硫酸的结论。铜在金属活动性顺序中位于 H 之后，不能置换稀硫酸中的氢；热浓硫酸中真正表现强氧化性的是 +6 价硫，还原产物可以是 SO₂。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "speciesId": "h2so4"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-trap"
+      ]
+    },
+    {
+      "id": "k-trap",
+      "title": "三个高频错误：H₂、↓ 与 Cu 的价态",
+      "body": "①产物写成 H₂：错。铜不能从非氧化性酸中置换氢，热浓硫酸的还原产物是 SO₂。②CuSO₄ 后标 ↓：错。反应物中本来就有固体 Cu，且硫酸铜进入反应液，不是从纯溶液中新析出的沉淀；SO₂ 后标 ↑ 才是规范写法。③把金属 Cu 标成 +2 价：错。单质 Cu 为 0 价，只有反应后 CuSO₄ 中的 Cu 才是 +2 价。",
+      "category": "pitfall",
+      "level": "important",
+      "anchor": {
+        "speciesId": "so2"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-experiment"
+      ]
+    },
+    {
+      "id": "k-experiment",
+      "title": "实验现象与 SO₂ 的检验",
+      "body": "加热后铜片逐渐溶解，产生有刺激性气味的无色气体。SO₂ 能使品红溶液褪色，加热后红色复现，这是它与 CO₂ 等气体的重要区别；SO₂ 也能使酸性 KMnO₄ 溶液褪色，但后者不能作为唯一鉴别依据。\n检验时不要把气体直接凑近鼻子闻。尾气应通入 NaOH 溶液吸收，装置保持与大气相通，不能加热密闭容器。",
+      "category": "experiment",
+      "level": "important",
+      "anchor": {
+        "speciesId": "so2"
+      },
+      "relatedIds": [
+        "k-safety",
+        "k-trap"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "浓硫酸与 SO₂ 的安全操作",
+      "body": "浓硫酸具有强腐蚀性，取用时应戴护目镜和耐酸手套，沿容器壁缓慢加入，严禁把水倒入浓硫酸中。反应应放在通风橱内，用试管夹固定容器并均匀预热，管口不能对着人。\nSO₂ 有毒且有刺激性，能刺激呼吸道；尾气用 NaOH 溶液吸收，不用排水法收集，也不用燃烧法处理。实验结束先停止加热，待装置冷却至室温后再拆洗，避免倒吸与残余酸液飞溅。",
+      "category": "safety",
+      "level": "important",
+      "anchor": {
+        "speciesId": "h2so4"
+      },
+      "relatedIds": [
+        "k-experiment"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "能量账：纯物质标准态与浓酸实验净热",
+      "body": "先按 298 K 纯物质标准生成焓算：ΔrH° = [ΔfH°(CuSO₄,s) + ΔfH°(SO₂,g) + 2ΔfH°(H₂O,l)] − [ΔfH°(Cu,s) + 2ΔfH°(H₂SO₄,l)] = (−771.4) + (−296.8) + 2×(−285.8) − 2×(−814.0) = +274.0 kJ/mol。这个 +274.0 不是浓酸反应液的实测净热，不能单独当作本实验的放热数据。\n考虑 2 mol 98% 浓硫酸被生成水继续稀释、水合的近似放热 238.4 kJ，以及 CuSO₄ 进入水相的近似溶解/水合放热 72.7 kJ，实验净热按教学近似为 +274.0 − 238.4 − 72.7 = −37.1 kJ/mol。稀释与水合项随加水量、酸浓度和温度变化，因此必须保留“约”字；它们不是新的 aq 反应物或离子方程式。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-mechanism",
+        "k-concentrated"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -37.1,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol Cu 与 2 mol 浓 H₂SO₄ 反应），298 K 教学近似净热",
+      "note": "由标准生成焓核算纯物质参考态：ΔrH° = (−771.4) + (−296.8) + 2×(−285.8) − 2×(−814.0) = +274.0 kJ/mol，其中 Cu(s) 为 0。浓酸反应不能只取这一项：计入 2 mol 98% 硫酸被生成水继续稀释、水合的近似放热 238.4 kJ，以及 CuSO₄ 进入水相的近似溶解/水合放热 72.7 kJ，得到教学净热 274.0 − 238.4 − 72.7 = −37.1 kJ/mol。两项修正是随浓度、加水量与温度变化的近似口径，故 ΔH 约 −37.1 kJ/mol；它们不表示把浓硫酸拆成 aq 离子。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 120,
+        "unit": "kJ/mol",
+        "basis": "正反应 Cu + 2H₂SO₄(conc) →(Δ) CuSO₄ + SO₂↑ + 2H₂O",
+        "note": "教学示意值，只用于说明加热能帮助越过能垒，不参与任何定量计算。实际表观能垒受铜表面状态、酸浓度、温度和传热条件影响。"
+      },
+      "reverse": {
+        "value": 157.1,
+        "unit": "kJ/mol",
+        "basis": "逆反应 CuSO₄ + SO₂ + 2H₂O → Cu + 2H₂SO₄（仅作能量账对照）",
+        "note": "由 ΔH = Ea(正) − Ea(逆) = 120 − 157.1 = −37.1 kJ/mol 给出，与净反应热一致。逆反应在中学实验条件下不进行，该能垒不用于判断反应方向。"
+      }
+    },
+    "curves": [
+      {
+        "id": "cu-conc-h2so4",
+        "label": "铜与浓硫酸加热（净热含稀释与水合近似修正）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "1 mol Cu(s) + 2 mol 浓 H₂SO₄(l) 的初始实验体系",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 120,
+            "label": "过渡态（教学示意）：旧键断裂与电子转移；Ea(正) ≈ 120 kJ/mol",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -37.1,
+            "label": "CuSO₄ 进入液相 + 1 mol SO₂(g) + 2 mol H₂O(l)；净放热约 37.1 kJ",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "常温时铜与浓硫酸反应很慢；加热后铜片逐渐溶解并产生无色、有刺激性气味的 SO₂，反应液因硫酸铜而呈蓝色。酸被生成的水稀释以及铜盐进入水相会放热，但持续加热主要用于克服反应能垒，不能由“需要加热”推断吸热。",
+    "source": "结构数据：H₂SO₄ 的 S—OH 1.574 埃、S=O 1.422 埃、O—H 0.970 埃，O—S—O 约 109.47°；SO₄²⁻ 的 S—O 1.49 埃、正四面体；Cu²⁺—O 最近接触取 1.99 埃；SO₂ 的 S=O 1.431 埃、键角 119.5°；H₂O 的 O—H 0.9572 埃、键角 104.5°。热化学参考值：ΔfH°(H₂SO₄,l) = −814.0、ΔfH°(CuSO₄,s) = −771.4、ΔfH°(SO₂,g) = −296.8、ΔfH°(H₂O,l) = −285.8、ΔfH°(Cu,s) = 0 kJ/mol。由此得到纯物质标准态 +274.0 kJ/mol；浓酸稀释/水合 238.4 kJ 与 CuSO₄ 溶解/水合 72.7 kJ 为本文件明确标注的教学近似修正，用于闭合题设的约 −37.1 kJ/mol 净热，不冒充精确量热实验值。键能收支表留空，因为 S—O 键级重排、金属晶格破坏、稀释和水合不能简单用平均键能分账。正逆活化能均为教学示意。"
+  }
+}

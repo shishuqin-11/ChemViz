@@ -1,0 +1,1380 @@
+{
+  "schemaVersion": 2,
+  "id": "cu-dilute-hno3",
+  "name": "铜与稀硝酸",
+  "equation": "3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO↑ + 4H₂O",
+  "wordEquation": "铜 + 稀硝酸 → 硝酸铜 + 一氧化氮 + 水",
+  "ionicEquation": "3Cu + 8H⁺ + 2NO₃⁻ → 3Cu²⁺ + 2NO↑ + 4H₂O",
+  "thermochemicalEquation": "3Cu(s) + 8HNO₃(aq) = 3Cu(NO₃)₂(aq) + 2NO(g) + 4H₂O(l)  ΔH = +891.0 kJ/mol",
+  "description": "铜片放入稀硝酸逐渐溶解，溶液因 Cu²⁺ 呈蓝色，产生的无色气体在空气中变红棕色，说明产物是 NO 而非 H₂。稀硝酸完全电离，净离子方程式为 3Cu + 8H⁺ + 2NO₃⁻ → 3Cu²⁺ + 2NO↑ + 4H₂O，其余 6NO₃⁻ 为旁观离子。Cu 0→+2，3Cu 失 6e⁻；N +5→+2，2N 得 6e⁻。属于氧化还原反应，298 K 标准态总反应吸热。",
+  "macroscopic": {
+    "reactants": "紫红色铜片放入无色稀硝酸中，常温下铜片逐渐溶解",
+    "products": "溶液逐渐变蓝，铜片表面产生无色气泡，气泡在空气中变为红棕色"
+  },
+  "categories": [
+    "redox"
+  ],
+  "grade": "senior",
+  "tags": [
+    "铜",
+    "稀硝酸",
+    "一氧化氮",
+    "氧化还原",
+    "离子方程式"
+  ],
+  "conditions": {
+    "labels": [
+      "常温",
+      "稀硝酸"
+    ],
+    "temperatureText": "常温即可进行",
+    "solvent": "水",
+    "concentration": "稀硝酸",
+    "note": "铜与浓硝酸生成 NO₂；本反应不放 H₂。NO 无色，逸出后遇空气才生成红棕色 NO₂。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "cu",
+      "coefficient": 3,
+      "state": "s",
+      "lattice": {
+        "preset": "cu-fcc",
+        "cells": [
+          2,
+          2,
+          2
+        ],
+        "span": 1
+      },
+      "color": "紫红色",
+      "phenomena": "铜片逐渐溶解。",
+      "scenePosition": [
+        -6,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "cu-1",
+          "position": [
+            -6,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "cu-2",
+          "position": [
+            -6,
+            2.8,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        },
+        {
+          "id": "cu-3",
+          "position": [
+            -6,
+            -2.8,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            34,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-metal",
+        "name": "铜",
+        "formula": "Cu",
+        "description": "面心立方金属晶体，无独立分子，以晶格表示；Cu 0 价、电荷 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "A1",
+            "element": "Cu",
+            "label": "铜",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.56,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "h-plus",
+      "coefficient": 8,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "参与反应并进入水。",
+      "scenePosition": [
+        -4.2,
+        2.5,
+        -1
+      ],
+      "instances": [
+        {
+          "id": "h-plus-1",
+          "position": [
+            -4.2,
+            2.5,
+            -1
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "h-plus-2",
+          "position": [
+            -4.2,
+            0,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        },
+        {
+          "id": "h-plus-3",
+          "position": [
+            -4.2,
+            -2.5,
+            -1
+          ],
+          "rotationDeg": [
+            0,
+            34,
+            0
+          ]
+        },
+        {
+          "id": "h-plus-4",
+          "position": [
+            -3.2,
+            1.7,
+            1.5
+          ],
+          "rotationDeg": [
+            0,
+            51,
+            0
+          ]
+        },
+        {
+          "id": "h-plus-5",
+          "position": [
+            -3.2,
+            -1.7,
+            -1.5
+          ],
+          "rotationDeg": [
+            0,
+            68,
+            0
+          ]
+        },
+        {
+          "id": "h-plus-6",
+          "position": [
+            -2.4,
+            2.7,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            85,
+            0
+          ]
+        },
+        {
+          "id": "h-plus-7",
+          "position": [
+            -2.4,
+            -2.7,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            102,
+            0
+          ]
+        },
+        {
+          "id": "h-plus-8",
+          "position": [
+            -1.6,
+            0,
+            1.5
+          ],
+          "rotationDeg": [
+            0,
+            119,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen-ion",
+        "name": "氢离子",
+        "formula": "H+",
+        "description": "强酸电离出的 H⁺，实际为水合质子；+1 价、电荷 +1。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "A1",
+            "element": "H",
+            "label": "氢离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.22,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "no3-r",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "其中 2 个 NO₃⁻ 被还原为 NO，氮由 +5 价降为 +2 价。",
+      "scenePosition": [
+        1.5,
+        0,
+        -2
+      ],
+      "instances": [
+        {
+          "id": "no3-r-1",
+          "position": [
+            1.5,
+            2.5,
+            -2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "no3-r-2",
+          "position": [
+            1.5,
+            -2.5,
+            -2
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "nitrate-ion",
+        "name": "硝酸根",
+        "formula": "NO3-1",
+        "description": "平面三角形，N—O 均为 1.24 埃，O—N—O 120°；共振结构用一双两单表示。N +5 价、O −2 价；形式电荷 N +1、双键 O 0、两个单键 O 各 −1，总和 −1。",
+        "units": "angstrom",
+        "bondAngleDegrees": 120,
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 5,
+            "charge": 1
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              1.24,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.62,
+              1.0739,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.62,
+              -1.0739,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-O1",
+            "atoms": [
+              "N1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.24,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-O2",
+            "atoms": [
+              "N1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.24,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-O3",
+            "atoms": [
+              "N1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.24,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "no3-spectator",
+      "coefficient": 6,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "其余 6 个 NO₃⁻ 反应前后不变，作为自由水合背景离子，不与 Cu²⁺ 连成独立盐分子。",
+      "scenePosition": [
+        -2.2,
+        0,
+        -1.5
+      ],
+      "instances": [
+        {
+          "id": "no3-spectator-1",
+          "position": [
+            -2.5,
+            2.8,
+            -2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "no3-spectator-2",
+          "position": [
+            -2.5,
+            0.5,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        },
+        {
+          "id": "no3-spectator-3",
+          "position": [
+            -3.8,
+            -3.5,
+            -2
+          ],
+          "rotationDeg": [
+            0,
+            34,
+            0
+          ]
+        },
+        {
+          "id": "no3-spectator-4",
+          "position": [
+            -0.5,
+            3,
+            -1
+          ],
+          "rotationDeg": [
+            0,
+            51,
+            0
+          ]
+        },
+        {
+          "id": "no3-spectator-5",
+          "position": [
+            -0.5,
+            0,
+            2
+          ],
+          "rotationDeg": [
+            0,
+            68,
+            0
+          ]
+        },
+        {
+          "id": "no3-spectator-6",
+          "position": [
+            -0.5,
+            -3,
+            -1
+          ],
+          "rotationDeg": [
+            0,
+            85,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "nitrate-ion",
+        "name": "硝酸根",
+        "formula": "NO3-1",
+        "description": "平面三角形，N—O 均为 1.24 埃，O—N—O 120°；共振结构用一双两单表示。N +5 价、O −2 价；形式电荷 N +1、双键 O 0、两个单键 O 各 −1，总和 −1。",
+        "units": "angstrom",
+        "bondAngleDegrees": 120,
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 5,
+            "charge": 1
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              1.24,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.62,
+              1.0739,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.62,
+              -1.0739,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-O1",
+            "atoms": [
+              "N1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.24,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-O2",
+            "atoms": [
+              "N1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.24,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-O3",
+            "atoms": [
+              "N1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.24,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "spectator": true
+    }
+  ],
+  "products": [
+    {
+      "id": "cu2-plus",
+      "coefficient": 3,
+      "state": "aq",
+      "color": "蓝色",
+      "phenomena": "水合铜离子使溶液呈蓝色。",
+      "scenePosition": [
+        3,
+        0.8,
+        0
+      ],
+      "instances": [
+        {
+          "id": "cu2-plus-1",
+          "position": [
+            1.8,
+            0.8,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "cu2-plus-2",
+          "position": [
+            3,
+            0,
+            0.8
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        },
+        {
+          "id": "cu2-plus-3",
+          "position": [
+            4.2,
+            0.8,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            34,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-ii-ion",
+        "name": "铜离子",
+        "formula": "Cu+2",
+        "description": "Cu 失 2e⁻ 形成 Cu²⁺，水中以水合离子存在；+2 价、电荷 +2。",
+        "units": "angstrom",
+        "netCharge": 2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "A1",
+            "element": "Cu",
+            "label": "铜离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 2,
+            "charge": 2
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "no3-p",
+      "coefficient": 6,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "6 个 NO₃⁻ 全部留在溶液中，作为自由水合背景离子，不与 Cu²⁺ 连成独立盐分子。",
+      "scenePosition": [
+        -1.5,
+        0,
+        -2
+      ],
+      "instances": [
+        {
+          "id": "no3-p-1",
+          "position": [
+            4.8,
+            3.6,
+            -2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "no3-p-2",
+          "position": [
+            4.8,
+            0,
+            2
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        },
+        {
+          "id": "no3-p-3",
+          "position": [
+            4.8,
+            -3.6,
+            -2
+          ],
+          "rotationDeg": [
+            0,
+            34,
+            0
+          ]
+        },
+        {
+          "id": "no3-p-4",
+          "position": [
+            7.8,
+            3.6,
+            2
+          ],
+          "rotationDeg": [
+            0,
+            51,
+            0
+          ]
+        },
+        {
+          "id": "no3-p-5",
+          "position": [
+            7.8,
+            0,
+            -2
+          ],
+          "rotationDeg": [
+            0,
+            68,
+            0
+          ]
+        },
+        {
+          "id": "no3-p-6",
+          "position": [
+            7.8,
+            -3.6,
+            2
+          ],
+          "rotationDeg": [
+            0,
+            85,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "nitrate-ion",
+        "name": "硝酸根",
+        "formula": "NO3-1",
+        "description": "平面三角形，N—O 均为 1.24 埃，O—N—O 120°；共振结构用一双两单表示。N +5 价、O −2 价；形式电荷 N +1、双键 O 0、两个单键 O 各 −1，总和 −1。",
+        "units": "angstrom",
+        "bondAngleDegrees": 120,
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 5,
+            "charge": 1
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              1.24,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.62,
+              1.0739,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.62,
+              -1.0739,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-O1",
+            "atoms": [
+              "N1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.24,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-O2",
+            "atoms": [
+              "N1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.24,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-O3",
+            "atoms": [
+              "N1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.24,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "spectator": true
+    },
+    {
+      "id": "no",
+      "coefficient": 2,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色 NO 逸出，遇空气变红棕色。",
+      "testMethod": "气体在空气中变红棕色可初步判断为 NO。",
+      "scenePosition": [
+        3,
+        3,
+        0
+      ],
+      "instances": [
+        {
+          "id": "no-1",
+          "position": [
+            1.8,
+            3,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "no-2",
+          "position": [
+            4.2,
+            3,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "nitric-oxide",
+        "name": "一氧化氮",
+        "formula": "NO",
+        "description": "N=O 键长 1.151 埃；N +2 价、O −2 价，总电荷 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 2,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              1.151,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-O1",
+            "atoms": [
+              "N1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.151,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h2o",
+      "coefficient": 4,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "水作为溶剂留在液相区，不画成独立液滴。",
+      "scenePosition": [
+        2.5,
+        -2.5,
+        1
+      ],
+      "instances": [
+        {
+          "id": "h2o-1",
+          "position": [
+            1.2,
+            -1.8,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "h2o-2",
+          "position": [
+            3.8,
+            -1.8,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        },
+        {
+          "id": "h2o-3",
+          "position": [
+            1.2,
+            -3.2,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            34,
+            0
+          ]
+        },
+        {
+          "id": "h2o-4",
+          "position": [
+            3.8,
+            -3.2,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            51,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水",
+        "formula": "H2O",
+        "description": "V 形水分子，O—H 0.957 埃，H—O—H 104.5°；H 为 +1 价，O 为 −2 价，形式电荷均为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.7567,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.7567,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.957,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.957,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "六阶段演示总过程而非基元机理：稀硝酸已电离，界面电子转移使 3Cu 失 6e⁻、2N 得 6e⁻，氢氧重排为水，NO 逸出，6NO₃⁻ 不变。左右 Cu3、H8、N8、O24，净离子式电荷均为 +6。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "靠近：电离后的离子到达铜界面",
+        "description": "稀硝酸已电离为 H⁺ 与 NO₃⁻，水合铜离子是铜进入溶液的实际形态。H⁺ 和硝酸根靠近铜表面；8 个硝酸根中仅 2 个的 N 被还原。",
+        "atomRefs": [
+          "cu:A1",
+          "h-plus:A1",
+          "no3-r:N1"
+        ],
+        "durationMs": 700
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "拉伸：界面接触与 N—O 键极化",
+        "description": "铜的金属键约束减弱，硝酸根 N—O 键与水合接触被极化、拉伸。这是总过程示意，不能把总方程式直接当作基元反应。",
+        "bondRefs": [
+          "no3-r:N1-O1"
+        ],
+        "atomRefs": [
+          "cu:A1",
+          "no3-r:N1"
+        ],
+        "durationMs": 800
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "断裂与电子转移：Cu 失电子，N 得电子",
+        "description": "3Cu 各失 2e⁻，共失 6e⁻；2N 各由 +5 价降至 +2 价，共得 6e⁻。电子在界面转移，N—O 连接随后重排。",
+        "bondRefs": [
+          "no3-r:N1-O2",
+          "no3-r:N1-O3"
+        ],
+        "atomRefs": [
+          "cu:A1",
+          "no3-r:N1",
+          "no:N1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "重组：形成 Cu²⁺、NO 与水",
+        "description": "铜以 Cu²⁺ 进入溶液，被还原的氮形成 NO，H⁺ 与氧结合成水；6NO₃⁻ 不变。原子 Cu3、H8、N8、O24 与电荷 +6 均守恒。",
+        "atomRefs": [
+          "cu2-plus:A1",
+          "no:N1",
+          "h2o:O1",
+          "no3-p:N1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "成键：N≡O 与 O—H 生成",
+        "description": "形成 NO 的 N=O 三键和水的 O—H 键。溶液反应还包含金属键、电离与水合，总热统一用标准生成焓核算，不用气相键能推算。",
+        "bondRefs": [
+          "no:N1-O1",
+          "h2o:O1-H1",
+          "h2o:O1-H2"
+        ],
+        "atomRefs": [
+          "no:N1",
+          "h2o:O1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "分离：蓝色溶液与 NO 气泡",
+        "description": "Cu²⁺ 与 6NO₃⁻ 留在溶液中，NO 聚成气泡逸出并在空气中氧化为红棕色 NO₂。整个反应标准态吸热 891.0 kJ/mol，不是某一步单独吸热。",
+        "atomRefs": [
+          "no:N1",
+          "cu2-plus:A1"
+        ],
+        "durationMs": 900,
+        "energyDelta": 891
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-redox",
+      "title": "氧化还原：铜失电子，氮得电子",
+      "body": "Cu：0→+2，每个 Cu 失 2e⁻，3Cu 共失 6e⁻，铜是还原剂。N：+5→+2，每个 N 得 3e⁻，2N 共得 6e⁻，HNO₃ 是氧化剂，NO 是还原产物。硝酸的氧化性来自 +5 价氮，不能套用金属与稀硫酸放出 H₂ 的规律。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-ionic",
+        "k-gas"
+      ]
+    },
+    {
+      "id": "k-ionic",
+      "title": "离子方程式与 6 个旁观离子",
+      "body": "3Cu + 8H⁺ + 8NO₃⁻ → 3Cu²⁺ + 6NO₃⁻ + 2NO↑ + 4H₂O，删去两边相同的 6NO₃⁻，得 3Cu + 8H⁺ + 2NO₃⁻ → 3Cu²⁺ + 2NO↑ + 4H₂O。两侧 Cu3、H8、N8、O24，电荷均为 +6；由于同种硝酸根部分被还原，本文件不把硝酸根整体标成 spectator。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "speciesId": "no3-p"
+      },
+      "relatedIds": [
+        "k-redox"
+      ]
+    },
+    {
+      "id": "k-gas",
+      "title": "现象：无色 NO 在空气中变红棕",
+      "body": "铜溶解、溶液变蓝、产生无色气体。刚生成的是无色 NO，逸出后发生 2NO + O₂ → 2NO₂ 而显红棕色，所以「直接生成红棕色气体」不是铜与稀硝酸反应的第一现象。铜与浓硝酸生成 NO₂，不能混写。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "speciesId": "no"
+      },
+      "relatedIds": [
+        "k-redox"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "能量账：298 K 标准态吸热",
+      "body": "ΔrH° = 3ΔfH°(Cu²⁺,aq) + 2ΔfH°(NO,g) + 4ΔfH°(H₂O,l) − 8ΔfH°(NO₃⁻,aq) = 3×64.8 + 2×90.3 + 4×(−285.8) − 8×(−207.4) = +891.0 kJ/mol。H⁺(aq) 生成焓按惯例为 0，旁观硝酸根在完整分子方程式中抵消。曲线终点高于起点 891.0 kJ，过渡态高 950 kJ，故 Ea 正取教学示意值 950 kJ/mol；Ea 逆取 59 kJ/mol，使 950−59=+891.0 kJ/mol。实际浓度与水合热会影响实验热效应。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-redox"
+      ],
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "稀硝酸已电离，离子靠近铜表面；实际还包含水合过程"
+        },
+        {
+          "phase": "stretch",
+          "text": "界面接触极化、旧键拉伸；这是总过程示意而非基元机理"
+        },
+        {
+          "phase": "break",
+          "text": "3Cu 失 6e⁻，2 个 +5 价 N 得 6e⁻，得失电子守恒"
+        },
+        {
+          "phase": "rearrange",
+          "text": "H、O 重排为水，6 个 NO₃⁻ 始终不变，是旁观离子"
+        },
+        {
+          "phase": "form",
+          "text": "形成 N=O 与 O—H；溶液总热不能只靠气相键能核算"
+        },
+        {
+          "phase": "separate",
+          "text": "标准态净吸 891.0 kJ/mol；示意能垒 Ea正 950、Ea逆 59 kJ/mol"
+        }
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "endothermic",
+    "reactionHeat": {
+      "value": 891,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（3 mol Cu 与 8 mol 稀硝酸完全反应，298 K 标准态）",
+      "note": "由标准生成焓核算：3×64.8 + 2×90.3 + 4×(−285.8) − 8×(−207.4) = 891.0 kJ/mol。依次取 Cu²⁺(aq) +64.8、NO(g) +90.3、H₂O(l) −285.8、NO₃⁻(aq) −207.4 kJ/mol，Cu(s) 与 H⁺(aq) 为 0。有限浓度存在稀释热与水合差异，本值为标准态近似。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 950,
+        "unit": "kJ/mol",
+        "basis": "正反应 3Cu + 8H⁺ + 2NO₃⁻ → 3Cu²⁺ + 2NO + 4H₂O",
+        "note": "教学示意值，仅用于展示吸热反应的正反应能垒高于逆反应能垒，无实验测量含义，不参与定量计算。"
+      },
+      "reverse": {
+        "value": 59,
+        "unit": "kJ/mol",
+        "basis": "逆反应 3Cu²⁺ + 2NO + 4H₂O → 3Cu + 8H⁺ + 2NO₃⁻（实际不发生，仅作能量账）",
+        "note": "教学示意值；按 ΔH=Ea(正)−Ea(逆)，950−59=+891.0 kJ/mol，与反应热自洽。"
+      }
+    },
+    "curves": [
+      {
+        "id": "cu-dilute-hno3",
+        "label": "铜与稀硝酸（298 K 标准态）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "3 mol Cu(s) + 8 mol HNO₃(aq)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 950,
+            "label": "过渡态（示意）：界面电子转移；Ea正=950 kJ/mol",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": 891,
+            "label": "3 mol Cu²⁺(aq) + 2 mol NO(g) + 4 mol H₂O(l)",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "铜片溶解，溶液变蓝，无色气泡在空气中变红棕色；现象用于判断 NO，不用放热判断方向。",
+    "source": "标准生成焓采用普通化学常用表值：Cu²⁺(aq) +64.8、NO₃⁻(aq) −207.4、NO(g) +90.3、H₂O(l) −285.8 kJ/mol，得 +891.0 kJ/mol。NO 键长 1.151 埃、硝酸根 N—O 1.24 埃、水 O—H 0.957 埃。Ea正=950、Ea逆=59 kJ/mol 均为教学示意值；bondLedger 为空，溶液总热以生成焓为准。"
+  }
+}

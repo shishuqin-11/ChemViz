@@ -1,0 +1,890 @@
+{
+  "schemaVersion": 2,
+  "id": "zn-h2so4-displacement",
+  "name": "锌与稀硫酸（实验室制氢气）",
+  "equation": "Zn + H₂SO₄ → ZnSO₄ + H₂↑",
+  "wordEquation": "锌 + 稀硫酸 → 硫酸锌 + 氢气",
+  "ionicEquation": "Zn + 2H⁺ → Zn²⁺ + H₂↑",
+  "thermochemicalEquation": "Zn(s) + H₂SO₄(aq) = ZnSO₄(aq) + H₂(g)  ΔH = −153.9 kJ/mol",
+  "description": "锌粒放入稀硫酸后，锌表面产生大量气泡并逐渐溶解。微观（离子）层面看，硫酸在溶液中已完全电离出 H⁺ 与 SO₄²⁻，锌原子失去 2 个电子变成 Zn²⁺ 进入溶液，2 个 H⁺ 各得 1 个电子成为氢原子，再结合成 H—H 键放出氢气；SO₄²⁻ 反应前后没有变化，是旁观离子。ZnSO₄(aq) 只是溶液中共存的 Zn²⁺ 与 SO₄²⁻ 的化学式写法，二者是自由水合离子，不形成独立 ZnSO₄ 分子，也不画 Zn—O 离子虚线。该反应既是置换反应又是氧化还原反应，常温即可进行且放出热量，是实验室制取氢气最常用的方法。",
+  "macroscopic": {
+    "reactants": "银白色锌粒浸在无色稀硫酸中，常温下立即开始反应",
+    "products": "锌粒表面产生大量无色气泡并逐渐减少，气体靠近火焰能燃烧、发出淡蓝色火焰（点燃前验纯）；溶液始终无色，试管壁发热"
+  },
+  "categories": [
+    "displacement",
+    "redox"
+  ],
+  "grade": "both",
+  "tags": [
+    "实验室制氢气",
+    "置换反应",
+    "离子反应",
+    "氧化还原",
+    "金属活动性",
+    "放热反应"
+  ],
+  "conditions": {
+    "labels": [
+      "常温",
+      "稀硫酸"
+    ],
+    "temperatureText": "常温（约 25 ℃）即可迅速反应，反应本身放热会使溶液温度升高",
+    "concentration": "稀硫酸，质量分数约 20%（不能用浓硫酸，也不能用硝酸）",
+    "solvent": "水",
+    "note": "浓硫酸有强氧化性，与锌反应生成 SO₂ 而不是 H₂；硝酸无论浓稀与锌反应都生成 NO₂ 或 NO。用粗锌或滴入少量 CuSO₄ 溶液可形成微小原电池，明显加快产生氢气的速率。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "zn",
+      "coefficient": 1,
+      "state": "s",
+      "color": "银白色",
+      "phenomena": "银白色锌粒表面产生大量气泡，固体逐渐变小直至溶解",
+      "scenePosition": [
+        -4.8,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "zn-a",
+          "position": [
+            -4.8,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            18,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "zinc",
+        "name": "锌（金属单质）",
+        "formula": "Zn",
+        "description": "金属锌由 Zn 原子通过金属键紧密堆积而成，没有分立的共价分子。按本项目的渲染约定，金属单质只画单个原子球体、不画晶格，因此 bonds 为空。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Zn1",
+            "element": "Zn",
+            "label": "锌",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.52,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "h-plus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "溶液中无色的阳离子，本身看不见，靠它氧化锌并生成氢气",
+      "scenePosition": [
+        -2.4,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "h-plus-a",
+          "position": [
+            -2.9,
+            2,
+            -0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "h-plus-b",
+          "position": [
+            -2.9,
+            -2,
+            0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen-ion",
+        "name": "氢离子 H⁺",
+        "formula": "H+",
+        "description": "硫酸完全电离出的阳离子，化合价 +1、带 1 个单位正电荷。严格说，裸露的质子在水溶液中立即与水结合成水合氢离子 H₃O⁺，中学阶段用 H⁺ 表示这一类含水质子。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.22,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "so4",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色阴离子，反应前后种类与数目都不变，实际不参加反应",
+      "spectator": true,
+      "scenePosition": [
+        -0.2,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "so4-a",
+          "position": [
+            -0.2,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            6,
+            14,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfate-ion",
+        "name": "硫酸根离子 SO₄²⁻",
+        "formula": "SO4-2",
+        "description": "正四面体结构，硫位于中心，4 个氧位于四个顶点，S 为 +6 价。4 个 S—O 键完全等同，键长 149 pm（1.49 埃），O—S—O 键角 109°28′；整个离子带 2 个单位负电荷。键级实际介于单键与双键之间（存在离域），此处按等价的 4 个共价键画为单键，并把 2 个单位负电荷按对称性平均分摊到 4 个氧上（每个 −0.5），S 的形式电荷记为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": -2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "硫",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 6,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              -0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              -0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O3",
+            "atoms": [
+              "S1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O4",
+            "atoms": [
+              "S1",
+              "O4"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "zn2-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "进入溶液的 Zn²⁺ 无色；水分蒸干后可得到 ZnSO₄·7H₂O 白色（实为无色）晶体",
+      "scenePosition": [
+        2.6,
+        1.5,
+        0
+      ],
+      "instances": [
+        {
+          "id": "zn2-plus-a",
+          "position": [
+            2.6,
+            1.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "zinc-ion",
+        "name": "锌离子 Zn²⁺",
+        "formula": "Zn+2",
+        "description": "锌原子失去最外层 2 个 4s 电子后形成的阳离子，化合价 +2、带 2 个单位正电荷，在水溶液中以水合离子形式存在。半径比锌原子小，因此显示球体取 0.42。",
+        "units": "angstrom",
+        "netCharge": 2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Zn1",
+            "element": "Zn",
+            "label": "锌离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 2,
+            "charge": 2
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "h2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色无味气体，密度最小的气体，可燃，点燃时火焰呈淡蓝色",
+      "testMethod": "收集一试管气体，管口向下移近火焰：听到低微的「噗」声说明已纯，尖锐爆鸣说明不纯；纯氢点燃后在火焰上方罩干冷烧杯，内壁出现水雾",
+      "scenePosition": [
+        2.6,
+        -1.5,
+        0.5
+      ],
+      "instances": [
+        {
+          "id": "h2-a",
+          "position": [
+            2.6,
+            -1.5,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            35
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen",
+        "name": "氢分子",
+        "formula": "H2",
+        "description": "两个氢原子以 H—H 单键结合，键长 0.074 nm（0.741 埃），键能 436 kJ/mol；两个电子在两核之间形成共用电子对。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.3705,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.3705,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "H1-H2",
+            "atoms": [
+              "H1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.741,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "so4-aq",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "仍以原来的离子形式留在溶液中，与 Zn²⁺ 共同构成 ZnSO₄ 溶液",
+      "spectator": true,
+      "scenePosition": [
+        5.6,
+        0,
+        -0.2
+      ],
+      "instances": [
+        {
+          "id": "so4-aq-a",
+          "position": [
+            5.6,
+            0,
+            -0.2
+          ],
+          "rotationDeg": [
+            -6,
+            -14,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfate-ion",
+        "name": "硫酸根离子 SO₄²⁻",
+        "formula": "SO4-2",
+        "description": "与反应物一侧完全相同的离子：正四面体，4 个 S—O 键等同，键长 149 pm，O—S—O 109°28′，带 2 个单位负电荷。反应前后结构与电荷都未改变，是写离子方程式时删去的旁观离子。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": -2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "硫",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 6,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              -0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              -0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O3",
+            "atoms": [
+              "S1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O4",
+            "atoms": [
+              "S1",
+              "O4"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "稀硫酸中 H₂SO₄ 已完全电离为 2H⁺ 与 SO₄²⁻。锌原子把最外层 2 个电子交给溶液中的 2 个 H⁺，自身变成 Zn²⁺ 进入溶液；得到电子的两个氢原子在锌表面相遇，形成 1 个 H—H 键并以氢气气泡逸出；SO₄²⁻ 全程不变化，与 Zn²⁺ 一起构成硫酸锌溶液。反应前后原子种类、数目与总电荷都不变，符合质量守恒；每 1 mol 锌反应转移 2 mol 电子，放热约 153.9 kJ。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "break",
+        "title": "硫酸电离出 H⁺ 与 SO₄²⁻",
+        "description": "H₂SO₄ 溶于水时 H—O 键被水破坏，完全电离成 2 个 H⁺ 和 1 个 SO₄²⁻；S—O 键没有断，硫酸根整体存在。电离吸收的能量属于水合过程的能量账，不在下面的键能表中体现。",
+        "bondRefs": [],
+        "atomRefs": [
+          "so4:S1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "锌原子失去 2 个电子",
+        "description": "锌表面的 Zn 原子破坏金属键离开晶格，失去最外层 2 个电子变成 Zn²⁺ 进入溶液：Zn − 2e⁻ → Zn²⁺，化合价由 0 升到 +2，被氧化，锌是还原剂。",
+        "atomRefs": [
+          "zn:Zn1",
+          "zn2-plus:Zn1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "2 个 H⁺ 各得 1 个电子",
+        "description": "锌失去的 2 个电子不是「游离」的，而是在锌与溶液的界面直接转移给 2 个 H⁺，各自变成 1 个氢原子：2H⁺ + 2e⁻ → 2H，氢的化合价由 +1 降到 0，被还原，H⁺（即硫酸）是氧化剂。",
+        "atomRefs": [
+          "h-plus:H1",
+          "h2:H1",
+          "h2:H2"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "两个氢原子形成 H—H 键",
+        "description": "相邻的 2 个氢原子共用一对电子形成 1 个 H—H 键（键长 0.741 埃），变成氢气分子。成键释放的 436 kJ/mol 只是能量账中的一共价键项，整个反应放热 153.9 kJ/mol 还要计入金属键破坏、电离与水合等项，二者数值不相等。",
+        "bondRefs": [
+          "h2:H1-H2"
+        ],
+        "atomRefs": [
+          "h2:H1",
+          "h2:H2"
+        ],
+        "durationMs": 1200,
+        "energyDelta": -436
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "氢气泡逸出，溶液留下硫酸锌",
+        "description": "H₂ 在锌表面聚成气泡逸出，Zn²⁺ 与 SO₄²⁻ 留在溶液中，蒸干可得 ZnSO₄·7H₂O 晶体。溶液中离子总电荷守恒：反应前 2×(+1) + (−2) = 0，反应后 (+2) + (−2) = 0。",
+        "durationMs": 800
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-activity",
+      "title": "考点一：金属活动性顺序与置换",
+      "body": "能否置换出酸中的氢，看金属活动性顺序：K Ca Na Mg Al Zn Fe Sn Pb (H) Cu Hg Ag Pt Au。锌排在氢之前，所以能与稀硫酸、稀盐酸反应放出氢气；铜、银排在氢之后，与非氧化性稀酸不反应。\n「多变一、一种单质 + 一种化合物 → 另一种单质 + 另一种化合物」是置换反应的定义；本反应生成物和反应物各有 2 种，所以它是置换反应，同时也是氧化还原反应，两套分类不冲突。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s2"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-ionic"
+      ]
+    },
+    {
+      "id": "k-ionic",
+      "title": "考点二：离子方程式与旁观离子",
+      "body": "把强电解质拆成离子、单质与气体保留化学式：Zn + 2H⁺ + SO₄²⁻ → Zn²⁺ + SO₄²⁻ + H₂↑，删去两边都有的 SO₄²⁻，得 Zn + 2H⁺ → Zn²⁺ + H₂↑。\nSO₄²⁻ 是本反应中的旁观离子（渲染时标为 spectator），它的 S—O 键一根也没断。检验离子方程式要看三守恒：质量守恒（原子种类、数目）、电荷守恒（两边总电荷相等，本题都为 0）、得失电子守恒（Zn 失 2e⁻，2H⁺ 得 2e⁻）。",
+      "category": "concept",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "so4"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-trap-1"
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "考点三：电子转移与双线桥",
+      "body": "锌从 0 价升到 +2 价，失去 2 个电子，被氧化，Zn 是还原剂（发生氧化反应、对应氧化产物 Zn²⁺）；氢从 +1 价降到 0 价，得到电子，被还原，H₂SO₄（准确说是其中的 H⁺）是氧化剂，H₂ 是还原产物。\n双线桥上「失去 2 × e⁻」由 Zn 指向 Zn²⁺、「得到 2 × e⁻」由 H⁺ 指向 H₂，两个箭头得失电子总数必须相等；电子只在界面转移，不会在溶液中自由游动。",
+      "category": "classification",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-calc"
+      ]
+    },
+    {
+      "id": "k-experiment",
+      "title": "实验：制取与收集氢气",
+      "body": "药品：锌粒 + 稀硫酸（用锌粒而不用锌粉是为了便于控制速率；不用镁是因为太快，不用铁是因为太慢）。\n装置：固液不加热型（可用启普发生器，随开随用、随关随停）；收集：排水法（氢气难溶于水，收集到的气体较纯）或向下排空气法（氢气密度比空气小）。\n现象：锌粒表面产生大量气泡，锌粒逐渐变小，试管壁发热；将气体点燃呈淡蓝色火焰。点燃任何可燃性气体前都必须验纯。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "speciesId": "h2"
+      },
+      "relatedIds": [
+        "k-safety",
+        "k-trap-2"
+      ]
+    },
+    {
+      "id": "k-trap-1",
+      "title": "易错点一：浓硫酸、硝酸得不到氢气",
+      "body": "与锌反应放出氢气的是稀硫酸、稀盐酸这类非氧化性酸。浓硫酸的氧化性来自 +6 价的 S，反应生成 SO₂；硝酸（浓或稀）的氧化性来自 N，生成 NO₂ 或 NO，都不会给出 H₂。\n另外也不能用浓盐酸：它挥发使氢气中混有 HCl 气体。判断氧化剂时看实际降价的元素，而不是只看酸的名称。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "speciesId": "so4"
+      },
+      "relatedIds": [
+        "k-ionic",
+        "k-trap-2"
+      ]
+    },
+    {
+      "id": "k-trap-2",
+      "title": "易错点二：反应热不能由键能收支推算",
+      "body": "本反应在溶液中进行，反应物里没有可数的共价键账目：锌是金属键、H⁺ 是离子，只有生成的 H—H 键能给出 436 kJ/mol。所以 ΔH = −153.9 kJ/mol 来自标准生成焓（ΔfH°(Zn²⁺, aq) = −153.9 kJ/mol，而 Zn(s)、H⁺(aq)、H₂(g) 按规定为 0），不是断键吸热减成键放热的结果。\n键能法只适用于气相反应，且必须所有反应物、生成物都是气体；题目中出现 (aq)、(s) 时应改用生成焓或量热数据。",
+      "category": "pitfall",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-energy"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "溶液里 H₂SO₄ 已完全电离，这一步没有共价键要拆，吸热花在破坏锌的金属键上"
+        }
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点四：能量曲线与反应热",
+      "body": "反应物总能量高于生成物总能量，是放热反应：曲线起点是「1 mol Zn + 2 mol H⁺（稀溶液）」，终点低 153.9 kJ，最高点是过渡态，其高度差即正反应活化能。\nΔH = Ea(正) − Ea(逆)。升高温度、用锌粉或加入少量 CuSO₄（形成原电池）都能加快反应，但不改变 ΔH，也不改变生成氢气的总量——总量只由不足量的那个反应物决定。",
+      "category": "law",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-trap-2",
+        "k-calc"
+      ],
+      "bubbles": [
+        {
+          "phase": "form",
+          "text": "合成 1 根 H—H 释放 436 kJ；净放 153.9 kJ 要由生成焓算，不能只数键能"
+        }
+      ]
+    },
+    {
+      "id": "k-calc",
+      "title": "考法：根据化学方程式的计算",
+      "body": "6.5 g 锌（M = 65 g/mol）为 0.100 mol，与足量稀硫酸反应：\n生成 H₂ = 0.100 mol，标准状况体积 = 0.100 × 22.4 = 2.24 L；\n转移电子 = 0.100 × 2 = 0.200 mol，约 1.204 × 10²³ 个；\n放出热量 = 0.100 × 153.9 ≈ 15.4 kJ；\n溶液中生成 ZnSO₄ 0.100 mol（若硫酸恰好完全反应）。",
+      "category": "exam",
+      "level": "important",
+      "anchor": {
+        "speciesId": "zn"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-experiment"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "实验安全",
+      "body": "氢气与空气混合达到爆炸极限（体积分数约 4%~75.6%）时点燃会爆炸，所以点燃前必须验纯：收集一小试管，管口向下移近火焰，听到尖锐爆鸣说明不纯，需重新收集再验，听到轻微的「噗」声才是已纯。\n实验开始时应先加锌粒后加酸，反应放热会使酸液升温甚至喷出，不要一次投入大量锌；产生的氢气应导出室外或通风处。",
+      "category": "safety",
+      "level": "important",
+      "anchor": {
+        "speciesId": "h2"
+      },
+      "relatedIds": [
+        "k-experiment"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -153.9,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol Zn 与足量稀硫酸完全反应）",
+      "note": "由标准生成焓核算：ΔH = ΔfH°(Zn²⁺, aq) + ΔfH°(H₂, g) − ΔfH°(Zn, s) − 2ΔfH°(H⁺, aq) = −153.9 + 0 − 0 − 0 = −153.9 kJ/mol。SO₄²⁻ 在反应前后完全相同，其生成焓相减抵消。该值是稀溶液（约 1 mol/L 量级）的近似值，浓度增大后离子水合程度改变，实测放热会有偏差。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 45,
+        "unit": "kJ/mol",
+        "basis": "正反应，Zn + 2H⁺ → Zn²⁺ + H₂↑",
+        "note": "教学示意值，只用于说明常温下能垒不高、锌与稀硫酸反应迅速。实际数值随酸的浓度、温度与锌表面状态（氧化膜、是否含杂质形成原电池）差别很大，不参与任何定量计算。"
+      }
+    },
+    "curves": [
+      {
+        "id": "zn-h2so4",
+        "label": "锌与稀硫酸（溶液中离子反应）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "1 mol Zn + 2 mol H⁺（稀溶液）",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 45,
+            "label": "过渡态：锌表面电子向 H⁺ 转移",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -153.9,
+            "label": "1 mol Zn²⁺(aq) + 1 mol H₂(g)",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [
+      {
+        "bondRef": "h2:H1-H2",
+        "label": "H—H（氢气）",
+        "role": "form",
+        "count": 1,
+        "bondEnergy": 436
+      }
+    ],
+    "observation": "锌粒表面立即产生大量气泡，锌粒逐渐变小；试管壁发热，溶液仍无色透明；收集到的气体无色无味，验纯后点燃呈淡蓝色火焰。",
+    "source": "ΔfH°(Zn²⁺, aq) = −153.9 kJ/mol、H—H 键能 436 kJ/mol 取普通化学与人教版教材通用数值；SO₄²⁻ 的 S—O 键长 149 pm、正四面体 O—S—O 109°28′ 取自结构化学数据；氢气爆炸极限 4%~75.6% 为常用教材数值。本表只列出真正断裂与生成的共价键，溶液中的金属键、电离能与水合能无法用键能核算，因此该账目不能用于推算 ΔH，反应热以生成焓/量热数据为准。"
+  }
+}

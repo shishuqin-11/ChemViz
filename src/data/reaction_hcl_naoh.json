@@ -1,0 +1,790 @@
+{
+  "schemaVersion": 2,
+  "id": "hcl-naoh-neutralization",
+  "name": "盐酸与氢氧化钠中和",
+  "equation": "HCl + NaOH → NaCl + H₂O",
+  "wordEquation": "盐酸 + 氢氧化钠 → 氯化钠 + 水",
+  "ionicEquation": "H⁺ + OH⁻ → H₂O",
+  "thermochemicalEquation": "HCl(aq) + NaOH(aq) = NaCl(aq) + H₂O(l)  ΔH = −57.3 kJ/mol",
+  "description": "稀盐酸与氢氧化钠溶液混合后没有任何外观变化，只有溶液温度升高——这是典型的酸碱中和反应。在溶液中，HCl 已完全电离成 H⁺ 与 Cl⁻，NaOH 已完全电离成 Na⁺ 与 OH⁻，真正发生的只有 H⁺ 与 OH⁻ 结合成 1 个水分子，Na⁺ 与 Cl⁻ 始终以游离离子形式留在溶液中（蒸发结晶才得到 NaCl 晶体），因此溶液中的 NaCl 不是独立分子，也不画 Na—Cl 离子虚线。中和反应的实质是 H⁺ + OH⁻ → H₂O，它属于复分解反应，也是放热反应；反应前后元素种类、原子数目与溶液总电荷都不变。",
+  "macroscopic": {
+    "reactants": "两侧都是无色溶液；向滴有酚酞的氢氧化钠溶液中逐滴加入稀盐酸，开始时溶液呈红色",
+    "products": "红色逐渐褪至无色，既没有沉淀也没有气泡，溶液温度升高（中和放热）；褪色只说明碱被消耗完，不等于恰好中和"
+  },
+  "categories": [
+    "metathesis",
+    "acid-base"
+  ],
+  "grade": "both",
+  "tags": [
+    "酸碱中和",
+    "离子反应",
+    "离子方程式",
+    "中和热",
+    "复分解反应",
+    "放热反应",
+    "指示剂"
+  ],
+  "conditions": {
+    "labels": [
+      "稀溶液",
+      "常温",
+      "恰好完全反应"
+    ],
+    "temperatureText": "常温下混合即迅速反应（离子间反应，几乎无需活化能），反应放热使溶液温度升高",
+    "concentration": "两者均用稀溶液（约 0.5~1 mol/L）；浓酸浓碱要先稀释，否则稀释热会混入反应热",
+    "solvent": "水",
+    "note": "为使盐酸完全反应，中和热测定实验中常让 NaOH 稍过量；也可改用 H₂SO₄ 与 KOH，只要生成 1 mol 液态水，强酸强碱稀溶液的中和热数值相同。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "h-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "溶液中无色的阳离子，使溶液显酸性（pH < 7），能使石蕊变红",
+      "testMethod": "用 pH 试纸或石蕊试液检验酸性；中和完全后滴入酚酞不变红",
+      "scenePosition": [
+        -4.4,
+        1,
+        0.2
+      ],
+      "instances": [
+        {
+          "id": "h-plus-a",
+          "position": [
+            -4.4,
+            1,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen-ion",
+        "name": "氢离子 H⁺",
+        "formula": "H+",
+        "description": "盐酸中的溶质微粒，化合价 +1、带 1 个单位正电荷，是中和反应中真正参加反应的微粒。裸露的质子在水中立即与水结合成 H₃O⁺，中学阶段用 H⁺ 表示；它有 1s 空轨道，接受 OH⁻ 中氧的孤对电子形成配位键。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.22,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "oh-minus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "溶液显碱性（pH > 7），使无色酚酞变红、石蕊变蓝",
+      "testMethod": "滴入酚酞试液变红说明 OH⁻ 过量；逐滴加入盐酸并振荡，红色恰好褪去即接近中和终点",
+      "scenePosition": [
+        -2.6,
+        -0.8,
+        0.2
+      ],
+      "instances": [
+        {
+          "id": "oh-minus-a",
+          "position": [
+            -2.6,
+            -0.8,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            25
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydroxide-ion",
+        "name": "氢氧根离子 OH⁻",
+        "formula": "OH-1",
+        "description": "由 1 个氧原子与 1 个氢原子以 O—H 共价键结合、整体带 1 个单位负电荷的阴离子（羟基加 1 个电子）。O—H 键长 0.097 nm（0.97 埃）。1 个单位负电荷的形式电荷定在氧上（氧有 3 对孤对电子），它把其中 1 对孤对电子交给 H⁺ 的空轨道，即以配位键结合生成水。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0,
+              0.97,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "na-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色阳离子，反应前后不变，是旁观离子；焰色试验呈黄色",
+      "spectator": true,
+      "scenePosition": [
+        -4.6,
+        -1.6,
+        -0.6
+      ],
+      "instances": [
+        {
+          "id": "na-plus-a",
+          "position": [
+            -4.6,
+            -1.6,
+            -0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子 Na⁺",
+        "formula": "Na+",
+        "description": "NaOH 电离产生的阳离子，Na 失去最外层 1 个电子后与 Ne 同结构，化合价 +1、带 1 个单位正电荷，水合离子半径约 1.02 埃。全程不参加反应，与 Cl⁻ 一起构成溶液中的「盐」。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Na1",
+            "element": "Na",
+            "label": "钠离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cl-minus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色阴离子，反应前后不变，是旁观离子；与 Ag⁺ 反应生成不溶于稀硝酸的白色沉淀",
+      "spectator": true,
+      "scenePosition": [
+        -2.2,
+        2,
+        -0.8
+      ],
+      "instances": [
+        {
+          "id": "cl-minus-a",
+          "position": [
+            -2.2,
+            2,
+            -0.8
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "chloride-ion",
+        "name": "氯离子 Cl⁻",
+        "formula": "Cl-1",
+        "description": "HCl 电离产生的阴离子，Cl 得到 1 个电子后与 Ar 同结构，化合价 −1、带 1 个单位负电荷，半径约 1.81 埃。它不参加中和反应，是检验 Cl⁻（用 AgNO₃ 与稀硝酸）的对象。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cl1",
+            "element": "Cl",
+            "label": "氯离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -1,
+            "charge": -1
+          }
+        ],
+        "bonds": []
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "h2o",
+      "coefficient": 1,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "生成物只有水分子，混入原溶液后液面几乎不变，摸试管壁感到发烫",
+      "testMethod": "无水硫酸铜白色粉末变蓝证明有水；但本反应在水溶液中进行，通常改用温度计升高来证明反应发生",
+      "scenePosition": [
+        1.6,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "h2o-a",
+          "position": [
+            1.6,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            14,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水分子",
+        "formula": "H2O",
+        "description": "V 形分子，键角 104.5°，O—H 键长 0.096 nm（0.958 埃）。其中一根 O—H 是 OH⁻ 原有的共价键，另一根由氧提供孤对电子、H⁺ 提供空轨道以配位键形成；成键后两根 O—H 完全等同，无法区分。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢（来自 H⁺）",
+            "position": [
+              -0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "na-plus-aq",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "仍以 Na⁺ 形式留在溶液中，蒸发结晶时与 Cl⁻ 结合成 NaCl 晶体",
+      "spectator": true,
+      "scenePosition": [
+        4.4,
+        1.6,
+        -0.4
+      ],
+      "instances": [
+        {
+          "id": "na-plus-aq-a",
+          "position": [
+            4.4,
+            1.6,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子 Na⁺",
+        "formula": "Na+",
+        "description": "与反应物一侧完全相同的游离离子，电荷、结构都没变化。所谓「生成 NaCl」在溶液中指 Na⁺ 与 Cl⁻ 共存，只有蒸干水分后才以离子键结合成氯化钠晶体。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Na1",
+            "element": "Na",
+            "label": "钠离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cl-minus-aq",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "仍以 Cl⁻ 形式留在溶液中，溶液导电性几乎不变",
+      "spectator": true,
+      "scenePosition": [
+        4.6,
+        -1.5,
+        0.5
+      ],
+      "instances": [
+        {
+          "id": "cl-minus-aq-a",
+          "position": [
+            4.6,
+            -1.5,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "chloride-ion",
+        "name": "氯离子 Cl⁻",
+        "formula": "Cl-1",
+        "description": "与反应物一侧完全相同的游离阴离子，带 1 个单位负电荷。它与 Na⁺ 的离子数目比是 1 : 1，所以溶液呈电中性，蒸干后得到 NaCl 晶体（每个 Na⁺ 被 6 个 Cl⁻ 包围的离子晶体）。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cl1",
+            "element": "Cl",
+            "label": "氯离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -1,
+            "charge": -1
+          }
+        ],
+        "bonds": []
+      }
+    }
+  ],
+  "process": {
+    "summary": "混合前，盐酸中是 H⁺ 与 Cl⁻，氢氧化钠溶液中是 Na⁺ 与 OH⁻，四种离子各自自由移动。混合后唯一的变化是 H⁺ 与 OH⁻ 相遇：氧把 1 对孤对电子交给质子，形成一根新的 O—H 配位键，得到 1 个 V 形水分子；Na⁺ 与 Cl⁻ 一根键也没形成、也没断裂，继续以游离离子存在。反应前后 H 原子 2 个、O 原子 1 个、Na 与 Cl 各 1 个都不变，溶液总电荷由 0 变到 0，符合质量守恒与电荷守恒。生成 1 mol 液态水放出 57.3 kJ 热量，这就是中和热。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "break",
+        "title": "HCl 电离出 H⁺ 与 Cl⁻",
+        "description": "氯化氢分子在水分子作用下 H—Cl 共价键断裂，100% 电离成 H⁺ 和 Cl⁻，溶液中并不存在 HCl 分子。这是电离，不是本反应的化学变化步骤。",
+        "bondRefs": [],
+        "atomRefs": [
+          "h-plus:H1",
+          "cl-minus:Cl1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "NaOH 电离出 Na⁺ 与 OH⁻",
+        "description": "氢氧化钠是离子化合物，溶于水时 Na⁺ 与 OH⁻ 之间的离子键被破坏，两种离子水合后自由移动；OH⁻ 内部的 O—H 共价键并没有断。",
+        "bondRefs": [],
+        "atomRefs": [
+          "na-plus:Na1",
+          "oh-minus:O1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "四种离子自由碰撞",
+        "description": "溶液中 H⁺、Na⁺、OH⁻、Cl⁻ 共存，其中 H⁺ 与 OH⁻ 一旦接触就反应（速率常数约 1.4 × 10¹¹ L/(mol·s)，接近扩散控制），Na⁺ 与 Cl⁻ 只是旁观离子。",
+        "atomRefs": [
+          "na-plus:Na1",
+          "cl-minus:Cl1"
+        ],
+        "durationMs": 800
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "H⁺ 与 OH⁻ 结合成 H₂O",
+        "description": "OH⁻ 中氧的 1 对孤对电子进入 H⁺ 的空 1s 轨道，形成 O—H 配位键，得到 1 个 V 形水分子（键角 104.5°）。水是极弱的电解质，写离子方程式时不能拆成离子。注意：这一步放出的热量并不等于 O—H 键能 463 kJ，因为还要抵消离子脱去水合层吸收的能量。",
+        "bondRefs": [
+          "h2o:O1-H2"
+        ],
+        "atomRefs": [
+          "h-plus:H1",
+          "oh-minus:O1",
+          "h2o:H2"
+        ],
+        "durationMs": 1300
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "放出热量，溶液成为 NaCl 溶液",
+        "description": "生成 1 mol 水放出 57.3 kJ，溶液温度升高；Na⁺ 与 Cl⁻ 按 1 : 1 留在溶液中，pH 变为 7。把溶液蒸干，水分消失后两种离子才以离子键结合成 NaCl 晶体。",
+        "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-essence",
+      "title": "考点一：中和反应的实质与「盐」的概念",
+      "body": "酸 + 碱 → 盐 + 水 叫中和反应，实质是酸电离出的 H⁺ 与碱电离出的 OH⁻ 结合成水：H⁺ + OH⁻ → H₂O。\n「盐」是一类由金属阳离子（或 NH₄⁺）与酸根阴离子构成的化合物，NaCl 只是其中一种，不能把盐等同于食盐；本反应生成的盐是 NaCl，但它是靠蒸干结晶才出现的。\n反过来，生成盐和水的反应不一定是中和反应：CO₂ + 2NaOH → Na₂CO₃ + H₂O、CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂↑ 的反应物不是「酸与碱」，都不属于中和反应。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-ionic",
+        "k-trap-1"
+      ]
+    },
+    {
+      "id": "k-ionic",
+      "title": "考点二：离子方程式及其普遍意义",
+      "body": "拆成离子（强酸、强碱、可溶性盐）后删去两边相同的 Na⁺ 与 Cl⁻，得 H⁺ + OH⁻ → H₂O。这个式子不仅表示 HCl 与 NaOH，还表示所有强酸与强碱在稀溶液中生成可溶性盐和水的反应：H₂SO₄ + 2KOH、HNO₃ + NaOH……\n三守恒检查：H 2 → 2、O 1 → 1（质量）；左边 (+1) + (−1) = 0，右边 0（电荷）；无电子转移，各元素化合价不变。\n特例：Ba(OH)₂ + H₂SO₄ 不能写成 H⁺ + OH⁻ → H₂O，因为同时生成 BaSO₄ 沉淀，正确写法是 Ba²⁺ + 2OH⁻ + 2H⁺ + SO₄²⁻ → BaSO₄↓ + 2H₂O。",
+      "category": "exam",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "na-plus"
+      },
+      "relatedIds": [
+        "k-essence",
+        "k-trap-1"
+      ]
+    },
+    {
+      "id": "k-neutral-heat",
+      "title": "考点三：中和热 ΔH = −57.3 kJ/mol",
+      "body": "在稀溶液中，强酸跟强碱发生中和反应生成 1 mol 液态水时的反应热，叫做中和热，ΔH = −57.3 kJ/mol。三个限定缺一不可：稀溶液、生成 1 mol H₂O(l)、强酸强碱（两者都已完全电离）。\n用生成焓可交叉核对：ΔH = ΔfH°(H₂O,l) − ΔfH°(H⁺,aq) − ΔfH°(OH⁻,aq) = −285.8 − 0 − (−230.0) = −55.8 kJ/mol，与量热值 −57.3 kJ/mol 相差约 1.5 kJ，属于不同来源数据与实验条件的正常偏差。\n数值偏离方向的判断：用弱酸（如 CH₃COOH）或弱碱（NH₃·H₂O）时，电离要吸收热量，放热小于 57.3；用浓硫酸时它稀释放热，放热大于 57.3；生成沉淀（Ba(OH)₂ + H₂SO₄）额外放热，也大于 57.3。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "bubbles": [
+        {
+          "phase": "form",
+          "text": "H⁺ 与 OH⁻ 结合成水：生成 1 mol H₂O 放热 57.3 kJ，这就是中和热"
+        }
+      ],
+      "relatedIds": [
+        "k-calorimeter",
+        "k-trap-2"
+      ]
+    },
+    {
+      "id": "k-calorimeter",
+      "title": "实验：中和热的测定",
+      "body": "装置：简易量热计（两层烧杯之间填满碎泡沫塑料或纸条、杯口用泡沫塑料板盖住）、环形玻璃搅拌棒、温度计。\n操作：量取 50 mL 0.50 mol/L 盐酸与 50 mL 0.50 mol/L NaOH 溶液，分别测初温后迅速混合、搅拌，记录最高温度。\n计算：Q = mcΔT（m ≈ 100 g，c = 4.18 J/(g·℃)），再除以生成水的物质的量 0.025 mol 得中和热。\n误差分析：保温差、混合慢、温度计残留读数偏低都会使测得值偏小；用铜质搅拌棒（导热快）结果偏小；NaOH 稍过量是为了保证盐酸完全反应，不影响 ΔH。",
+      "category": "experiment",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-neutral-heat",
+        "k-indicator"
+      ]
+    },
+    {
+      "id": "k-indicator",
+      "title": "考点四：无明显现象时如何证明反应发生",
+      "body": "盐酸与 NaOH 溶液混合后仍为无色透明，肉眼看不出变化，证明反应发生的两条思路：\n① 借助指示剂：向滴有酚酞的红色 NaOH 溶液中逐滴加入盐酸并振荡，红色恰好褪去说明 OH⁻ 被消耗完，恰好中和时 pH = 7（生成 NaCl 溶液，不水解）。\n② 借助温度：中和反应放热，温度计示数升高即证明有新物质生成、反应发生。\n酸碱混合过程中 pH 由小于 7 升至等于 7 再大于 7（往酸里加碱），曲线在终点附近发生突变。",
+      "category": "experiment",
+      "level": "important",
+      "anchor": {
+        "speciesId": "oh-minus"
+      },
+      "relatedIds": [
+        "k-calorimeter",
+        "k-trap-2"
+      ]
+    },
+    {
+      "id": "k-trap-1",
+      "title": "易错点一：什么能拆、什么不能拆",
+      "body": "写离子方程式时，只有易溶且易电离的物质（强酸、强碱、可溶性盐）拆成离子；单质、气体、沉淀、氧化物、弱酸弱碱（CH₃COOH、NH₃·H₂O）、水都必须写化学式。\n本反应中 H₂O 是弱电解质、NaCl 在溶液中以离子存在：化学方程式写 NaCl，离子方程式里它就该拆成 Na⁺ 与 Cl⁻，最后被删掉。「不反应的离子要删干净、该拆的要拆对」是本题最常见的失分点。",
+      "category": "pitfall",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-ionic",
+        "k-classification"
+      ]
+    },
+    {
+      "id": "k-trap-2",
+      "title": "易错点二：中和反应不是氧化还原反应，也不能用键能算热",
+      "body": "复分解反应（含中和反应）中各元素化合价都不变——H 始终 +1、O 始终 −2、Na +1、Cl −1，所以中和反应一定不是氧化还原反应，判断依据只有化合价是否升降。\n反应热也不能用键能收支计算：反应物在溶液里已经是离子，没有可数的共价键断裂，新生成的 1 根 O—H 配位键释放的能量要与离子脱去水合层吸收的能量一起结算，最终由量热得到 −57.3 kJ/mol。键能法只适用于全部为气态的反应。",
+      "category": "pitfall",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-neutral-heat",
+        "k-classification"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "HCl 与 NaOH 在水中早已电离，这一步没有旧键断裂，只是离子自由碰撞"
+        }
+      ]
+    },
+    {
+      "id": "k-classification",
+      "title": "考点五：两套分类与反应类型的判断方法",
+      "body": "HCl + NaOH → NaCl + H₂O 属于复分解反应（两种化合物互相交换成分，生成物有水，满足复分解发生的条件）；有 H⁺ 与 OH⁻ 结合、无电子转移，故不是氧化还原反应。\n判断顺序建议：先看「物质类别与种数」定四大基本反应类型，再看「有无化合价升降」定是否氧化还原；中和反应是复分解的一个子集，也是酸、碱化学性质的核心体现。",
+      "category": "classification",
+      "level": "important",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-essence",
+        "k-trap-2"
+      ]
+    },
+    {
+      "id": "k-life",
+      "title": "拓展：中和反应在生活中的应用",
+      "body": "① 农业：用熟石灰 Ca(OH)₂ 改良酸性土壤（NaOH 腐蚀性强、会使土壤板结，不能用）。\n② 医疗：胃酸（盐酸）过多时用含 Al(OH)₃ 或 NaHCO₃ 的药物中和，方程式 Al(OH)₃ + 3HCl = AlCl₃ + 3H₂O；胃溃疡病人慎用 NaHCO₃，因为它产生 CO₂ 气体可能加剧穿孔。\n③ 工业与环境：用碱性物质中和酸性废水；被蚊虫叮咬（注入甲酸）后涂肥皂水（碱性）减轻疼痛；被碱液灼伤则用大量水冲洗后涂硼酸溶液。\n④ 化学实验：不慎把酸洒在实验台上，用 NaHCO₃ 溶液处理。",
+      "category": "life",
+      "level": "extension",
+      "anchor": {
+        "speciesId": "h-plus"
+      },
+      "relatedIds": [
+        "k-indicator"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -57.3,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（稀溶液中强酸与强碱中和生成 1 mol 液态水）",
+      "note": "即教材定义的中和热。用生成焓核算：ΔH = ΔfH°(H₂O,l) − ΔfH°(H⁺,aq) − ΔfH°(OH⁻,aq) = −285.8 − 0 − (−230.0) = −55.8 kJ/mol，与量热值相差约 1.5 kJ。Na⁺ 与 Cl⁻ 在反应前后完全相同，其水合生成焓（Na⁺ −240.1、Cl⁻ −167.2 kJ/mol）在相减中完全抵消，所以换成 KOH、HNO₃ 等强酸强碱，数值仍为 −57.3 kJ/mol。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 15,
+        "unit": "kJ/mol",
+        "basis": "正反应，H⁺ + OH⁻ → H₂O",
+        "note": "教学示意值。H⁺ 与 OH⁻ 之间的反应是溶液中最快的反应之一，室温速率常数约 1.4 × 10¹¹ L/(mol·s)，几乎受扩散（离子相遇）控制，能垒很低，因此混合瞬间就完成；实际数值随离子强度变化，不参与定量计算。"
+      }
+    },
+    "curves": [
+      {
+        "id": "neutralization",
+        "label": "强酸强碱在稀溶液中中和（按生成 1 mol H₂O 计）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "1 mol H⁺(aq) + 1 mol OH⁻(aq)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.3,
+            "energy": 15,
+            "label": "过渡态：氧的孤对电子指向质子（脱去部分水合层）",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -57.3,
+            "label": "1 mol H₂O(l)；Na⁺、Cl⁻ 仍为游离离子，能量不变",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "两种无色溶液混合后外观没有变化，但温度计示数明显上升（约升高 3~4 ℃）；若事先在 NaOH 溶液中滴入酚酞，溶液由红色逐渐褪为无色，说明 OH⁻ 已被消耗。",
+    "source": "中和热 −57.3 kJ/mol（稀溶液中强酸强碱生成 1 mol 液态水）为人教版通用值；用于交叉核对的标准生成焓 ΔfH°(H₂O,l) = −285.8、ΔfH°(OH⁻,aq) = −230.0、ΔfH°(H⁺,aq) = 0、ΔfH°(Na⁺,aq) = −240.1、ΔfH°(Cl⁻,aq) = −167.2 kJ/mol 取普通化学附录数据；H⁺ + OH⁻ 的速率常数 1.4 × 10¹¹ L/(mol·s)、OH⁻ 中 O—H 键长 0.97 埃、水中 O—H 0.958 埃与键角 104.5° 为结构化学通用数值。bondLedger 故意留空：反应在溶液中进行，没有可数的气相共价键断裂，不能用键能收支推算 ΔH，反应热以量热/生成焓数据为准。"
+  }
+}

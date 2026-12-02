@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 2,
+  "id": "co-fe2o3",
+  "name": "一氧化碳还原氧化铁（高炉炼铁）",
+  "equation": "3CO + Fe₂O₃ → 2Fe + 3CO₂",
+  "wordEquation": "一氧化碳 + 氧化铁 →（高温）铁 + 二氧化碳",
+  "thermochemicalEquation": "3CO(g) + Fe₂O₃(s) = 2Fe(s) + 3CO₂(g)  ΔH = −24.8 kJ/mol",
+  "description": "红棕色的氧化铁粉末在高温下被无色的一氧化碳还原，生成灰黑色固体铁和能使澄清石灰水变浑浊的二氧化碳。微观上，CO 分子中的 C≡O 三键断裂，碳继续与氧结合形成 C=O 双键；氧化铁晶格中的 Fe³⁺ 被还原为金属铁。碳由 +2 价升到 +4 价，每个碳失去 2 个电子，3 个碳共失去 6 个电子；2 个 Fe³⁺ 共得到 6 个电子。原子种类与数目守恒，总电荷为零，得失电子数相等。这是氧化还原反应，不是基本反应类型中的置换反应；工业上用于高炉炼铁，实验室尾气中的 CO 有毒，必须点燃或收集处理。",
+  "macroscopic": {
+    "reactants": "红棕色氧化铁粉末与无色一氧化碳气体，在高温下接触反应",
+    "products": "红棕色粉末逐渐变成灰黑色固体，生成的无色气体能使澄清石灰水变浑浊；固体产物冷却后能被磁铁吸引"
+  },
+  "categories": [
+    "redox",
+    "other"
+  ],
+  "grade": "junior",
+  "tags": [
+    "高炉炼铁",
+    "氧化还原",
+    "还原剂",
+    "一氧化碳",
+    "氧化铁",
+    "尾气处理"
+  ],
+  "conditions": {
+    "labels": [
+      "高温"
+    ],
+    "temperatureText": "实验室用酒精喷灯或高温炉加热，工业高炉炼铁区约 800~1000 ℃以上",
+    "energyInput": "持续高温引发并维持反应；高温不是催化剂，不改变该温度范围内的反应热符号",
+    "note": "实验先通 CO 排尽装置中的空气，再加热，防止 CO 与空气形成爆炸性混合气；结束后先停止加热，继续通 CO 至固体冷却，防止生成的热铁被空气中的氧气再氧化。CO 有毒，尾气必须点燃或用气囊收集，不能直接排入空气。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "co",
+      "coefficient": 3,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色无味、难溶于水的气体，具有可燃性和毒性，是炼铁过程中的还原剂",
+      "testMethod": "点燃呈蓝色火焰，生成能使澄清石灰水变浑浊的 CO₂；剧毒，不得用闻气味的方法鉴别",
+      "scenePosition": [
+        -4.6,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "co-a",
+          "position": [
+            -4.6,
+            2.2,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            15
+          ]
+        },
+        {
+          "id": "co-b",
+          "position": [
+            -4.6,
+            0,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "id": "co-c",
+          "position": [
+            -4.6,
+            -2.2,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            45
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "carbon-monoxide",
+        "name": "一氧化碳",
+        "formula": "CO",
+        "description": "直线形 CO 分子，C≡O 三键，键长 1.128 埃，键能约 1072 kJ/mol。CO 具有还原性，碳为 +2 价；反应后碳变为 CO₂ 中的 +4 价，每个 CO 失去 2 个电子。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳（+2 价）",
+            "position": [
+              -0.564,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 2,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              0.564,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-O1",
+            "atoms": [
+              "C1",
+              "O1"
+            ],
+            "order": 3,
+            "length": 1.128,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fe2o3",
+      "coefficient": 1,
+      "state": "s",
+      "color": "红棕色",
+      "phenomena": "红棕色粉末，不溶于水，在高温下被 CO 还原为灰黑色铁",
+      "testMethod": "溶于稀盐酸得到黄色 FeCl₃ 溶液，可用 KSCN 溶液检验 Fe³⁺",
+      "scenePosition": [
+        -1.2,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "fe2o3-a",
+          "position": [
+            -1.2,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            8,
+            12,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "iron(III)-oxide",
+        "name": "氧化铁（离子晶体化学式单元）",
+        "formula": "Fe2O3",
+        "description": "Fe₂O₃ 是刚玉型离子晶体，不存在独立分子。本团簇以 2 个 Fe³⁺ 和 3 个 O²⁻ 表示一个化学式单元：氧位于等边三角形顶点，边长 2.60 埃，铁位于三角形中轴两侧各 1.40 埃处，团簇内 Fe—O 距离约 2.05 埃。6 根虚线表示每个 Fe³⁺ 与 3 个 O²⁻ 的局部离子配位，不表示方向性共价键，也不代表完整刚玉晶格；2 个 Fe³⁺ 与 3 个 O²⁻ 电荷代数和为 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Fe1",
+            "element": "Fe",
+            "label": "铁离子 Fe³⁺",
+            "position": [
+              0,
+              1.4,
+              0
+            ],
+            "radius": 0.46,
+            "oxidationState": 3,
+            "charge": 3
+          },
+          {
+            "id": "Fe2",
+            "element": "Fe",
+            "label": "铁离子 Fe³⁺",
+            "position": [
+              0,
+              -1.4,
+              0
+            ],
+            "radius": 0.46,
+            "oxidationState": 3,
+            "charge": 3
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              1.501,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              -0.7505,
+              0,
+              1.299
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              -0.7505,
+              0,
+              -1.299
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          }
+        ],
+        "bonds": [
+          {"id": "Fe1-O1", "atoms": ["Fe1", "O1"], "order": 1, "length": 2.0526, "type": "ionic", "style": "dashed"},
+          {"id": "Fe2-O1", "atoms": ["Fe2", "O1"], "order": 1, "length": 2.0526, "type": "ionic", "style": "dashed"},
+          {"id": "Fe1-O2", "atoms": ["Fe1", "O2"], "order": 1, "length": 2.052, "type": "ionic", "style": "dashed"},
+          {"id": "Fe1-O3", "atoms": ["Fe1", "O3"], "order": 1, "length": 2.052, "type": "ionic", "style": "dashed"},
+          {"id": "Fe2-O2", "atoms": ["Fe2", "O2"], "order": 1, "length": 2.052, "type": "ionic", "style": "dashed"},
+          {"id": "Fe2-O3", "atoms": ["Fe2", "O3"], "order": 1, "length": 2.052, "type": "ionic", "style": "dashed"}
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "fe",
+      "coefficient": 2,
+      "state": "s",
+      "lattice": {
+        "preset": "fe-bcc",
+        "cells": [
+          2,
+          2,
+          2
+        ],
+        "span": 1
+      },
+      "color": "灰黑色",
+      "phenomena": "生成灰黑色铁粉，冷却后可被磁铁吸引；不是溶液中的沉淀，不标 ↓",
+      "scenePosition": [
+        2.6,
+        1.4,
+        0
+      ],
+      "instances": [
+        {
+          "id": "fe-a",
+          "position": [
+            2.1,
+            1.4,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            18,
+            0
+          ]
+        },
+        {
+          "id": "fe-b",
+          "position": [
+            2.1,
+            -1.42,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            -12,
+            15
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "iron-metal",
+        "name": "铁（金属单质）",
+        "formula": "Fe",
+        "description": "铁是金属晶体，不存在独立分子。场景用 α-Fe 体心立方晶格表示金属键；单个铁原子只代表一份化学计量，由 +3 价被还原为 0 价，每个铁得到 3 个电子。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Fe1",
+            "element": "Fe",
+            "label": "铁（0 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.56,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "co2",
+      "coefficient": 3,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色气体，能使澄清石灰水变浑浊；反应物已有气体，故方程式不标 ↑",
+      "testMethod": "通入澄清石灰水，石灰水变浑浊；此现象不能与 CO 燃烧的检验混为一谈",
+      "scenePosition": [
+        4.8,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "co2-a",
+          "position": [
+            5.5,
+            2.2,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            15
+          ]
+        },
+        {
+          "id": "co2-b",
+          "position": [
+            5.5,
+            0,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "id": "co2-c",
+          "position": [
+            5.5,
+            -2.2,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            45
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "carbon-dioxide",
+        "name": "二氧化碳",
+        "formula": "CO2",
+        "description": "直线形 O=C=O 分子，C=O 键长 1.160 埃，键能约 799 kJ/mol。碳为 +4 价、氧为 −2 价；CO 中的碳被氧化为 +4 价，每个碳失去 2 个电子。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.16,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -1.16,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-O1",
+            "atoms": [
+              "C1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.16,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O2",
+            "atoms": [
+              "C1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.16,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "高温下 3 个 CO 靠近 Fe₂O₃ 表面，C≡O 三键被破坏，铁离子脱离离子晶格；碳把电子交给 Fe³⁺，自身由 +2 价变为 +4 价，每个 CO 失去 2 个电子，2 个 Fe³⁺ 共得到 6 个电子；碳与氧形成直线形 CO₂，铁原子聚成金属晶体。3C≡O 断裂吸收 3×1072 = 3216 kJ，3 个 CO₂ 中 6 根 C=O 形成释放 6×799 = 4794 kJ，但该键能差不能代替实际 ΔH，因为还涉及金属键、离子晶格能及反应物与生成物的相态。守恒核对：C 3、O 6、Fe 2 反应前后不变；失电子 6e⁻ = 得电子 6e⁻。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "反应物靠近氧化铁表面",
+        "description": "3 个 CO 分子向红棕色 Fe₂O₃ 固体表面扩散、靠近，为电子转移和化学键重组创造条件；此阶段只有靠近，尚无旧键断裂。",
+        "atomRefs": [
+          "co:C1",
+          "fe2o3:Fe1"
+        ],
+        "durationMs": 800
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "rearrange",
+        "title": "高温使界面上的旧键开始拉伸",
+        "description": "持续加热提高界面能量，CO 的 C≡O 三键与 Fe₂O₃ 的离子配位环境被扰动，旧键处于拉伸、活化的过渡状态；升温加快反应，但不改变配平系数与电子转移总数。",
+        "atomRefs": [
+          "co:C1",
+          "co:O1",
+          "fe2o3:O1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "3 个 CO 的 C≡O 三键断裂",
+        "description": "按方程式每 1 个 Fe₂O₃ 对应 3 个 CO，三键断裂吸收 3×1072 = 3216 kJ。这一步拆的是共价键，铁氧离子晶格的作用将在下一步单独说明。",
+        "bondRefs": [
+          "co:C1-O1"
+        ],
+        "atomRefs": [
+          "co:C1",
+          "co:O1"
+        ],
+        "durationMs": 1100,
+        "energyDelta": 3216
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "break",
+        "title": "Fe³⁺ 脱离氧化铁晶格",
+        "description": "高温破坏 Fe₂O₃ 的部分离子晶格，铁离子进入反应界面。Fe—O 是离子相互作用，没有统一共价键能，故本步与金属铁形成时的能量都并入生成焓账，不在共价键能表中列数。",
+        "atomRefs": [
+          "fe2o3:Fe1",
+          "fe2o3:Fe2",
+          "fe2o3:O1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "电子转移：CO 被氧化，Fe³⁺ 被还原",
+        "description": "每个 CO 中的碳由 +2 价升到 +4 价，失去 2e⁻，3 个 CO 共失 6e⁻；每个 Fe³⁺ 得 3e⁻ 变为 Fe，2 个铁离子共得 6e⁻。CO 是还原剂，Fe₂O₃ 是氧化剂；电子在界面直接转移，不在气相中自由游动。",
+        "atomRefs": [
+          "co:C1",
+          "fe2o3:Fe1",
+          "fe2o3:Fe2",
+          "fe:Fe1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "form",
+        "title": "形成 CO₂ 与金属铁",
+        "description": "每个碳与 2 个氧形成 2 根 C=O 双键，3 个 CO₂ 共形成 6 根 C=O，按 799 kJ/mol 计释放 6×799 = 4794 kJ；与此同时铁原子堆积成金属晶格，释放金属键合能量，但不列共价键键能。",
+        "bondRefs": [
+          "co2:C1-O1",
+          "co2:C1-O2"
+        ],
+        "atomRefs": [
+          "co2:C1",
+          "co2:O1",
+          "co2:O2",
+          "fe:Fe1"
+        ],
+        "durationMs": 1400,
+        "energyDelta": -4794
+      },
+      {
+        "id": "s7",
+        "index": 7,
+        "type": "rearrange",
+        "title": "铁与二氧化碳分离",
+        "description": "灰黑色铁留在固体一侧，CO₂ 扩散离开反应区。因反应物中已有 CO 气体，生成 CO₂ 不标 ↑；铁来自固体表面还原，不是沉淀，不标 ↓。",
+        "atomRefs": [
+          "fe:Fe1",
+          "co2:C1"
+        ],
+        "durationMs": 800
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-redox",
+      "title": "氧化还原：谁失电子，谁得电子",
+      "body": "C：+2 → +4，每个 CO 失去 2e⁻，CO 是还原剂，发生氧化反应；Fe：+3 → 0，每个 Fe³⁺ 得到 3e⁻，Fe₂O₃ 是氧化剂，发生还原反应。最小公倍数为 6，所以 CO 与 Fe₂O₃ 的计量数分别为 3 与 1，得失电子总数都是 6e⁻。",
+      "category": "classification",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-classification",
+        "k-balance"
+      ]
+    },
+    {
+      "id": "k-classification",
+      "title": "反应类型与高炉炼铁",
+      "body": "该反应有单质参加、也有单质生成，但反应物和生成物均不是「一种单质 + 一种化合物」的组合，因此不属于置换反应；其本质是氧化还原。高炉中 Fe₂O₃ 先被 CO 逐步还原，实际还经过 Fe₃O₄、FeO 等中间阶段，总反应可写为 3CO + Fe₂O₃ → 2Fe + 3CO₂。",
+      "category": "classification",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "fe2o3"
+      },
+      "relatedIds": [
+        "k-redox"
+      ]
+    },
+    {
+      "id": "k-balance",
+      "title": "守恒检查与 CO₂ 的检验",
+      "body": "反应前后 C 均为 3、O 均为 6、Fe 均为 2，符合质量守恒；两侧均为电中性，符合电荷守恒；失电子 3×2e⁻ 与得电子 2×3e⁻ 相等。生成的 CO₂ 通入澄清石灰水会变浑浊，但不能把该现象说成生成了「沉淀铁」；铁是固体单质，不是溶液中的沉淀。",
+      "category": "law",
+      "level": "core",
+      "anchor": {
+        "stepId": "s7"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-safety"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "实验安全：防爆、防氧化、防中毒",
+      "body": "先通 CO 排尽装置内空气后再加热，防止加热时 CO 与空气爆炸；实验完毕先停止加热，继续通 CO 至固体冷却，防止热铁被空气中的 O₂ 重新氧化。CO 有毒，尾气须点燃转化为 CO₂ 或用气囊收集，严禁直接排放。检验 CO₂ 用澄清石灰水，检验 CO 的可燃性必须预先验纯。",
+      "category": "safety",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "co"
+      },
+      "relatedIds": [
+        "k-balance"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "能量账：轻微放热，键能差不能直接当 ΔH",
+      "body": "按标准生成焓，ΔH = 2×0 + 3×(−393.5) − [3×(−110.5) + (−824.2)] = −24.8 kJ/mol，以 3 mol CO 与 1 mol Fe₂O₃ 完全反应为基准，故仅轻微放热。3 个 C≡O 断裂吸热 3216 kJ，6 个 C=O 形成放热 4794 kJ，但还伴随 Fe₂O₃ 晶格和金属铁的破坏与形成，不能仅用这两项差值代替 ΔH。",
+      "category": "law",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "3 个 CO 靠近 Fe₂O₃ 表面，先发生扩散与吸附，尚未断键"
+        },
+        {
+          "phase": "stretch",
+          "text": "高温使 C≡O 与铁氧晶格界面活化，旧键开始拉伸"
+        },
+        {
+          "phase": "break",
+          "text": "3 个 C≡O 断裂吸热 3216 kJ；铁氧晶格破坏能不在键能表中"
+        },
+        {
+          "phase": "rearrange",
+          "text": "3 个 C 共失 6e⁻，2 个 Fe³⁺ 共得 6e⁻，电子守恒"
+        },
+        {
+          "phase": "form",
+          "text": "形成 6 个 C=O 放热 4794 kJ；净 ΔH 仍须用生成焓核算"
+        },
+        {
+          "phase": "separate",
+          "text": "铁为固体、CO₂ 为气体；反应物已有气体，CO₂ 不标 ↑"
+        }
+      ],
+      "relatedIds": [
+        "k-redox",
+        "k-balance"
+      ]
+    },
+    {
+      "id": "k-pitfall",
+      "title": "易错：炼铁产物与箭头标注",
+      "body": "产物是金属铁，不是 Fe₂O₃ 被还原成的 Fe₃O₄；Fe₃O₄ 可出现在高炉反应中间阶段，但本题总方程式的铁为 0 价。反应物已有 CO 气体，所以 CO₂ 后不标 ↑；铁来自固体还原，不标 ↓。也不能因为看到红色粉末变黑，就把该反应归为置换反应。",
+      "category": "pitfall",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "fe"
+      },
+      "relatedIds": [
+        "k-classification",
+        "k-balance"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -24.8,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（3 mol CO 气体与 1 mol Fe₂O₃ 固体完全反应，生成 2 mol Fe 固体与 3 mol CO₂ 气体）",
+      "note": "由 298 K 标准生成焓核算：ΔH = [2×0 + 3×(−393.5)] − [3×(−110.5) + (−824.2)] = −24.8 kJ/mol。Fe(s) 为单质参考态，生成焓记 0；不同手册的 CO₂ 与 Fe₂O₃ 表值有小数位差异，结果约为 −25 kJ/mol，教学上按轻微放热理解。高温实际反应热会随热容修正而变化，本曲线使用 298 K 标准状态基准。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 90,
+        "unit": "kJ/mol",
+        "basis": "正反应 3CO(g) + Fe₂O₃(s) → 2Fe(s) + 3CO₂(g)，教学示意能垒",
+        "note": "教材未给出该非均相反应的统一实测活化能，90 kJ/mol 仅用于表达需要高温引发、能垒较高，不用于定量化学计算。真实表观能垒受粒度、孔隙率、温度及传质影响。"
+      },
+      "reverse": {
+        "value": 114.8,
+        "unit": "kJ/mol",
+        "basis": "逆反应 2Fe(s) + 3CO₂(g) → Fe₂O₃(s) + 3CO(g)，仅作能量账对照",
+        "note": "按 ΔH = Ea(正) − Ea(逆) = 90 − 114.8 = −24.8 kJ/mol 给出，与反应热一致。逆反应在通常条件下不发生，该能垒不是实验测定值。"
+      }
+    },
+    "curves": [
+      {
+        "id": "co-fe2o3",
+        "label": "CO 还原 Fe₂O₃（298 K 标准状态基准，能垒为示意）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "3 mol CO(g) + 1 mol Fe₂O₃(s)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 90,
+            "label": "过渡态：C≡O 断裂与界面电子转移（示意）",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -24.8,
+            "label": "2 mol Fe(s) + 3 mol CO₂(g)",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [
+      {
+        "bondRef": "co:C1-O1",
+        "label": "C≡O（一氧化碳）",
+        "role": "break",
+        "count": 3,
+        "bondEnergy": 1072
+      },
+      {
+        "bondRef": "co2:C1-O1",
+        "label": "C=O（二氧化碳）",
+        "role": "form",
+        "count": 6,
+        "bondEnergy": 799
+      }
+    ],
+    "observation": "红棕色氧化铁逐渐变为灰黑色铁，生成的无色气体能使澄清石灰水变浑浊。总反应仅轻微放热，宏观放热现象通常被持续高温加热掩盖，不能把「需要高温」误解为吸热反应。",
+    "source": "ΔfH°(298 K)：CO(g) = −110.5、CO₂(g) = −393.5、Fe₂O₃(s, 赤铁矿) = −824.2 kJ/mol，取普通化学标准生成焓表；Fe(s) 为 0。CO 的 C≡O 键能 1072 kJ/mol、CO₂ 的 C=O 键能 799 kJ/mol 取常用键能表，仅用于共价键收支展示。Fe₂O₃ 团簇为刚玉结构的最近邻示意，团簇坐标 Fe—O 约 2.05 埃；CO 键长 1.128 埃、CO₂ 键长 1.160 埃为常用结构数据。活化能明确为教学示意，反应热数值不来源于该示意能垒。"
+  }
+}

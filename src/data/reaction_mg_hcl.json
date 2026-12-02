@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "id": "mg-hcl",
+  "name": "镁与稀盐酸",
+  "equation": "Mg + 2HCl → MgCl₂ + H₂↑",
+  "wordEquation": "镁 + 稀盐酸 → 氯化镁 + 氢气",
+  "ionicEquation": "Mg + 2H⁺ → Mg²⁺ + H₂↑",
+  "thermochemicalEquation": "Mg(s) + 2HCl(aq) = MgCl₂(aq) + H₂(g)  ΔH ≈ −466.9 kJ/mol",
+  "description": "镁条放入稀盐酸后表面迅速产生大量无色气泡，镁条逐渐溶解，溶液保持无色并明显发热。盐酸完全电离为 H⁺ 与 Cl⁻；镁原子失去 2 个电子成为 Mg²⁺，2 个 H⁺ 各得到 1 个电子成为氢原子，再结合成 H₂。Cl⁻ 反应前后种类与数目不变，是旁观离子。该反应既是置换反应又是氧化还原反应；ΔH 按净离子反应 Mg + 2H⁺ → Mg²⁺ + H₂ 计，而不是把盐酸稀释热混入反应热。",
+  "macroscopic": {
+    "reactants": "有金属光泽的镁条放入无色稀盐酸，表面立即出现气泡",
+    "products": "镁条迅速溶解并产生大量无色氢气，试管壁明显发热；生成的无色氯化镁溶液通常看不出颜色变化"
+  },
+  "categories": ["displacement", "redox"],
+  "grade": "junior",
+  "tags": ["置换反应", "氧化还原", "实验室制氢气", "离子方程式", "放热反应", "金属活动性"],
+  "conditions": {
+    "labels": ["常温", "稀盐酸"],
+    "temperatureText": "常温下反应迅速，本身放热使溶液温度升高",
+    "solvent": "水",
+    "concentration": "稀盐酸，约 0.5~2 mol/L；不用浓盐酸，以减少氯化氢挥发",
+    "note": "镁反应较快，不宜一次加入过量镁条。点燃氢气前必须验纯；废液中的余酸应按实验室规定中和后处理。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "mg",
+      "coefficient": 1,
+      "state": "s",
+      "color": "银白色",
+      "phenomena": "镁条表面产生气泡并逐渐溶解，金属光泽随反应减弱",
+      "scenePosition": [-5.2, 0, 0],
+      "instances": [
+        {"id": "mg-a", "position": [-5.2, 0, 0], "rotationDeg": [0, 20, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "magnesium-metal",
+        "name": "镁（金属单质）",
+        "formula": "Mg",
+        "description": "镁是金属单质，没有独立分子。画面以单颗 Mg 原子示意金属表面，不补画共价键或晶格；反应时失去最外层 2 个电子成为 Mg²⁺。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Mg1", "element": "Mg", "label": "镁", "position": [0, 0, 0], "radius": 0.52, "oxidationState": 0, "charge": 0}
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "h-plus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "盐酸电离出的 H⁺，在镁表面被还原为氢气",
+      "scenePosition": [-2.8, 0, 0.2],
+      "instances": [
+        {"id": "h-plus-a", "position": [-2.8, 2.3, 0.2], "rotationDeg": [0, 0, 0]},
+        {"id": "h-plus-b", "position": [-2.8, -2.3, -0.2], "rotationDeg": [0, 0, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen-ion",
+        "name": "氢离子 H⁺",
+        "formula": "H+",
+        "description": "稀盐酸中的阳离子，H 为 +1 价并带 1 个单位正电荷。严格说以水合质子形式存在，中学阶段简写为 H⁺；每个 H⁺ 得到 1 个电子。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "H1", "element": "H", "label": "氢离子", "position": [0, 0, 0], "radius": 0.22, "oxidationState": 1, "charge": 1}
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cl-minus",
+      "coefficient": 2,
+      "state": "aq",
+      "spectator": true,
+      "color": "无色",
+      "phenomena": "盐酸电离出的氯离子，反应前后数目和种类不变",
+      "scenePosition": [-0.4, 0, -0.4],
+      "instances": [
+        {"id": "cl-minus-a", "position": [-0.4, 2.8, -0.5], "rotationDeg": [0, 0, 0]},
+        {"id": "cl-minus-b", "position": [-0.4, -2.8, 0.5], "rotationDeg": [0, 0, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "chloride-ion",
+        "name": "氯离子 Cl⁻",
+        "formula": "Cl-1",
+        "description": "Cl 为 −1 价并带 1 个单位负电荷。它不参与镁与酸的反应，写离子方程式时从两侧删去。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Cl1", "element": "Cl", "label": "氯离子", "position": [0, 0, 0], "radius": 0.62, "oxidationState": -1, "charge": -1}
+        ],
+        "bonds": []
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "mg2-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "镁溶解后形成的无色水合镁离子，与 Cl⁻ 共同构成氯化镁溶液",
+      "scenePosition": [2.5, 2.2, 0.2],
+      "instances": [
+        {"id": "mg2-plus-a", "position": [2.5, 2.2, 0.2], "rotationDeg": [0, 0, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "magnesium-ion",
+        "name": "镁离子 Mg²⁺",
+        "formula": "Mg+2",
+        "description": "镁原子失去最外层 2 个电子形成的阳离子，在水溶液中以水合离子存在；Mg 为 +2 价、带 2 个单位正电荷。",
+        "units": "angstrom",
+        "netCharge": 2,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Mg1", "element": "Mg", "label": "镁离子", "position": [0, 0, 0], "radius": 0.42, "oxidationState": 2, "charge": 2}
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "h2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "镁表面产生大量无色氢气气泡，气体可燃",
+      "testMethod": "收集一试管气体，管口向下移近火焰；尖锐爆鸣说明不纯，轻微噗声说明较纯，纯氢点燃呈淡蓝色火焰",
+      "scenePosition": [2.5, -2.2, 0.4],
+      "instances": [
+        {"id": "h2-a", "position": [2.5, -2.2, 0.4], "rotationDeg": [0, 12, 35]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen",
+        "name": "氢分子",
+        "formula": "H2",
+        "description": "两个氢原子以 H—H 单键结合，键长 0.741 埃，H 的化合价为 0，分子不带电。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "H1", "element": "H", "label": "氢", "position": [-0.3705, 0, 0], "radius": 0.28, "oxidationState": 0, "charge": 0},
+          {"id": "H2", "element": "H", "label": "氢", "position": [0.3705, 0, 0], "radius": 0.28, "oxidationState": 0, "charge": 0}
+        ],
+        "bonds": [
+          {"id": "H1-H2", "atoms": ["H1", "H2"], "order": 1, "length": 0.741, "type": "covalent", "style": "solid"}
+        ]
+      }
+    },
+    {
+      "id": "cl-minus-aq",
+      "coefficient": 2,
+      "state": "aq",
+      "spectator": true,
+      "color": "无色",
+      "phenomena": "仍以 2 个游离 Cl⁻ 留在溶液中，与 Mg²⁺ 共同构成电中性的氯化镁溶液",
+      "scenePosition": [5.3, 0, -0.4],
+      "instances": [
+        {"id": "cl-minus-aq-a", "position": [5.3, 2.8, -0.5], "rotationDeg": [0, 0, 0]},
+        {"id": "cl-minus-aq-b", "position": [5.3, -2.8, 0.5], "rotationDeg": [0, 0, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "chloride-ion",
+        "name": "氯离子 Cl⁻",
+        "formula": "Cl-1",
+        "description": "与反应物一侧完全相同的游离氯离子，数目、电荷和结构均不变。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Cl1", "element": "Cl", "label": "氯离子", "position": [0, 0, 0], "radius": 0.62, "oxidationState": -1, "charge": -1}
+        ],
+        "bonds": []
+      }
+    }
+  ],
+  "process": {
+    "summary": "稀盐酸已电离为 2H⁺ 与 2Cl⁻。镁原子失去 2e⁻ 成为 Mg²⁺ 进入溶液，电子在镁表面直接转给 2 个 H⁺；得到电子的 2 个氢原子形成 1 个 H—H 键并以氢气逸出。2Cl⁻ 全程不变。原子守恒：Mg 1、H 2、Cl 2；完整离子账两侧总电荷均为 0；净离子方程式两侧均为 +2；每 1 mol Mg 转移 2 mol 电子并放热约 466.9 kJ。",
+    "steps": [
+      {
+        "id": "s1", "index": 1, "type": "ionize", "title": "盐酸完全电离",
+        "description": "HCl 是强酸，在稀溶液中完全电离为 H⁺ 与 Cl⁻，不存在可拆的 HCl 分子。电离和水合的能量不在简单键能账中重复计算，画面从已电离的离子开始。",
+        "bondRefs": [], "atomRefs": ["h-plus:H1", "cl-minus:Cl1"], "durationMs": 900
+      },
+      {
+        "id": "s2", "index": 2, "type": "rearrange", "title": "氢离子接近镁表面",
+        "description": "2 个 H⁺ 在溶液中迁移到镁表面，Cl⁻ 仍自由移动。此阶段只是靠近，尚未生成氢气。",
+        "atomRefs": ["h-plus:H1", "mg:Mg1"], "durationMs": 900
+      },
+      {
+        "id": "s3", "index": 3, "type": "break", "title": "镁失去 2 个电子",
+        "description": "镁表面的 Mg 原子离开金属键作用，失去最外层 2 个电子变成 Mg²⁺：Mg − 2e⁻ → Mg²⁺。镁由 0 价升到 +2 价，被氧化，镁是还原剂；这里涉及金属键，不是共价键断裂。",
+        "bondRefs": [], "atomRefs": ["mg:Mg1", "mg2-plus:Mg1"], "durationMs": 1200
+      },
+      {
+        "id": "s4", "index": 4, "type": "rearrange", "title": "2 个 H⁺ 各得到 1 个电子",
+        "description": "镁失去的 2 个电子在界面分别转给 2 个 H⁺，生成 2 个氢原子：2H⁺ + 2e⁻ → 2H。H 由 +1 价降到 0 价，被还原，H⁺ 是氧化剂。",
+        "atomRefs": ["h-plus:H1", "h2:H1", "h2:H2"], "durationMs": 1000
+      },
+      {
+        "id": "s5", "index": 5, "type": "form", "title": "形成 H—H 键并放出氢气",
+        "description": "2 个氢原子共用一对电子形成 1 个 H—H 单键，键长 0.741 埃。形成 1 mol H—H 释放约 436 kJ，但整个溶液反应还包含破坏金属键、电离与水合，因此净放热为 466.9 kJ，而不是 436 kJ。",
+        "bondRefs": ["h2:H1-H2"], "atomRefs": ["h2:H1", "h2:H2"], "durationMs": 1200, "energyDelta": -436
+      },
+      {
+        "id": "s6", "index": 6, "type": "rearrange", "title": "氢气泡逸出，氯化镁留在溶液中",
+        "description": "H₂ 在镁表面聚成气泡逸出；Mg²⁺ 与 2Cl⁻ 留在溶液中。完整离子账反应前 2×(+1) + 2×(−1) = 0，反应后 (+2) + 2×(−1) = 0。",
+        "bondRefs": [], "atomRefs": ["h2:H1", "mg2-plus:Mg1", "cl-minus-aq:Cl1"], "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-activity", "title": "金属活动性与实验室制氢", "body": "镁排在金属活动性顺序的氢之前，能从稀盐酸中置换出氢：Mg + 2HCl → MgCl₂ + H₂↑。实验室通常选反应速率适中的锌，而不选过快且成本较高的镁；但镁与稀盐酸仍是典型的置换反应。", "category": "classification", "level": "core", "grade": "junior", "anchor": {"speciesId": "mg"}, "relatedIds": ["k-redox", "k-safety"]
+    },
+    {
+      "id": "k-redox", "title": "电子转移与氧化剂、还原剂", "body": "Mg 从 0 价升到 +2 价，失去 2e⁻，被氧化，Mg 是还原剂；2 个 H⁺ 从 +1 价降到 0 价，共得到 2e⁻，被还原，盐酸（准确说 H⁺）是氧化剂。每 1 mol Mg 反应转移 2 mol 电子。", "category": "concept", "level": "core", "anchor": {"stepId": "s4"}, "relatedIds": ["k-ionic", "k-activity"]
+    },
+    {
+      "id": "k-ionic", "title": "离子方程式与三守恒", "body": "HCl 与 MgCl₂ 都是可溶性强电解质，拆成离子并删去两侧的 2Cl⁻，得 Mg + 2H⁺ → Mg²⁺ + H₂↑。检查：Mg 1、H 2；左、右电荷均为 +2；Mg 失 2e⁻、2H⁺ 得 2e⁻。Cl⁻ 是旁观离子，不能漏写系数 2。", "category": "exam", "level": "important", "anchor": {"speciesId": "cl-minus"}, "relatedIds": ["k-redox"]
+    },
+    {
+      "id": "k-safety", "title": "实验现象与氢气安全", "body": "镁条逐渐溶解、产生大量无色气泡、试管壁发热。氢气难溶于水且密度比空气小，可用排水法或向下排空气法收集。氢气与空气混合后点燃可能爆炸，点燃前必须验纯；反应过快时应控制镁条用量，避免酸液喷出。", "category": "safety", "level": "core", "anchor": {"speciesId": "h2"}, "relatedIds": ["k-activity"]
+    },
+    {
+      "id": "k-energy", "title": "反应热口径与能量曲线", "body": "净离子反应 Mg + 2H⁺ → Mg²⁺ + H₂ 的 ΔH = ΔfH°(Mg²⁺,aq) − ΔfH°(Mg,s) − 2ΔfH°(H⁺,aq) ≈ −466.9 − 0 − 0 = −466.9 kJ/mol。H—H 键形成只释放 436 kJ/mol，不是总反应热；溶液中的金属键、电离与水合必须统一用生成焓核算。", "category": "law", "level": "important", "anchor": {"stepId": "s5"}, "relatedIds": ["k-redox"], "bubbles": [{"phase": "break", "text": "镁失去 2e⁻ 并离开金属表面：吸热花在破坏金属键与离子水合上"}, {"phase": "form", "text": "形成 1 mol H—H 释放 436 kJ，但净反应放热 466.9 kJ，需用生成焓核算"}]}
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -466.9,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol Mg 与 2 mol H⁺ 按净离子反应完全反应，生成 1 mol Mg²⁺ 与 1 mol H₂）",
+      "note": "由标准生成焓核算：ΔH = ΔfH°(Mg²⁺,aq) + ΔfH°(H₂,g) − ΔfH°(Mg,s) − 2ΔfH°(H⁺,aq) = (−466.9) + 0 − 0 − 2×0 = −466.9 kJ/mol。Cl⁻ 是旁观离子，其生成焓前后抵消；该值按净离子反应计，不包含额外浓酸稀释热。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {"value": 40, "unit": "kJ/mol", "basis": "正反应 Mg + 2H⁺ → Mg²⁺ + H₂", "note": "教学示意值，只说明常温能迅速反应；实际表观能垒受氧化膜、酸浓度和温度影响，不用于定量计算。"},
+      "reverse": {"value": 506.9, "unit": "kJ/mol", "basis": "逆反应 Mg²⁺ + H₂ → Mg + 2H⁺（仅作能量账对照）", "note": "由 ΔH = Ea(正) − Ea(逆) 得 40 − 506.9 = −466.9 kJ/mol，与反应热一致。"}
+    },
+    "curves": [
+      {
+        "id": "mg-hcl", "label": "镁与稀盐酸（净离子反应）", "isDefault": true,
+        "points": [
+          {"progress": 0, "energy": 0, "label": "1 mol Mg(s) + 2 mol H⁺(aq)", "kind": "reactant"},
+          {"progress": 0.4, "energy": 40, "label": "过渡态（示意）：镁表面电子向 H⁺ 转移", "kind": "transition"},
+          {"progress": 1, "energy": -466.9, "label": "1 mol Mg²⁺(aq) + 1 mol H₂(g)", "kind": "product"}
+        ]
+      }
+    ],
+    "bondLedger": [
+      {"bondRef": "h2:H1-H2", "label": "H—H（氢气）", "role": "form", "count": 1, "bondEnergy": 436}
+    ],
+    "observation": "镁条表面产生大量无色气泡并逐渐溶解，试管壁明显发热；收集的气体验纯后点燃呈淡蓝色火焰。",
+    "source": "ΔfH°(Mg²⁺,aq) ≈ −466.9 kJ/mol，Mg(s)、H⁺(aq)、H₂(g) 按规定为 0，由此得净离子反应 ΔH ≈ −466.9 kJ/mol；常见表值 −466.85 四舍五入得到该数。H—H 键长 0.741 埃、键能 436 kJ/mol 为通用数据。活化能是教学示意值。bondLedger 只列新形成的 H—H 键，不用于独立推算 ΔH，因为金属键、电离与水合不在该气相键能账内。"
+  }
+}

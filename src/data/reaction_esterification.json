@@ -1,0 +1,1328 @@
+{
+  "schemaVersion": 2,
+  "id": "esterification",
+  "name": "乙酸乙酯的制取（酯化反应）",
+  "equation": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
+  "wordEquation": "醋酸 + 乙醇 →（浓硫酸催化、加热）醋酸乙酯 + 水",
+  "thermochemicalEquation": "CH₃COOH(l) + C₂H₅OH(l) ⇌ CH₃COOC₂H₅(l) + H₂O(l)  ΔH° ≈ −7.14 kJ/mol（298.15 K）",
+  "description": "醋酸与乙醇在浓硫酸催化和加热条件下发生可逆酯化，生成醋酸乙酯和水。按羧酸脱羟基、醇脱氢的教材口径，羧基 C—O 键断裂，醇羟基 O—H 键断裂，醇羟基氧保留在酯中；甲基上的 C—H 键不参与反应。浓硫酸通过质子化羰基提高羰基碳的亲电性，并在反应后再生，同时吸收部分生成的水，使平衡向生成酯的方向移动；它不是总反应方程式中的反应物。反应混合物不分层时不能凭香味判断转化率，反应结束后通常得到无色油状上层酯相和含水、酸、醇的下层。",
+  "macroscopic": {
+    "reactants": "冰醋酸与乙醇均为无色液体，醋酸有刺激性酸味，乙醇有特殊气味；加入浓硫酸并加热后混合，反应本身不产生气体",
+    "products": "冷却后液体常分层，上层为无色油状醋酸乙酯，有明显果香味，下层主要含水及未反应的酸、醇；分层与香味只是观察，不能证明反应已完全"
+  },
+  "categories": [
+    "other"
+  ],
+  "grade": "senior",
+  "tags": [
+    "酯化反应",
+    "醋酸乙酯",
+    "可逆反应",
+    "浓硫酸催化",
+    "酸脱羟基醇脱氢",
+    "取代反应"
+  ],
+  "conditions": {
+    "labels": [
+      "浓硫酸催化",
+      "加热"
+    ],
+    "catalyst": "浓硫酸",
+    "temperatureText": "110~130 ℃（常见教材实验区间，实际温度随配比与装置变化）",
+    "note": "浓硫酸作催化剂和吸水剂，促进平衡向生成酯的方向移动；它不在总反应方程式中被消耗，也不作为反应物建模。加热提高正逆反应速率，不改变该温度下的平衡常数与反应焓变。"
+  },
+  "reversible": true,
+  "reactants": [
+    {
+      "id": "ch3cooh",
+      "coefficient": 1,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "冰醋酸为无色液体，有刺激性酸味；与乙醇和浓硫酸混合后加热，不产生气泡",
+      "testMethod": "可用 pH 试纸初步检验其水溶液的酸性；该检验不能证明酯化是否完全",
+      "scenePosition": [
+        -2.8,
+        0.8,
+        0
+      ],
+      "instances": [
+        {
+          "id": "ch3cooh-a",
+          "position": [
+            -2.8,
+            0.8,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            -8,
+            8
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "acetic-acid",
+        "name": "醋酸分子 CH₃COOH",
+        "formula": "CH3COOH",
+        "description": "甲基碳与羧基碳以 C—C 1.50 埃相连；羧基碳取 sp² 杂化，C=O 1.22 埃、C—O 1.36 埃，O—H 0.97 埃，三个取代基近共平面。甲基 C—H 均为 1.09 埃，氢取四面体构型。图中 O2 是将在酯化中脱离羧基碳的羟基氧，H4 是羟基氢；甲基碳氧化数 −3、羧基碳 +3、氧 −2、氢 +1。中性分子各原子形式电荷为 0，氧化数代数和为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "甲基碳（−3 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": -3,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "甲基氢",
+            "position": [
+              -1.09,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "甲基氢",
+            "position": [
+              0.363333,
+              1.027662,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H3",
+            "element": "H",
+            "label": "甲基氢",
+            "position": [
+              0.363333,
+              -0.513831,
+              -0.889981
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "C2",
+            "element": "C",
+            "label": "羧基碳（+3 价）",
+            "position": [
+              1.5,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 3,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "羰基氧",
+            "position": [
+              0.89,
+              1.056551,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "羧基羟基氧（反应中脱去）",
+            "position": [
+              0.82,
+              -1.177795,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H4",
+            "element": "H",
+            "label": "羧基羟基氢",
+            "position": [
+              1.775264,
+              -1.009356,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-H1",
+            "atoms": [
+              "C1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H2",
+            "atoms": [
+              "C1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H3",
+            "atoms": [
+              "C1",
+              "H3"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-C2",
+            "atoms": [
+              "C1",
+              "C2"
+            ],
+            "order": 1,
+            "length": 1.5,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C2-O1",
+            "atoms": [
+              "C2",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.22,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C2-O2",
+            "atoms": [
+              "C2",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.36,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O2-H4",
+            "atoms": [
+              "O2",
+              "H4"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c2h5oh",
+      "coefficient": 1,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "乙醇为无色液体，有特殊气味，可与醋酸混溶；其羟基氢参与酯化，甲基氢不参与",
+      "testMethod": "乙醇可被酸性重铬酸钾氧化，但该检验会改变化学体系，不能作为酯化反应是否完全的判据",
+      "scenePosition": [
+        0.3,
+        -1,
+        0.4
+      ],
+      "instances": [
+        {
+          "id": "c2h5oh-a",
+          "position": [
+            0.55,
+            -1.1,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            -6
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "ethanol",
+        "name": "乙醇分子 C₂H₅OH",
+        "formula": "C2H5OH",
+        "description": "乙醇取交错构型，C—C 1.52 埃、C—O 1.43 埃、O—H 0.97 埃，甲基 C—H 1.09 埃、亚甲基 C—H 1.10 埃；C—C—O 与 C—O—H 均约 109.47°。C1 为甲基碳，氧化数 −3；C2 为连羟基的亚甲基碳，氧化数 −1；O1 为羟基氧，H6 为羟基氢。两个碳均为 sp³ 杂化，中性分子各原子形式电荷为 0，氧化数代数和为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "甲基碳（−3 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": -3,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "甲基氢",
+            "position": [
+              -1.09,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "甲基氢",
+            "position": [
+              0.363333,
+              1.027662,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H3",
+            "element": "H",
+            "label": "甲基氢",
+            "position": [
+              0.363333,
+              -0.513831,
+              -0.889981
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "C2",
+            "element": "C",
+            "label": "连羟基碳（−1 价）",
+            "position": [
+              1.52,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": -1,
+            "charge": 0
+          },
+          {
+            "id": "H4",
+            "element": "H",
+            "label": "亚甲基氢",
+            "position": [
+              1.886667,
+              -0.518545,
+              -0.898146
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H5",
+            "element": "H",
+            "label": "亚甲基氢",
+            "position": [
+              1.886667,
+              -0.518545,
+              0.898146
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "羟基氧（保留在酯中）",
+            "position": [
+              1.996667,
+              1.348217,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H6",
+            "element": "H",
+            "label": "羟基氢（反应中脱去）",
+            "position": [
+              2.966667,
+              1.348217,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-H1",
+            "atoms": [
+              "C1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H2",
+            "atoms": [
+              "C1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H3",
+            "atoms": [
+              "C1",
+              "H3"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-C2",
+            "atoms": [
+              "C1",
+              "C2"
+            ],
+            "order": 1,
+            "length": 1.52,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C2-H4",
+            "atoms": [
+              "C2",
+              "H4"
+            ],
+            "order": 1,
+            "length": 1.1,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C2-H5",
+            "atoms": [
+              "C2",
+              "H5"
+            ],
+            "order": 1,
+            "length": 1.1,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C2-O1",
+            "atoms": [
+              "C2",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.43,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H6",
+            "atoms": [
+              "O1",
+              "H6"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "ch3cooc2h5",
+      "coefficient": 1,
+      "state": "l",
+      "aggregation": "liquid",
+      "color": "无色油状",
+      "phenomena": "醋酸乙酯为无色油状液体，密度约 0.90 g/cm³，通常浮在含水的下层之上，具有果香味",
+      "testMethod": "反应液冷却后可用分液漏斗分离酯层；分离、分层或闻到香味均不能单独证明产物纯度或反应完全",
+      "scenePosition": [
+        2.8,
+        0.9,
+        0
+      ],
+      "instances": [
+        {
+          "id": "ch3cooc2h5-a",
+          "position": [
+            2.8,
+            0.9,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            -10,
+            6
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "ethyl-acetate",
+        "name": "醋酸乙酯分子 CH₃COOC₂H₅",
+        "formula": "CH3COOC2H5",
+        "description": "结构为 CH₃—C(=O)—O—CH₂—CH₃。酰基 C—C 1.50 埃、C=O 1.21 埃、酯 C—O 1.36 埃，乙基 C—O 1.43 埃、C—C 1.52 埃；C—H 为 1.09 埃。羰基碳 sp² 杂化，羧酸酯基近共平面；两个乙基碳 sp³ 杂化，氢取四面体构型。C1 为乙酰甲基碳（−3），C2 为酰基碳（+3），C3 为连氧亚甲基碳（−1），C4 为乙基甲基碳（−3）；O2 是来自醇羟基氧的酯键氧。所有原子形式电荷为 0，氧化数代数和为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "乙酰甲基碳（−3 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": -3,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "乙酰甲基氢",
+            "position": [
+              -1.09,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "乙酰甲基氢",
+            "position": [
+              0.363333,
+              1.027662,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H3",
+            "element": "H",
+            "label": "乙酰甲基氢",
+            "position": [
+              0.363333,
+              -0.513831,
+              -0.889981
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "C2",
+            "element": "C",
+            "label": "酰基碳（+3 价）",
+            "position": [
+              1.5,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 3,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "羰基氧",
+            "position": [
+              2.11,
+              1.047891,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "酯键氧（来自醇）",
+            "position": [
+              2.18,
+              -1.177795,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "C3",
+            "element": "C",
+            "label": "乙基连氧碳（−1 价）",
+            "position": [
+              3.604558,
+              -1.053162,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": -1,
+            "charge": 0
+          },
+          {
+            "id": "H4",
+            "element": "H",
+            "label": "乙基亚甲基氢",
+            "position": [
+              4.011304,
+              -1.533374,
+              -0.889981
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H5",
+            "element": "H",
+            "label": "乙基亚甲基氢",
+            "position": [
+              4.011304,
+              -1.533374,
+              0.889981
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "C4",
+            "element": "C",
+            "label": "乙基甲基碳（−3 价）",
+            "position": [
+              3.984365,
+              0.418622,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": -3,
+            "charge": 0
+          },
+          {
+            "id": "H6",
+            "element": "H",
+            "label": "乙基甲基氢",
+            "position": [
+              5.070216,
+              0.513645,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H7",
+            "element": "H",
+            "label": "乙基甲基氢",
+            "position": [
+              3.577621,
+              0.898822,
+              0.889981
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H8",
+            "element": "H",
+            "label": "乙基甲基氢",
+            "position": [
+              3.577621,
+              0.898822,
+              -0.889981
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-H1",
+            "atoms": [
+              "C1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H2",
+            "atoms": [
+              "C1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H3",
+            "atoms": [
+              "C1",
+              "H3"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-C2",
+            "atoms": [
+              "C1",
+              "C2"
+            ],
+            "order": 1,
+            "length": 1.5,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C2-O1",
+            "atoms": [
+              "C2",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.21,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C2-O2",
+            "atoms": [
+              "C2",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.36,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O2-C3",
+            "atoms": [
+              "O2",
+              "C3"
+            ],
+            "order": 1,
+            "length": 1.43,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C3-H4",
+            "atoms": [
+              "C3",
+              "H4"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C3-H5",
+            "atoms": [
+              "C3",
+              "H5"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C3-C4",
+            "atoms": [
+              "C3",
+              "C4"
+            ],
+            "order": 1,
+            "length": 1.52,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C4-H6",
+            "atoms": [
+              "C4",
+              "H6"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C4-H7",
+            "atoms": [
+              "C4",
+              "H7"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C4-H8",
+            "atoms": [
+              "C4",
+              "H8"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h2o",
+      "coefficient": 1,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "生成的水与乙醇、醋酸混溶，并与酯形成含水下层；不产生气泡，也不是独立沉淀",
+      "testMethod": "可用无水硫酸铜遇水变蓝检验水的存在，但不能据此判断酯化反应已完成",
+      "scenePosition": [
+        -1,
+        -1.8,
+        0.3
+      ],
+      "instances": [
+        {
+          "id": "h2o-a",
+          "position": [
+            -1,
+            -1.8,
+            0.3
+          ],
+          "rotationDeg": [
+            0,
+            18,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水分子 H₂O",
+        "formula": "H2O",
+        "description": "水分子取 V 形，O—H 键长均为 0.958 埃，H—O—H 键角 104.5°。按羧酸脱羟基、醇脱氢的原子来源口径，水氧来自羧基羟基氧；一个氢来自羧羟基，另一个氢来自醇羟基。氧氧化数 −2、两个氢均为 +1，形式电荷均为 0，净电荷为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "水氧（来自羧基羟基）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "来自羧羟基的氢",
+            "position": [
+              0.958,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "来自醇羟基的氢",
+            "position": [
+              -0.239864,
+              0.927485,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "浓硫酸质子化羰基并使乙醇羟基氧进攻羰基碳；随后羧酸 C—O 键与乙醇 O—H 键断裂，按酸脱羟基、醇脱氢重组，形成酯 C—O 键和水，硫酸再生。整个过程六阶段呈现，酯与水分离后正逆反应仍可同时进行。原子与电荷账为 CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O，计量数均为 1，净电荷 0 → 0。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "酸催化活化，两分子接近",
+        "description": "0~20% 靠近阶段：浓硫酸使羰基氧质子化，提高羰基碳亲电性；乙醇用羟基氧孤对电子接近羰基碳。此时碳骨架和甲基 C—H 键均未断裂，硫酸尚未再生。",
+        "atomRefs": [
+          "ch3cooh:C2",
+          "ch3cooh:O1",
+          "c2h5oh:O1",
+          "c2h5oh:C2"
+        ],
+        "durationMs": 2000
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "旧键极化并伸长",
+        "description": "20~35% 旧键拉伸阶段：形成四面体中间体时，羧酸 C2—O2 键伸长，乙醇 O1—H6 键受质子转移网络影响而极化；两分子甲基上的 C—H 键不受影响。",
+        "bondRefs": [
+          "ch3cooh:C2-O2",
+          "c2h5oh:O1-H6"
+        ],
+        "atomRefs": [
+          "ch3cooh:C2",
+          "ch3cooh:O2",
+          "c2h5oh:O1",
+          "c2h5oh:H6"
+        ],
+        "durationMs": 1500
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "酸脱羟基，醇脱氢",
+        "description": "35~50% 断键阶段：羧酸 C2—O2 键断裂，使酸羟基以 —OH 单元脱去；乙醇 O1—H6 键断裂，醇保留羟基氧而脱去氢。酸羟基原有 O—H 键保留，醇氢经质子转移与酸羟基氧结合；不能误解为酸脱 H、醇脱 OH。",
+        "bondRefs": [
+          "ch3cooh:C2-O2",
+          "c2h5oh:O1-H6"
+        ],
+        "atomRefs": [
+          "ch3cooh:O2",
+          "ch3cooh:H4",
+          "c2h5oh:O1",
+          "c2h5oh:H6",
+          "ch3cooc2h5:O2",
+          "h2o:O1"
+        ],
+        "durationMs": 1500
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "质子转移，羰基重建",
+        "description": "50~70% 原子重组阶段：中间体坍塌，羰基 π 键重建，质子经硫酸/水网络转移；浓硫酸再生，不带入总反应的原子账。来自醇的氧仍连接乙基，来自酸羟基的氧进入水。",
+        "atomRefs": [
+          "ch3cooh:O1",
+          "c2h5oh:O1",
+          "c2h5oh:H6",
+          "ch3cooh:O2",
+          "ch3cooc2h5:C2",
+          "h2o:O1"
+        ],
+        "durationMs": 2000
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "形成酯键，生成水",
+        "description": "70~80% 成键阶段：醇羟基氧与酰基碳形成酯 C2—O2 键；转移来的醇羟基氢与酸羟基氧形成水的新 O—H 键。酸羟基原有的 O—H 键保留，乙醇 C—O 键保留，两个甲基 C—H 键均不参与。",
+        "bondRefs": [
+          "ch3cooc2h5:C2-O2",
+          "h2o:O1-H2"
+        ],
+        "atomRefs": [
+          "ch3cooc2h5:C2",
+          "ch3cooc2h5:O2",
+          "c2h5oh:O1",
+          "c2h5oh:H6",
+          "ch3cooh:O2",
+          "h2o:O1",
+          "h2o:H2"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "产物分层，建立动态平衡",
+        "description": "80~100% 分离阶段：醋酸乙酯因密度较小且与水混溶度有限，形成上层油状酯相，水及未反应的酸、醇主要留在下层。正逆反应仍同时进行，浓硫酸继续催化并吸水；分层、果香味或闻不到酸味都不能作为反应完全的结论。",
+        "atomRefs": [
+          "ch3cooc2h5:C2",
+          "ch3cooc2h5:O2",
+          "h2o:O1",
+          "ch3cooh:O2",
+          "c2h5oh:O1"
+        ],
+        "durationMs": 2000
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-mechanism",
+      "title": "核心：酸脱羟基，醇脱氢",
+      "body": "总结果可记为 CH₃—C(=O)—OH + H—O—CH₂CH₃ → CH₃—C(=O)—O—CH₂CH₃ + H—O—H。断的是羧酸的酰基 C—O 键和醇的 O—H 键：羧酸脱去 —OH，乙醇脱去羟基氢而保留羟基氧；不是酸脱氢、醇脱羟基，也不是甲基 C—H 断裂。用 ¹⁸O 标记乙醇的羟基氧，标记氧进入酯中，可支持这一原子来源口径。实际过程经羰基质子化、亲核加成和四面体中间体坍塌，动画六阶段是教学简化。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "bondRefs": [
+          "ch3cooh:C2-O2",
+          "c2h5oh:O1-H6",
+          "ch3cooc2h5:C2-O2"
+        ]
+      },
+      "relatedIds": [
+        "k-catalyst",
+        "k-conservation"
+      ],
+      "bubbles": [
+        {
+          "phase": "stretch",
+          "text": "酸C—O与醇O—H伸长，甲基C—H不动"
+        },
+        {
+          "phase": "break",
+          "text": "酸保留羟基氢脱去OH，醇保留氧脱去H"
+        },
+        {
+          "phase": "form",
+          "text": "醇氧接入酰基碳，转移氢与酸羟基氧成水"
+        }
+      ]
+    },
+    {
+      "id": "k-catalyst",
+      "title": "核心：浓硫酸催化并吸水，不是反应物",
+      "body": "浓硫酸质子化羰基氧，增大羰基碳亲电性，加快反应；后续步骤又释放质子，使硫酸再生。它还能吸收部分生成的水，降低水浓度或活度，推动平衡向酯方向移动。总方程式中不写 H₂SO₄，硫酸的 S、O、H 原子不进入醋酸乙酯和水的计量账。加热使更多分子越过能垒；催化剂和升温均不改变反应的 ΔH，也不改变给定温度下反应的热力学平衡常数。吸水导致的平衡移动不等于平衡常数改变。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "speciesId": "ch3cooh",
+        "atomRefs": [
+          "ch3cooh:O1"
+        ],
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-reversible",
+        "k-energy"
+      ],
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "浓硫酸活化羰基并催化，不在总反应式中消耗"
+        }
+      ]
+    },
+    {
+      "id": "k-reversible",
+      "title": "核心：可逆号表示正逆过程同时存在",
+      "body": "酯化生成的酯和水也能在酸催化下重新生成醋酸和乙醇，因此用 ⇌。密闭体系达到平衡时正逆反应速率相等，各物质浓度保持不变，但反应并未停止。改变温度、浓度或移走水，可使平衡位置改变；可逆号本身不代表反应物能完全转化。分离出的酯层仍可能含少量乙醇、醋酸和水，果香味不能证明达到平衡，更不能证明转化率为 100%。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-catalyst",
+        "k-observation"
+      ],
+      "bubbles": [
+        {
+          "phase": "separate",
+          "text": "正逆反应同时进行，分层与香味都不能证明完全"
+        }
+      ]
+    },
+    {
+      "id": "k-observation",
+      "title": "易错：收集层与气味是观察，不是结论",
+      "body": "醋酸乙酯密度约 0.90 g/cm³，小于含水的反应液，通常形成上层；其果香味可作为定性观察，但未反应物、杂质或嗅觉适应都会干扰判断。无色油状液体、分层、香味均不能单独证明产物就是纯醋酸乙酯，也不能计算转化率。分离时常用饱和碳酸钠溶液除去醋酸、溶解乙醇并降低酯在水中的溶解度，但该操作不属于总酯化方程式，不能把碳酸钠写成反应物。",
+      "category": "pitfall",
+      "level": "important",
+      "anchor": {
+        "speciesId": "ch3cooc2h5",
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-reversible",
+        "k-conservation"
+      ],
+      "bubbles": [
+        {
+          "phase": "rearrange",
+          "text": "反应液无明显气泡；酯层和香味只是观察，不是结论"
+        }
+      ]
+    },
+    {
+      "id": "k-conservation",
+      "title": "守恒：原子、电荷和计量数全部对得上",
+      "body": "反应物原子总数为 C₄H₁₀O₃，生成物 C₄H₈O₂ 与 H₂O 合计也是 C₄H₁₀O₃；四个物种系数均为 1。两侧均无自由离子，净电荷 0 → 0，各原子形式电荷为 0。醋酸甲基碳 −3、羧基碳 +3；乙醇甲基碳 −3、连 OH 碳 −1；酯中酰基碳 +3，乙基两碳分别 −1、−3；氧均为 −2、氢均为 +1，各物种氧化数代数和均为 0。没有元素化合价升降，因此酯化不是氧化还原反应。形式电荷与氧化数是不同概念，不能混用。",
+      "category": "law",
+      "level": "core",
+      "anchor": {
+        "speciesId": "ch3cooc2h5",
+        "atomRefs": [
+          "ch3cooc2h5:C2",
+          "c2h5oh:C2"
+        ],
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-mechanism",
+        "k-observation"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "能量：焓变接近零，但仍需越过能垒",
+      "body": "按 298.15 K 纯液体标准生成焓近似，CH₃COOH(l) −484.50、C₂H₅OH(l) −277.69、CH₃COOC₂H₅(l) −483.50、H₂O(l) −285.83 kJ/mol，计算 ΔH° ≈ −7.14 kJ/mol。断键吸热与成键放热接近抵消，所以焓变很小且略放热，但不能据此认为常温下无需催化即可快速反应。65 kJ/mol 的正向催化能垒和 72.14 kJ/mol 的逆向催化能垒都是教学示意值，不是实验速率数据；65 − 72.14 = −7.14 kJ/mol，与 ΔH 自洽。能量字段另列无催化逆向能垒 102.14 kJ/mol，使无催化正逆差 95 − 102.14 = −7.14 kJ/mol 同样自洽；两条曲线均只用于比较路径能垒高低。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-catalyst"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -7.14,
+      "unit": "kJ/mol",
+      "basis": "298.15 K、标准态下 1 mol CH₃COOH(l) 与 1 mol C₂H₅OH(l) 生成 1 mol CH₃COOC₂H₅(l) 与 1 mol H₂O(l)",
+      "note": "按 298.15 K 标准生成焓近似核算：(-483.5 + -285.83) - (-484.5 + -277.69) = -7.14 kJ/mol。ΔfH° 分别取 CH₃COOC₂H₅(l) −483.50、H₂O(l) −285.83、CH₃COOH(l) −484.50、C₂H₅OH(l) −277.69 kJ/mol；不同手册的取整会带来约 0.1 kJ/mol 的误差，故用约号。该值对应纯液体标准态的总反应，不是某一步键断裂的焓变，也不等同于任意浓度、加热装置中移走水后的瞬时热效应。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 95,
+        "unit": "kJ/mol",
+        "basis": "正反应，无酸催化；教学示意值",
+        "note": "95 kJ/mol 仅用于绘制可读的对照曲线，表示未催化路径需要更高能垒；它不是实验测定的表观活化能，不能用于求反应速率。"
+      },
+      "catalyzed": {
+        "value": 65,
+        "unit": "kJ/mol",
+        "basis": "浓硫酸催化正反应；教学示意值",
+        "note": "质子化羰基提供更低能量的反应路径。65 kJ/mol 为教学示意，不对应某一真实基元步骤的能垒，也不表示反应在 110~130 ℃ 下瞬间完成。"
+      },
+      "reverse": {
+        "value": 102.14,
+        "unit": "kJ/mol",
+        "basis": "与 95 kJ/mol 无催化正向曲线共用同一过渡态的逆反应",
+        "note": "按 ΔH = Ea(正) − Ea(逆)，取无催化 Ea(逆) = 95 − (−7.14) = 102.14 kJ/mol，保证正逆能垒差与标准反应焓一致。若对应 65 kJ/mol 的催化正向曲线，其逆向催化能垒为 65 − (−7.14) = 72.14 kJ/mol。两者均为教学示意，不是逆向水解动力学的实验数据。"
+      }
+    },
+    "curves": [
+      {
+        "id": "esterification-uncatalyzed",
+        "label": "无酸催化路径（能垒为教学示意）",
+        "isDefault": false,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "1 mol CH₃COOH(l) + 1 mol C₂H₅OH(l)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.45,
+            "energy": 95,
+            "label": "过渡态：无催化路径（教学示意）",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -7.14,
+            "label": "1 mol CH₃COOC₂H₅(l) + 1 mol H₂O(l)",
+            "kind": "product"
+          }
+        ]
+      },
+      {
+        "id": "esterification-catalyzed",
+        "label": "浓硫酸催化路径（298.15 K 标准焓变，能垒为教学示意）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "1 mol CH₃COOH(l) + 1 mol C₂H₅OH(l)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.45,
+            "energy": 65,
+            "label": "过渡态：羰基活化的催化路径（教学示意）",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -7.14,
+            "label": "1 mol CH₃COOC₂H₅(l) + 1 mol H₂O(l)",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "反应液加热时无明显气泡，冷却后可出现无色油状上层；微小放热不宜用手触判断，分层和果香味也不是反应完全的结论。",
+    "source": "反应式与浓硫酸催化、加热、可逆及酸脱羟基醇脱氢口径采用高中有机化学教材表述。标准生成焓采用普通化学数据手册常见纯液体近似值：CH₃COOH(l) −484.50、C₂H₅OH(l) −277.69、CH₃COOC₂H₅(l) −483.50、H₂O(l) −285.83 kJ/mol，均由同一 298.15 K 标准态口径计算。键长采用羧酸、酯、乙醇和水的常见结构数值，键角为理想化教学构型；能垒、过渡态位置及 110~130 ℃ 的常见实验区间只作教学示意，不作为实验速率或精确相图数据。bondLedger 留空，因为液相反应还包含溶剂化、混合与酸催化效应，不能用气相平均键能直接推算总焓变。"
+  }
+}

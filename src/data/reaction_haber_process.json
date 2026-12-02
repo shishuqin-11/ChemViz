@@ -1,0 +1,694 @@
+{
+  "schemaVersion": 2,
+  "id": "haber-process",
+  "name": "工业合成氨",
+  "equation": "N₂ + 3H₂ ⇌ 2NH₃",
+  "wordEquation": "氮气 + 氢气 →（高温、高压、铁催化剂）氨气",
+  "thermochemicalEquation": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)  ΔH = −92.4 kJ/mol",
+  "description": "工业上以氮气和氢气为原料，在约 400~500 ℃、15~25 MPa 和铁基催化剂作用下合成氨。正反应是气体分子数减少的放热反应，但受可逆性限制，原料不能一次全部转化为氨。3D 动画只展示 N₂ + 3H₂ → 2NH₃ 的一条正向反应路径；可逆性由 ⇌、过程说明和知识卡表达，不绘制并不存在的动态平衡浓度—时间双曲线。",
+  "macroscopic": {
+    "reactants": "氮气与氢气均为无色气体，混合后凭颜色和气味无法直接判断反应是否发生；工业上需控制原料比例并循环使用未转化气体。",
+    "products": "生成无色、有刺激性气味的氨气，反应放热；冷却并加压可使氨液化分离，但不能据此认定所有原料都已完全反应。"
+  },
+  "categories": [
+    "combination",
+    "redox"
+  ],
+  "grade": "senior",
+  "tags": [
+    "合成氨",
+    "可逆反应",
+    "化学平衡",
+    "勒夏特列原理",
+    "铁催化剂",
+    "氧化还原反应"
+  ],
+  "conditions": {
+    "labels": [
+      "高温",
+      "高压",
+      "铁催化剂"
+    ],
+    "catalyst": "铁（铁基催化剂）",
+    "temperatureC": 450,
+    "temperatureText": "约 400~500 ℃，常用温度约 450 ℃",
+    "pressureKPa": 20000,
+    "energyInput": "高温提高反应速率并帮助分子越过能垒，不改变反应的 ΔH",
+    "note": "约 450 ℃与 20 MPa 是反应速率、平衡产率、设备成本和能耗之间的工业折中，并非温度或压力越高越好。"
+  },
+  "reversible": true,
+  "reactants": [
+    {
+      "id": "n2",
+      "coefficient": 1,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色无味气体，在合成氨中作为氮源",
+      "testMethod": "通常不作该反应的现象检验；气体成分需用仪器分析",
+      "instances": [
+        {
+          "id": "n2-a",
+          "position": [
+            -3,
+            1.5,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            25,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "nitrogen",
+        "name": "氮分子",
+        "formula": "N2",
+        "description": "两个氮原子以 N≡N 三键结合，键长 1.098 埃，是非极性分子。",
+        "units": "angstrom",
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮",
+            "position": [
+              -0.549,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 0
+          },
+          {
+            "id": "N2",
+            "element": "N",
+            "label": "氮",
+            "position": [
+              0.549,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-N2",
+            "atoms": [
+              "N1",
+              "N2"
+            ],
+            "order": 3,
+            "length": 1.098,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "coefficient": 3,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色无味气体，在合成氨中作为氢源",
+      "testMethod": "通常不作该反应的现象检验；气体成分需用仪器分析",
+      "instances": [
+        {
+          "id": "h2-a",
+          "position": [
+            -2,
+            -0.4,
+            1
+          ],
+          "rotationDeg": [
+            10,
+            15,
+            30
+          ]
+        },
+        {
+          "id": "h2-b",
+          "position": [
+            -3.4,
+            -1.7,
+            -0.7
+          ],
+          "rotationDeg": [
+            -15,
+            20,
+            -25
+          ]
+        },
+        {
+          "id": "h2-c",
+          "position": [
+            -1.6,
+            -2.3,
+            -0.3
+          ],
+          "rotationDeg": [
+            20,
+            -10,
+            45
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen",
+        "name": "氢分子",
+        "formula": "H2",
+        "description": "两个氢原子以 H—H 单键结合，键长 0.741 埃，是非极性分子。",
+        "units": "angstrom",
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.3705,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.3705,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "H1-H2",
+            "atoms": [
+              "H1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.741,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "nh3",
+      "coefficient": 2,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色、有刺激性气味的气体，正反应放热，冷却加压可液化分离",
+      "testMethod": "氨气能使湿润的红色石蕊试纸变蓝；工业含量需用仪器分析",
+      "instances": [
+        {
+          "id": "nh3-a",
+          "position": [
+            2.1,
+            1.4,
+            -0.1
+          ],
+          "rotationDeg": [
+            15,
+            -20,
+            10
+          ]
+        },
+        {
+          "id": "nh3-b",
+          "position": [
+            2.6,
+            -1.2,
+            1
+          ],
+          "rotationDeg": [
+            -10,
+            30,
+            -15
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "ammonia",
+        "name": "氨分子",
+        "formula": "NH3",
+        "description": "三角锥形极性分子，氮原子上有一对孤对电子；三条 N—H 键长均为 1.012 埃，H—N—H 键角为 107.3°。",
+        "units": "angstrom",
+        "bondAngleDegrees": 107.3,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.941169,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.470585,
+              0.815076,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1
+          },
+          {
+            "id": "H3",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.470585,
+              -0.815076,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1
+          },
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮",
+            "position": [
+              0,
+              0,
+              -0.371947
+            ],
+            "radius": 0.5,
+            "oxidationState": -3
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-H1",
+            "atoms": [
+              "N1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 1.012,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-H2",
+            "atoms": [
+              "N1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 1.012,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-H3",
+            "atoms": [
+              "N1",
+              "H3"
+            ],
+            "order": 1,
+            "length": 1.012,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "为便于教学，用「断键—原子重组—成键」简化表示正反应：铁催化剂表面作用下，1 个 N≡N 三键和 3 个 H—H 键断裂，2 个氮原子与 6 个氢原子重新组合，形成 2 个三角锥形氨分子中的 6 条 N—H 键，随后氨脱附。断键约吸收 2254 kJ，成键约释放 2346 kJ，平均键能估算净放热约 92 kJ；标准生成焓给出 ΔH = −92.4 kJ/mol。该简化动画不代表铁催化的真实多步基元机制，3D 只播放一条正向路径，真实体系中正、逆反应同时进行。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "反应物接近铁催化剂表面",
+        "description": "1 个氮分子和 3 个氢分子在高温、高压下与铁催化剂表面作用。用「接近与吸附」作为动画起点，铁催化剂参与改变反应路径，但不会被净消耗。",
+        "atomRefs": [
+          "n2:N1",
+          "n2:N2",
+          "h2:H1",
+          "h2:H2"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "N≡N 三键拉伸并断裂",
+        "description": "铁催化剂表面的作用削弱氮分子中的三键；教学动画先展示旧键拉伸，再断裂 1 个 N≡N 键，得到 2 个氮原子。按平均键能估算吸热 946 kJ。",
+        "bondRefs": [
+          "n2:N1-N2"
+        ],
+        "atomRefs": [
+          "n2:N1",
+          "n2:N2"
+        ],
+        "durationMs": 1400,
+        "energyDelta": 946
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "3 个 H—H 键断裂",
+        "description": "3 个氢分子中的 H—H 键断裂，得到 6 个氢原子。按 H—H 平均键能 436 kJ/mol 估算，共吸收 3 × 436 = 1308 kJ。",
+        "bondRefs": [
+          "h2:H1-H2"
+        ],
+        "atomRefs": [
+          "h2:H1",
+          "h2:H2"
+        ],
+        "durationMs": 1400,
+        "energyDelta": 1308
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "2 个氮原子与 6 个氢原子重组",
+        "description": "原子种类和数目始终不变。6 个氢原子分成两组，每组 3 个氢原子围绕 1 个氮原子，为形成两个三角锥形氨分子做准备。",
+        "atomRefs": [
+          "n2:N1",
+          "n2:N2",
+          "h2:H1",
+          "h2:H2",
+          "nh3:N1",
+          "nh3:H1",
+          "nh3:H2",
+          "nh3:H3"
+        ],
+        "durationMs": 1600
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "形成 6 条 N—H 键",
+        "description": "形成 2 个 NH₃ 分子，每个分子含 3 条长 1.012 埃的 N—H 键，H—N—H 键角 107.3°。按 N—H 平均键能 391 kJ/mol 估算，成键共释放 6 × 391 = 2346 kJ。",
+        "bondRefs": [
+          "nh3:N1-H1",
+          "nh3:N1-H2",
+          "nh3:N1-H3"
+        ],
+        "atomRefs": [
+          "nh3:N1",
+          "nh3:H1",
+          "nh3:H2",
+          "nh3:H3"
+        ],
+        "durationMs": 1800,
+        "energyDelta": -2346
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "氨脱附并离开催化剂",
+        "description": "2 个氨分子脱附并离开催化剂，动画到此只表示一条正向路径结束。真实可逆反应中氨也能继续分解，未反应的氮气和氢气循环使用，体系不会因此完全转化。",
+        "atomRefs": [
+          "nh3:N1",
+          "nh3:H1",
+          "nh3:H2",
+          "nh3:H3"
+        ],
+        "durationMs": 1200
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-reversible",
+      "title": "可逆反应与化学平衡",
+      "body": "可逆反应是在同一条件下，正反应和逆反应同时进行的反应，必须用 ⇌ 表示。达到化学平衡时，正、逆反应速率相等，各组分含量不再随时间改变，但反应并未停止，也不等于反应物全部变成生成物。\n本数据的 3D 只展示 N₂ + 3H₂ → 2NH₃ 的一条正向路径，不绘制动态平衡的浓度—时间双曲线；可逆性由方程式、过程说明和知识卡明确表达。",
+      "category": "concept",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "nh3"
+      },
+      "relatedIds": [
+        "k-lechatelier",
+        "k-catalyst"
+      ],
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "动画只展示正反应路径；真实体系中正、逆反应同时进行"
+        }
+      ]
+    },
+    {
+      "id": "k-catalyst",
+      "title": "铁催化剂：改变路径，不改变 ΔH",
+      "body": "铁催化剂通过提供替代反应路径降低正、逆反应的活化能，使体系更快接近平衡；它不改变反应物和生成物的状态，也不改变 ΔH、平衡常数或平衡组成。\nΔH 由始态和终态决定，与中间经过哪条催化路径无关。本数据中正、逆活化能及曲线只是教学示意，不代表铁表面真实的多步基元机理。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s2"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-lechatelier"
+      ],
+      "bubbles": [
+        {
+          "phase": "stretch",
+          "text": "铁催化剂降低正、逆反应能垒，不改变 ΔH"
+        }
+      ]
+    },
+    {
+      "id": "k-lechatelier",
+      "title": "勒夏特列原理与工业条件选择",
+      "body": "勒夏特列原理指出：改变浓度、压强或温度等条件，平衡会向减弱这种改变的方向移动。加压使平衡向气体分子数较少的一侧移动，本反应由 4 mol 气体生成 2 mol 气体，故加压有利于氨生成；降温有利于放热的正反应，但温度过低会使速率太慢。\n工业上采用约 450 ℃、20 MPa 和铁催化剂，是速率与平衡产率的折中。及时分离氨、循环使用未转化的氮气和氢气，可以提高原料利用率。催化剂只能加快达到平衡，不能使平衡移动。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-reversible",
+        "k-catalyst"
+      ],
+      "bubbles": [
+        {
+          "phase": "form",
+          "text": "加压有利于气体分子数较少的一侧，即 NH₃ 一侧"
+        },
+        {
+          "phase": "separate",
+          "text": "降温有利于放热方向，但工业上必须兼顾反应速率"
+        }
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "氧化数与电子转移",
+      "body": "N₂ 和 H₂ 中氮、氢的氧化数都为 0；NH₃ 中氮为 −3、氢为 +1。氮元素化合价降低，被还原；氢元素化合价升高，被氧化，所以该反应属于氧化还原反应。\n按 N₂ + 3H₂ → 2NH₃ 计量，2 个氮原子共得到 6 个电子，6 个氢原子共失去 6 个电子，电子得失守恒。",
+      "category": "classification",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-energy"
+      ],
+      "bubbles": [
+        {
+          "phase": "rearrange",
+          "text": "N：0→−3；H：0→+1；每摩尔反应转移 6 mol e⁻"
+        }
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "反应热与活化能不是同一概念",
+      "body": "按标准生成焓计算，2 mol NH₃(g) 生成时 ΔH = −92.4 kJ/mol，故正反应放热。用平均键能估算，断键吸收 946 + 3 × 436 = 2254 kJ，成键释放 6 × 391 = 2346 kJ，净放热约 92 kJ；差异来自平均键能的取整近似。\n活化能是开始反应需要越过的能垒，ΔH 是生成物与反应物的能量差。高温帮助分子越过能垒，铁催化剂降低能垒；二者都不改变 ΔH。",
+      "category": "law",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-catalyst"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "断裂 1 个 N≡N 和 3 个 H—H，按平均键能吸热 2254 kJ"
+        },
+        {
+          "phase": "separate",
+          "text": "标准生成焓给 ΔH = −92.4 kJ/mol；键能估算净放热约 92 kJ"
+        }
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -92.4,
+      "unit": "kJ/mol",
+      "basis": "按方程式计量数，1 mol 反应进度：1 mol N₂(g) + 3 mol H₂(g) ⇌ 2 mol NH₃(g)",
+      "note": "按标准生成焓：2×(−46.2) − (1×0 + 3×0) = −92.4 kJ；N₂(g)、H₂(g) 为标准态单质，生成焓为 0，NH₃(g) 取 −46.2 kJ/mol。键能法 946 + 3×436 − 6×391 = −92 kJ，是平均键能取整后的近似估算，不替代标准生成焓结果。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 240,
+        "unit": "kJ/mol",
+        "basis": "无催化正反应，按 N₂(g) + 3H₂(g) → 2NH₃(g) 计，与 reactionHeat 同口径",
+        "note": "教学假定值，不是实测能垒；用于说明能垒概念，并按 ΔH = Ea(正) − Ea(逆) 与逆反应活化能核对。"
+      },
+      "catalyzed": {
+        "value": 130,
+        "unit": "kJ/mol",
+        "basis": "铁催化正反应，按同一方程式计量数计",
+        "note": "教学假定值，仅表示催化路径的能垒低于无催化的 240 kJ/mol；不代表铁催化真实多步基元反应的实测能垒。"
+      },
+      "reverse": {
+        "value": 332.4,
+        "unit": "kJ/mol",
+        "basis": "无催化逆反应，按 2NH₃(g) → N₂(g) + 3H₂(g) 计，与无催化正反应同口径",
+        "note": "ΔH = Ea(正) − Ea(逆) = 240 − 332.4 = −92.4 kJ/mol。教学图中若将催化正、逆能垒同降 110 kJ/mol，则催化逆反应示意值为 222.4 kJ/mol，正逆差仍为 −92.4 kJ/mol；曲线只画正向路径。"
+      }
+    },
+    "curves": [
+      {
+        "id": "uncatalyzed",
+        "label": "无催化剂：正向单峰能量路径教学示意，Ea(正) = 240 kJ/mol；不表示平衡浓度变化",
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：1 mol N₂(g) + 3 mol H₂(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.45,
+            "energy": 240,
+            "label": "过渡态教学示意：无催化正反应能垒 240 kJ/mol，非实测值",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -92.4,
+            "label": "生成物：2 mol NH₃(g)，ΔH = −92.4 kJ/mol；逆反应未绘制",
+            "kind": "product"
+          }
+        ]
+      },
+      {
+        "id": "catalyzed",
+        "label": "铁催化剂：正向单峰能量路径教学示意，Ea(正) = 130 kJ/mol；不表示平衡浓度变化",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：1 mol N₂(g) + 3 mol H₂(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.45,
+            "energy": 130,
+            "label": "过渡态教学示意：催化路径能垒 130 kJ/mol，低于无催化剂且非实测值",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -92.4,
+            "label": "生成物：2 mol NH₃(g)，ΔH 不变；逆反应未绘制",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [
+      {
+        "bondRef": "n2:N1-N2",
+        "label": "N≡N（氮分子）",
+        "role": "break",
+        "count": 1,
+        "bondEnergy": 946
+      },
+      {
+        "bondRef": "h2:H1-H2",
+        "label": "H—H（氢分子）",
+        "role": "break",
+        "count": 3,
+        "bondEnergy": 436
+      },
+      {
+        "bondRef": "nh3:N1-H1",
+        "label": "N—H（氨分子）",
+        "role": "form",
+        "count": 2,
+        "bondEnergy": 391
+      },
+      {
+        "bondRef": "nh3:N1-H2",
+        "label": "N—H（氨分子）",
+        "role": "form",
+        "count": 2,
+        "bondEnergy": 391
+      },
+      {
+        "bondRef": "nh3:N1-H3",
+        "label": "N—H（氨分子）",
+        "role": "form",
+        "count": 2,
+        "bondEnergy": 391
+      }
+    ],
+    "observation": "正反应放热；工业反应器中通过温度和压力的监测、氨的冷却液化分离来调节过程，不能凭气体颜色直接判断平衡是否建立。",
+    "source": "N≡N 键长 1.098 Å、H—H 键长 0.741 Å、NH₃ 的 N—H 键长 1.012 Å 与键角 107.3° 为教材常用结构数据；ΔH = −92.4 kJ/mol 按生成 2 mol NH₃(g) 的标准生成焓口径，NH₃(g) 取 −46.2 kJ/mol。N≡N 946、H—H 436、N—H 391 kJ/mol 为平均键能常用近似值。无催化 Ea 240、催化 Ea 130、无催化逆 Ea 332.4、催化逆 Ea 222.4 kJ/mol 均为教学示意值，不是实验测定；两条曲线都只画正向路径，不虚构动态平衡双曲线。"
+  }
+}

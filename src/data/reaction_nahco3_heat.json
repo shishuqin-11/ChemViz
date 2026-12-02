@@ -1,0 +1,937 @@
+{
+  "schemaVersion": 2,
+  "id": "nahco3-decomposition",
+  "name": "碳酸氢钠受热分解",
+  "equation": "2NaHCO₃(s) → Na₂CO₃(s) + H₂O(g)↑ + CO₂(g)↑",
+  "wordEquation": "碳酸氢钠 →（加热）碳酸钠 + 水 + 二氧化碳",
+  "thermochemicalEquation": "2NaHCO₃(s) = Na₂CO₃(s) + H₂O(g) + CO₂(g)  ΔH = +135.6 kJ/mol",
+  "description": "碳酸氢钠固体受热后逐渐分解，留下白色碳酸钠固体，同时放出水蒸气和二氧化碳。二氧化碳能使澄清石灰水变浑浊；水蒸气遇到较冷的试管口或玻璃片会凝结成无色液滴。微观上，2 个碳酸氢根中的钠离子重新与碳酸根结合，碳、氢、氧原子重新分配，生成 1 个碳酸钠化学式单元、1 个水分子和 1 个二氧化碳分子。Na 始终为 +1 价、H 始终为 +1 价、C 始终为 +4 价、O 始终为 −2 价，没有电子转移，所以这是分解反应，但不是氧化还原反应。该反应吸热，停止加热后体系温度下降，分解速率会显著减小。",
+  "macroscopic": {
+    "reactants": "白色细小晶体或粉末状碳酸氢钠，受热前外观稳定，通常无明显气泡",
+    "products": "加热后固体逐渐变白并减少，试管口出现无色液滴，放出的气体能使澄清石灰水变浑浊；反应需要持续供热"
+  },
+  "categories": [
+    "decomposition"
+  ],
+  "grade": "junior",
+  "tags": [
+    "碳酸氢钠",
+    "受热分解",
+    "分解反应",
+    "吸热反应",
+    "二氧化碳检验",
+    "质量守恒"
+  ],
+  "conditions": {
+    "labels": [
+      "加热"
+    ],
+    "temperatureText": "加热至明显分解；中学实验通常用酒精灯加热试管中的固体",
+    "energyInput": "持续加热提供分解所需能量；加热是反应条件，不是催化剂，也不改变 ΔH 的符号",
+    "note": "试管口应略向下倾斜，防止生成的水蒸气在管口冷凝后倒流回热试管底部。生成的 CO₂ 可使澄清石灰水变浑浊，但能使石灰水变浑浊的气体不只 CO₂，检验时应结合反应物与实验现象判断。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "nahco3",
+      "coefficient": 2,
+      "state": "s",
+      "color": "白色",
+      "phenomena": "白色晶体或粉末，加热后逐渐分解并伴随质量减少",
+      "testMethod": "加入稀盐酸会产生 CO₂，气体使澄清石灰水变浑浊；本反应则可直接加热并检验生成气体",
+      "instances": [
+        {
+          "id": "nahco3-a",
+          "position": [
+            -4.2,
+            0.9,
+            0.2
+          ],
+          "rotationDeg": [
+            8,
+            -12,
+            18
+          ]
+        },
+        {
+          "id": "nahco3-b",
+          "position": [
+            -0.8,
+            -1.7,
+            -0.3
+          ],
+          "rotationDeg": [
+            -10,
+            68,
+            -16
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-bicarbonate",
+        "name": "碳酸氢钠（离子晶体化学式单元）",
+        "formula": "NaHCO3",
+        "description": "NaHCO₃ 固体由 Na⁺ 与 HCO₃⁻ 构成，不存在独立 NaHCO₃ 分子。本团簇以 C 和三个 O 的平面三角形骨架示意碳酸氢根，C—O 取共振平均键长 1.29 埃；H 与其中一个 O 以 0.98 埃的 O—H 共价键相连。Na⁺ 位于骨平面上方 2.03 埃，到三个 O 的距离均为 √(2.03² + 1.29²) ≈ 2.405 埃，用三根虚线表示离子作用，不把离子键画成有方向性的实心棍。形式电荷采用一种共振贡献式：Na⁺ 为 +1、一个 O 为 −1，其余原子为 0，总电荷为 0。真实晶体中离子还会与更多邻近原子作用，本团簇只画最近邻示意。",
+        "units": "angstrom",
+        "bondAngleDegrees": 120,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（形式电荷 −1）",
+            "position": [
+              1.29,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "与氢相连的氧",
+            "position": [
+              -0.645,
+              0,
+              1.117
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.645,
+              0,
+              -1.117
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              -1.135,
+              0,
+              1.966
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "Na1",
+            "element": "Na",
+            "label": "钠离子 Na⁺",
+            "position": [
+              0,
+              2.03,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Na1-O1",
+            "atoms": [
+              "Na1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.405,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Na1-O2",
+            "atoms": [
+              "Na1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 2.405,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Na1-O3",
+            "atoms": [
+              "Na1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 2.405,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "C1-O1",
+            "atoms": [
+              "C1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.29,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O2",
+            "atoms": [
+              "C1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.29,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O3",
+            "atoms": [
+              "C1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.29,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O2-H1",
+            "atoms": [
+              "O2",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.98,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "na2co3",
+      "coefficient": 1,
+      "state": "s",
+      "color": "白色",
+      "phenomena": "白色碳酸钠固体残留，反应后试管内固体质量比原碳酸氢钠小",
+      "testMethod": "取样加稀盐酸产生气泡，气体使澄清石灰水变浑浊；其水溶液呈碱性，可使酚酞变红",
+      "instances": [
+        {
+          "id": "na2co3-a",
+          "position": [
+            4.6,
+            1.1,
+            0.1
+          ],
+          "rotationDeg": [
+            -6,
+            14,
+            10
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-carbonate",
+        "name": "碳酸钠（离子晶体化学式单元）",
+        "formula": "Na2CO3",
+        "description": "Na₂CO₃ 固体由 2 个 Na⁺ 与 1 个 CO₃²⁻ 构成，不存在独立 Na₂CO₃ 分子。碳酸根取平面三角形骨架，三个 C—O 因共振而近似等价，键长均为 1.29 埃。两个 Na⁺ 分处碳酸根平面上、下两侧，距平面 2.03 埃，到每个 O 的距离均约 2.405 埃；虚线只表示最近邻离子作用。形式电荷采用一种共振贡献式：2 个 Na⁺ 共 +2、两个 O 各 −1、另一个 O 为 0，总电荷为 0。Na 为 +1 价、C 为 +4 价、O 为 −2 价，代数和为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 120,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              1.29,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（形式电荷 −1）",
+            "position": [
+              -0.645,
+              0,
+              1.117
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧（形式电荷 −1）",
+            "position": [
+              -0.645,
+              0,
+              -1.117
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "Na1",
+            "element": "Na",
+            "label": "钠离子 Na⁺",
+            "position": [
+              0,
+              2.03,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 1,
+            "charge": 1
+          },
+          {
+            "id": "Na2",
+            "element": "Na",
+            "label": "钠离子 Na⁺",
+            "position": [
+              0,
+              -2.03,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Na1-O1",
+            "atoms": [
+              "Na1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.405,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Na1-O2",
+            "atoms": [
+              "Na1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 2.405,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Na1-O3",
+            "atoms": [
+              "Na1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 2.405,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Na2-O1",
+            "atoms": [
+              "Na2",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.405,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Na2-O2",
+            "atoms": [
+              "Na2",
+              "O2"
+            ],
+            "order": 1,
+            "length": 2.405,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Na2-O3",
+            "atoms": [
+              "Na2",
+              "O3"
+            ],
+            "order": 1,
+            "length": 2.405,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "C1-O1",
+            "atoms": [
+              "C1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.29,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O2",
+            "atoms": [
+              "C1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.29,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O3",
+            "atoms": [
+              "C1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.29,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h2o",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "反应区生成无色水蒸气，在较冷试管口或玻璃片上凝结成无色液滴",
+      "testMethod": "无水硫酸铜遇水变蓝；观察冷凝液滴也可辅助判断有水生成",
+      "instances": [
+        {
+          "id": "h2o-a",
+          "position": [
+            3,
+            -4.2,
+            0.6
+          ],
+          "rotationDeg": [
+            0,
+            10,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水分子",
+        "formula": "H2O",
+        "description": "V 形水分子，两个 O—H 极性共价键长 0.958 埃，键角约 104.5°。H 为 +1 价、O 为 −2 价，净电荷为 0。在反应温度下产物以水蒸气存在，标注 state=g、aggregation=gas；试管口看到的液滴是水蒸气遇冷液化，不表示热化学方程式中应改写为液态水。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              -0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色无味气体从固体表面逸出，能使澄清石灰水变浑浊",
+      "testMethod": "通入澄清石灰水，出现白色浑浊；继续通入过量 CO₂，浑浊可变清",
+      "instances": [
+        {
+          "id": "co2-a",
+          "position": [
+            1,
+            4.8,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            24
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "carbon-dioxide",
+        "name": "二氧化碳分子",
+        "formula": "CO2",
+        "description": "直线形 O=C=O 分子，键角 180°，每个 C=O 双键键长 1.161 埃。C 为 +4 价、两个 O 各为 −2 价，净电荷为 0。CO₂ 以独立分子形式从固体表面逸出，是反应能够持续向右进行的重要宏观表现之一。",
+        "units": "angstrom",
+        "bondAngleDegrees": 180,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -1.161,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.161,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-O1",
+            "atoms": [
+              "C1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.161,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O2",
+            "atoms": [
+              "C1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.161,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "加热使碳酸氢钠晶格振动加剧，Na⁺ 与 HCO₃⁻ 的离子作用以及碳酸氢根内部键的排布被扰动；随后原子按总方程式重新分配，形成碳酸钠晶格、水分子和二氧化碳分子。按 2 mol NaHCO₃ 计，反应前后均为 Na 2、H 2、C 2、O 6，原子没有增减。六阶段是化学式单元层面的教学示意，不声称对应六个实测基元步骤。整体吸热约 135.6 kJ/mol，热量必须由外界持续供给。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "加热，晶格振动加剧",
+        "description": "两个碳酸氢钠化学式单元受热，离子与原子在平衡位置附近振动加剧。此阶段尚未生成新物质，持续供热为后续克服能垒提供能量。",
+        "atomRefs": [
+          "nahco3:Na1",
+          "nahco3:C1",
+          "nahco3:H1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "Na⁺ 与碳酸氢根的离子作用被破坏",
+        "description": "受热后原有离子晶格的最近邻排布被扰乱，示意为 Na—O 虚线断开。离子键无方向性，真实晶体中并非只断开三根键；动画只选取一个化学式单元说明旧有静电束缚被打破。",
+        "bondRefs": [
+          "nahco3:Na1-O1",
+          "nahco3:Na1-O2",
+          "nahco3:Na1-O3"
+        ],
+        "atomRefs": [
+          "nahco3:Na1",
+          "nahco3:O1",
+          "nahco3:O2",
+          "nahco3:O3"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "碳酸氢根内部旧键排布被打破",
+        "description": "碳酸氢根中的 O—H 与 C—O 键排布继续被扰动，为生成 CO₂ 和 H₂O 做准备。此处是教学示意，不能理解为所有化学式单元都在同一瞬间按完全相同路径断键。",
+        "bondRefs": [
+          "nahco3:O2-H1",
+          "nahco3:C1-O1"
+        ],
+        "atomRefs": [
+          "nahco3:C1",
+          "nahco3:O1",
+          "nahco3:O2",
+          "nahco3:H1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "原子重新分配，形成三种产物骨架",
+        "description": "2 个 Na、2 个 H、2 个 C、6 个 O 重新组合：一部分碳与三个氧组成碳酸根，两个氢与一个氧组成水，另一个碳与两个氧组成二氧化碳。Na、H、C、O 的氧化数均未改变。",
+        "atomRefs": [
+          "na2co3:Na1",
+          "na2co3:C1",
+          "h2o:O1",
+          "h2o:H1",
+          "co2:C1",
+          "co2:O1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "形成碳酸钠、水与二氧化碳",
+        "description": "Na⁺ 与 CO₃²⁻ 形成新的离子作用，碳酸根内 C—O 键重新排布；同时形成水分子的两根 O—H 键和 CO₂ 分子的两根 C=O 键。成键与形成晶格会放热，但不足以补偿破坏旧晶格和断键吸收的能量。",
+        "bondRefs": [
+          "na2co3:Na1-O1",
+          "na2co3:C1-O1",
+          "h2o:O1-H1",
+          "h2o:O1-H2",
+          "co2:C1-O1",
+          "co2:C1-O2"
+        ],
+        "atomRefs": [
+          "na2co3:Na1",
+          "na2co3:C1",
+          "h2o:O1",
+          "h2o:H1",
+          "co2:C1",
+          "co2:O1"
+        ],
+        "durationMs": 1300
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "水蒸气与二氧化碳逸出",
+        "description": "白色碳酸钠留在固体中，水蒸气和二氧化碳从反应区逸出；水蒸气遇冷可凝结。按标准生成焓计算，2 mol NaHCO₃(s) 完全分解净吸热约 +135.6 kJ/mol，停止供热后温度降低，分解速率减小。",
+        "atomRefs": [
+          "h2o:O1",
+          "co2:C1",
+          "na2co3:C1"
+        ],
+        "durationMs": 1000
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-decomposition",
+      "title": "考点一：一种物质生成多种物质",
+      "body": "反应物只有碳酸氢钠一种，生成物有碳酸钠、水和二氧化碳三种，符合「一变多」，属于分解反应。\n判断分解反应只看反应物与生成物的种类数，不要因为产物中有 CO₂ 就误写复分解，也不要把实验装置中的空气、试管当成反应物。方程式必须配平：2NaHCO₃ → Na₂CO₃ + H₂O + CO₂。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "speciesId": "nahco3"
+      },
+      "relatedIds": [
+        "k-not-redox",
+        "k-conservation"
+      ]
+    },
+    {
+      "id": "k-not-redox",
+      "title": "考点二：有单质参与或生成才需要进一步检查电子转移",
+      "body": "本反应中 Na 始终 +1、H 始终 +1、C 始终 +4、O 始终 −2，所有元素的氧化数前后不变，没有电子转移，所以不是氧化还原反应。\n「分解反应」与「氧化还原反应」不是互斥标签。例如高锰酸钾、氯酸钾分解会放出 O₂，伴随氧化数变化，可同时属于分解反应和氧化还原反应；本反应则只属于分解反应。",
+      "category": "concept",
+      "level": "important",
+      "anchor": {
+        "speciesId": "co2"
+      },
+      "relatedIds": [
+        "k-decomposition",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点三：标准生成焓说明为什么吸热",
+      "body": "298.15 K 标准态下，ΔfH°[NaHCO₃(s)] = −950.8、ΔfH°[Na₂CO₃(s)] = −1130.7、ΔfH°[H₂O(g)] = −241.826、ΔfH°[CO₂(g)] = −393.511 kJ/mol。\nΔrH° = [−1130.7 + (−241.826) + (−393.511)] − 2×(−950.8) = +135.564 kJ/mol ≈ +135.6 kJ/mol。产物总焓高于反应物，故为吸热反应。加热是条件，不能据此单独判断吸放热；判断吸放热应看 ΔH 的正负。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-condition",
+        "k-experiment"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "破坏碳酸氢钠晶格与旧键排布要吸热，加热提供这部分能量"
+        },
+        {
+          "phase": "form",
+          "text": "形成碳酸钠晶格与分子键会放热，但净结果仍吸热约135.6 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "k-experiment",
+      "title": "实验：加热固体、检验气体与防止倒流",
+      "body": "取少量碳酸氢钠于干燥试管中加热，可观察到固体逐渐变白、试管口出现液滴；将生成气体通入澄清石灰水，石灰水变浑浊。\n加热固体时试管口应略向下倾斜，避免冷凝水倒流使试管炸裂。不能用鼻子直接凑近闻气体；实验结束应停止加热并妥善处理剩余固体。现象描述应写「有无色液滴、气体使石灰水变浑浊」，不要写成「看到了水分子和二氧化碳分子」。",
+      "category": "experiment",
+      "level": "important",
+      "anchor": {
+        "speciesId": "co2"
+      },
+      "relatedIds": [
+        "k-condition",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-condition",
+      "title": "易错点：加热条件、相态与箭头不能混写",
+      "body": "箭头上方写「加热」，不能把加热写成催化剂。反应物为固体、生成物中有气体，方程式中 H₂O(g) 和 CO₂(g) 后可标 ↑；热化学方程式则必须保留 (s)、(g) 相态，不能只写↑代替状态。\n本反应按气态水计算 ΔH ≈ +135.6 kJ/mol。若把生成的水当作液态水，生成焓口径改变，数值也会改变，不能直接沿用。Na₂CO₃ 是固体产物，不标 ↓，也不写 aggregation=precipitate。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-experiment"
+      ]
+    },
+    {
+      "id": "k-conservation",
+      "title": "考点四：固体变轻不等于不守恒",
+      "body": "按方程式统计，反应前有 Na 2、H 2、C 2、O 6，反应后仍有 Na 2、H 2、C 2、O 6。留在试管中的碳酸钠质量较小，是因为水蒸气和二氧化碳已经离开固体进入气体。\n若在开放体系中只称量残留固体，质量当然会减小；把逸出的气体一并计入，总质量才守恒。这也是验证质量守恒时强调密闭体系的原因。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "speciesId": "na2co3"
+      },
+      "relatedIds": [
+        "k-decomposition",
+        "k-experiment"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "endothermic",
+    "reactionHeat": {
+      "value": 135.6,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（2 mol NaHCO₃(s) 完全分解为 1 mol Na₂CO₃(s)、1 mol H₂O(g) 与 1 mol CO₂(g)，298.15 K 标准态）",
+      "note": "由标准生成焓核算：ΔrH° = (−1130.7 + (−241.826) + (−393.511)) − (2×(−950.8)) = +135.564 kJ/mol，四舍五入为 +135.6 kJ/mol。生成水采用气态口径；若改为液态水，必须使用 ΔfH°[H₂O(l)] 并重新计算。实际加热温度高于 298.15 K 时反应焓会略有变化，中学计算不作修正。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 180,
+        "unit": "kJ/mol",
+        "basis": "正反应 2NaHCO₃(s) → Na₂CO₃(s) + H₂O(g) + CO₂(g)，与 reactionHeat 同口径",
+        "note": "教学示意值，不是实验测定的单一基元反应活化能。真实表观能垒受粒径、升温速率和热传递影响，此处只用一条高于生成物能量的正向曲线表达「需要加热才能明显分解」。"
+      },
+      "reverse": {
+        "value": 44.4,
+        "unit": "kJ/mol",
+        "basis": "逆反应 Na₂CO₃(s) + H₂O(g) + CO₂(g) → 2NaHCO₃(s)，与正向曲线同口径",
+        "note": "由 ΔH = Ea(正) − Ea(逆) 得 44.4 = 180.0 − 135.6 kJ/mol，仅用于保持示意曲线自洽，不代表逆反应的实测能垒。"
+      }
+    },
+    "curves": [
+      {
+        "id": "nahco3-heat",
+        "label": "按方程式计量数：2 mol NaHCO₃(s) 分解，能垒为教学示意",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：2 mol NaHCO₃(s)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.38,
+            "energy": 180,
+            "label": "过渡态（示意）：晶格受扰、旧键排布被打破，Ea(正) ≈ 180 kJ/mol",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": 135.6,
+            "label": "生成物：Na₂CO₃(s) + H₂O(g) + CO₂(g)，总能量高 135.6 kJ/mol",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "加热后白色固体逐渐残留，试管口出现冷凝液滴，生成的气体使澄清石灰水变浑浊；反应需要持续供热。",
+    "source": "标准生成焓采用普通化学通用表值：NaHCO₃(s) −950.8、Na₂CO₃(s) −1130.7、H₂O(g) −241.826、CO₂(g) −393.511 kJ/mol，计算得 +135.564 ≈ +135.6 kJ/mol。结构采用碳酸根 C—O 1.29 埃、O—H 0.958~0.98 埃、CO₂ 的 C=O 1.161 埃；Na—O 2.405 埃为团簇最近邻示意值。bondLedger 留空，因为离子晶体、共振碳酸根与晶格能不能用孤立气相键能完整分账；反应热一律用标准生成焓核算。活化能为教学示意值。"
+  }
+}

@@ -1,0 +1,1018 @@
+{
+  "schemaVersion": 2,
+  "id": "caco3-hcl",
+  "name": "碳酸钙与稀盐酸反应",
+  "equation": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂↑",
+  "wordEquation": "碳酸钙 + 稀盐酸 → 氯化钙 + 水 + 二氧化碳",
+  "ionicEquation": "CaCO₃ + 2H⁺ → Ca²⁺ + H₂O + CO₂↑",
+  "thermochemicalEquation": "CaCO₃(s) + 2HCl(aq) = CaCl₂(aq) + H₂O(l) + CO₂(g)  ΔH = −15.0 kJ/mol",
+  "description": "大理石或石灰石的主要成分碳酸钙与稀盐酸接触，固体逐渐溶解并产生大量无色气泡，生成的气体能使澄清石灰水变浑浊。盐酸是强酸，在稀溶液中完全电离为 H⁺ 与 Cl⁻；真正参加反应的是碳酸钙固体与 H⁺，生成 Ca²⁺、水和二氧化碳，Cl⁻ 是旁观离子。Ca 在反应前后均为 +2 价，C 均为 +4 价，H 均为 +1 价，O 均为 −2 价，没有化合价升降，因此属于复分解反应而不是氧化还原反应。按方程式每 1 mol CaCO₃ 消耗 2 mol HCl，生成 1 mol CaCl₂、1 mol H₂O 和 1 mol CO₂；298 K 标准态下放热约 15.0 kJ。",
+  "macroscopic": {
+    "reactants": "白色大理石或石灰石固体加入无色稀盐酸，固体表面迅速出现气泡",
+    "products": "固体逐渐溶解，产生大量无色气体；该气体能使澄清石灰水变浑浊，反应后得到无色氯化钙溶液"
+  },
+  "categories": [
+    "metathesis"
+  ],
+  "grade": "both",
+  "tags": [
+    "碳酸钙",
+    "稀盐酸",
+    "实验室制二氧化碳",
+    "离子方程式",
+    "复分解",
+    "气体检验"
+  ],
+  "conditions": {
+    "labels": [
+      "稀盐酸",
+      "常温"
+    ],
+    "temperatureText": "常温下反应迅速，无需加热",
+    "solvent": "水",
+    "concentration": "使用稀盐酸；浓盐酸易挥发出氯化氢气体，会使收集的二氧化碳混入氯化氢",
+    "note": "实验室制取二氧化碳常用大理石或石灰石与稀盐酸，不用稀硫酸，因为生成的硫酸钙微溶，会覆盖在固体表面阻止反应持续进行。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "caco3",
+      "coefficient": 1,
+      "state": "s",
+      "color": "白色",
+      "phenomena": "白色大理石或石灰石逐渐溶解，表面产生大量无色气泡",
+      "testMethod": "滴加稀盐酸产生气体，通入澄清石灰水变浑浊，证明含碳酸根",
+      "scenePosition": [
+        -3,
+        0.3,
+        0
+      ],
+      "instances": [
+        {
+          "id": "caco3-a",
+          "position": [
+            -3,
+            0.3,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "calcium-carbonate",
+        "name": "碳酸钙（离子晶体化学式单元）",
+        "formula": "CaCO3",
+        "description": "方解石中 Ca²⁺ 与平面三角形 CO₃²⁻ 以离子作用堆积。本团簇取 1 个 Ca²⁺ 和 1 个碳酸根：C—O 为共价键，键长 1.29 埃；Ca—O 用虚线表示最近邻离子作用，距离约 2.37 埃。C 为 +4 价，O 为 −2 价，Ca 为 +2 价，总代数和为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 120,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.29,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.645,
+              0,
+              1.117
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.645,
+              0,
+              -1.117
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "Ca1",
+            "element": "Ca",
+            "label": "钙离子（+2 价）",
+            "position": [
+              0,
+              1.99,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 2,
+            "charge": 2
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Ca1-O1",
+            "atoms": [
+              "Ca1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.3715,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Ca1-O2",
+            "atoms": [
+              "Ca1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 2.3715,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Ca1-O3",
+            "atoms": [
+              "Ca1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 2.3715,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "C1-O1",
+            "atoms": [
+              "C1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.29,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O2",
+            "atoms": [
+              "C1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.29,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O3",
+            "atoms": [
+              "C1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.29,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h-plus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "盐酸电离出的氢离子，与碳酸钙反应生成水和二氧化碳",
+      "scenePosition": [
+        -1.4,
+        1.1,
+        0.2
+      ],
+      "instances": [
+        {
+          "id": "h-plus-a",
+          "position": [
+            -1.6,
+            1.2,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "h-plus-b",
+          "position": [
+            -1.3,
+            -0.9,
+            -0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen-ion",
+        "name": "氢离子 H⁺",
+        "formula": "H+",
+        "description": "稀盐酸中的阳离子，H 为 +1 价并带 1 个单位正电荷。它与碳酸根反应，最终进入水中；溶液中实际以水合质子存在，中学简写为 H⁺。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.22,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cl-minus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "盐酸电离出的氯离子，反应前后种类和数目不变，是旁观离子",
+      "spectator": true,
+      "scenePosition": [
+        -2.2,
+        1.8,
+        -0.6
+      ],
+      "instances": [
+        {
+          "id": "cl-minus-a",
+          "position": [
+            -2.2,
+            2.0,
+            -0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "cl-minus-b",
+          "position": [
+            -2.3,
+            -1.8,
+            0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "chloride-ion",
+        "name": "氯离子 Cl⁻",
+        "formula": "Cl-1",
+        "description": "氯为 −1 价并带 1 个单位负电荷。它不参加碳酸钙与酸的反应，在离子方程式中删去。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cl1",
+            "element": "Cl",
+            "label": "氯离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -1,
+            "charge": -1
+          }
+        ],
+        "bonds": []
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "ca2-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "碳酸钙溶解后钙离子进入溶液，溶液保持无色",
+      "scenePosition": [
+        0.4,
+        -1.1,
+        0.3
+      ],
+      "instances": [
+        {
+          "id": "ca2-plus-a",
+          "position": [
+            0.4,
+            -1.1,
+            0.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "calcium-ion",
+        "name": "钙离子 Ca²⁺",
+        "formula": "Ca+2",
+        "description": "钙为 +2 价并带 2 个单位正电荷，由碳酸钙溶解进入溶液。反应前后钙的化合价不变。",
+        "units": "angstrom",
+        "netCharge": 2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Ca1",
+            "element": "Ca",
+            "label": "钙离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 2,
+            "charge": 2
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cl-minus-aq",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "仍以氯离子形式留在溶液中，是旁观离子",
+      "spectator": true,
+      "scenePosition": [
+        1.1,
+        1.5,
+        -0.3
+      ],
+      "instances": [
+        {
+          "id": "cl-minus-aq-a",
+          "position": [
+            0.9,
+            1.5,
+            -0.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "cl-minus-aq-b",
+          "position": [
+            1.4,
+            -1.5,
+            0.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "chloride-ion",
+        "name": "氯离子 Cl⁻",
+        "formula": "Cl-1",
+        "description": "与反应物侧相同的游离氯离子，数目和电荷均不变，写离子方程式时删去。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cl1",
+            "element": "Cl",
+            "label": "氯离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -1,
+            "charge": -1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "h2o",
+      "coefficient": 1,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "生成水并混入原溶液中，宏观上仍是无色液体",
+      "scenePosition": [
+        2,
+        0.2,
+        0.2
+      ],
+      "instances": [
+        {
+          "id": "h2o-a",
+          "position": [
+            2,
+            0.2,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            14,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水",
+        "formula": "H2O",
+        "description": "V 形分子，O—H 键长 0.958 埃，键角 104.5°。水中的氢来自 H⁺，氧来自碳酸根；H 为 +1 价，O 为 −2 价，整体不带电。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              -0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "生成无色二氧化碳气体，使澄清石灰水变浑浊",
+      "testMethod": "通入澄清石灰水出现白色浑浊，证明生成二氧化碳",
+      "scenePosition": [
+        3.1,
+        1,
+        -0.2
+      ],
+      "instances": [
+        {
+          "id": "co2-a",
+          "position": [
+            3.65,
+            1.25,
+            -0.7
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "carbon-dioxide",
+        "name": "二氧化碳",
+        "formula": "CO2",
+        "description": "直线形分子 O=C=O，键角 180°，C=O 键长 1.161 埃。碳来自碳酸钙，氧一个来自碳酸根、一个来自水；C 为 +4 价，O 为 −2 价。",
+        "units": "angstrom",
+        "bondAngleDegrees": 180,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -1.161,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.161,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-O1",
+            "atoms": [
+              "C1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.161,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O2",
+            "atoms": [
+              "C1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.161,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "稀盐酸完全电离为 H⁺ 与 Cl⁻。H⁺ 与固体 CaCO₃ 表面的碳酸根反应，Ca—O 离子作用被破坏，C—O 键重组，生成 Ca²⁺、水和 CO₂；Cl⁻ 前后不变，是旁观离子。按方程式 Ca 1、C 1、O 3、H 2、Cl 2 全部守恒；离子方程式两侧电荷均为 +2。各元素化合价不变，属于非氧化还原的复分解反应。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "approach｜氢离子接近碳酸钙表面",
+        "description": "盐酸在水中已电离为 H⁺ 与 Cl⁻，H⁺ 向碳酸钙固体表面迁移并与碳酸根接触。此阶段是靠近，尚未断键。",
+        "atomRefs": [
+          "h-plus:H1",
+          "caco3:O1",
+          "caco3:C1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "stretch｜Ca—O 作用与 C—O 键被极化",
+        "description": "H⁺ 与碳酸根中的氧作用，使 Ca—O 静电联系和 C—O 键逐渐削弱、拉长，为碳酸根分解和钙离子进入溶液创造条件。",
+        "bondRefs": [
+          "caco3:Ca1-O1",
+          "caco3:C1-O1"
+        ],
+        "atomRefs": [
+          "h-plus:H1",
+          "caco3:Ca1",
+          "caco3:C1",
+          "caco3:O1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "break｜碳酸钙溶解，旧键断裂",
+        "description": "CaCO₃ 中的 Ca—O 离子作用断开，Ca²⁺ 进入溶液；碳酸根中的 C—O 键断裂并重组。2 个 H⁺ 最终进入 1 个水分子，Cl⁻ 不参与反应。",
+        "bondRefs": [
+          "caco3:Ca1-O1",
+          "caco3:Ca1-O2",
+          "caco3:Ca1-O3",
+          "caco3:C1-O1",
+          "caco3:C1-O2",
+          "caco3:C1-O3"
+        ],
+        "atomRefs": [
+          "caco3:Ca1",
+          "caco3:C1",
+          "caco3:O1",
+          "h-plus:H1",
+          "ca2-plus:Ca1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "rearrange｜原子重组为水、二氧化碳和钙离子",
+        "description": "碳酸根中的碳与 2 个氧组成 CO₂，另 1 个氧与 2 个 H⁺ 组成水；Ca²⁺ 进入溶液，2 个 Cl⁻ 仍游离存在。各元素化合价均不变。",
+        "atomRefs": [
+          "caco3:C1",
+          "caco3:O1",
+          "h-plus:H1",
+          "h2o:O1",
+          "h2o:H1",
+          "h2o:H2",
+          "co2:C1",
+          "co2:O1",
+          "co2:O2",
+          "ca2-plus:Ca1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "form｜形成水分子和二氧化碳分子",
+        "description": "形成水中的 2 根 O—H 键和 CO₂ 中的 2 根 C=O 键，生成 1 mol H₂O 和 1 mol CO₂；Ca²⁺ 与 Cl⁻ 留在溶液中构成氯化钙溶液。",
+        "bondRefs": [
+          "h2o:O1-H1",
+          "h2o:O1-H2",
+          "co2:C1-O1",
+          "co2:C1-O2"
+        ],
+        "atomRefs": [
+          "h2o:O1",
+          "h2o:H1",
+          "h2o:H2",
+          "co2:C1",
+          "co2:O1",
+          "co2:O2",
+          "ca2-plus:Ca1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "separate｜二氧化碳逸出，氯化钙留在溶液中",
+        "description": "CO₂ 从溶液中逸出形成气泡，可使澄清石灰水变浑浊；Ca²⁺ 与 Cl⁻ 留在无色溶液中。离子方程式为 CaCO₃ + 2H⁺ → Ca²⁺ + H₂O + CO₂↑。",
+        "atomRefs": [
+          "co2:C1",
+          "co2:O1",
+          "ca2-plus:Ca1",
+          "cl-minus-aq:Cl1"
+        ],
+        "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-essence",
+      "title": "反应实质：酸与碳酸盐",
+      "body": "碳酸钙与稀盐酸反应：CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂↑。盐酸是强酸，在稀溶液中完全电离；实际参加反应的是 H⁺ 与碳酸钙，生成 Ca²⁺、水和二氧化碳。\n该反应可用于实验室制取二氧化碳，也可用于检验碳酸根离子：加入稀盐酸产生气体，通入澄清石灰水变浑浊。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "speciesId": "caco3"
+      },
+      "relatedIds": [
+        "k-ionic",
+        "k-type",
+        "k-test"
+      ],
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "盐酸已电离，H⁺ 接近碳酸钙表面；Cl⁻ 只是旁观离子"
+        },
+        {
+          "phase": "stretch",
+          "text": "H⁺ 使 Ca—O 作用和 C—O 键逐渐削弱，固体开始溶解"
+        },
+        {
+          "phase": "break",
+          "text": "旧键断裂，Ca²⁺ 进入溶液，碳酸根发生分解"
+        },
+        {
+          "phase": "rearrange",
+          "text": "碳与氧组成 CO₂，一个氧与两个氢组成水"
+        },
+        {
+          "phase": "form",
+          "text": "形成 O—H 键和 C=O 键，生成 H₂O 与 CO₂"
+        },
+        {
+          "phase": "separate",
+          "text": "CO₂ 逸出使石灰水变浑浊，Ca²⁺ 与 Cl⁻ 留在溶液中"
+        }
+      ]
+    },
+    {
+      "id": "k-ionic",
+      "title": "离子方程式：删去旁观离子",
+      "body": "HCl 和 CaCl₂ 在稀溶液中完全电离，删去前后相同的 Cl⁻，得到：CaCO₃ + 2H⁺ → Ca²⁺ + H₂O + CO₂↑。\n检查三件事：原子守恒（Ca 1、C 1、O 3、H 2）；电荷守恒（左 +2，右 +2）；各元素化合价不变。CaCO₃ 是难溶固体、H₂O 是弱电解质、CO₂ 是气体，都不能拆成离子。",
+      "category": "exam",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-essence",
+        "k-type"
+      ]
+    },
+    {
+        "id": "k-type",
+        "title": "反应类型：复分解而非氧化还原",
+        "body": "反应物是盐和酸，生成物是新盐、水和气体，符合复分解反应的特征。Ca 始终 +2 价，C 始终 +4 价，H 始终 +1 价，O 始终 −2 价，Cl 始终 −1 价，没有电子转移，所以不是氧化还原反应。\n判断反应类型时，不能因为产生气体就认为是分解反应；本反应反应物有两种，生成物有三种，是酸与盐的复分解。",
+        "category": "classification",
+        "level": "core",
+        "anchor": {
+          "stepId": "s4"
+        },
+        "relatedIds": [
+          "k-essence",
+          "k-ionic"
+        ]
+      },
+      {
+        "id": "k-test",
+        "title": "二氧化碳的检验与制取",
+        "body": "将生成的气体通入澄清石灰水，石灰水变浑浊，反应为 CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O；继续通入过量 CO₂，浑浊又会变清。\n实验室制取时用大理石或石灰石与稀盐酸，不用浓盐酸，因为浓盐酸会挥发出氯化氢使气体不纯；也不用稀硫酸，因为生成的硫酸钙微溶，覆盖在固体表面会阻止反应继续进行。",
+        "category": "experiment",
+        "level": "core",
+        "anchor": {
+          "speciesId": "co2"
+        },
+        "relatedIds": [
+          "k-essence",
+          "k-safety"
+        ]
+      },
+      {
+        "id": "k-energy",
+        "title": "能量：轻微放热",
+        "body": "298 K 标准态下：CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)，ΔH ≈ −15.0 kJ/mol。由生成焓核算：ΔrH° = [ΔfH°(CaCl₂,aq) + ΔfH°(H₂O,l) + ΔfH°(CO₂,g)] − [ΔfH°(CaCO₃,s) + 2ΔfH°(HCl,aq)]。\n代入常用表值 (−877.1) + (−285.8) + (−393.5) − [−1207.0 + 2 × (−167.2)] = −15.0 kJ/mol。Cl⁻ 是旁观离子，其生成焓在完整账目中抵消；反应放热较轻微，不能与浓酸稀释热混为一谈。",
+        "category": "law",
+        "level": "important",
+        "grade": "senior",
+        "anchor": {
+          "stepId": "s5"
+        },
+        "relatedIds": [
+          "k-type",
+          "k-ionic"
+        ],
+        "bubbles": [
+          {
+            "phase": "approach",
+            "text": "反应轻微放热，但常温即可迅速进行，不需要加热"
+          },
+          {
+            "phase": "stretch",
+            "text": "破坏 CaCO₃ 晶格和旧键需要吸收能量"
+          },
+          {
+            "phase": "break",
+            "text": "断键吸热，同时 Ca²⁺ 进入溶液并发生原子重组"
+          },
+          {
+            "phase": "rearrange",
+            "text": "原子总数不变，各元素化合价均不变"
+          },
+          {
+            "phase": "form",
+            "text": "形成 O—H 与 C=O 键放热，总反应 ΔH ≈ −15.0 kJ/mol"
+          },
+          {
+            "phase": "separate",
+            "text": "CO₂ 逸出推动反应进行，反应后得到无色 CaCl₂ 溶液"
+          }
+        ]
+      },
+      {
+        "id": "k-safety",
+        "title": "安全与废液处理",
+        "body": "稀盐酸有腐蚀性，操作时佩戴护目镜和手套，避免接触皮肤和眼睛。反应产生的二氧化碳在通风不良处积聚可能造成窒息。\n实验后的酸性废液应按实验室规范中和后处理，含钙废液不能直接倒入水槽；澄清石灰水同样具有腐蚀性，应妥善回收或处理。",
+        "category": "safety",
+        "level": "extension",
+        "anchor": {
+          "stepId": "s6"
+        },
+        "relatedIds": [
+          "k-test",
+          "k-energy"
+        ]
+      }
+    ],
+    "energy": {
+      "flow": "exothermic",
+      "reactionHeat": {
+        "value": -15.0,
+        "unit": "kJ/mol",
+        "basis": "1 mol 反应进度（1 mol CaCO₃ 与 2 mol HCl 完全反应，生成 CaCl₂(aq)、H₂O(l) 和 CO₂(g)，298 K 标准态）",
+        "note": "由标准生成焓核算：ΔrH° = ΔfH°(CaCl₂,aq) + ΔfH°(H₂O,l) + ΔfH°(CO₂,g) − ΔfH°(CaCO₃,s) − 2ΔfH°(HCl,aq) = (−877.1) + (−285.8) + (−393.5) − (−1207.0) − 2 × (−167.2) = −15.0 kJ/mol。Cl⁻ 在离子方程式中删去，其生成焓在完整账目前后抵消。"
+      },
+      "activationEnergy": {
+        "uncatalyzed": {
+          "value": 35,
+          "unit": "kJ/mol",
+          "basis": "正反应 CaCO₃ + 2H⁺ → Ca²⁺ + H₂O + CO₂",
+          "note": "教学示意值，用于表达常温下反应能较快进行，不参与定量计算；实际速率受固体粒径、酸浓度、搅拌和表面状态影响。"
+        },
+        "reverse": {
+          "value": 50.0,
+          "unit": "kJ/mol",
+          "basis": "逆反应 Ca²⁺ + H₂O + CO₂ → CaCO₃ + 2H⁺（仅作能量账对照）",
+          "note": "按 ΔH = Ea(正) − Ea(逆) = 35 − 50.0 = −15.0 kJ/mol 给出，与反应热口径一致。"
+        }
+      },
+      "curves": [
+        {
+          "id": "caco3-hcl",
+          "label": "碳酸钙与稀盐酸反应的教学能量曲线",
+          "isDefault": true,
+          "points": [
+            {
+              "progress": 0,
+              "energy": 0,
+              "label": "反应物：1 mol CaCO₃(s) + 2 mol H⁺(aq)"
+            },
+            {
+              "progress": 0.4,
+              "energy": 35,
+              "label": "过渡态（示意）：碳酸根旧键断裂与界面质子转移"
+            },
+            {
+              "progress": 1,
+              "energy": -15.0,
+              "label": "生成物：Ca²⁺(aq) + H₂O(l) + CO₂(g)，总能量降低 15.0 kJ/mol"
+            }
+          ]
+        }
+      ],
+      "bondLedger": [],
+      "observation": "白色固体逐渐溶解并产生大量无色气泡，气体使澄清石灰水变浑浊，反应轻微放热。",
+      "source": "标准生成焓取普通化学通用值：ΔfH°(CaCO₃,s) = −1207.0、CaCl₂(aq) = −877.1、H₂O(l) = −285.8、CO₂(g) = −393.5、HCl(aq) = −167.2 kJ/mol，由此得 ΔrH° ≈ −15.0 kJ/mol。CaCO₃ 取方解石数据，CO₂ 中 C=O 键长 1.161 埃、H₂O 中 O—H 键长 0.958 埃、CaCO₃ 中 C—O 键长 1.29 埃和 Ca—O 最近邻约 2.37 埃为结构通用值。活化能和曲线为教学示意，不用于定量计算；bondLedger 为空，因为反应涉及固相晶格和溶液水合，不能用简单键能收支替代生成焓核算。"
+    }
+}

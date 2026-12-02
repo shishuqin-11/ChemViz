@@ -1,0 +1,700 @@
+{
+  "schemaVersion": 2,
+  "id": "so2-oxidation",
+  "name": "二氧化硫催化氧化",
+  "equation": "2SO₂ + O₂ ⇌ 2SO₃",
+  "wordEquation": "二氧化硫 + 氧气 ⇌（V₂O₅ 催化、加热）三氧化硫",
+  "thermochemicalEquation": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g)  ΔH = −198.4 kJ/mol",
+  "description": "二氧化硫与氧气在五氧化二钒催化和加热条件下反应，生成三氧化硫。该反应是可逆反应，正反应方向为放热反应，工业上以约 450 ℃、V₂O₅ 为催化剂，是接触法制硫酸的关键步骤。微观上，二氧化硫在催化剂表面吸附并获得氧，中心硫由 +4 价升到 +6 价，最终形成平面三角形的 SO₃ 分子；氧气中的氧由 0 价降到 −2 价。按方程式每 2 mol SO₂ 与 1 mol O₂ 完全转化生成 2 mol SO₃，标准状态下放热约 198.4 kJ。V₂O₅ 参与催化循环但在总反应前后不变，不改变平衡常数和 ΔH。",
+  "macroscopic": {
+    "reactants": "二氧化硫与氧气均为无色气体，SO₂ 有刺激性气味且有毒；混合物在 V₂O₅ 催化和约 450 ℃下反应",
+    "products": "生成无色 SO₃ 气体，单纯通过颜色无法直接观察；SO₃ 有刺激性且有毒，遇水会剧烈反应并可能形成酸雾，工业上通常继续用水或稀硫酸吸收"
+  },
+  "categories": [
+    "combination",
+    "redox"
+  ],
+  "grade": "senior",
+  "tags": [
+    "二氧化硫催化氧化",
+    "接触法制硫酸",
+    "可逆反应",
+    "化学平衡",
+    "催化剂",
+    "放热反应"
+  ],
+  "conditions": {
+    "labels": [
+      "V₂O₅ 催化",
+      "加热"
+    ],
+    "catalyst": "V₂O₅",
+    "temperatureC": 450,
+    "temperatureText": "工业接触法通常在约 450 ℃下进行",
+    "energyInput": "加热提供活化能量并维持催化循环所需的反应温度，催化剂降低正、逆反应能垒但不改变 ΔH",
+    "note": "SO₂ 与 SO₃ 有毒且有刺激性，应在密闭、负压和充分吸收的工业装置中处理，不能直接排入空气。V₂O₅ 是催化剂，不写在总反应方程式两侧；降低温度有利于平衡转化，但会减慢反应速率，工业温度是速率与平衡的折中。"
+  },
+  "reversible": true,
+  "reactants": [
+    {
+      "id": "so2",
+      "coefficient": 2,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色、有刺激性气味的有毒气体，在催化剂表面被氧气氧化",
+      "testMethod": "可使品红溶液褪色，加热褪色后的溶液可复红；也可使酸性高锰酸钾溶液褪色，检验须在通风条件下进行",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfur-dioxide",
+        "name": "二氧化硫 SO₂",
+        "formula": "SO2",
+        "description": "V 形分子，中心 S 为 +4 价，两个 O 均为 −2 价。两根 S—O 键因共振而等价，教材常写为 O=S=O；键长约 1.43 埃，O—S—O 键角约 119.5°，净电荷为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 119.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "二氧化硫中的硫（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.7042,
+              1.2446,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.7042,
+              -1.2446,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.43,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.43,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        -5.5,
+        2,
+        -0.5
+      ],
+      "instances": [
+        {
+          "id": "so2-a",
+          "position": [
+            -5.5,
+            2,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            35
+          ]
+        },
+        {
+          "id": "so2-b",
+          "position": [
+            -3,
+            -2,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            -12,
+            -35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "coefficient": 1,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色无味气体，将 SO₂ 中的硫从 +4 价氧化到 +6 价",
+      "testMethod": "伸入带火星的木条，木条复燃",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "oxygen",
+        "name": "氧分子",
+        "formula": "O2",
+        "description": "两个氧原子以 O=O 双键结合，键长 1.208 埃，氧在单质中为 0 价，净电荷为 0。反应后氧进入 SO₃，氧化数为 −2。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              -0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.208,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        -0.7,
+        2.2,
+        -0.3
+      ],
+      "instances": [
+        {
+          "id": "o2-a",
+          "position": [
+            -0.7,
+            2.2,
+            -0.3
+          ],
+          "rotationDeg": [
+            15,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "so3",
+      "coefficient": 2,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "生成无色、有刺激性气味的有毒 SO₃ 气体，在工业装置中随即被吸收",
+      "testMethod": "SO₃ 遇水剧烈反应并放出大量热，可用吸收装置处理；不可直接闻气体，也不可用水直接喷淋吸收，以免形成酸雾",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfur-trioxide",
+        "name": "三氧化硫 SO₃",
+        "formula": "SO3",
+        "description": "气相 SO₃ 为平面三角形分子，中心 S 为 +6 价，三个 O 均为 −2 价。三根 S—O 键等价，教材常画为三根 S=O；键长约 1.42 埃，O—S—O 键角 120°，净电荷为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 120,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "三氧化硫中的硫（+6 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 6,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.71,
+              1.23036,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.71,
+              -1.23036,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.42,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.42,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.42,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O3",
+            "atoms": [
+              "S1",
+              "O3"
+            ],
+            "order": 2,
+            "length": 1.42,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        3,
+        2,
+        0.6
+      ],
+      "instances": [
+        {
+          "id": "so3-a",
+          "position": [
+            3,
+            2,
+            0.6
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            35
+          ]
+        },
+        {
+          "id": "so3-b",
+          "position": [
+            6,
+            -2,
+            -0.6
+          ],
+          "rotationDeg": [
+            0,
+            -12,
+            -35
+          ]
+        }
+      ]
+    }
+  ],
+  "process": {
+    "summary": "SO₂ 与 O₂ 在 V₂O₅ 表面吸附并被加热活化。催化循环提供表面氧，使 SO₂ 转化为 SO₃；V₂O₅ 随后被 O₂ 氧化再生，总反应前后催化剂不变。按总计量式，2 mol SO₂ 与 1 mol O₂ 生成 2 mol SO₃，净增加 2 mol 氧原子；硫由 +4 价升到 +6 价，氧气中的氧由 0 价降到 −2 价，转移电子总数为 4 mol（按 2 mol SO₂ 计）。SO₃ 脱附后以气体进入吸收装置。整个过程是可逆总反应的教学示意，不声称画出了基元催化步骤。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "反应物在催化剂表面吸附",
+        "description": "加热至约 450 ℃时，SO₂ 与 O₂ 在 V₂O₅ 表面吸附，局部浓度和有效碰撞机会增大。催化剂参与表面催化循环，但不出现在总反应方程式两侧。",
+        "bondRefs": [],
+        "atomRefs": [
+          "so2:S1",
+          "so2:O1",
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "O=O 被活化，催化表面提供氧",
+        "description": "催化循环中 O₂ 与表面相互作用并最终使 V₂O₅ 再生；动画以 O=O 键被拉断来概括供氧过程。该画面不表示气相中一定先完全解离成两个自由氧原子，真实机理涉及表面中间体和价态变化。断键与吸附过程需要能量。",
+        "bondRefs": [
+          "o2:O1-O2"
+        ],
+        "atomRefs": [
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "氧转移，硫由 +4 价升到 +6 价",
+        "description": "每个 SO₂ 获得一个氧，中心硫由 +4 价升到 +6 价；2 个 SO₂ 共失去 8 个电子，1 个 O₂ 中的 2 个氧原子共得到 8 个电子。氧进入产物后为 −2 价，电子得失守恒。",
+        "bondRefs": [],
+        "atomRefs": [
+          "so2:S1",
+          "so2:O1",
+          "o2:O1",
+          "so3:S1",
+          "so3:O3"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "形成平面三角形 SO₃ 并再生催化剂",
+        "description": "硫与三个氧形成等价的 S—O 键，构成键角 120° 的平面三角形 SO₃；动画用三根键表示整体成键结果。催化循环同时使 V₂O₅ 再生。按 as-written 计量数，生成 2 mol SO₃ 时净放热约 198.4 kJ。",
+        "bondRefs": [
+          "so3:S1-O1",
+          "so3:S1-O2",
+          "so3:S1-O3"
+        ],
+        "atomRefs": [
+          "so3:S1",
+          "so3:O1",
+          "so3:O2",
+          "so3:O3"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "SO₃ 脱附并进入吸收装置",
+        "description": "SO₃ 从催化剂表面脱附，以气体进入后续吸收工序，写 aggregation=gas。两侧 S 2、O 6 相等；每个 SO₃ 中 +6 + 3×(−2) = 0。正逆反应同时存在，体系可达到化学平衡。",
+        "bondRefs": [],
+        "atomRefs": [
+          "so3:S1",
+          "so3:O1",
+          "so3:O2",
+          "so3:O3"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "可逆反应：正逆速率相等时达到平衡",
+        "description": "V₂O₅ 同时降低正、逆反应能垒，使体系更快达到平衡，但不改变平衡位置和 ΔH。达到平衡时正、逆反应仍在进行，只是净变化为零，不能把「可逆」理解为反应自行停止。",
+        "bondRefs": [],
+        "atomRefs": [
+          "so2:S1",
+          "so3:S1"
+        ],
+        "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-redox",
+      "title": "考点一：硫被氧化，氧被还原",
+      "body": "正反应中，SO₂ 的 S 由 +4 价升到 SO₃ 的 +6 价，每个 S 失去 2 个电子；O₂ 中的 O 由 0 价降到 −2 价，每个 O 得到 2 个电子。\n按 2SO₂ + O₂ → 2SO₃ 计，2 mol S 共失去 4 mol 电子，2 mol O 共得到 4 mol 电子，转移电子总数为 4 mol。注意不是 8 mol：每个硫只升 2 价，×2 得 4；每个氧降 2 价，×2 也得 4。SO₂、SO₃ 中原有的氧在总反应前后均为 −2 价。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-classification",
+        "k-equilibrium"
+      ]
+    },
+    {
+      "id": "k-classification",
+      "title": "考点二：化合、氧化还原与可逆三个标签",
+      "body": "两种物质生成一种物质，属于化合反应；存在化合价变化，属于氧化还原反应；方程式用 ⇌，表示正逆两个方向都能进行，属于可逆反应。\n这三者不是互斥选项。不能因为可逆或用了催化剂，就否认正反应方向的化合与氧化还原特征；也不能把「可逆」直接写成 categories 的一种基本反应类型。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-catalyst"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点三：反应热与计量数",
+      "body": "按任务给定近似值，298 K 标准态下 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)，ΔH ≈ −198.4 kJ/mol，表示按方程式每 2 mol SO₂ 完全转化约放热 198.4 kJ。\n通用生成焓表值核算：2×(−395.7) − [2×(−296.8) + 0] = −197.8 kJ/mol，与题给近似值相差 0.6 kJ/mol，差异已在 note 和 source 说明。若只写 SO₂(g) + ½O₂(g) ⇌ SO₃(g)，采用题给近似值时 ΔH 应除以 2，为 −99.2 kJ/mol；采用通用表值则为 −98.9 kJ/mol。ΔH 随方程式计量数改变而改变。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "stepId": "s2"
+      },
+      "relatedIds": [
+        "k-catalyst",
+        "k-equilibrium",
+        "k-stoichiometry"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "供氧过程要破坏O=O并吸热，催化剂提供更低能垒的表面路径"
+        },
+        {
+          "phase": "form",
+          "text": "生成2 mol SO₃时按生成焓净放热198.4 kJ，催化剂不改变ΔH"
+        }
+      ]
+    },
+    {
+      "id": "k-catalyst",
+      "title": "考点四：催化剂改变速率，不改变平衡与 ΔH",
+      "body": "V₂O₅ 参与表面吸附、氧转移和再生，但在总反应前后质量和化学性质不变。它降低正、逆反应的活化能，使体系更快达到平衡，却不能改变平衡常数、平衡转化率或 ΔH。\n能垒对照采用同一 as-written 口径：无催化正反应 260、逆反应 458.4 kJ/mol；催化后正反应 120、逆反应 318.4 kJ/mol。两组差值均为 −198.4 kJ/mol，说明催化剂不改变反应物与生成物的能量差。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-equilibrium"
+      ]
+    },
+    {
+      "id": "k-equilibrium",
+      "title": "考点五：为什么选约 450 ℃",
+      "body": "正反应放热，降低温度有利于平衡向 SO₃ 方向移动；但温度过低时反应速率很慢，设备利用率低。升高温度虽加快反应，却使平衡转化率下降。接触法选择约 450 ℃，是反应速率、平衡转化率和催化剂活性之间的工程折中。\n该反应由 3 mol 气体变为 2 mol 气体，增大压强也有利于平衡向 SO₃ 方向移动并提高速率；工业通常采用常压或适度增压，因为常压下已有较高转化率，盲目高压增加设备成本。",
+      "category": "law",
+      "level": "core",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-catalyst",
+        "k-industry"
+      ]
+    },
+    {
+      "id": "k-industry",
+      "title": "接触法制硫酸中的位置",
+      "body": "工业制硫酸的主要阶段可概括为：造气得到 SO₂；在 V₂O₅ 催化下用氧气将 SO₂ 氧化为 SO₃；再用吸收装置吸收 SO₃，最后经后续处理得到硫酸。\n不能把「SO₃ 直接通入大量水」作为无条件的吸收方法，因为会剧烈放热并形成难捕集的酸雾。工业采用特定的吸收工艺和浓度控制，保证传质、安全并减少酸雾。",
+      "category": "life",
+      "level": "important",
+      "anchor": {
+        "speciesId": "so3"
+      },
+      "relatedIds": [
+        "k-equilibrium",
+        "k-safety"
+      ]
+    },
+    {
+      "id": "k-stoichiometry",
+      "title": "考法：0.200 mol SO₂ 完全转化放热多少",
+      "body": "若 0.200 mol SO₂ 与足量 O₂ 在适宜条件下完全转化，则生成 0.200 mol SO₃，消耗 O₂ 0.100 mol。\n按 as-written 反应进度计算，放热量为 0.200 mol SO₂ ÷ 2 × 198.4 kJ/mol = 19.8 kJ。若只给「0.200 mol SO₂」而没有说明是否完全转化，不能直接断言实际放热 19.8 kJ；可逆反应中应以实际转化量计算。",
+      "category": "exam",
+      "level": "important",
+      "anchor": {
+        "speciesId": "so2"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-equilibrium"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "安全：SO₂ 与 SO₃ 的毒性和吸收",
+      "body": "SO₂、SO₃ 对眼、鼻和呼吸道有强烈刺激，并有毒；不能直接闻气体。实验与工业装置都必须保持密闭、通风或负压，并设置充分吸收和尾气处理。\nSO₃ 遇水反应强烈，直接喷水可能产生酸雾并放出大量热。含硫废气和设备泄漏应按规范处理，不能因为气体无色就认为安全。",
+      "category": "safety",
+      "level": "important",
+      "anchor": {
+        "speciesId": "so3"
+      },
+      "relatedIds": [
+        "k-industry"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -198.4,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（2 mol SO₂(g) 与 1 mol O₂(g) 完全转化，生成 2 mol SO₃(g)，298 K 标准态）",
+      "note": "由标准生成焓核算：ΔrH° = 2ΔfH°(SO₃,g) − [2ΔfH°(SO₂,g) + ΔfH°(O₂,g)] = 2×(−395.7) − (2×(−296.8) + 0) = −197.8 kJ/mol。ΔfH°(SO₃,g) = −395.7、ΔfH°(SO₂,g) = −296.8 kJ/mol，O₂(g) 为单质参考态取 0。任务给定的近似值 −198.4 kJ/mol 与该通用表值核算结果相差 0.6 kJ/mol，属不同数据源的取值差异；页面、曲线和正逆能垒差统一采用题给近似值 −198.4。按通用表值每生成 1 mol SO₃ 为 −98.9 kJ/mol，题给近似值折半为 −99.2 kJ/mol，两种口径不能混用。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 260,
+        "unit": "kJ/mol",
+        "basis": "无催化剂的正反应 2SO₂(g) + O₂(g) → 2SO₃(g)，按 1 mol 反应进度计",
+        "note": "教学示意值，用于与催化路径作同轴对照，不是实测值，不参与速率计算。实际气相氧化速率和表观能垒受温度、压力与表面条件影响。"
+      },
+      "catalyzed": {
+        "value": 120,
+        "unit": "kJ/mol",
+        "basis": "V₂O₅ 催化的正反应 2SO₂(g) + O₂(g) → 2SO₃(g)，按同一反应进度计",
+        "note": "教学示意值，仅用于表现催化剂提供更低能垒的表面路径，不是某个基元步骤的实测能垒。工业实际催化循环包含多个表面中间体和吸附、脱附过程。"
+      },
+      "reverse": {
+        "value": 458.4,
+        "unit": "kJ/mol",
+        "basis": "无催化逆反应 2SO₃(g) → 2SO₂(g) + O₂(g)，按同一反应进度计",
+        "note": "按无催化路径 ΔH = Ea(正) − Ea(逆) = 260.0 − 458.4 = −198.4 kJ/mol 给出。若与催化的正反应能垒 120 对照，则同一 ΔH 对应的催化逆反应能垒为 318.4 kJ/mol；两条曲线均以 as-written 反应热为终点。"
+      }
+    },
+    "curves": [
+      {
+        "id": "so2-oxidation-catalyzed",
+        "label": "V₂O₅ 催化路径：2SO₂(g) + O₂(g) ⇌ 2SO₃(g)，默认曲线",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：2 mol SO₂(g) + 1 mol O₂(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 120,
+            "label": "过渡态（示意）：催化表面吸附与氧转移，Ea(正) = 120 kJ/mol",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -198.4,
+            "label": "生成物：2 mol SO₃(g)，总能量降低 198.4 kJ/mol",
+            "kind": "product"
+          }
+        ]
+      },
+      {
+        "id": "so2-oxidation-uncatalyzed",
+        "label": "无催化路径：与默认曲线同一反应物、生成物和 ΔH，仅能垒更高",
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：2 mol SO₂(g) + 1 mol O₂(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 260,
+            "label": "过渡态（示意）：无催化正反应 Ea = 260 kJ/mol",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -198.4,
+            "label": "生成物：2 mol SO₃(g)，与催化路径终点相同",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "反应物与气态产物均无色，不能凭颜色判断反应进行；SO₂ 催化氧化是接触法制硫酸的关键放热步骤，工业上通过吸收和尾气处理控制 SO₂、SO₃ 风险。",
+    "source": "标准生成焓采用通用表值：ΔfH°(SO₂,g) = −296.8、ΔfH°(SO₃,g) = −395.7 kJ/mol，O₂(g) 取 0，按 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) 核算为 −197.8 kJ/mol；页面 reactionHeat、能量曲线和正逆能垒差按任务要求采用近似值 −198.4 kJ/mol，0.6 kJ/mol 的数据源差异已在 note 与知识卡片说明。结构数据：SO₂ 的 S—O 约 1.43 埃、键角约 119.5°；SO₃ 的等价 S—O 约 1.42 埃、平面三角形 120°；O=O 1.208 埃。bondLedger 留空，因为催化表面机理和共振键不能靠孤立气相平均键能完整核算；反应热采用生成焓并明确表值口径。无催化 260/458.4、催化 120/318.4 kJ/mol 的正逆能垒均为教学示意。"
+  }
+}

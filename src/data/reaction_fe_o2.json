@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 2,
+  "id": "fe-o2-combustion",
+  "name": "铁在氧气中燃烧",
+  "equation": "3Fe + 2O₂ → Fe₃O₄",
+  "wordEquation": "铁 + 氧气 →（点燃）四氧化三铁",
+  "thermochemicalEquation": "3Fe(s) + 2O₂(g) = Fe₃O₄(s)  ΔH = −1118.4 kJ/mol",
+  "description": "细铁丝在纯氧中剧烈燃烧、火星四射，生成黑色固体四氧化三铁。铁是金属晶体、Fe₃O₄ 是离子晶体，二者都不存在独立分子：本数据中铁单质按「一个铁原子代表一份化学计量」建模（bonds 为空），Fe₃O₄ 按反尖晶石结构取 3 个铁离子与 4 个氧离子交替排列的化学式单元示意，9 根 Fe—O 虚线只表示局部离子配位，不表示方向性共价键或完整晶格。微观上 3 个铁原子失去 8 个电子、2 个氧分子得到 8 个电子，成为 Fe²⁺、Fe³⁺ 与 O²⁻ 后按电荷交替堆积。",
+  "macroscopic": {
+    "reactants": "银白色光亮的细铁丝，绕成螺旋状、下端系一根火柴引燃，由上而下缓慢伸入盛满无色氧气的集气瓶",
+    "products": "剧烈燃烧、火星四射，放出大量热，生成黑色固体；瓶底要预先放少量水或铺一层细沙，防止高温熔融物溅落炸裂瓶底。铁丝在空气里只能红热，不燃烧"
+  },
+  "categories": [
+    "combination",
+    "redox"
+  ],
+  "grade": "junior",
+  "tags": [
+    "铁燃烧",
+    "火星四射",
+    "四氧化三铁",
+    "化合反应",
+    "氧化还原",
+    "黑色固体"
+  ],
+  "conditions": {
+    "labels": [
+      "点燃"
+    ],
+    "temperatureText": "铁丝在空气中只能红热、不能燃烧；在纯氧中点燃后剧烈燃烧",
+    "energyInput": "点燃（或系一根火柴引燃）使铁丝达到着火点，不是催化剂，不改变 ΔH"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "fe",
+      "coefficient": 3,
+      "state": "s",
+      "color": "银白色",
+      "phenomena": "银白色金属，绕成螺旋状以增大受热面积；打磨除去表面氧化膜后才能顺利燃烧",
+      "testMethod": "能被磁铁吸引，是电与热的良导体",
+      "scenePosition": [
+        -4.6,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "fe-a",
+          "position": [
+            -4.6,
+            2.4,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "fe-b",
+          "position": [
+            -4.6,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "fe-c",
+          "position": [
+            -4.6,
+            -2.4,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "iron",
+        "name": "铁（金属晶体化学式单元）",
+        "formula": "Fe",
+        "description": "金属铁由铁原子（实际为铁离子与自由电子）构成金属晶体，铁原子金属半径 0.126 nm。金属晶体中不存在独立分子，也没有方向性的共价键，因此这里只放一个铁原子、bonds 留空。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Fe1",
+            "element": "Fe",
+            "label": "铁",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "o2",
+      "coefficient": 2,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色无味气体，支持燃烧，本身不可燃；瓶底留少量水或铺一层细沙，防止高温熔融物溅落炸裂瓶底",
+      "testMethod": "伸入带火星的木条，木条复燃",
+      "scenePosition": [
+        -1.2,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "o2-a",
+          "position": [
+            -1.2,
+            1.8,
+            -0.6
+          ],
+          "rotationDeg": [
+            0,
+            15,
+            20
+          ]
+        },
+        {
+          "id": "o2-b",
+          "position": [
+            -1.2,
+            -1.8,
+            0.6
+          ],
+          "rotationDeg": [
+            0,
+            -15,
+            -20
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "oxygen",
+        "name": "氧分子",
+        "formula": "O2",
+        "description": "两个氧原子以 O=O 双键结合，键长 0.121 nm（1.208 埃），键能 496 kJ/mol。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.208,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "fe3o4",
+      "coefficient": 1,
+      "state": "s",
+      "color": "黑色",
+      "phenomena": "生成黑色固体，冷却后仍能被磁铁吸引",
+      "testMethod": "加入稀盐酸溶解得到黄色与浅绿色混合溶液（含 Fe³⁺ 与 Fe²⁺），滴入 KSCN 溶液变红证明含 Fe³⁺",
+      "scenePosition": [
+        4.6,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "fe3o4-a",
+          "position": [
+            4.6,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            8,
+            12,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "iron(II,III)-oxide",
+        "name": "四氧化三铁（离子晶体化学式单元）",
+        "formula": "Fe3O4",
+        "description": "Fe₃O₄ 可读作 FeO·Fe₂O₃，含 1 个 +2 价铁、2 个 +3 价铁与 4 个 −2 价氧，正负化合价代数和为 0。真实结构是反尖晶石型离子晶体，不存在独立分子；本团簇取岩盐型离子交替片段，Fe–O 最近距离 1.96 埃（磁铁矿八面体位 Fe–O 实测 1.96~2.12 埃），同种离子间距 2.77 埃。9 根虚线表示团簇内最近邻 Fe—O 局部离子配位，不表示方向性共价键，也不代表完整晶格。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Fe1",
+            "element": "Fe",
+            "label": "亚铁离子",
+            "position": [
+              -0.98,
+              -0.98,
+              -0.98
+            ],
+            "radius": 0.5,
+            "oxidationState": 2,
+            "charge": 2
+          },
+          {
+            "id": "Fe2",
+            "element": "Fe",
+            "label": "铁离子",
+            "position": [
+              0.98,
+              0.98,
+              -0.98
+            ],
+            "radius": 0.46,
+            "oxidationState": 3,
+            "charge": 3
+          },
+          {
+            "id": "Fe3",
+            "element": "Fe",
+            "label": "铁离子",
+            "position": [
+              0.98,
+              -0.98,
+              0.98
+            ],
+            "radius": 0.46,
+            "oxidationState": 3,
+            "charge": 3
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧离子",
+            "position": [
+              0.98,
+              -0.98,
+              -0.98
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧离子",
+            "position": [
+              -0.98,
+              0.98,
+              -0.98
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧离子",
+            "position": [
+              -0.98,
+              -0.98,
+              0.98
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "氧离子",
+            "position": [
+              0.98,
+              0.98,
+              0.98
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          }
+        ],
+        "bonds": [
+          {"id": "Fe1-O1", "atoms": ["Fe1", "O1"], "order": 1, "length": 1.96, "type": "ionic", "style": "dashed"},
+          {"id": "Fe1-O2", "atoms": ["Fe1", "O2"], "order": 1, "length": 1.96, "type": "ionic", "style": "dashed"},
+          {"id": "Fe1-O3", "atoms": ["Fe1", "O3"], "order": 1, "length": 1.96, "type": "ionic", "style": "dashed"},
+          {"id": "Fe2-O1", "atoms": ["Fe2", "O1"], "order": 1, "length": 1.96, "type": "ionic", "style": "dashed"},
+          {"id": "Fe2-O2", "atoms": ["Fe2", "O2"], "order": 1, "length": 1.96, "type": "ionic", "style": "dashed"},
+          {"id": "Fe2-O4", "atoms": ["Fe2", "O4"], "order": 1, "length": 1.96, "type": "ionic", "style": "dashed"},
+          {"id": "Fe3-O1", "atoms": ["Fe3", "O1"], "order": 1, "length": 1.96, "type": "ionic", "style": "dashed"},
+          {"id": "Fe3-O3", "atoms": ["Fe3", "O3"], "order": 1, "length": 1.96, "type": "ionic", "style": "dashed"},
+          {"id": "Fe3-O4", "atoms": ["Fe3", "O4"], "order": 1, "length": 1.96, "type": "ionic", "style": "dashed"}
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "点燃先破坏 O=O 双键并把铁原子从金属晶体中释放出来（金属键被破坏），铁原子失去电子成为 Fe²⁺ 与 Fe³⁺、氧分子得到电子成为 O²⁻；电子转移后离子按电荷交替堆积成 Fe₃O₄ 离子晶体，形成离子键释放的能量远大于破坏金属键与 O=O 键吸收的能量，因此剧烈放热并发出白光、火星四射。反应前后铁、氧原子的种类与数目都不变：3 个铁原子与 4 个氧原子恰好组成 1 个 Fe₃O₄ 化学式单元。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "break",
+        "title": "O=O 双键断裂",
+        "description": "2 个氧分子中的 O=O 双键被拉断，得到 4 个氧原子（随即获得电子成为 O²⁻）。按键能口径断键吸收 2 × 496 = 992 kJ。",
+        "bondRefs": [
+          "o2:O1-O2"
+        ],
+        "atomRefs": [
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1000,
+        "energyDelta": 992
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "铁原子脱离金属晶体",
+        "description": "铁丝表面的火柴先放热引燃，高温破坏金属铁中的金属键，3 个铁原子进入反应界面。金属键没有方向性，教材不作统一键能要求，故此步不给出具体能量数值。",
+        "atomRefs": [
+          "fe:Fe1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "电子转移：铁被氧化、氧被还原",
+        "description": "3 个铁原子共失去 8 个电子（1 个铁失去 2 个成为 Fe²⁺，2 个铁各失去 3 个成为 Fe³⁺），4 个氧原子共得到 8 个电子成为 O²⁻。失去电子总数与得到电子总数相等，这正是方程式配平 3Fe + 2O₂ 的微观依据。",
+        "atomRefs": [
+          "fe:Fe1",
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "离子按电荷交替堆积成 Fe₃O₄",
+        "description": "3 个铁离子与 4 个氧离子通过静电作用形成离子键，按正负交替排列堆积成离子晶体。画面中的 9 根 Fe—O 虚线表示本团簇内的最近邻局部配位，不表示独立分子或完整晶格。生成离子晶体释放的能量（晶格能）远大于前两步吸收的能量，反应净放热 1118.4 kJ，表现为剧烈燃烧、火星四射。",
+        "atomRefs": [
+          "fe3o4:Fe1",
+          "fe3o4:Fe2",
+          "fe3o4:Fe3",
+          "fe3o4:O1"
+        ],
+        "durationMs": 1400,
+        "energyDelta": -1118.4
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "黑色固体落下",
+        "description": "生成的 Fe₃O₄ 以黑色熔融固体形式落下，冷却后仍具磁性、能被磁铁吸引。反应前后原子种类与数目不变，符合质量守恒定律；固体质量反而增大，因为参加反应的氧气质量被计入了产物。",
+        "durationMs": 800
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-phenomenon",
+      "title": "考点一：铁在氧气中燃烧的现象与操作",
+      "body": "现象：剧烈燃烧、火星四射、放出大量热、生成黑色固体。注意描述现象时不能说「生成四氧化三铁」，那是结论而不是现象。\n操作要点：铁丝绕成螺旋状（聚集热量、增大受热面积）；下端系一根火柴引燃；待火柴快燃尽时由上而下缓慢伸入集气瓶，防止氧气被排出；瓶底放少量水或铺一层细沙，防止高温熔融物溅落炸裂瓶底。\n铁在空气中只能红热不能燃烧，因为空气中氧气浓度不足——反应剧烈程度与氧气浓度有关。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-product",
+        "k-conservation"
+      ]
+    },
+    {
+      "id": "k-product",
+      "title": "易错点：产物是 Fe₃O₄ 而不是 Fe₂O₃",
+      "body": "铁在氧气中燃烧生成四氧化三铁（Fe₃O₄，黑色）；铁在潮湿空气中缓慢氧化生成的铁锈主要成分是氧化铁的水合物（Fe₂O₃·xH₂O，红棕色）。两者条件不同、产物不同，不能混为一谈。\nFe₃O₄ 中 iron 有两种化合价：按 FeO·Fe₂O₃ 理解，1 个 +2 价与 2 个 +3 价，与 4 个 −2 价氧的代数和为 0。判断化合价时用「正负化合价代数和为 0」。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "speciesId": "fe3o4"
+      },
+      "relatedIds": [
+        "k-redox"
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "考点二：化合反应与氧化还原反应",
+      "body": "「多变一」是化合反应，本反应 3Fe + 2O₂ → Fe₃O₄ 符合。\n同时铁从 0 价升高到 +2、+3 价（被氧化、是还原剂），氧从 0 价降低到 −2 价（被还原、是氧化剂），所以它也是氧化还原反应。两套分类维度不同，可以并存。\n电子转移总数守恒：3 个铁原子失去 8 个电子，2 个氧分子得到 8 个电子，得失电子数相等。",
+      "category": "classification",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-product",
+        "k-conservation"
+      ]
+    },
+    {
+      "id": "k-conservation",
+      "title": "考点三：微观粒子数比与质量守恒",
+      "body": "化学计量数之比即微观粒子个数比：Fe 原子 : O₂ 分子 : Fe₃O₄ 化学式单元 = 3 : 2 : 1，其中氧原子数在反应前后都是 4 个。\n固体质量增加并不违反质量守恒：参加反应的氧气也属于反应物，生成的固体质量 = 铁的质量 + 参加反应的氧气的质量。做「燃烧前后质量比较」实验时，若在敞口容器中进行，气体逸散才会使天平不平衡。",
+      "category": "exam",
+      "level": "core",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-phenomenon"
+      ]
+    },
+    {
+      "id": "k-structure",
+      "title": "拓展：为什么铁和 Fe₃O₄ 画不出「分子」",
+      "body": "金属铁是金属晶体（铁原子/铁离子与自由电子），Fe₃O₄ 是离子晶体（铁离子与氧离子），二者都不存在独立分子，化学式只表示粒子个数比。\n因此本数据中铁用单个原子表示，Fe₃O₄ 用离子交替团簇表示，并用 9 根 Fe—O 虚线标出团簇内最近邻离子配位；虚线不是方向性共价键，也不代表完整晶格。水、氧气、二氧化碳这类由分子构成的物质才用实心棍表示共价键。",
+      "category": "concept",
+      "level": "extension",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "fe3o4"
+      },
+      "relatedIds": [
+        "k-product"
+      ]
+    },
+    {
+      "id": "k-bond-heat",
+      "title": "考点四：断键吸热与成键放热，铁燃烧为什么这么烫",
+      "body": "拆开 2 mol O=O 要吸收 2 × 496 = 992 kJ，破坏金属铁中的金属键、让铁原子进入反应界面同样吸热；而 Fe²⁺、Fe³⁺ 与 O²⁻ 通过静电作用堆积成 Fe₃O₄ 离子晶体时释放的晶格能远大于这两项消耗，所以 ΔH = −1118.4 kJ/mol，反应剧烈放热、火星四射。\n注意铁燃烧不能用共价键键能核算反应热：反应物是金属晶体、生成物是离子晶体，键能法只适用于反应物与生成物都是气体的气相反应。中学阶段用「断键吸热、成键放热」定性说明能量方向即可，具体数值取生成焓。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "拆开 2 根 O=O 吸收 992 kJ，铁原子离开金属晶格也要吸热"
+        },
+        {
+          "phase": "form",
+          "text": "铁离子与 O²⁻ 堆积成 Fe₃O₄ 晶体，释放的晶格能远多于 992 kJ"
+        }
+      ],
+      "relatedIds": [
+        "k-redox",
+        "k-conservation"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -1118.4,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（3 mol Fe 与 2 mol O₂ 完全反应生成 1 mol Fe₃O₄ 固体）",
+      "note": "取 ΔfH°(Fe₃O₄, s) = −1118.4 kJ/mol（Fe、O₂ 为单质，生成焓为 0，故反应热即产物的标准生成焓）；部分数据手册给 −1120 kJ/mol，差异来自晶型与数据来源。铁燃烧不能用共价键键能核算：反应物是金属晶体、产物是离子晶体，放热主要来自形成离子晶体释放的晶格能。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 180,
+        "unit": "kJ/mol",
+        "basis": "正反应，教学示意值",
+        "note": "铁燃烧没有教材给出的实测活化能，此值仅用于让能量曲线体现「需先点燃提供能量越过能垒」，不参与任何定量计算；曲线终点的 −1118.4 才是有据可依的数值。"
+      }
+    },
+    "curves": [
+      {
+        "id": "uncatalyzed",
+        "label": "基准：3 mol Fe + 2 mol O₂ → 1 mol Fe₃O₄",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：3 mol Fe(s) + 2 mol O₂(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 180,
+            "label": "过渡态：金属键被破坏、O=O 双键拉伸（能垒为教学示意值）",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -1118.4,
+            "label": "生成物：1 mol Fe₃O₄(s)，放热故终点低于起点",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [
+      {
+        "bondRef": "o2:O1-O2",
+        "label": "O=O（氧分子）",
+        "role": "break",
+        "count": 2,
+        "bondEnergy": 496
+      }
+    ],
+    "observation": "剧烈燃烧、火星四射、放出大量热，生成黑色固体；瓶底预留的水或细沙可防止集气瓶炸裂。",
+    "source": "ΔfH°(Fe₃O₄, s) = −1118.4 kJ/mol 取自无机化学教材「利用标准摩尔生成焓计算反应热」一节的算例数据；O=O 键能 496 kJ/mol 与 reaction_h2_o2.json 采用同一口径（人教版常用值）。磁铁矿中八面体位 Fe–O 距离 1.96~2.12 埃取自晶体学实测值。活化能为教学示意，已在对应字段注明，不用于计算。"
+  }
+}

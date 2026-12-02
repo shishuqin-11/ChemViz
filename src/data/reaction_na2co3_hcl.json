@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 2,
+  "id": "na2co3-hcl",
+  "name": "碳酸钠与稀盐酸",
+  "equation": "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑",
+  "wordEquation": "碳酸钠 + 稀盐酸 → 氯化钠 + 水 + 二氧化碳",
+  "ionicEquation": "CO₃²⁻ + 2H⁺ → H₂O + CO₂↑",
+  "thermochemicalEquation": "Na₂CO₃(aq) + 2HCl(aq) = 2NaCl(aq) + H₂O(l) + CO₂(g)  ΔH ≈ −2.2 kJ/mol",
+  "description": "碳酸钠溶液与稀盐酸混合后迅速产生大量无色气泡，生成的气体能使澄清石灰水变浑浊。Na₂CO₃、HCl 和 NaCl 在稀溶液中完全电离，实际参加反应的是 CO₃²⁻ 与 H⁺：碳酸根接受质子，旧 C—O 键重组为 CO₂，另一个氧与 2 个氢形成水。Na⁺ 与 Cl⁻ 前后均同种等量，是旁观离子。各元素化合价不变，属于复分解反应而不是氧化还原反应。按净离子反应 CO₃²⁻ + 2H⁺ → CO₂ + H₂O 只放热约 2.2 kJ/mol，宏观放热很不明显。",
+  "macroscopic": {
+    "reactants": "无色碳酸钠溶液与无色稀盐酸混合，接触后立即出现气泡",
+    "products": "产生大量无色二氧化碳气泡，生成无色溶液；气体使澄清石灰水变浑浊，容器壁没有明显发热"
+  },
+  "categories": ["metathesis"],
+  "grade": "junior",
+  "tags": ["复分解", "离子方程式", "实验室制二氧化碳", "气体检验", "旁观离子", "轻微放热"],
+  "conditions": {
+    "labels": ["常温", "稀盐酸"],
+    "temperatureText": "常温下迅速反应，无需加热",
+    "solvent": "水",
+    "concentration": "碳酸钠溶液与稀盐酸，浓度不宜过高；避免用挥发性强的浓盐酸",
+    "note": "可用可溶性碳酸盐与稀盐酸检验碳酸根。碳酸钠溶液呈碱性，若先滴入酚酞，加酸至红色褪去只说明碱性被消耗，不等于恰好完全反应。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "na-plus",
+      "coefficient": 2,
+      "state": "aq",
+      "spectator": true,
+      "color": "无色",
+      "phenomena": "碳酸钠电离出的钠离子，反应前后不变",
+      "scenePosition": [-5.8, 0, 0],
+      "instances": [
+        {"id": "na-plus-a", "position": [-5.8, 2.8, -0.6], "rotationDeg": [0, 0, 0]},
+        {"id": "na-plus-b", "position": [-5.8, -2.8, 0.6], "rotationDeg": [0, 0, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子 Na⁺",
+        "formula": "Na+",
+        "description": "可溶性碳酸钠完全电离出的阳离子，Na 为 +1 价并带 1 个单位正电荷；不参与产气反应。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Na1", "element": "Na", "label": "钠离子", "position": [0, 0, 0], "radius": 0.42, "oxidationState": 1, "charge": 1}
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "co3",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "碳酸根接受 2 个质子后分解为水和二氧化碳",
+      "scenePosition": [-3.0, 0, 0],
+      "instances": [
+        {"id": "co3-a", "position": [-3.0, 0, 0], "rotationDeg": [0, 12, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "carbonate-ion",
+        "name": "碳酸根离子 CO₃²⁻",
+        "formula": "CO3-2",
+        "description": "平面三角形离子，C 位于中心，3 个 O 位于顶点，C—O 约 1.29 埃、O—C—O 为 120°。实际 3 根 C—O 因离域而等同，此处画成等长共价单键示意；2 个单位负电荷在共振示意中记为 O1 −1、O2 −1、O3 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 120,
+        "netCharge": -2,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "C1", "element": "C", "label": "碳", "position": [0, 0, 0], "radius": 0.42, "oxidationState": 4, "charge": 0},
+          {"id": "O1", "element": "O", "label": "氧（进入水）", "position": [1.29, 0, 0], "radius": 0.45, "oxidationState": -2, "charge": -1},
+          {"id": "O2", "element": "O", "label": "氧（进入二氧化碳）", "position": [-0.645, 0, 1.117], "radius": 0.45, "oxidationState": -2, "charge": -1},
+          {"id": "O3", "element": "O", "label": "氧（进入二氧化碳）", "position": [-0.645, 0, -1.117], "radius": 0.45, "oxidationState": -2, "charge": 0}
+        ],
+        "bonds": [
+          {"id": "C1-O1", "atoms": ["C1", "O1"], "order": 1, "length": 1.29, "type": "covalent", "style": "solid"},
+          {"id": "C1-O2", "atoms": ["C1", "O2"], "order": 1, "length": 1.29, "type": "covalent", "style": "solid"},
+          {"id": "C1-O3", "atoms": ["C1", "O3"], "order": 1, "length": 1.29, "type": "covalent", "style": "solid"}
+        ]
+      }
+    },
+    {
+      "id": "h-plus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "盐酸电离出的氢离子，与碳酸根反应生成水和二氧化碳",
+      "scenePosition": [-0.8, 0, 0],
+      "instances": [
+        {"id": "h-plus-a", "position": [-0.8, 3.0, -0.2], "rotationDeg": [0, 0, 0]},
+        {"id": "h-plus-b", "position": [-0.8, -3.0, 0.2], "rotationDeg": [0, 0, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen-ion",
+        "name": "氢离子 H⁺",
+        "formula": "H+",
+        "description": "稀盐酸中的阳离子，H 为 +1 价并带 1 个单位正电荷，严格说以水合质子形式存在；两个 H⁺ 最终进入 1 个水分子。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "H1", "element": "H", "label": "氢离子", "position": [0, 0, 0], "radius": 0.22, "oxidationState": 1, "charge": 1}
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cl-minus",
+      "coefficient": 2,
+      "state": "aq",
+      "spectator": true,
+      "color": "无色",
+      "phenomena": "盐酸电离出的氯离子，反应前后不变",
+      "scenePosition": [-7.4, 0, 0],
+      "instances": [
+        {"id": "cl-minus-a", "position": [-7.4, 2.8, 0.6], "rotationDeg": [0, 0, 0]},
+        {"id": "cl-minus-b", "position": [-7.4, -2.8, -0.6], "rotationDeg": [0, 0, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "chloride-ion",
+        "name": "氯离子 Cl⁻",
+        "formula": "Cl-1",
+        "description": "HCl 完全电离出的阴离子，Cl 为 −1 价并带 1 个单位负电荷；不参与反应，写离子方程式时删去。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Cl1", "element": "Cl", "label": "氯离子", "position": [0, 0, 0], "radius": 0.62, "oxidationState": -1, "charge": -1}
+        ],
+        "bonds": []
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "na-plus-aq",
+      "coefficient": 2,
+      "state": "aq",
+      "spectator": true,
+      "color": "无色",
+      "phenomena": "仍以 2 个 Na⁺ 留在溶液中，与 Cl⁻ 共同构成氯化钠溶液",
+      "scenePosition": [3.0, 0, 0],
+      "instances": [
+        {"id": "na-plus-aq-a", "position": [3.0, 2.8, -0.6], "rotationDeg": [0, 0, 0]},
+        {"id": "na-plus-aq-b", "position": [3.0, -2.8, 0.6], "rotationDeg": [0, 0, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子 Na⁺",
+        "formula": "Na+",
+        "description": "与反应物一侧完全相同的游离钠离子，数目和电荷不变。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Na1", "element": "Na", "label": "钠离子", "position": [0, 0, 0], "radius": 0.42, "oxidationState": 1, "charge": 1}
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cl-minus-aq",
+      "coefficient": 2,
+      "state": "aq",
+      "spectator": true,
+      "color": "无色",
+      "phenomena": "仍以 2 个 Cl⁻ 留在溶液中，反应前后不变",
+      "scenePosition": [5.4, 0, 0],
+      "instances": [
+        {"id": "cl-minus-aq-a", "position": [5.4, 2.8, 0.6], "rotationDeg": [0, 0, 0]},
+        {"id": "cl-minus-aq-b", "position": [5.4, -2.8, -0.6], "rotationDeg": [0, 0, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "chloride-ion",
+        "name": "氯离子 Cl⁻",
+        "formula": "Cl-1",
+        "description": "与反应物一侧完全相同的游离氯离子，数目、电荷和结构均未改变。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Cl1", "element": "Cl", "label": "氯离子", "position": [0, 0, 0], "radius": 0.62, "oxidationState": -1, "charge": -1}
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "h2o",
+      "coefficient": 1,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "生成水并混入原溶液，宏观上仍为无色液体",
+      "scenePosition": [2.2, 0, 2.0],
+      "instances": [
+        {"id": "h2o-a", "position": [2.2, 0, 2.0], "rotationDeg": [0, 14, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水",
+        "formula": "H2O",
+        "description": "V 形分子，O—H 键长 0.958 埃、键角约 104.5°。碳酸根的 O1 与 2 个 H⁺ 组成水，H 为 +1 价、O 为 −2 价，整体不带电。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "O1", "element": "O", "label": "氧", "position": [0, 0, 0], "radius": 0.45, "oxidationState": -2, "charge": 0},
+          {"id": "H1", "element": "H", "label": "氢", "position": [0.757, 0.587, 0], "radius": 0.28, "oxidationState": 1, "charge": 0},
+          {"id": "H2", "element": "H", "label": "氢", "position": [-0.757, 0.587, 0], "radius": 0.28, "oxidationState": 1, "charge": 0}
+        ],
+        "bonds": [
+          {"id": "O1-H1", "atoms": ["O1", "H1"], "order": 1, "length": 0.958, "type": "covalent", "style": "solid"},
+          {"id": "O1-H2", "atoms": ["O1", "H2"], "order": 1, "length": 0.958, "type": "covalent", "style": "solid"}
+        ]
+      }
+    },
+    {
+      "id": "co2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "产生大量无色二氧化碳气泡，逸出后可使澄清石灰水变浑浊",
+      "testMethod": "将气体通入澄清石灰水，出现白色浑浊说明是二氧化碳",
+      "scenePosition": [2.2, 0, -2.0],
+      "instances": [
+        {"id": "co2-a", "position": [2.2, 0, -2.0], "rotationDeg": [0, 0, 90]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "carbon-dioxide",
+        "name": "二氧化碳",
+        "formula": "CO2",
+        "description": "直线形分子 O=C=O，键角 180°，C=O 键长 1.161 埃。碳与碳酸根剩下的 2 个氧组成 CO₂；C 为 +4 价、O 为 −2 价，分子不带电。",
+        "units": "angstrom",
+        "bondAngleDegrees": 180,
+        "netCharge": 0,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "C1", "element": "C", "label": "碳", "position": [0, 0, 0], "radius": 0.42, "oxidationState": 4, "charge": 0},
+          {"id": "O1", "element": "O", "label": "氧", "position": [-1.161, 0, 0], "radius": 0.45, "oxidationState": -2, "charge": 0},
+          {"id": "O2", "element": "O", "label": "氧", "position": [1.161, 0, 0], "radius": 0.45, "oxidationState": -2, "charge": 0}
+        ],
+        "bonds": [
+          {"id": "C1-O1", "atoms": ["C1", "O1"], "order": 2, "length": 1.161, "type": "covalent", "style": "solid"},
+          {"id": "C1-O2", "atoms": ["C1", "O2"], "order": 2, "length": 1.161, "type": "covalent", "style": "solid"}
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "Na₂CO₃ 与 HCl 在反应前已完全电离。CO₃²⁻ 接受质子，受极化的一根 C—O 键断裂，留下的碳与 2 个氧形成 CO₂，另一个氧与 2 个 H⁺ 形成水；Na⁺ 与 Cl⁻ 前后同种等量。原子守恒：Na 2、C 1、O 3、H 2、Cl 2；净离子方程式两侧电荷均为 0；各元素化合价不变，净放热仅约 2.2 kJ/mol。",
+    "steps": [
+      {
+        "id": "s1", "index": 1, "type": "ionize", "title": "两种反应物完全电离",
+        "description": "Na₂CO₃ 是可溶性盐，HCl 是强酸，稀溶液中分别完全电离为 2Na⁺ + CO₃²⁻ 与 2H⁺ + 2Cl⁻。画面从离子开始，碳酸根内部共价键仍保留。",
+        "bondRefs": [], "atomRefs": ["na-plus:Na1", "co3:C1", "h-plus:H1", "cl-minus:Cl1"], "durationMs": 1000
+      },
+      {
+        "id": "s2", "index": 2, "type": "rearrange", "title": "氢离子接近碳酸根",
+        "description": "H⁺ 向 CO₃²⁻ 靠近，与氧发生质子作用。Na⁺ 与 Cl⁻ 只是旁观离子，不进入新分子。",
+        "atomRefs": ["h-plus:H1", "co3:O1", "co3:C1"], "durationMs": 900
+      },
+      {
+        "id": "s3", "index": 3, "type": "break", "title": "碳酸根的一根 C—O 键断裂",
+        "description": "质子作用使碳酸根的一根 C—O 键极化、断裂。微观机理可理解为先形成碳酸氢根、再形成碳酸后分解；本模型将旧键重组简化为 C1—O1 断开，O1 用于形成水。断键需要吸热。",
+        "bondRefs": ["co3:C1-O1"], "atomRefs": ["co3:C1", "co3:O1", "h-plus:H1"], "durationMs": 1100
+      },
+      {
+        "id": "s4", "index": 4, "type": "rearrange", "title": "碳与两个氧收拢成直线形",
+        "description": "碳酸根剩下的 O2、O3 向 C1 收拢，键角由约 120° 变为 180°，C—O 距离缩短，形成 CO₂ 的骨架；O1 与 2 个 H⁺ 准备组成水。",
+        "atomRefs": ["co3:C1", "co3:O2", "co3:O3", "co2:C1", "h2o:O1"], "durationMs": 1000
+      },
+      {
+        "id": "s5", "index": 5, "type": "form", "title": "形成水分子和二氧化碳",
+        "description": "形成水中的 2 根 O—H 单键和 CO₂ 中的 2 根 C=O 双键。成键与质子水合释放的能量几乎抵消断键吸收的能量，所以净放热仅约 2.2 kJ/mol，宏观不明显。",
+        "bondRefs": ["h2o:O1-H1", "h2o:O1-H2", "co2:C1-O1", "co2:C1-O2"], "atomRefs": ["h2o:O1", "h2o:H1", "h2o:H2", "co2:C1", "co2:O1", "co2:O2"], "durationMs": 1200
+      },
+      {
+        "id": "s6", "index": 6, "type": "rearrange", "title": "二氧化碳逸出，盐溶液留下",
+        "description": "CO₂ 形成气泡逸出，可使澄清石灰水变浑浊；2Na⁺ 与 2Cl⁻ 留在无色溶液中。气体逸出推动反应持续进行，但热效应仍由 ΔH 而不是是否放热来定义。",
+        "bondRefs": [], "atomRefs": ["co2:C1", "na-plus-aq:Na1", "cl-minus-aq:Cl1"], "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-type", "title": "反应类型：复分解而非氧化还原", "body": "反应物是盐和酸，生成新盐、水和气体，属于复分解反应。Na 始终 +1 价、Cl −1 价、H +1 价、C +4 价、O −2 价，没有化合价升降，因此不是氧化还原反应。不能因为产生气体就把它归为分解反应。", "category": "classification", "level": "core", "grade": "junior", "anchor": {"stepId": "s5"}, "relatedIds": ["k-ionic"]
+    },
+    {
+      "id": "k-ionic", "title": "离子方程式与旁观离子", "body": "把 Na₂CO₃、HCl、NaCl 拆成真实离子，删去两侧同种等量的 2Na⁺ 与 2Cl⁻，得 CO₃²⁻ + 2H⁺ → H₂O + CO₂↑。检查：C 1、O 3、H 2；左、右电荷均为 0；水和气体不能拆。", "category": "exam", "level": "important", "anchor": {"speciesId": "cl-minus"}, "relatedIds": ["k-type"]
+    },
+    {
+      "id": "k-test", "title": "碳酸根的检验", "body": "向样品中加入稀盐酸，若产生能使澄清石灰水变浑浊的气体，说明样品可能含 CO₃²⁻。对应的检验反应为 CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O。现象明显的是气泡和浑浊，不是放热。", "category": "experiment", "level": "core", "grade": "junior", "anchor": {"speciesId": "co2"}, "relatedIds": ["k-energy"]
+    },
+    {
+      "id": "k-energy", "title": "轻微放热与能量口径", "body": "按净离子反应 CO₃²⁻ + 2H⁺ → CO₂ + H₂O，ΔH ≈ −2.2 kJ/mol。用生成焓核算为 (−393.511) + (−285.83) − (−677.14) − 0 = −2.201 kJ/mol。放热量很小，容器壁通常无明显温升；气泡很多也不能说明放热很多。", "category": "law", "level": "important", "anchor": {"stepId": "s5"}, "relatedIds": ["k-type", "k-test"], "bubbles": [{"phase": "break", "text": "H⁺ 使碳酸根极化，一根 C—O 断裂；断键吸热"}, {"phase": "form", "text": "形成 O—H 与 C=O 键放热，但大部分能量被抵消，净放热仅约 2.2 kJ/mol"}]}
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -2.2,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol CO₃²⁻ 与 2 mol H⁺ 完全反应，生成 1 mol CO₂ 与 1 mol H₂O）",
+      "note": "由标准生成焓核算：ΔH = ΔfH°(CO₂,g) + ΔfH°(H₂O,l) − ΔfH°(CO₃²⁻,aq) − 2ΔfH°(H⁺,aq) = (−393.511) + (−285.83) − (−677.14) − 0 = −2.201 kJ/mol，取一位小数为 −2.2 kJ/mol。Na⁺、Cl⁻ 前后相同，生成焓抵消；宏观放热很不明显，不能把气泡剧烈误认为大量放热。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {"value": 30, "unit": "kJ/mol", "basis": "正反应 CO₃²⁻ + 2H⁺ → CO₂ + H₂O", "note": "教学示意值，用于表达常温下质子转移和碳酸分解能较快进行；实际过程分多步且受混合与浓度影响，不参与定量计算。"},
+      "reverse": {"value": 32.2, "unit": "kJ/mol", "basis": "逆反应 CO₂ + H₂O → CO₃²⁻ + 2H⁺（仅作能量账对照）", "note": "由 ΔH = Ea(正) − Ea(逆) 得 30 − 32.2 = −2.2 kJ/mol，与反应热一致。"}
+    },
+    "curves": [
+      {
+        "id": "na2co3-hcl", "label": "碳酸钠与稀盐酸（净离子反应）", "isDefault": true,
+        "points": [
+          {"progress": 0, "energy": 0, "label": "1 mol CO₃²⁻(aq) + 2 mol H⁺(aq)", "kind": "reactant"},
+          {"progress": 0.4, "energy": 30, "label": "过渡态（示意）：碳酸根质子化与旧键重组", "kind": "transition"},
+          {"progress": 1, "energy": -2.2, "label": "1 mol H₂O(l) + 1 mol CO₂(g)，仅轻微放热", "kind": "product"}
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "产生大量无色气泡，气体使澄清石灰水变浑浊；反应放热不明显，容器壁通常没有显著温升。",
+    "source": "生成焓取常用标准值：ΔfH°(CO₃²⁻,aq) = −677.14、CO₂(g) = −393.511、H₂O(l) = −285.83、H⁺(aq) = 0 kJ/mol，得净离子反应 ΔH ≈ −2.2 kJ/mol。碳酸根 C—O 1.29 埃、平面三角形 120°；CO₂ C=O 1.161 埃、直线形 180°；水 O—H 0.958 埃、键角约 104.5°。活化能是教学示意值。bondLedger 为空：反应涉及多步质子转移、离子水合与 CO₂ 逸出，简单键能不能独立代表净反应热，故采用生成焓口径。"
+  }
+}

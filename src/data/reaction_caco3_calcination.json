@@ -1,0 +1,649 @@
+{
+  "schemaVersion": 2,
+  "id": "caco3-calcination",
+  "name": "高温煅烧石灰石（碳酸钙分解）",
+  "equation": "CaCO₃ → CaO + CO₂↑",
+  "wordEquation": "碳酸钙 →（高温）氧化钙 + 二氧化碳",
+  "thermochemicalEquation": "CaCO₃(s) = CaO(s) + CO₂(g)  ΔH = +177.8 kJ/mol",
+  "description": "石灰石、大理石的主要成分是碳酸钙，高温煅烧时分解成白色的生石灰 CaO 和能使澄清石灰水变浑浊的 CO₂ 气体。微观上变化只发生在碳酸根内部：CO₃²⁻ 里 3 个 C—O 键断掉 1 个，那个氧以 O²⁻ 形式留在 Ca²⁺ 旁边、通过静电作用形成 CaO 离子晶体；剩下的碳与 2 个氧重新排成直线形 CO₂ 分子逸出。Ca 始终是 +2 价、C 始终是 +4 价、O 始终是 −2 价，没有化合价升降，所以它是分解反应但不是氧化还原反应。反应要持续供热才能进行，撤火即停止，是中学阶段最典型的吸热反应；原子种类与数目不变（Ca 1、C 1、O 3），符合质量守恒。",
+  "macroscopic": {
+    "reactants": "白色块状固体石灰石（大理石主要成分碳酸钙），高温煅烧",
+    "products": "块状固体逐渐变成白色粉末，放出能使澄清石灰水变浑浊的无色气体；生成的生石灰遇水剧烈放热、粉末结块"
+  },
+  "categories": [
+    "decomposition"
+  ],
+  "grade": "both",
+  "tags": [
+    "碳酸钙分解",
+    "生石灰",
+    "分解反应",
+    "吸热反应",
+    "石灰窑",
+    "二氧化碳",
+    "化学平衡"
+  ],
+  "conditions": {
+    "labels": [
+      "高温"
+    ],
+    "temperatureText": "工业石灰窑约 900 ℃；用 298 K 的生成焓与熵算，ΔG = 0 的转折温度 T = ΔH/ΔS ≈ 177.8 × 10³ ÷ 160.7 ≈ 1106 K，即约 833 ℃，与教材「约 900 ℃ 开始大量分解」同一量级",
+    "energyInput": "持续加热（煅烧）：吸热反应的热量必须由外界供给，高温只是条件，不是催化剂，不改变 ΔH",
+    "concentration": "块状石灰石比粉末分解更慢（传热与排气受阻），窑内需要分层通风",
+    "note": "密闭容器里 CO₂ 跑不掉，当 CO₂ 分压超过该温度的平衡分解压时反应就停止，甚至逆转为 CaO + CO₂ → CaCO₃；石灰窑要连续排gas气，生成的 CO₂ 是副产品。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "caco3",
+      "coefficient": 1,
+      "state": "s",
+      "color": "白色",
+      "phenomena": "白色块状固体（石灰石、大理石、蛋壳、珍珠的主要成分；含杂质时呈灰色或米黄色），不溶于水",
+      "testMethod": "滴加稀盐酸产生大量气泡，气体能使澄清石灰水变浑浊，证明含 CO₃²⁻",
+      "scenePosition": [
+        -2.9,
+        0.4,
+        0.1
+      ],
+      "instances": [
+        {
+          "id": "caco3-a",
+          "position": [
+            -2.9,
+            0.4,
+            0.1
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "calcium-carbonate",
+        "name": "碳酸钙（离子晶体化学式单元）",
+        "formula": "CaCO3",
+        "description": "方解石中 Ca²⁺ 与平面三角形的 CO₃²⁻ 以离子键交替堆积，不存在独立分子。本团簇取 1 个 Ca²⁺ 加 1 个碳酸根：碳酸根内 3 个 C—O 画出共价键（实测键长 1.29 埃，比 C—O 单键 1.43 短，因为根内存在 π 键离域、键级约 1⅓），Ca—O 是离子作用、无方向性，因此画成虚线段而不是实心棍：3 根虚线交代 Ca²⁺ 与根内 3 个氧的最近邻静电吸引。Ca²⁺ 放在碳酸根平面的正上方（过碳原子、垂直于根平面）1.99 埃处，由勾股定理到 3 个氧的距离都是 √(1.99² + 1.29²) = √5.62 = 2.37 埃，与方解石实测 Ca—O 2.36~2.38 埃吻合；真实晶体中每个 Ca²⁺ 与 6~8 个氧相邻，本团簇只画其中 3 个。",
+        "units": "angstrom",
+        "bondAngleDegrees": 120,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（分解后进入 CaO）",
+            "position": [
+              1.29,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（留在 CO₂ 中）",
+            "position": [
+              -0.645,
+              0,
+              1.117
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧（留在 CO₂ 中）",
+            "position": [
+              -0.645,
+              0,
+              -1.117
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "Ca1",
+            "element": "Ca",
+            "label": "钙离子 Ca²⁺",
+            "position": [
+              0,
+              1.99,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 2,
+            "charge": 2
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Ca1-O1",
+            "atoms": [
+              "Ca1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.3715,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Ca1-O2",
+            "atoms": [
+              "Ca1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 2.3715,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Ca1-O3",
+            "atoms": [
+              "Ca1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 2.3715,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "C1-O1",
+            "atoms": [
+              "C1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.29,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O2",
+            "atoms": [
+              "C1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.29,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O3",
+            "atoms": [
+              "C1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.29,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "cao",
+      "coefficient": 1,
+      "state": "s",
+      "color": "白色",
+      "phenomena": "白色块状或粉末状固体（生石灰），露在空气中吸水、吸 CO₂ 而变质；加水剧烈放热、崩裂成粉末状熟石灰，甚至能使水沸腾",
+      "testMethod": "取样加水，触摸容器外壁发烫，上层清液滴入酚酞变红（生成 Ca(OH)₂）；也可继续通入 CO₂ 观察变浑浊",
+      "scenePosition": [
+        2.5,
+        -1.4,
+        0.5
+      ],
+      "instances": [
+        {
+          "id": "cao-a",
+          "position": [
+            2.5,
+            -1.4,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            20
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "calcium-oxide",
+        "name": "氧化钙（离子晶体化学式单元）",
+        "formula": "CaO",
+        "description": "CaO 是岩盐型离子晶体，每个 Ca²⁺ 被 6 个 O²⁻ 包围，不存在 CaO 分子，也没有方向性的共价键。本团簇只取一对最近邻离子，Ca—O 距离为 2.40 埃（岩盐型 CaO 实测约 2.39 埃）；两者之间用 1 根虚线表示局部离子配位，不表示独立 CaO 分子，也不代表完整晶格。Ca 为 +2 价、O 为 −2 价，正负化合价代数和为 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Ca1",
+            "element": "Ca",
+            "label": "钙离子",
+            "position": [
+              -1.2,
+              0,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 2,
+            "charge": 2
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              1.2,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Ca1-O1",
+            "atoms": [
+              "Ca1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.4,
+            "type": "ionic",
+            "style": "dashed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色无味气体，密度比空气大，不支持燃烧、本身也不燃烧；从固体表面逸出，使澄清石灰水变浑浊",
+      "testMethod": "通入澄清石灰水出现白色浑浊（生成 CaCO₃ 沉淀）；继续通入过量 CO₂ 浑浊又变清（生成可溶的 Ca(HCO₃)₂）",
+      "scenePosition": [
+        3.5,
+        1.9,
+        -0.5
+      ],
+      "instances": [
+        {
+          "id": "co2-a",
+          "position": [
+            3.5,
+            1.9,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "carbon-dioxide",
+        "name": "二氧化碳分子",
+        "formula": "CO2",
+        "description": "直线形分子 O=C=O，键角 180°，每个 C=O 双键键长 0.116 nm（1.161 埃）、键能 799 kJ/mol。碳为 +4 价、两个氧各 −2 价；结构对称、正负电荷中心重合，是非极性分子。这里由碳酸根剩下的 2 个氧与碳重新配对而成，是 CO₂ 能作为独立分子逸出的原因——逸出正是分解反应不断向右进行的推动力。",
+        "units": "angstrom",
+        "bondAngleDegrees": 180,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -1.161,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              1.161,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-O1",
+            "atoms": [
+              "C1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.161,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O2",
+            "atoms": [
+              "C1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.161,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "高温使碳酸根振动加剧，先破坏 Ca²⁺ 与 CO₃²⁻ 之间的离子键，CO₃²⁻ 内再有一根 C—O 键被拉断，那个氧留在 Ca²⁺ 旁边成为 O²⁻；剩下的碳与 2 个氧收拢成直线形 CO₂ 并生成 2 根 C=O 双键，从固体表面逸出；Ca²⁺ 与 O²⁻ 则按离子键继续堆积成 CaO 晶体。全程 Ca 1 个、C 1 个、O 3 个一个不少，只是从「碳酸根 + 钙离子」变成了「氧化钙 + 二氧化碳分子」。断键吸收的能量大于成键与形成离子晶体释放的能量，所以总账是吸热 177.8 kJ/mol，必须持续供热。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "break",
+        "title": "碳酸根内一根 C—O 键断裂",
+        "description": "持续加热把能量送进晶格，先断的是 Ca²⁺ 与 CO₃²⁻ 之间的离子键：3 根 Ca—O 虚线里有 2 根断开，那两个氧随碳走；同时 CO₃²⁻ 内部有 1 根 C—O 共价键被拉断，那个氧脱离碳、留在 Ca²⁺ 附近成为 O²⁻，与 Ca²⁺ 1∶1 结合成 CaO。破坏离子晶体与碳酸根需要同时克服晶格能和共价键能，二者无法简单分账，因此本步不单独给键能数值，反应热统一用生成焓口径（+177.8 kJ/mol）。",
+        "bondRefs": [
+          "caco3:C1-O1",
+          "caco3:Ca1-O2",
+          "caco3:Ca1-O3"
+        ],
+        "atomRefs": [
+          "caco3:C1",
+          "caco3:O1",
+          "caco3:Ca1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "rearrange",
+        "title": "剩下的氧向碳收拢，排成直线形",
+        "description": "碳酸根本来是平面三角形（键角 120°），失去一个氧后，剩下的 2 个氧向碳靠拢，键角张开成 180°，C—O 距离由 1.29 埃缩短到 1.16 埃——这就是 CO₂ 分子的骨架。",
+        "atomRefs": [
+          "caco3:C1",
+          "caco3:O2",
+          "caco3:O3"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "form",
+        "title": "形成 2 根 C=O 双键，CO₂ 逸出",
+        "description": "碳与 2 个氧各共用两对电子，形成 2 根 C=O 双键。CO₂ 是分子、常温下为气体，一旦脱离晶格束缚就从固体表面跑掉；气体不断逸出使平衡持续向右移动，这也是煅烧能进行到底的关键。",
+        "bondRefs": [
+          "co2:C1-O1",
+          "co2:C1-O2"
+        ],
+        "atomRefs": [
+          "co2:C1",
+          "co2:O1",
+          "co2:O2"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "Ca²⁺ 与 O²⁻ 堆积成生石灰晶体",
+        "description": "留下的 O²⁻ 与 Ca²⁺ 靠静电作用形成离子键，按岩盐型结构继续堆积（每个 Ca²⁺ 被 6 个 O²⁻ 包围）。画面用 1 根 Ca—O 虚线表示这一对最近邻离子的局部配位，距离取 2.40 埃；它不是独立 CaO 分子，也不表示完整晶格。Ca、O 的化合价前后不变。",
+        "atomRefs": [
+          "cao:Ca1",
+          "cao:O1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "净吸热 177.8 kJ：撤火即停止",
+        "description": "把三步的能量结算在一起：断裂与破坏晶格吸收的能量多于成键与形成新离子晶体释放的能量，ΔH = +177.8 kJ/mol（按 1 mol CaCO₃ 完全分解计）。热量必须由窑炉持续供给，一旦撤火反应立刻停止——这是判断吸热反应最直观的课堂证据。",
+        "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-decomposition",
+      "title": "考点一：分解反应「一变多」的判断",
+      "body": "一种物质生成两种或两种以上其他物质，即「一变多」，属于分解反应：CaCO₃ → CaO + CO₂↑。\n注意它与氧化还原是两套维度：本反应 Ca 始终 +2、C 始终 +4、O 始终 −2，无化合价升降，所以是「非氧化还原的分解反应」。有单质生成的分解反应（如 2H₂O =(通电)= 2H₂↑ + O₂↑）才一定是氧化还原反应；判断类型时先看物质种数，再看化合价。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-trap-arrow"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点二：吸热反应与能量曲线",
+      "body": "生成物总能量高于反应物总能量，ΔH 为正：CaCO₃(s) = CaO(s) + CO₂(g)  ΔH = +177.8 kJ/mol。\n交叉核对：ΔrH° = ΔfH°(CaO,s) + ΔfH°(CO₂,g) − ΔfH°(CaCO₃,方解石) = (−635.6) + (−393.511) − (−1206.87) = +177.8 kJ/mol，手册常见值写作 +178.3，差异来自 CaCO₃ 取 −1206.9 还是 −1207.1。\n两个高频判断：①「需要加热」不等于吸热反应（燃烧都要点燃）；②「不需要加热」不等于放热反应（Ba(OH)₂·8H₂O 与 NH₄Cl 常温下就吸热）。吸放热只看 ΔH 的正负，与条件无关。",
+      "category": "law",
+      "level": "core",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-spontaneity",
+        "k-trap-arrow"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "加热把能量送进晶格：断开碳酸根里的 C—O、破坏离子键都在吸热"
+        },
+        {
+          "phase": "form",
+          "text": "形成 2 根 C=O 与 CaO 晶格会放热，但补不回断键的消耗，净吸热 177.8 kJ"
+        }
+      ]
+    },
+    {
+      "id": "k-spontaneity",
+      "body": "为什么必须「高温」？用 ΔG = ΔH − TΔS 判断：本反应生成气体，混乱度增大，ΔrS° = 39.7 + 213.76 − 92.8 = +160.7 J/(mol·K)。\n令 ΔG = 0 得转折温度 T = ΔH ÷ ΔS = 177.8 × 10³ J/mol ÷ 160.7 J/(mol·K) ≈ 1106 K，约 833 ℃。低于这个温度 ΔG > 0 不能自发，高于它 ΔG < 0 可以自发——所以「常温不分解、高温才分解」不是玄学，而是 ΔS 为正的必然结果。\n更严格地说，分解还与 CO₂ 分压有关：某温度下 CO₂ 的平衡分压称为分解压，外界 CO₂ 分压高于它就不分解（密闭容器里煅烧石灰石会以失败告终）。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "title": "考点三：从 ΔH − TΔS 看「为什么是高温」",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-industry"
+      ]
+    },
+    {
+      "id": "k-industry",
+      "title": "实验与工业：石灰石的三条线",
+      "body": "① 工业制生石灰与 CO₂：石灰窑高温煅烧，同时得到生石灰和副产品 CO₂；水泥、炼铁造渣、电石-石灰法都要用它。\n② 生石灰的下游：CaO + H₂O = Ca(OH)₂ 剧烈放热（可作干燥剂、加热包），Ca(OH)₂ 用于砌墙、刷墙（吸收 CO₂ 变硬）、改良酸性土壤、制漂白粉。\n③ 实验室制 CO₂ 反而不用煅烧：用大理石与稀盐酸在常温反应（CaCO₃ + 2HCl = CaCl₂ + H₂O + CO₂↑），因为高温装置太麻烦；也不用稀硫酸，因为生成的 CaSO₄ 微溶、包住大理石表面使反应很快停止。",
+      "category": "experiment",
+      "level": "important",
+      "anchor": {
+        "speciesId": "caco3"
+      },
+      "relatedIds": [
+        "k-spontaneity",
+        "k-trap-arrow"
+      ]
+    },
+    {
+      "id": "k-trap-arrow",
+      "title": "易错点一：↑ 什么时候标、条件写在哪",
+      "body": "「↑」只用于溶液中反应且反应物中没有气体时；本反应是固体高温分解，生成物有气体，教材按惯例标 CO₂↑（人教版写 CaCO₃ =(高温)= CaO + CO₂↑）。反应物本身有气体时（如 CH₄ 燃烧生成 CO₂）不再标↑。\n条件「高温」必须写在等号或箭头上方，不能省、也不能写成催化剂；实验室里靠酒精喷灯或窑炉维持。另外 CO₂ 后面不能画沉淀符号，CaO 是固体而非溶液中的沉淀，也不标↓。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-decomposition"
+      ]
+    },
+    {
+      "id": "k-trap-mass",
+      "title": "易错点二：固体质量减轻≠不守恒",
+      "body": "100 g CaCO₃ 完全分解后残留固体只有 56 g（CaO），看似「少了 44 g」，其实是 44 g CO₂ 跑进了气体里。把逸出的气体一并计入，总质量仍是 100 g——这正是开放容器验证质量守恒定律必须密闭的原因。\n常见计算：固体质量减少量 = 生成 CO₂ 的质量；差量法算分解率时，Δm 与 CO₂ 的 44 相对应，而不是与 CaO 的 56 相对应。",
+      "category": "pitfall",
+      "level": "important",
+      "anchor": {
+        "speciesId": "co2"
+      },
+      "relatedIds": [
+        "k-industry",
+        "k-decomposition"
+      ]
+    },
+    {
+      "id": "k-cave",
+      "title": "拓展：溶洞与「可逆」的碳酸钙",
+      "body": "自然界里这个反应是反着走的：石灰岩遇到溶有 CO₂ 的水，发生 CaCO₃ + CO₂ + H₂O = Ca(HCO₃)₂ 而溶解（碳酸氢钙可溶），含它的水滴落时 CO₂ 逸出，平衡左移又析出 CaCO₃——钟乳石、石笋、石柱就是这么长出来的。\n同一个 CaCO₃，在窑里是分解反应、在山洞里是可逆平衡的两侧；这也是初中学过的「分解」在高中升级为「化学平衡移动」的最好例子。",
+      "category": "life",
+      "level": "extension",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-spontaneity",
+        "k-industry"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "endothermic",
+    "reactionHeat": {
+      "value": 177.8,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol CaCO₃(s) 完全分解为 CaO(s) 与 CO₂(g)，298 K 标准态）",
+      "note": "由标准生成焓核算：ΔrH° = (−635.6) + (−393.511) − (−1206.87) = +177.8 kJ/mol。手册与教材习题也常写 +178.3 kJ/mol（CaCO₃ 取 −1207.1）或 +177.7，差异小于 1 kJ，属数据源取舍不同，方向和量级完全一致。注意这是 298 K 的口径，实际煅烧温度下 ΔH 略有变化，中学计算不作修正。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 200,
+        "unit": "kJ/mol",
+        "basis": "正反应 CaCO₃(s) = CaO(s) + CO₂(g)",
+        "note": "教学示意值，不参与定量计算。实测表观活化能随粒径、升温速率与 CO₂ 分压在 150~300 kJ/mol 之间变化；取略高于 ΔH 的量级，是为了说明「既要供热、又有能垒」这一事实。"
+      },
+      "reverse": {
+        "value": 22.2,
+        "unit": "kJ/mol",
+        "basis": "逆反应 CaO(s) + CO₂(g) = CaCO₃(s)",
+        "note": "由 ΔH = Ea(正) − Ea(逆) 得 Ea(逆) ≈ 200 − 177.8 = 22.2 kJ/mol。逆反应能垒极低，与日常事实吻合：生石灰露在空气中就能慢慢吸收 CO₂ 变质、石灰浆刷墙后靠吸收 CO₂ 变硬，常温即可进行。"
+      }
+    },
+    "curves": [
+      {
+        "id": "as-written",
+        "label": "标准态按方程式计量数：1 mol CaCO₃(s) 分解为 CaO(s) + CO₂(g)",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：1 mol CaCO₃(s)（离子晶体 + 平面三角形碳酸根）",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 200,
+            "label": "过渡态（示意）：一根 C—O 被拉长、CO₂ 单元即将脱出，晶格同时被破坏；Ea(正) ≈ 200 kJ/mol",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": 177.8,
+            "label": "生成物：1 mol CaO(s) + 1 mol CO₂(g)，总能量高于反应物，ΔH = +177.8 kJ/mol（吸热）",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "石灰石固体逐渐变轻、表面崩裂，生成的气体使澄清石灰水变浑浊；残留的白色生石灰加水后剧烈放热、崩解成粉末并能使酚酞变红。整个过程必须持续加热，撤去热源后反应立即停止——放热反应才可能「自己烧下去」。",
+    "source": "生成焓与标准熵取普通化学附录通用值：ΔfH°(CaCO₃,方解石) = −1206.87、ΔfH°(CaO,s) = −635.6、ΔfH°(CO₂,g) = −393.511 kJ/mol；S°(CaCO₃) = 92.8、S°(CaO) = 39.7、S°(CO₂) = 213.76 J/(mol·K)，故 ΔrS° = +160.7 J/(mol·K)、转折温度 T = ΔH/ΔS ≈ 1106 K ≈ 833 ℃。结构数据：碳酸根 C—O 键长 1.29 埃、平面三角形 120°；CO₂ C=O 1.161 埃、直线形 180°、键能 799 kJ/mol；方解石 Ca—O 2.36~2.38 埃、岩盐型 CaO 中 Ca—O 2.39 埃。bondLedger 故意留空：反应物与生成物都是离子晶体，晶格能无法与碳酸根内的 C—O 键能简单分账，ΔH 一律采用生成焓口径，不用键能收支推算。活化能一项为教学示意值。"
+  }
+}

@@ -1,0 +1,1053 @@
+{
+  "schemaVersion": 2,
+  "id": "cuso4-naoh",
+  "name": "硫酸铜溶液与氢氧化钠溶液（氢氧化铜沉淀）",
+  "equation": "CuSO₄ + 2NaOH → Cu(OH)₂↓ + Na₂SO₄",
+  "wordEquation": "硫酸铜 + 氢氧化钠 → 氢氧化铜 + 硫酸钠",
+  "ionicEquation": "Cu²⁺ + 2OH⁻ → Cu(OH)₂↓",
+  "thermochemicalEquation": "Cu²⁺(aq) + 2OH⁻(aq) = Cu(OH)₂(s)  ΔH = −167.3 kJ/mol",
+  "description": "初中「碱的化学性质」里最典型的一条：蓝色的硫酸铜溶液滴入无色的氢氧化钠溶液，立即生成蓝色絮状的氢氧化铜沉淀。它是复分解反应——两种化合物互相交换成分，因为有沉淀生成所以能够发生；同时又是离子反应，真正被消耗的只有 Cu²⁺ 和 OH⁻，Na⁺ 与 SO₄²⁻ 从头到尾都在溶液里，是旁观离子。数据把四种离子都拆开摆进场景，正是为了让「拆成离子、删去旁观者」这一步看得见。",
+  "macroscopic": {
+    "reactants": "蓝色澄清溶液（硫酸铜）与无色澄清溶液（氢氧化钠），两者混合前各自透明、无沉淀",
+    "products": "立即生成蓝色絮状沉淀，静置后沉淀聚团下沉、上层液体接近无色；试管壁微热，没有气体产生"
+  },
+  "categories": [
+    "metathesis",
+    "precipitation"
+  ],
+  "grade": "junior",
+  "tags": [
+    "沉淀",
+    "蓝色絮状",
+    "复分解",
+    "离子反应",
+    "旁观离子"
+  ],
+  "conditions": {
+    "labels": [
+      "常温"
+    ],
+    "temperatureText": "常温（稀溶液混合，不需加热）",
+    "solvent": "水",
+    "concentration": "稀溶液",
+    "note": "两种溶液都要澄清；沉淀不溶于过量的 NaOH 溶液，但能溶于稀盐酸、稀硫酸重新变回蓝色溶液"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "cu2-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "蓝色",
+      "phenomena": "蓝色溶液里看得见的就是它——Cu²⁺ 是水合铜离子，蓝色来自 d 轨道分裂后吸收红光",
+      "testMethod": "取少量原溶液滴入 NaOH 出现蓝色絮状沉淀；滴入 K₄[Fe(CN)₆] 出现红褐色沉淀可确认 Cu²⁺",
+      "scenePosition": [
+        -4.6,
+        1.2,
+        -0.4
+      ],
+      "instances": [
+        {
+          "id": "cu2-plus-a",
+          "position": [
+            -4.6,
+            1.2,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-ion",
+        "name": "铜离子 Cu²⁺",
+        "formula": "Cu+2",
+        "description": "硫酸铜在水中完全电离出的阳离子。严格说溶液里的蓝色来自水合铜离子 [Cu(H₂O)₄]²⁺，中学阶段简写为 Cu²⁺。Cu 为 +2 价，得到 2 个电子后降为 0 价，析出金属铜。",
+        "units": "angstrom",
+        "netCharge": 2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cu1",
+            "element": "Cu",
+            "label": "铜离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 2,
+            "charge": 2
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "so4",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色、带 2 个单位负电荷的阴离子，反应前后种类与数目都不变，是旁观离子",
+      "spectator": true,
+      "scenePosition": [
+        -2.6,
+        -1.8,
+        0.8
+      ],
+      "instances": [
+        {
+          "id": "so4-a",
+          "position": [
+            -2.6,
+            -1.8,
+            0.8
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfate-ion",
+        "name": "硫酸根离子 SO₄²⁻",
+        "formula": "SO4-2",
+        "description": "正四面体结构，硫位于中心，4 个氧位于四个顶点，S 为 +6 价。4 个 S—O 键完全等同，键长 149 pm（1.49 埃），O—S—O 键角 109°28′；整个离子带 2 个单位负电荷。键级实际介于单键与双键之间（存在离域），此处按等价的 4 个共价键画为单键，并把 2 个单位负电荷按对称性平均分摊到 4 个氧上（每个 −0.5），S 的形式电荷记为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": -2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "硫",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 6,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              -0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              -0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O3",
+            "atoms": [
+              "S1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O4",
+            "atoms": [
+              "S1",
+              "O4"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "na-plus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色阳离子，反应前后完全相同，是旁观离子；焰色试验呈黄色",
+      "spectator": true,
+      "scenePosition": [
+        -5.2,
+        -0.6,
+        1.2
+      ],
+      "instances": [
+        {
+          "id": "na-plus-a",
+          "position": [
+            -5.2,
+            -0.6,
+            1.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "na-plus-b",
+          "position": [
+            -3.4,
+            2.3,
+            -0.9
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子 Na⁺",
+        "formula": "Na+",
+        "description": "NaOH 电离产生的阳离子，Na 失去最外层 1 个电子后与 Ne 同结构，化合价 +1、带 1 个单位正电荷。它全程不参加反应，与 SO₄²⁻ 一起留在溶液中——所谓「生成 Na₂SO₄」在溶液里指的只是两种离子共存，蒸干水分后才以离子键结晶。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Na1",
+            "element": "Na",
+            "label": "钠离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "oh-minus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "OH⁻ 使溶液显碱性（pH 约 13~14），无色酚酞变红；本反应中 2 个 OH⁻ 全部进入沉淀",
+      "testMethod": "用 pH 试纸测 NaOH 溶液 pH 约 13~14；滴入 CuSO₄ 溶液立即出现蓝色絮状沉淀且振荡不消失",
+      "scenePosition": [
+        -1.4,
+        0.5,
+        0.3
+      ],
+      "instances": [
+        {
+          "id": "oh-minus-a",
+          "position": [
+            -1.4,
+            0.5,
+            0.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            30
+          ]
+        },
+        {
+          "id": "oh-minus-b",
+          "position": [
+            -2.2,
+            -3,
+            -0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            -20
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydroxide-ion",
+        "name": "氢氧根离子 OH⁻",
+        "formula": "OH-1",
+        "description": "由 1 个氧与 1 个氢以 O—H 共价键结合、整体带 1 个单位负电荷的阴离子，O—H 键长 0.097 nm（0.97 埃）。这根共价键在本反应中不断裂：沉淀里每个 OH 仍保持原样，只是从自由离子变成与 Fe³⁺ 静电相邻。画面把它画在生成物一侧重新显影，是引擎对所有「键」的统一表现手法，不代表 O—H 键断过。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0,
+              0.97,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "cu-oh2",
+      "coefficient": 1,
+      "state": "s",
+      "aggregation": "precipitate",
+      "color": "蓝色",
+      "phenomena": "蓝色絮状沉淀，静置后聚团下沉、上层清液接近无色；加热会分解成黑色的 CuO 和水",
+      "testMethod": "取沉淀分成两份：一份加稀硫酸或稀盐酸，沉淀溶解并恢复蓝色溶液（Cu²⁺）；另一份加热，蓝色变黑，说明生成 CuO",
+      "scenePosition": [
+        2.4,
+        0.4,
+        0
+      ],
+      "instances": [
+        {
+          "id": "cu-oh2-a",
+          "position": [
+            2.4,
+            0.4,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-hydroxide",
+        "name": "氢氧化铜（沉淀的化学式单元）",
+        "formula": "Cu(OH)2",
+        "description": "取 1 个 Cu²⁺ 与 2 个 OH⁻ 组成的化学式单元示意：两个 OH⁻ 分布在铜两侧，Cu—O 取 1.94 埃（Cu(OH)₂ 晶体里 Cu—O 实测约 1.95 埃），O—H 仍是 0.97 埃。Cu²⁺ 与 OH⁻ 之间是离子作用，按 schema v2 标成 type=ionic、style=dashed，渲染成虚线以区别于 O—H 的共价实线。正负化合价代数和为 (+2) + 2×(−2) + 2×(+1) = 0，与净电荷一致。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cu1",
+            "element": "Cu",
+            "label": "铜离子 Cu²⁺",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.48,
+            "oxidationState": 2,
+            "charge": 2
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（来自 OH⁻ a）",
+            "position": [
+              1.94,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              2.91,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（来自 OH⁻ b）",
+            "position": [
+              -1.94,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -2.91,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Cu1-O1",
+            "atoms": [
+              "Cu1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.94,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Cu1-O2",
+            "atoms": [
+              "Cu1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.94,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O2-H2",
+            "atoms": [
+              "O2",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "na-plus-aq",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "与反应侧完全相同的旁观离子：种类、电荷、数目都没变，只是仍留在溶液里",
+      "spectator": true,
+      "scenePosition": [
+        4.6,
+        2,
+        -0.8
+      ],
+      "instances": [
+        {
+          "id": "na-plus-aq-a",
+          "position": [
+            4.6,
+            2,
+            -0.8
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "na-plus-aq-b",
+          "position": [
+            5.4,
+            -1.2,
+            0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子 Na⁺",
+        "formula": "Na+",
+        "description": "NaOH 电离产生的阳离子，Na 失去最外层 1 个电子后与 Ne 同结构，化合价 +1、带 1 个单位正电荷。它全程不参加反应，与 SO₄²⁻ 一起留在溶液中——所谓「生成 Na₂SO₄」在溶液里指的只是两种离子共存，蒸干水分后才以离子键结晶。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Na1",
+            "element": "Na",
+            "label": "钠离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "so4-aq",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "反应前后一模一样的旁观离子，留在溶液里与 Na⁺ 共存；蒸干水分才结晶出 Na₂SO₄ 固体",
+      "spectator": true,
+      "scenePosition": [
+        3.2,
+        -2.2,
+        0.4
+      ],
+      "instances": [
+        {
+          "id": "so4-aq-a",
+          "position": [
+            3.2,
+            -2.2,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfate-ion",
+        "name": "硫酸根离子 SO₄²⁻",
+        "formula": "SO4-2",
+        "description": "正四面体结构，硫位于中心，4 个氧位于四个顶点，S 为 +6 价。4 个 S—O 键完全等同，键长 149 pm（1.49 埃），O—S—O 键角 109°28′；整个离子带 2 个单位负电荷。键级实际介于单键与双键之间（存在离域），此处按等价的 4 个共价键画为单键，并把 2 个单位负电荷按对称性平均分摊到 4 个氧上（每个 −0.5），S 的形式电荷记为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": -2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "硫",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 6,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              -0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              -0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O3",
+            "atoms": [
+              "S1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O4",
+            "atoms": [
+              "S1",
+              "O4"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "电离出四种离子 → 离子碰撞 → Cu²⁺ 与 2 个 OH⁻ 结合成沉淀 → 沉淀聚团下沉",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "ionize",
+        "title": "两种强电解质完全电离",
+        "description": "CuSO₄ 在水中拆成 Cu²⁺ 与 SO₄²⁻，NaOH 拆成 Na⁺ 与 OH⁻。溶液里根本没有「CuSO₄ 分子」和「NaOH 分子」，只有四种自由移动的离子，所以写离子方程式时要把强电解质拆开。",
+        "atomRefs": [
+          "cu2-plus:Cu1",
+          "so4:S1",
+          "na-plus:Na1",
+          "oh-minus:O1"
+        ],
+        "durationMs": 900,
+        "energyDelta": 0
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "离子靠近，拆散周围的水合层",
+        "description": "这一步没有共价键要拆：OH⁻ 内部的 O—H 键一根都没断。吸热花在拆散 Cu²⁺ 和 OH⁻ 各自的水合层上，好让两者贴近到能结合的距离。中学阶段只要求知道「离子直接结合成沉淀」，水合层不展开。",
+        "bondRefs": [],
+        "atomRefs": [
+          "cu2-plus:Cu1",
+          "oh-minus:O1"
+        ],
+        "durationMs": 1000,
+        "energyDelta": 20
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "form",
+        "title": "Cu²⁺ 与 2 个 OH⁻ 结合成 Cu(OH)₂",
+        "description": "1 个 Cu²⁺ 结合 2 个 OH⁻，正负化合价代数和 (+2) + 2×(−1) = 0，电中性要求系数恰好是 1:2——这也是离子方程式 Cu²⁺ + 2OH⁻ → Cu(OH)₂↓ 里那个「2」的来处。真正新生的是 Cu—O 之间这 2 根离子键，画成虚线段以区别于共价实线；OH⁻ 内部的 O—H 共价键从头到尾没断过，画面里它随羟基一起平移过来，不算本步骤成的键。",
+        "bondRefs": [
+          "cu-oh2:Cu1-O1",
+          "cu-oh2:Cu1-O2"
+        ],
+        "atomRefs": [
+          "cu2-plus:Cu1",
+          "oh-minus:O1"
+        ],
+        "durationMs": 1100,
+        "energyDelta": -187.3
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "沉淀聚团下沉，旁观离子留在溶液里",
+        "description": "Cu(OH)₂ 不溶于水，微小颗粒聚集成絮状沉淀往下沉。Na⁺ 与 SO₄²⁻ 反应前后种类、电荷、数目都没变，两侧原样出现——把它们从离子方程式里删掉，就是「删去旁观者」这一步。",
+        "bondRefs": [],
+        "atomRefs": [
+          "na-plus-aq:Na1",
+          "so4-aq:S1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "守恒核对",
+        "description": "原子：Cu 1、S 1、O 6、Na 2、H 2 左右相等。电荷：溶液整体始终电中性，被消耗的 Cu²⁺(+2) 与 2 个 OH⁻(−1×2) 恰好抵消。所以「生成 Na₂SO₄」不是新生成的物质，而是两种旁观离子继续共存。",
+        "durationMs": 700
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-phenomenon",
+      "title": "考点一：蓝色絮状沉淀是这条反应唯一的「可见证据」",
+      "body": "把 NaOH 溶液滴入 CuSO₄ 溶液，立即出现蓝色絮状沉淀，振荡不消失；静置后沉淀聚团下沉，上层清液蓝色变浅直至接近无色。试管壁摸起来微温，说明放热，但放热不像沉淀那样肉眼可见，必须靠温度数据说。易错写法是把现象说成「生成蓝色的氢氧化铜」——现象只能说颜色和状态，物质名称是结论不是现象。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "speciesId": "cu-oh2"
+      },
+      "relatedIds": [
+        "k-metathesis"
+      ]
+    },
+    {
+      "id": "k-ionic",
+      "title": "考点二：真正反应的只有 Cu²⁺ 和 OH⁻",
+      "body": "离子方程式 Cu²⁺ + 2OH⁻ → Cu(OH)₂↓。Na⁺ 与 SO₄²⁻ 在反应前后种类和数目都相同，是旁观离子，删掉它们才是反应的实质。所以改用 Cu(NO₃)₂ 与 KOH、或 CuCl₂ 与 NaOH，只要生成的是同一种沉淀，离子方程式完全一样——这正是「离子方程式表示同一类反应」的含义。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-exam"
+      ]
+    },
+    {
+      "id": "k-metathesis",
+      "title": "考点三：复分解反应为什么能发生",
+      "body": "两种化合物互相交换成分，生成物中有沉淀、气体或水之一，复分解才能发生。本反应靠的是生成 Cu(OH)₂ 沉淀（碱里除了 NaOH、KOH、Ba(OH)₂ 可溶，多数金属氢氧化物不溶，Cu(OH)₂ 属不溶碱）。判断「能不能反应」不能背结论，要先查溶解性表。",
+      "category": "law",
+      "level": "core",
+      "anchor": {
+        "speciesId": "cu-oh2"
+      },
+      "relatedIds": [
+        "k-trap-arrow"
+      ]
+    },
+    {
+      "id": "k-trap-valence",
+      "title": "易错一：铜没有被还原，化合价一个都没变",
+      "body": "Cu 在反应前后都是 +2，O 是 −2、H 是 +1、S 是 +6、Na 是 +1——所有元素的化合价都没变，所以它是非氧化还原反应。别把「铁置换铜」那套思路搬过来：这里是复分解，不是置换。化学式也要写对：铜 +2、氢氧根 −1，所以是 Cu(OH)₂，不是 CuOH 或 Cu₂OH。",
+      "category": "pitfall",
+      "level": "important",
+      "anchor": {
+        "speciesId": "cu-oh2"
+      },
+      "relatedIds": [
+        "k-ionic"
+      ]
+    },
+    {
+      "id": "k-trap-arrow",
+      "title": "易错二：↓ 标在哪、系数怎么配",
+      "body": "反应物全是溶液、生成物里出现不溶固体，Cu(OH)₂ 才标 ↓。若反应物本身就有固体（比如 CaCO₃ 分解生成的 CaO），不溶物不标 ↓。系数由电荷守恒决定：1 个 Cu²⁺ 带 2 个单位正电荷，需要 2 个 OH⁻ 才电中性，所以 NaOH 前配 2、Na₂SO₄ 前不配。配完再查原子：Cu 1、S 1、O 6、Na 2、H 2 两边相等。",
+      "category": "pitfall",
+      "level": "important",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-metathesis"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点四：沉淀生成的热量从哪里算",
+      "body": "ΔH = 生成焓相减：ΔfH°[Cu(OH)₂(s)] − ΔfH°[Cu²⁺(aq)] − 2×ΔfH°[OH⁻(aq)] = −562.5 − 64.8 − 2×(−230.0) = −167.3 kJ/mol。比中和热的 −57.3 大得多，因为除了 H⁺ 与 OH⁻ 结合，还多了 Cu²⁺ 与 OH⁻ 结合成沉淀这一步放出的能量。这条不能用键能收支算：Cu—O 是离子作用，键能表里没有它。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "这一步没有共价键要拆：OH⁻ 里的 O—H 一根都没断，吸热花在拆散离子的水合层上"
+        },
+        {
+          "phase": "form",
+          "text": "净放热 167.3 kJ/mol 由生成焓算出（−562.5 − 64.8 + 460.0），Cu—O 是离子作用、不在键能表里"
+        }
+      ],
+      "relatedIds": [
+        "k-ionic"
+      ]
+    },
+    {
+      "id": "k-life",
+      "title": "拓展：这条反应是「新制氢氧化铜」的制法",
+      "body": "高中检验醛基要用新制的 Cu(OH)₂ 悬浊液：正是把 CuSO₄ 溶液与过量 NaOH 溶液混合现配，且必须现配现用——久置的 Cu(OH)₂ 会聚沉、失去反应活性。与乙醛共热后出现砖红色 Cu₂O 沉淀。另外农业上的波尔多液用的是石灰乳而不是 NaOH，原理同样是生成不溶性氢氧化铜。",
+      "category": "life",
+      "level": "extension",
+      "anchor": {
+        "speciesId": "cu-oh2"
+      },
+      "relatedIds": [
+        "k-phenomenon"
+      ]
+    },
+    {
+      "id": "k-exam",
+      "title": "考法：「拆、删、查」三步写离子方程式",
+      "body": "拆——把易溶易电离的（强酸、强碱、可溶性盐）拆成离子，沉淀、气体、水、弱电解质保留化学式；删——删去左右两边完全相同的旁观离子（本反应是 Na⁺ 和 SO₄²⁻）；查——查原子守恒和电荷守恒。数据里把四种离子都单独建成物种、给旁观离子打上 spectator 标记，3D 场景两侧原样出现，就是为了让这三步有画面可依。",
+      "category": "exam",
+      "level": "core",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-ionic",
+        "k-trap-arrow"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -167.3,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol Cu²⁺ 与 2 mol OH⁻ 完全沉淀）",
+      "note": "按标准生成焓核算：ΔfH°[Cu(OH)₂(s)] = −562.5、ΔfH°[Cu²⁺(aq)] = +64.8、ΔfH°[OH⁻(aq)] = −230.0 kJ/mol。ΔH = (−562.5) − (+64.8) − 2×(−230.0) = −167.3 kJ/mol。Na⁺ 与 SO₄²⁻ 两侧完全抵消，不进入核算。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 20,
+        "unit": "kJ/mol",
+        "basis": "正反应，离子结合成沉淀；数值是教学近似值",
+        "note": "离子反应几乎瞬间完成，说明能垒很低。这里的 20 kJ/mol 只用来把能量曲线画成一个浅峰，不是实验测定值，也不与教材冲突（教材只要求「常温下立即产生沉淀」）。"
+      },
+      "reverse": {
+        "value": 187.3,
+        "unit": "kJ/mol",
+        "basis": "逆反应，即 Cu(OH)₂ 溶解重新给出 Cu²⁺ 与 2 个 OH⁻",
+        "note": "ΔH = Ea(正) − Ea(逆) = 20 − 187.3 = −167.3 kJ/mol。逆反应能垒高，正对应「沉淀要加酸才能溶解」——酸把 OH⁻ 中和掉，才把这条高垒路径绕开。"
+      }
+    },
+    "curves": [
+      {
+        "id": "precipitation",
+        "label": "离子结合成沉淀（常温一步）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "Cu²⁺ + 2OH⁻（水合离子）",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.3,
+            "energy": 20,
+            "label": "过渡态：脱去水合层、离子贴近",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -167.3,
+            "label": "Cu(OH)₂↓",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "试管壁微热；温度升高幅度不如中和反应明显，因为溶液量大、散热快",
+    "source": "bondLedger 故意留空：这一步断的是离子的水合层、生成的是离子键，两者都不在共价键能表里，用键能收支推 ΔH 会得到错误的数。ΔH 只由标准生成焓相减得到（见 reactionHeat.note 的核算链），教材与数据手册口径一致：Cu(OH)₂(s) −562.5、Cu²⁺(aq) +64.8、OH⁻(aq) −230.0 kJ/mol。"
+  }
+}

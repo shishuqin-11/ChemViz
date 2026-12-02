@@ -1,0 +1,774 @@
+{
+  "schemaVersion": 2,
+  "id": "acetate-hydrolysis",
+  "name": "醋酸电离与醋酸钠水解",
+  "equation": "CH₃COOH ⇌ H⁺ + CH₃COO⁻",
+  "wordEquation": "醋酸 ⇌ 氢离子 + 醋酸根离子",
+  "ionicEquation": "CH₃COOH ⇌ H⁺ + CH₃COO⁻",
+  "thermochemicalEquation": "CH₃COOH(l) = H⁺(aq) + CH₃COO⁻(aq)  ΔH° ≈ −1.51 kJ/mol（298 K）",
+  "description": "本文件按 catalog 的主方程式展示醋酸的部分电离：主场景以纯醋酸的分子形态为起点，电离产物为水合离子；醋酸是弱电解质，只有少量分子把质子转移给水，以 H⁺（水中简写为水合质子）和 CH₃COO⁻ 存在，所以用可逆号。稀释至 0.1 mol/L 后，25 ℃的 pH 约为 3。醋酸钠是可溶性盐，溶于水完全电离成 Na⁺ 与 CH₃COO⁻，Na⁺ 是旁观离子，不参与水解。CH₃COO⁻ 是强碱 NaOH 对应的弱酸根阴离子，能与水反应：CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻，使溶液呈弱碱性；同浓度醋酸钠溶液的 pH 约为 8~9，滴入酚酞呈浅红色。水解是酸碱反应而非氧化还原，也不是单质与水生成碱和氢气的狭义水解。为严格保持 catalog 方程式的原子账，3D 主场景只展示醋酸电离及其逆过程，Na⁺、H₂O、OH⁻ 不另建旁观物种；钠盐水解的方向和微粒变化在本段及知识点中完整说明。",
+  "macroscopic": {
+    "reactants": "醋酸与醋酸钠溶液均为无色液体；醋酸有刺激性酸味，醋酸钠溶液无明显气味，滴入酚酞呈浅红色",
+    "products": "醋酸溶液仍无色透明，没有气泡或沉淀，pH 约为 3；醋酸钠水解产生的碱性使酚酞呈浅红色，加热后红色加深"
+  },
+  "categories": [
+    "acid-base",
+    "other"
+  ],
+  "grade": "senior",
+  "tags": [
+    "弱电解质",
+    "部分电离",
+    "醋酸钠",
+    "盐类水解",
+    "可逆反应",
+    "水解吸热"
+  ],
+  "conditions": {
+    "labels": [
+      "水溶液",
+      "常温"
+    ],
+    "temperatureText": "25 ℃（298 K）；醋酸钠溶液加热可促进水解",
+    "solvent": "水",
+    "concentration": "0.1 mol/L 醋酸或醋酸钠溶液",
+    "note": "H⁺ 是水合质子的教材简写。主场景按 schema v2 判据用液态醋酸表示未电离的溶质分子，产物则按水合离子标注 aq；这不表示纯液态醋酸能像水溶液一样导电。醋酸根存在两个氧原子等价的共振结构，本场景用带一个负电荷的单一路易斯式表示，正负电荷与氧化数仍严格守恒。"
+  },
+  "reversible": true,
+  "reactants": [
+    {
+      "id": "ch3cooh",
+      "coefficient": 1,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "纯醋酸为无色液体；其 0.1 mol/L 水溶液为无色弱酸性溶液，只有约 1.3% 的醋酸分子电离",
+      "testMethod": "用 pH 试纸测 0.1 mol/L 醋酸，pH 约为 3；滴入紫色石蕊试液变红",
+      "scenePosition": [
+        -2.8,
+        0.3,
+        0.2
+      ],
+      "instances": [
+        {
+          "id": "ch3cooh-a",
+          "position": [
+            -2.8,
+            0.3,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            -8,
+            10
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "acetic-acid",
+        "name": "醋酸分子 CH₃COOH",
+        "formula": "CH3COOH",
+        "description": "醋酸由甲基与羧基组成。羧基碳取 sp² 杂化，三个取代基近共平面；本图取 C—C 1.50 埃、C=O 1.22 埃、C—O 1.36 埃、O—H 0.97 埃、甲基 C—H 1.09 埃，甲基氢取四面体构型。它是弱酸，只把羧基中的质子部分转移给水，甲基上的氢不离解。中性分子各原子的形式电荷记为 0；甲基碳氧化数 −3、羧基碳 +3、氧 −2、氢 +1，代数和为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "甲基碳（−3 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": -3,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "甲基氢",
+            "position": [
+              -1.09,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "甲基氢",
+            "position": [
+              -0.363,
+              0.514,
+              0.89
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H3",
+            "element": "H",
+            "label": "甲基氢",
+            "position": [
+              -0.363,
+              -0.514,
+              -0.89
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "C2",
+            "element": "C",
+            "label": "羧基碳（+3 价）",
+            "position": [
+              1.5,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 3,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "羰基氧",
+            "position": [
+              0.89,
+              1.056551,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "羟基氧",
+            "position": [
+              0.82,
+              -1.177795,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H4",
+            "element": "H",
+            "label": "羧基氢（可电离）",
+            "position": [
+              1.79,
+              -1.177795,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-H1",
+            "atoms": [
+              "C1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H2",
+            "atoms": [
+              "C1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H3",
+            "atoms": [
+              "C1",
+              "H3"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-C2",
+            "atoms": [
+              "C1",
+              "C2"
+            ],
+            "order": 1,
+            "length": 1.5,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C2-O1",
+            "atoms": [
+              "C2",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.22,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C2-O2",
+            "atoms": [
+              "C2",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.36,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O2-H4",
+            "atoms": [
+              "O2",
+              "H4"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "ch3coo-minus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色阴离子，与 Na⁺ 共同构成醋酸钠溶液；它是强碱对应的弱酸根，可水解显碱性",
+      "testMethod": "向醋酸钠溶液滴入酚酞，溶液呈浅红色；加热红色加深",
+      "scenePosition": [
+        2.5,
+        0.9,
+        0.1
+      ],
+      "instances": [
+        {
+          "id": "ch3coo-minus-a",
+          "position": [
+            2.5,
+            0.9,
+            0.1
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            -10
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "acetate-ion",
+        "name": "醋酸根离子 CH₃COO⁻",
+        "formula": "CH3COO-",
+        "description": "醋酸失去羧基质子后形成。两个 C—O 键因共振而等价，实际键长均约 1.26 埃，负电荷离域在两个氧上；此图用 C=O 1.22 埃、C—O⁻ 1.36 埃的单一共振式表示，并把 −1 形式电荷标在羟基氧转变而来的氧上。C—C 1.50 埃，三个甲基 C—H 均为 1.09 埃。负电荷定域画法不改变整体电荷与氧化数：甲基碳 −3、羧基碳 +3、两个氧均 −2、四个氢均 +1，总和 −1。",
+        "units": "angstrom",
+        "bondAngleDegrees": 120,
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "甲基碳（−3 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": -3,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "甲基氢",
+            "position": [
+              -1.09,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "甲基氢",
+            "position": [
+              -0.363,
+              0.514,
+              0.89
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H3",
+            "element": "H",
+            "label": "甲基氢",
+            "position": [
+              -0.363,
+              -0.514,
+              -0.89
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "C2",
+            "element": "C",
+            "label": "羧基碳（+3 价）",
+            "position": [
+              1.5,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 3,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "羰基氧",
+            "position": [
+              0.89,
+              1.056551,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "带负电荷的氧（共振离域）",
+            "position": [
+              0.82,
+              -1.177795,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-H1",
+            "atoms": [
+              "C1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H2",
+            "atoms": [
+              "C1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H3",
+            "atoms": [
+              "C1",
+              "H3"
+            ],
+            "order": 1,
+            "length": 1.09,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-C2",
+            "atoms": [
+              "C1",
+              "C2"
+            ],
+            "order": 1,
+            "length": 1.5,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C2-O1",
+            "atoms": [
+              "C2",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.22,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C2-O2",
+            "atoms": [
+              "C2",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.36,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "水合质子以教材简写 H⁺ 表示，使醋酸溶液显酸性",
+      "testMethod": "用 pH 试纸检验；0.1 mol/L 醋酸 pH 约为 3",
+      "scenePosition": [
+        3.9,
+        -1.1,
+        0.6
+      ],
+      "instances": [
+        {
+          "id": "h-plus-a",
+          "position": [
+            3.9,
+            -1.1,
+            0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen-ion",
+        "name": "氢离子 H⁺（水合质子的简写）",
+        "formula": "H+",
+        "description": "水中不存在裸露质子，H⁺ 是水合质子的教材简写。此单原子模板表示转移到水中的那一个质子，形式电荷 +1、氢氧化数 +1；它的电子结构变化属于质子转移，不是氢元素被还原。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.22,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    }
+  ],
+  "process": {
+    "summary": "水分子促使醋酸羧基的 O—H 键极化并伸长，质子转移给水，旧键断裂后形成 H⁺ 与 CH₃COO⁻；两者可重新结合，所以用可逆箭头。主场景的原子账为 C₂H₄O₂ → C₂H₃O₂⁻ + H⁺，总电荷 0 → 0。醋酸钠溶液中真正水解的是 CH₃COO⁻：它接受水给出的质子，生成 CH₃COOH 与 OH⁻，Na⁺ 始终旁观；该水解的微粒账与主场景的酸电离逆向一致，但另行补全了水和 OH⁻。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "水分子靠近羧基，建立氢键",
+        "description": "进入 0~20% 的靠近阶段：水分子与羧基形成氢键，使 O—H 键极化。醋酸在水中以分子形式存在，并不是一溶水就完全拆成离子。",
+        "atomRefs": [
+          "ch3cooh:O2",
+          "ch3cooh:H4"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "O—H 键拉伸，质子开始转移",
+        "description": "20~50% 为旧键阶段：羧基 O—H 键从 0.97 埃被拉长，质子向水分子靠近；只有羧基氢参与转移，三颗甲基氢和 C—C、C=O 键均不断裂。",
+        "bondRefs": [
+          "ch3cooh:O2-H4"
+        ],
+        "atomRefs": [
+          "ch3cooh:O2",
+          "ch3cooh:H4"
+        ],
+        "durationMs": 1300,
+        "energyDelta": 45
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "电荷重排，醋酸根共振",
+        "description": "50~70% 为原子重组：失去质子后，羧基两个氧之间的 π 电子与负电荷离域，两个 C—O 键趋于等价。图中的单一 O⁻ 只是一种共振式，并非负电荷永久固定在一个氧上。",
+        "atomRefs": [
+          "ch3coo-minus:C2",
+          "ch3coo-minus:O1",
+          "ch3coo-minus:O2",
+          "h-plus:H1"
+        ],
+        "durationMs": 1100,
+        "energyDelta": -45.25
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "逆过程：H⁺ 与醋酸根重新结合",
+        "description": "70~80% 展示可逆成键：H⁺ 与 CH₃COO⁻ 接近时重新生成羧基 O—H 键，得到醋酸分子；曲线能量用反应物到生成物的净差表示，正逆反应并非同时全部完成。",
+        "bondRefs": [
+          "ch3cooh:O2-H4"
+        ],
+        "atomRefs": [
+          "ch3coo-minus:O2",
+          "h-plus:H1",
+          "ch3cooh:H4"
+        ],
+        "durationMs": 900,
+        "energyDelta": 0
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "生成物分离，建立电离平衡",
+        "description": "80~100% 生成物分离：少量醋酸电离与醋酸根、H⁺ 的结合持续进行，正逆速率相等时达到动态平衡。醋酸钠溶液中的 Na⁺ 不参与；CH₃COO⁻ 水解产生 OH⁻，使溶液显弱碱性，加热促进水解。",
+        "atomRefs": [
+          "ch3coo-minus:O2",
+          "h-plus:H1"
+        ],
+        "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-weak-ionization",
+      "title": "核心：醋酸是弱电解质，只部分电离",
+      "body": "CH₃COOH ⇌ H⁺ + CH₃COO⁻ 表示醋酸在水中的部分电离。0.1 mol/L 醋酸在 25 ℃的 pH 约为 3，氢离子浓度约 1.3 × 10⁻³ mol/L，电离度约 1.3%，所以不能拆成「完全电离」。可逆号说明电离与结合同时进行，平衡时正逆速率相等，各微粒浓度保持不变但反应并未停止。H⁺ 是水合质子的简写。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "stepId": "s2"
+      },
+      "relatedIds": [
+        "k-salt-hydrolysis",
+        "k-conservation"
+      ],
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "水与羧基形成氢键，醋酸仍以分子形式存在，并非一进水就完全电离"
+        },
+        {
+          "phase": "stretch",
+          "text": "旧键阶段：羧基 O—H 被极化、拉长，甲基上的 C—H 不受影响"
+        }
+      ]
+    },
+    {
+      "id": "k-salt-hydrolysis",
+      "title": "核心：钠盐水解的实质是醋酸根夺质子",
+      "body": "CH₃COONa 溶于水完全电离为 Na⁺ 与 CH₃COO⁻，Na⁺ 是旁观离子。CH₃COO⁻ 是强碱 NaOH 对应的弱酸根阴离子，与水发生 CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻，因此醋酸钠溶液显弱碱性。0.1 mol/L 溶液 25 ℃时 pH 约为 8~9，酚酞呈浅红色；水解吸热，加热时平衡向吸热方向移动，红色加深。主场景遵循 catalog 只画醋酸电离，水解额外需要的水和 OH⁻ 在正文说明，不能把 Na⁺ 错当成产碱反应物。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "speciesId": "ch3coo-minus"
+      },
+      "relatedIds": [
+        "k-weak-ionization",
+        "k-energy"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "醋酸根水解时接受水给出的质子；Na⁺ 始终旁观，不能写成 Na⁺ 生成 NaOH"
+        },
+        {
+          "phase": "rearrange",
+          "text": "水解产生 OH⁻ 使溶液显碱性，负电荷在醋酸根的两个氧上共振离域"
+        },
+        {
+          "phase": "separate",
+          "text": "水解吸热，加热促进 CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻，酚酞红色加深"
+        }
+      ]
+    },
+    {
+      "id": "k-conservation",
+      "title": "守恒：电离不改变元素，也不转移电子",
+      "body": "主方程式左侧 C₂H₄O₂，右侧 C₂H₃O₂⁻ 与 H⁺ 合计仍为 C₂H₄O₂；电荷左侧 0，右侧 (−1) + (+1) = 0。甲基碳始终 −3、羧基碳 +3、氧 −2、氢 +1，没有化合价升降，因此不是氧化还原反应。形式电荷与氧化数不同：中性醋酸各原子形式电荷为 0，醋酸根整体 −1，但各元素氧化数代数和仍等于该物种净电荷。水解方程式也逐项满足原子与电荷守恒。",
+      "category": "law",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-weak-ionization",
+        "k-resonance"
+      ]
+    },
+    {
+      "id": "k-resonance",
+      "title": "易错：负电荷不是固定在某个氧上的孤对电子",
+      "body": "醋酸根的两个 C—O 键等价，实际键长约 1.26 埃，负电荷离域在两个氧上。数据为了渲染清楚，采用 C=O 与 C—O⁻ 的单一共振式（1.22 与 1.36 埃），负电荷记在其中一个氧上；这并不表示另一个共振式不存在。也不能因为羧基碳是 +3 价，就把两个氧都写成 −3 价：每个氧仍为 −2 价。",
+      "category": "pitfall",
+      "level": "important",
+      "anchor": {
+        "bondRefs": [
+          "ch3coo-minus:C2-O1",
+          "ch3coo-minus:C2-O2"
+        ]
+      },
+      "relatedIds": [
+        "k-conservation"
+      ],
+      "bubbles": [
+        {
+          "phase": "form",
+          "text": "H⁺ 回接形成 O—H；醋酸根两个 C—O 键因共振等价，图中负电荷采用定域画法"
+        }
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "能量：小焓变不等于没有活化能",
+      "body": "按 298 K 标准生成焓近似，ΔH° = [0 + (−486.01)] − (−484.50) ≈ −1.51 kJ/mol，表示由液态醋酸进入水相并电离的标准焓变很小，且受温度、浓度和活度影响。平衡位置由 ΔG = ΔG° + RT ln Q 决定，不能由「焓变很小」直接推出「醋酸完全电离」；pKa ≈ 4.76 表明它仍是弱酸。曲线中 45 kJ/mol 的正反应活化能只是教学示意值，用于表达「旧键极化并断裂仍需越过能垒」，不是实验测定的速率数据；逆向能垒取 46.51 kJ/mol，使 45 − 46.51 = −1.51 kJ/mol 自洽。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-salt-hydrolysis"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -1.51,
+      "unit": "kJ/mol",
+      "basis": "298 K、标准态下 1 mol CH₃COOH(l) 进入水相并电离为 1 mol H⁺(aq) 与 1 mol CH₃COO⁻(aq)",
+      "note": "按常用标准生成焓近似核算：0 + (−486.01) − (−484.50) = −1.51 kJ/mol。ΔfH° 分别取 H⁺(aq) 0、CH₃COO⁻(aq) −486.01、CH₃COOH(l) −484.50 kJ/mol；数据取整会带来约 0.1 kJ/mol 的误差，故用约号。这是由纯醋酸到水合离子的总标准焓变，不是单独的气相 O—H 键断裂能，也不等于任意浓度下的瞬时电离热。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 45,
+        "unit": "kJ/mol",
+        "basis": "正反应，1 mol 醋酸在水中电离；教学示意值",
+        "note": "醋酸电离是质子经水分子网络转移的过程，实际表观能垒与温度、浓度及质子传递路径有关。45 kJ/mol 仅用于绘制易读的能量曲线，不作为实验速率常数或定量计算依据。"
+      },
+      "catalyzed": {
+        "value": 45,
+        "unit": "kJ/mol",
+        "basis": "正反应，水参与质子转移；未另设催化曲线",
+        "note": "水是电离介质和质子受体，不单独作为催化剂物种建模；此能垒与无催化曲线取同一示意值，避免虚构一条没有数据支撑的催化路径。"
+      },
+      "reverse": {
+        "value": 46.51,
+        "unit": "kJ/mol",
+        "basis": "逆反应，H⁺ + CH₃COO⁻ 结合为 CH₃COOH",
+        "note": "取 ΔH = Ea(正) − Ea(逆)，故 Ea(逆) = 45 − (−1.51) = 46.51 kJ/mol。逆向对应醋酸根接受质子，并非完整的钠盐水解过程；水解还包括水给出质子生成 OH⁻。"
+      }
+    },
+    "curves": [
+      {
+        "id": "acetic-acid-ionization",
+        "label": "醋酸在水中电离（298 K 标准焓变，能垒为教学示意）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "1 mol CH₃COOH(aq)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 45,
+            "label": "过渡态：O—H 极化并发生质子转移",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -1.51,
+            "label": "1 mol H⁺(aq) + 1 mol CH₃COO⁻(aq)",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "两种溶液均无色，没有气泡或沉淀；醋酸钠溶液使酚酞呈浅红色，加热后红色加深。微小焓变不适合用触感判断放热。",
+    "source": "反应式与 0.1 mol/L 醋酸 pH≈3、醋酸钠 pH≈8~9、升温促进水解取自 catalog 所依据的人教版弱电解质与盐类水解口径。标准生成焓采用普通化学数据手册常见近似值：CH₃COOH(l) −484.50、CH₃COO⁻(aq) −486.01、H⁺(aq) 0 kJ/mol；pKa≈4.76（25 ℃）用于交叉核对弱酸性。主场景用液态醋酸表示未电离的溶质分子，产物按水合离子标注 aq；热化学式采用相同的相态口径。键长采用羧酸、醋酸根与甲基的常见结构数值，醋酸根用 1.22/1.36 埃的单一共振式，真实等价 C—O 约 1.26 埃。能垒及过渡态位置为教学示意，不是实验值；bondLedger 留空，因为水溶液中的电离热包含溶剂化、氢键与活度效应，不能用气相平均键能推算。"
+  }
+}

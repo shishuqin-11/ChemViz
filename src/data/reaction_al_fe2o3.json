@@ -1,0 +1,819 @@
+{
+  "schemaVersion": 2,
+  "id": "al-fe2o3-thermite",
+  "name": "铝热反应（铝还原氧化铁）",
+  "equation": "2Al + Fe₂O₃ → Al₂O₃ + 2Fe",
+  "wordEquation": "铝 + 氧化铁 →（高温）氧化铝 + 铁",
+  "thermochemicalEquation": "2Al(s) + Fe₂O₃(s) = Al₂O₃(s) + 2Fe(s)  ΔH = −851.5 kJ/mol",
+  "description": "铝粉与氧化铁粉末按比例混成铝热剂，插在纸漏斗里、下面放盛沙的蒸发皿，用镁条引燃后反应一旦开始就自行进行到底：火星四射、发出耀眼强光，下部流出红热的熔融物，冷却后得到银白色的铁球，上层是灰白色熔渣（Al₂O₃）。微观上是铝把氧从铁手里抢走：Al 由 0 价升到 +3 价、失去电子作还原剂被氧化，Fe 由 +3 价降到 0 价、得到电子作氧化剂被还原，2 个 Al 共失去 6 个电子恰好供 2 个 Fe³⁺ 得到——这就是配平系数 2 : 1 : 1 : 2 的电子守恒依据。它是置换反应（单质 + 化合物 → 新单质 + 新化合物），也是氧化还原反应。巨大的放热来自 Al₂O₃ 的生成焓（−1675.7 kJ/mol）远低于 Fe₂O₃（−824.2 kJ/mol），即铝对氧的亲和力强于铁；放出的热足以使生成的铁熔化（铁熔点 1535 ℃），故用于野外焊接钢轨和冶炼钒、铬、锰等难熔金属。",
+  "macroscopic": {
+    "reactants": "银白色铝粉与红棕色氧化铁粉末干燥混合，上面铺少量氯酸钾，插入镁条引燃",
+    "products": "镁条燃烧引发后混合物剧烈反应、火星四射并放出大量热，纸漏斗下方接到一颗红热的铁珠，冷却后是银白色（表面发暗）的铁，残余白色固体"
+  },
+  "categories": [
+    "displacement",
+    "redox"
+  ],
+  "grade": "senior",
+  "tags": [
+    "铝热反应",
+    "置换反应",
+    "氧化还原反应",
+    "电子守恒",
+    "焊接钢轨",
+    "放热反应",
+    "铝的性质"
+  ],
+  "conditions": {
+    "labels": [
+      "高温"
+    ],
+    "temperatureText": "常温下铝粉与氧化铁粉末共存不反应（ΔG 早已 < 0，只是能垒太高）；需镁条燃烧提供 1000 ℃ 以上的局部高温引发，引发后停止供热仍自行进行到底，温度可达 2000 ℃ 以上",
+    "energyInput": "引发剂：铝热剂上方铺少量 KClO₃ 并插入镁条，镁条燃烧使 KClO₃ 分解放出 O₂、反应更剧烈从而把温度顶上去。KClO₃ 与镁条都是反应物（反应后已消耗），不是催化剂",
+    "note": "铝表面有致密的 Al₂O₃ 膜（熔点 2054 ℃，远高于铝的 660 ℃），常温下它保护内层铝不被腐蚀、也阻碍铝热反应开始，实验前需用砂纸打磨铝粉或用铝粉直接混合（粉末比铝箔易破膜）。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "al",
+      "coefficient": 2,
+      "state": "s",
+      "lattice": {
+        "preset": "al-fcc",
+        "cells": [1, 1, 1],
+        "span": 1
+      },
+      "color": "银白色（铝粉呈灰黑）",
+      "phenomena": "银白色轻金属，质软、导电导热好；粉末状表面积大、易反应。铝箔在酒精灯上加热只会熔化而不滴落，因为表面氧化膜兜住了熔铝",
+      "testMethod": "打磨后的铝片放入稀盐酸产生大量气泡（放 H₂）；放入浓硝酸、浓硫酸中无明显现象（常温钝化，同样是氧化膜）",
+      "scenePosition": [
+        -5.4,
+        2.6,
+        0.8
+      ],
+      "instances": [
+        {
+          "id": "al-a",
+          "position": [
+            -5.4,
+            2.6,
+            0.8
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "al-b",
+          "position": [
+            -5.4,
+            -2.6,
+            -0.8
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "aluminum",
+        "name": "铝（金属晶体化学式单元）",
+        "formula": "Al",
+        "description": "金属铝是金属晶体，由 Al 原子（实为铝离子浸在自由电子气中）堆积而成，金属半径约 0.143 nm（1.43 埃），原子间没有方向性的共价键。场景用面心立方晶格表示块状铝，反应时每颗 Al 失去 3 个电子成为 Al³⁺，化合价由 0 升到 +3。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Al1",
+            "element": "Al",
+            "label": "铝（0 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "fe2o3",
+      "coefficient": 1,
+      "state": "s",
+      "color": "红棕色",
+      "phenomena": "红棕色粉末（俗称铁红，用作颜料与抛光剂），不溶于水、也不与水反应",
+      "testMethod": "溶于稀盐酸得黄色溶液（Fe³⁺），滴入 KSCN 变血红色；溶于 CO 高温还原可得铁（高炉炼铁原理）",
+      "scenePosition": [
+        -1.8,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "fe2o3-a",
+          "position": [
+            -1.8,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            8,
+            14,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "iron-iii-oxide",
+        "name": "氧化铁（刚玉型离子晶体化学式单元）",
+        "formula": "Fe2O3",
+        "description": "α-Fe₂O₃（赤铁矿）与 Al₂O₃ 同属刚玉型结构：O²⁻ 作近似六方最密堆积，阳离子填在 2/3 的八面体空隙中，不存在独立分子。本团簇取 3 个 O²⁻ 构成边长 2.42 埃的等边三角形（半径 1.4 埃），2 个 Fe³⁺ 分别位于三角形平面的上、下两侧 1.46 埃处，则由勾股定理 Fe—O = √(1.46² + 1.4²) = √4.08 = 2.02 埃，与赤铁矿实测 Fe—O 2.02 埃吻合。\n说明：这里的 6 根 Fe—O 棍是教学示意——离子键本无方向性、真实晶体中每个 O²⁻ 被 6 个 Fe³⁺ 包围，本数据之所以仍画成棍，是为了把「氧被铝抢走」这一核心事件画出来（生成物 Al₂O₃ 一侧对应画出 6 根 Al—O 棍）。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              1.4,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              -0.7,
+              0,
+              1.212
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              -0.7,
+              0,
+              -1.212
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "Fe1",
+            "element": "Fe",
+            "label": "铁离子 Fe³⁺（+3 价）",
+            "position": [
+              0,
+              1.456,
+              0
+            ],
+            "radius": 0.46,
+            "oxidationState": 3,
+            "charge": 3
+          },
+          {
+            "id": "Fe2",
+            "element": "Fe",
+            "label": "铁离子 Fe³⁺（+3 价）",
+            "position": [
+              0,
+              -1.456,
+              0
+            ],
+            "radius": 0.46,
+            "oxidationState": 3,
+            "charge": 3
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Fe1-O1",
+            "atoms": [
+              "Fe1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.02,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe1-O2",
+            "atoms": [
+              "Fe1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 2.02,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe1-O3",
+            "atoms": [
+              "Fe1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 2.02,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe2-O1",
+            "atoms": [
+              "Fe2",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.02,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe2-O2",
+            "atoms": [
+              "Fe2",
+              "O2"
+            ],
+            "order": 1,
+            "length": 2.02,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe2-O3",
+            "atoms": [
+              "Fe2",
+              "O3"
+            ],
+            "order": 1,
+            "length": 2.02,
+            "type": "ionic",
+            "style": "dashed"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "al2o3",
+      "coefficient": 1,
+      "state": "s",
+      "color": "白色",
+      "phenomena": "白色粉末（熔融后为灰白色熔渣，浮在铁水上面），熔点 2054 ℃、硬度大（刚玉），不溶于水",
+      "testMethod": "溶于稀盐酸或稀 NaOH 都无气体（Al₂O₃ 是两性氧化物）；电解熔融 Al₂O₃（冰晶石助熔）可得金属铝，即工业炼铝",
+      "scenePosition": [
+        2.2,
+        0.2,
+        0
+      ],
+      "instances": [
+        {
+          "id": "al2o3-a",
+          "position": [
+            2.2,
+            0.2,
+            0
+          ],
+          "rotationDeg": [
+            8,
+            -14,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "aluminum-oxide",
+        "name": "氧化铝（刚玉型离子晶体化学式单元）",
+        "formula": "Al2O3",
+        "description": "α-Al₂O₃ 即刚玉，与反应物 Fe₂O₃ 是同一种结构类型，只是阳离子换成 Al³⁺、半径由 0.645 埃缩到 0.535 埃（六配位离子半径）。本团簇沿用同一几何：3 个 O²⁻ 仍构成半径 1.4 埃的等边三角形，2 个 Al³⁺ 位于平面上下 1.30 埃处，则 Al—O = √(1.30² + 1.4²) = √3.65 = 1.91 埃，与刚玉实测 Al—O 1.91 埃吻合；两个阳离子上下错开也正好体现「同样的骨架、被谁占着才是关键」。画面同样画出 6 根 Al—O 棍，作最近邻静电吸引的教学示意。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              1.4,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              -0.7,
+              0,
+              1.212
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              -0.7,
+              0,
+              -1.212
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "Al1",
+            "element": "Al",
+            "label": "铝离子 Al³⁺（+3 价）",
+            "position": [
+              0,
+              1.3,
+              0
+            ],
+            "radius": 0.44,
+            "oxidationState": 3,
+            "charge": 3
+          },
+          {
+            "id": "Al2",
+            "element": "Al",
+            "label": "铝离子 Al³⁺（+3 价）",
+            "position": [
+              0,
+              -1.3,
+              0
+            ],
+            "radius": 0.44,
+            "oxidationState": 3,
+            "charge": 3
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Al1-O1",
+            "atoms": [
+              "Al1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.91,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Al1-O2",
+            "atoms": [
+              "Al1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.91,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Al1-O3",
+            "atoms": [
+              "Al1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.91,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Al2-O1",
+            "atoms": [
+              "Al2",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.91,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Al2-O2",
+            "atoms": [
+              "Al2",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.91,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Al2-O3",
+            "atoms": [
+              "Al2",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.91,
+            "type": "ionic",
+            "style": "dashed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fe",
+      "coefficient": 2,
+      "state": "s",
+      "color": "银白色（熔融态为红热铁水）",
+      "phenomena": "反应时以红热熔融物落到蒸发皿的沙中，冷却后得到银白色铁球；本反应条件下生成的是液态铁（温度超过熔点 1535 ℃），写方程式时按单质铁处理",
+      "testMethod": "能被磁铁吸引；放入稀盐酸产生气泡并得浅绿色溶液（Fe²⁺），滴入 KSCN 不变红",
+      "scenePosition": [
+        6,
+        2.8,
+        0.6
+      ],
+      "instances": [
+        {
+          "id": "fe-a",
+          "position": [
+            6,
+            2.8,
+            0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "fe-b",
+          "position": [
+            6.2,
+            -2.8,
+            -0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "iron",
+        "name": "铁（金属晶体化学式单元）",
+        "formula": "Fe",
+        "description": "金属铁同样是金属晶体，不存在独立分子，故只放一颗球、bonds 留空。Fe³⁺ 得到 3 个电子后重新成为自由电子包围的中性铁原子，化合价由 +3 降为 0；2 个铁原子聚成金属铁（实际是一整块熔融铁，本数据按计量数画成 2 颗）。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Fe1",
+            "element": "Fe",
+            "label": "铁（0 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    }
+  ],
+  "process": {
+    "summary": "引发前，铝粉表面的 Al₂O₃ 膜与氧化铁晶格把反应物「锁」住；镁条燃烧（并让 KClO₃ 分解放氧助燃）提供上千度的局部高温，先破膜、再破坏 Fe₂O₃ 晶格中 Fe³⁺ 与 O²⁻ 之间的静电束缚。随后发生电子转移：2 个 Al 各失去 3 个电子成为 Al³⁺（共 6 个），2 个 Fe³⁺ 各得到 3 个电子成为 Fe 原子（共 6 个），得失电子总数相等正是配平的微观依据。氧离子则转向结合力更强的 Al³⁺，堆积成刚玉型的 Al₂O₃ 并释放巨大能量（ΔH = −851.5 kJ/mol），把生成的铁加热到熔点以上成为铁水流下。全过程 Al 2、Fe 2、O 3 一个不少，只是「氧的归属」从铁换成了铝。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "引发：先破坏铝表面的氧化膜",
+        "description": "铝在空气中立即生成一层致密的 Al₂O₃ 膜（熔点 2054 ℃），常温下它就是反应的路障。镁条燃烧放热、KClO₃ 分解放 O₂ 使燃烧更剧烈，局部温度冲破 1000 ℃，把氧化膜熔穿、铝粉暴露出新鲜表面。这一步吸收的能量就是「必须先引发」的原因，属于克服能垒而不是改变 ΔH。",
+        "atomRefs": [
+          "al:Al1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "拆开 Fe₂O₃ 中的 Fe—O 静电束缚",
+        "description": "高温下赤铁矿晶格里 Fe³⁺ 与 O²⁻ 之间的离子键被破坏，O²⁻ 获得脱离原位的自由度。画面把最近邻的 Fe—O 画成 6 根棍并从中间撕裂，是教学示意（离子键本无方向性）；破坏晶格与形成新晶体的能量无法逐项分账，所以本步不给单独的键能数值，热量统一按生成焓口径计。",
+        "bondRefs": [
+          "fe2o3:Fe1-O1",
+          "fe2o3:Fe1-O2",
+          "fe2o3:Fe1-O3",
+          "fe2o3:Fe2-O1",
+          "fe2o3:Fe2-O2",
+          "fe2o3:Fe2-O3"
+        ],
+        "atomRefs": [
+          "fe2o3:Fe1",
+          "fe2o3:Fe2",
+          "fe2o3:O1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "电子转移：2 个 Al 失去 6 个电子，2 个 Fe³⁺ 得到 6 个电子",
+        "description": "Al − 3e⁻ → Al³⁺（化合价 0 → +3，被氧化，铝是还原剂、发生氧化反应）；Fe³⁺ + 3e⁻ → Fe（+3 → 0，被还原，Fe₂O₃ 是氧化剂、被还原）。2 个铝失去的 6 个电子恰好等于 2 个铁离子得到的 6 个电子，得失电子守恒决定了系数只能是 2Al + Fe₂O₃ → Al₂O₃ + 2Fe。每生成 1 mol Fe 转移 3 mol 电子，这是「铝热反应电子转移数目」题目的标准答案。",
+        "atomRefs": [
+          "al:Al1",
+          "fe2o3:Fe1",
+          "al2o3:Al1",
+          "fe:Fe1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "氧转向铝：堆积成刚玉型 Al₂O₃",
+        "description": "3 个 O²⁻ 与 2 个 Al³⁺ 按电荷交替排列形成 Al₂O₃ 离子晶体（刚玉型，与 Fe₂O₃ 同结构）。因为 Al³⁺ 半径小、电荷高，对 O²⁻ 的吸引力比 Fe³⁺ 更强，所以 Al₂O₃ 的生成焓（−1675.7 kJ/mol）比 Fe₂O₃（−824.2 kJ/mol）低 851.5 kJ/mol——这 851.5 kJ 就是本反应放热的全部来源，也是「铝能把氧从铁手里抢走」的热力学解释。",
+        "bondRefs": [
+          "al2o3:Al1-O1",
+          "al2o3:Al1-O2",
+          "al2o3:Al1-O3",
+          "al2o3:Al2-O1",
+          "al2o3:Al2-O2",
+          "al2o3:Al2-O3"
+        ],
+        "atomRefs": [
+          "al2o3:Al1",
+          "al2o3:Al2",
+          "al2o3:O1"
+        ],
+        "durationMs": 1200,
+        "energyDelta": -851.5
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "铁熔化流下，熔渣浮在上面",
+        "description": "放出的热使体系温度达到 2000 ℃ 以上，超过铁的熔点 1535 ℃，2 个铁原子聚成红热的液态铁穿下落入沙中，冷却后是银白色铁球；上层 Al₂O₃ 熔点更高（2054 ℃）、密度较小，形成熔渣盖在上面。工业上就地用它焊接钢轨，也用于冶炼钒、铬、锰等难熔金属。",
+        "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-type",
+      "title": "考点一：置换反应与氧化还原同时成立",
+      "body": "单质 + 化合物 → 新单质 + 新化合物，即置换反应：2Al + Fe₂O₃ =(高温)= Al₂O₃ + 2Fe。同时有化合价升降（Al 0 → +3、Fe +3 → 0），所以它也是氧化还原反应——两套分类是不同维度，本反应两者兼备。\n术语要连对：Al 失去电子、化合价升高、被氧化、是还原剂、发生氧化反应；Fe³⁺ 得到电子、化合价降低、被还原、Fe₂O₃ 是氧化剂、发生还原反应（「升失氧还、降得还氧」的口诀）。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-electron",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-electron",
+      "title": "考点二：用得失电子守恒配平与计算",
+      "body": "配平过程：Al → Al³⁺ 失 3e⁻；Fe³⁺ → Fe 得 3e⁻。最小公倍数为 6，故 Al 系数 2、Fe 系数 2，再由 O 守恒（左边 3 个 O，右边 Al₂O₃ 恰好 3 个）确认 1 : 1，得 2Al + Fe₂O₃ = Al₂O₃ + 2Fe。检查：Al 2 = 2、Fe 2 = 2、O 3 = 3 ✓，无剩余单质。\n常考电子数：每生成 1 mol Fe 转移 3 mol e⁻；每消耗 2 mol Al 转移 6 mol e⁻（即 6N_A 个）；生成 1 mol Al₂O₃ 同样转移 6 mol e⁻。若配成 55.3 g 铁（1 mol）则转移 3 mol 电子。\n配错系数时画面会立刻给出反馈：多出来的那颗球找不到配对对象，只能就地淡出。",
+      "category": "exam",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-type",
+        "k-trap-2"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点三：851.5 kJ 从哪里来，为什么高温仍属「自发」",
+      "body": "用生成焓算：ΔrH° = ΔfH°(Al₂O₃,s) − ΔfH°(Fe₂O₃,s) = (−1675.7) − (−824.2) = −851.5 kJ/mol（金属单质生成焓为 0，不必计入）。\n再看熵：反应前后都是固体、且都是 3 mol → 3 mol，ΔrS° = 50.92 + 2 × 27.28 − (2 × 28.315 + 87.4) = −38.6 J/(mol·K)，数值极小。因此 ΔG ≈ ΔH，任何温度下都强烈自发（若解 ΔG = 0 得 T = 22089 K，无物理意义）。\n结论：「常温不反应、必须高温引发」不是热力学不允许，而是动力学上迈不过能垒——这正是区分「反应能不能发生」与「反应要不要引发」的经典案例。反过来说，用铁还原 Al₂O₃ 永远得不到铝，工业只能电解（电解熔融 Al₂O₃，冰晶石作助熔剂）。",
+      "category": "law",
+      "level": "core",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-type",
+        "k-applications"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "拆开 Fe₂O₃ 晶格里的 Fe—O 束缚要吸热，镁条与 KClO₃ 先送进这笔能量"
+        },
+        {
+          "phase": "form",
+          "text": "O²⁻ 转向 Al³⁺ 成 Al₂O₃，放热远多于消耗，净放 851.5 kJ 足以熔化铁"
+        }
+      ]
+    },
+    {
+      "id": "k-experiment",
+      "title": "实验：铝热反应装置、操作与安全",
+      "body": "装置：两张圆形滤纸叠成漏斗、用水润湿后固定在铁架台上，滤纸内依次装入干燥的铝粉与氧化铁粉末（约 1 : 2 质量比、 dry 混匀），上面铺少量 KClO₃，中间插一段镁条；漏斗正下方放盛细沙的蒸发皿承接熔融物。\n操作：点燃镁条，人站侧面、不要俯视漏斗口。看到火星四射、耀眼强光与红热熔融物流下即成功；冷却后取沙中的铁球，用磁铁检验。\n安全要点：强光伤眼（不要直视）、熔融物温度极高（必须落进沙中，不能落在水里或手上）、纸漏斗要完好否则熔物穿透；实验后铁球可用稀盐酸溶解除锈以确认它是铁。\n易错：KClO₃ 的作用是分解供氧、使镁剧烈燃烧以提高引发温度，它不是催化剂；镁条是引发剂而不是反应物之一（它不参加铝热反应本身，但确实被消耗）。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-trap-1",
+        "k-applications"
+      ]
+    },
+    {
+      "id": "k-trap-1",
+      "title": "易错点一：能不能置换，看的是对氧的亲和力",
+      "body": "「铝能置换铁」的本质是 Al₂O₃ 比 Fe₂O₃ 更稳定（生成焓更负、铝对氧的亲和力更强），不是简单查金属活动性顺序表。规律：铝只能置换出比它不活泼（其氧化物更不稳定）的金属，如 Fe、Cr、Mn、V；不能置换 Mg、Na、K、Ca——它们的氧化物比 Al₂O₃ 更稳定，反应不会发生。\n配套的两条：①「铝比铁活泼却更耐腐蚀」简答题的答案是致密氧化膜，不是铝不活泼；②「镁能在 CO₂ 中燃烧」是同一逻辑的另一面：2Mg + CO₂ =(点燃)= 2MgO + C，说明活泼金属着火不能用 CO₂ 灭火器。\n另外，铝热反应的条件必须写「高温」，写成「点燃」或「催化剂」都算错。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "speciesId": "al"
+      },
+      "relatedIds": [
+        "k-experiment",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-trap-2",
+      "title": "易错点二：现象描述与「火星四射」的归属",
+      "body": "铝热反应的可见现象是：镁条剧烈燃烧引发后，纸漏斗内混合物剧烈反应、发出耀眼强光、火星四射，下部有红热熔融物穿落；冷却后得到黑色/银白色金属球。不能描述成「生成白色固体」为主现象——那是粉末层面的外观，熔渣要等冷却后看。\n还要区分：铁丝在氧气中燃烧也是「火星四射」，但生成黑色 Fe₃O₄；铝热反应生成的是单质铁，不是铁的氧化物。答题时把「熔融物」写成「铁水（液态铁）」并注明温度超过铁的熔点是加分点。\n常见配伍考点：Fe₂O₃ 与 CO 高温炼铁（Fe₂O₃ + 3CO =(高温)= 2Fe + 3CO₂）中 CO 是还原剂，而铝热反应里 Al 是还原剂；两者都是「把 Fe³⁺ 还原成 Fe」，电子守恒都是每个 Fe 得 3 个电子。",
+      "category": "pitfall",
+      "level": "important",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-experiment",
+        "k-electron"
+      ]
+    },
+    {
+      "id": "k-applications",
+      "title": "拓展：从焊接钢轨到火箭与烟花",
+      "body": "① 野外焊接钢轨：铝热反应不需要电源与大型设备，铁水直接灌入轨缝，是铁路现场的常规工艺。\n② 冶炼难熔金属：用铝还原 Cr₂O₃、MnO₂、V₂O₅ 等制取铬、锰、钒（金属热还原法），也可用于生产某些合金。\n③ 烟火与推进：铝粉燃烧放热剧烈，被用作信号弹、烟花与固体推进剂的成分；「铝粉 + 氧化铁」也是早期火柴引燃剂的配方之一。\n④ 与「双氧水分解、氢气燃烧」串起来看：本项目里的三个反应恰好覆盖了化合、分解、置换三类基本反应类型，而铝热反应是其中唯一「放热到能改变物态」的例子——铁水与熔渣的分层，就是能量以另一种形式出现的证据。",
+      "category": "life",
+      "level": "extension",
+      "anchor": {
+        "speciesId": "fe"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-experiment"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -851.5,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（2 mol Al 与 1 mol Fe₂O₃ 完全反应，生成 1 mol Al₂O₃ 与 2 mol Fe，298 K 标准态）",
+      "note": "由生成焓直接核算：ΔrH° = ΔfH°(Al₂O₃,α刚玉) − ΔfH°(Fe₂O₃,α赤铁矿) = (−1675.7) − (−824.2) = −851.5 kJ/mol（Al、Fe 为最稳定单质，生成焓为 0）。教材与习题里也见 −828.4 kJ/mol（取 Al₂O₃ γ 型 −1644.3、Fe₂O₃ −815.88）与 −852 kJ/mol 两种口径，差异来自 Al₂O₃ 晶型（γ 型 −1644.3、α 型 −1675.7，相差 31 kJ/mol）；铝热反应实际产物按 α 型（刚玉）计，本数据取 −851.5。若按每 mol Fe 表述则为 −425.8 kJ/mol，别把两种口径混用。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 250,
+        "unit": "kJ/mol",
+        "basis": "正反应 2Al + Fe₂O₃ = Al₂O₃ + 2Fe",
+        "note": "教学示意值，不参与定量计算。真实引发需要破坏铝表面氧化膜、再破坏两种离子晶体的晶格，文献给出的表观能垒口径分散（几百 kJ/mol 量级）；这里取 250 kJ/mol 只用于说明「ΔG < 0 但仍需上千度引发」这一动力学事实。"
+      },
+      "reverse": {
+        "value": 1101.5,
+        "unit": "kJ/mol",
+        "basis": "逆反应 Al₂O₃ + 2Fe = 2Al + Fe₂O₃",
+        "note": "由 ΔH = Ea(正) − Ea(逆) 得 Ea(逆) ≈ 250 − (−851.5) = 1101.5 kJ/mol。逆反应能垒巨大，与「铁永远抢不回氧」一致：想让 Al₂O₃ 重新变成铝，只能电解（工业炼铝），靠加热或加还原剂都不行。"
+      }
+    },
+    "curves": [
+      {
+        "id": "as-written",
+        "label": "按方程式计量数：2 mol Al + 1 mol Fe₂O₃(s) → 1 mol Al₂O₃(s) + 2 mol Fe",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：2 mol Al(s) + 1 mol Fe₂O₃(s)（铝热剂粉末，常温共存不反应）",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.32,
+            "energy": 250,
+            "label": "过渡态（示意）：氧化膜被熔穿、两种离子晶体晶格开始瓦解、电子越过界面转移；Ea(正) ≈ 250 kJ/mol，需镁条 + KClO₃ 提供",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -851.5,
+            "label": "生成物：1 mol Al₂O₃(s) + 2 mol Fe（反应条件下为液态铁），ΔH = −851.5 kJ/mol，放热使温度达 2000 ℃ 以上",
+            "kind": "product"
+          }
+        ]
+      },
+      {
+        "id": "initiation-heat",
+        "label": "引发与自持对比：说明「放热反应也需要引发」，以及引发后可自持",
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "常温共存：ΔG ≈ ΔH < 0，热力学允许，但分子迈不过能垒",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.32,
+            "energy": 250,
+            "label": "外界供热到 1000 ℃ 以上（镁条燃烧 + KClO₃ 放氧），此时体系才具备越过能垒的能量",
+            "kind": "transition"
+          },
+          {
+            "progress": 0.5,
+            "energy": 60,
+            "label": "引发瞬间的回落：一旦局部开始成键放热，释放的热就地补给邻近颗粒，撤去镁条仍可继续（自蔓延）",
+            "kind": "intermediate"
+          },
+          {
+            "progress": 1,
+            "energy": -851.5,
+            "label": "反应完全：净放热 851.5 kJ/mol，远高于引发所需的输入，因此能维持自行进行到底",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "镁条燃尽后混合物剧烈反应：发出耀眼强光、火星四射，纸漏斗内下层有红热熔融物穿落，掉进沙中冷却后得到银白色（表面发黑）铁球，可被磁铁吸引；上层残留灰白色熔渣（Al₂O₃）。反应一旦开始，即使移走镁条也能自行进行到底——这是判断放热反应最有力的现象证据。",
+    "source": "标准生成焓取普通化学附录通用值：ΔfH°(Al₂O₃, α刚玉) = −1675.7、ΔfH°(Fe₂O₃, α赤铁矿) = −824.2 kJ/mol，两者相减得 ΔrH° = −851.5 kJ/mol；标准熵 S°(Al) = 28.315、S°(Fe) = 27.28、S°(Al₂O₃) = 50.92、S°(Fe₂O₃) = 87.4 J/(mol·K)，得 ΔrS° = −38.6 J/(mol·K)（固体之间、且都是 3 mol → 3 mol，熵变极小，故 ΔG ≈ ΔH）。结构数据：α-Fe₂O₃ 与 α-Al₂O₃ 同为刚玉型结构，六配位离子半径 Fe³⁺ 0.645、Al³⁺ 0.535、O²⁻ 1.40 埃，实测 Fe—O 2.02 埃、Al—O 1.91 埃，本数据用「3 个 O²⁻ 半径 1.4 埃的等边三角形 + 阳离子上下 ±1.46 / ±1.30 埃」的几何精确复现这两个距离（√(1.46²+1.4²)=2.02、√(1.30²+1.4²)=1.91）。物性数据：铁熔点 1535 ℃、Al₂O₃ 熔点 2054 ℃、铝熔点 660 ℃，铝热反应温度可达 2000 ℃ 以上。bondLedger 故意留空：反应物与生成物都是离子晶体/金属晶体，能量主要由晶格能与金属键贡献、无法按气相键能逐项分账，故 ΔH 一律采用生成焓口径。活化能两条数值为教学示意值。"
+  }
+}

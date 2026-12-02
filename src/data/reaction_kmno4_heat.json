@@ -1,0 +1,880 @@
+{
+  "schemaVersion": 2,
+  "id": "kmno4-decomposition",
+  "name": "加热高锰酸钾制取氧气",
+  "equation": "2KMnO₄(s) → K₂MnO₄(s) + MnO₂(s) + O₂(g)↑",
+  "wordEquation": "高锰酸钾 →（加热）锰酸钾 + 二氧化锰 + 氧气",
+  "thermochemicalEquation": "2KMnO₄(s) = K₂MnO₄(s) + MnO₂(s) + O₂(g)  ΔH = −282.6 kJ/mol",
+  "description": "紫黑色高锰酸钾固体受热后分解，生成绿色锰酸钾、黑色二氧化锰和无色氧气。氧气可用带火星的木条检验，木条复燃。微观上按 2 mol KMnO₄ 计，1 个 Mn 由 +7 价降为 +6 价、另 1 个 Mn 由 +7 价降为 +4 价，共得到 4 mol 电子；2 个 O 由 −2 价升为 0 价并结合成 O₂，共失去 4 mol 电子。K 始终为 +1 价。因此该反应既是分解反应，也是氧化还原反应。反应放热，但仍需先加热克服能垒；「需要加热」不等于「吸热」。固态产物是离子晶体化学式单元，不是独立分子。",
+  "macroscopic": {
+    "reactants": "紫黑色或深紫色固体高锰酸钾，实验装置中可看到少量固体药品，受热前没有气泡",
+    "products": "加热后紫黑色固体逐渐变为绿色与黑色混合物，导管口或集气瓶中有无色气泡，带火星木条复燃；反应总体放热"
+  },
+  "categories": [
+    "decomposition",
+    "redox"
+  ],
+  "grade": "both",
+  "tags": [
+    "高锰酸钾",
+    "制取氧气",
+    "固体加热",
+    "分解反应",
+    "氧化还原",
+    "带火星木条",
+    "化合价"
+  ],
+  "conditions": {
+    "labels": [
+      "加热"
+    ],
+    "temperatureText": "先预热使试管均匀受热，再集中加热药品部位；达到明显分解温度后持续产生氧气",
+    "energyInput": "加热提供活化能，使反应能够开始；反应本身放热，但加热条件不改变 ΔH = −282.6 kJ/mol 的符号",
+    "note": "试管口应略向下倾斜，管口可放一团棉花防止高锰酸钾粉末进入导管；用排水法收集时，实验结束先撤出导管再熄灭酒精灯，防止水倒流。高锰酸钾具有强氧化性，应避免与有机物或可燃物接触。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "kmno4",
+      "coefficient": 2,
+      "state": "s",
+      "color": "紫黑色",
+      "phenomena": "紫黑色固体，受热后逐渐变绿、变黑并放出氧气",
+      "testMethod": "其水溶液呈紫红色；本反应生成的气体可用带火星木条检验",
+      "instances": [
+        {
+          "id": "kmno4-a",
+          "position": [
+            -4.6,
+            0.9,
+            0.2
+          ],
+          "rotationDeg": [
+            8,
+            -12,
+            18
+          ]
+        },
+        {
+          "id": "kmno4-b",
+          "position": [
+            -0.7,
+            -1.7,
+            -0.3
+          ],
+          "rotationDeg": [
+            -10,
+            62,
+            -18
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "potassium-permanganate",
+        "name": "高锰酸钾（离子晶体化学式单元）",
+        "formula": "KMnO4",
+        "description": "KMnO₄ 固体由 K⁺ 与 MnO₄⁻ 构成，不存在独立 KMnO₄ 分子。高锰酸根取四面体骨架，Mn 位于中心，四个 Mn—O 距离取 1.63 埃。为遵守本项目对金属—非金属相互作用的显示约定，Mn—O 用离子虚线表示；真实高锰酸根中的 Mn—O 具有显著共价与离域特征，不能把这一化学式单元误读为四个完全独立的离子键。K⁺ 放在 O1 外侧，与 O1 的最近邻距离取 2.80 埃，同样用虚线表示。形式电荷按离子化学式单元分配：K⁺ 为 +1、Mn 为 +7、四个 O 均为 −2，总电荷为 0；Mn 的氧化数为 +7，代数和也为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Mn1",
+            "element": "Mn",
+            "label": "锰（+7 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 7,
+            "charge": 7
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              0,
+              0,
+              1.63
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.5368,
+              0,
+              -0.5433
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.7684,
+              1.3329,
+              -0.5433
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.7684,
+              -1.3329,
+              -0.5433
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "K1",
+            "element": "K",
+            "label": "钾离子 K⁺",
+            "position": [
+              2.8,
+              0,
+              1.63
+            ],
+            "radius": 0.55,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "K1-O1",
+            "atoms": [
+              "K1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.8,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Mn1-O1",
+            "atoms": [
+              "Mn1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.63,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Mn1-O2",
+            "atoms": [
+              "Mn1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.63,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Mn1-O3",
+            "atoms": [
+              "Mn1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.63,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Mn1-O4",
+            "atoms": [
+              "Mn1",
+              "O4"
+            ],
+            "order": 1,
+            "length": 1.63,
+            "type": "ionic",
+            "style": "dashed"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "k2mno4",
+      "coefficient": 1,
+      "state": "s",
+      "color": "绿色",
+      "phenomena": "绿色锰酸钾固体生成，与黑色二氧化锰混合后宏观上常呈暗绿色或绿黑相间",
+      "testMethod": "锰酸根在强碱性水溶液中呈绿色；中学实验不要求单独分离检验",
+      "instances": [
+        {
+          "id": "k2mno4-a",
+          "position": [
+            4.5,
+            1.9,
+            0.2
+          ],
+          "rotationDeg": [
+            -8,
+            18,
+            12
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "potassium-manganate",
+        "name": "锰酸钾（离子晶体化学式单元）",
+        "formula": "K2MnO4",
+        "description": "K₂MnO₄ 固体由 2 个 K⁺ 与 1 个 MnO₄²⁻ 构成，不存在独立 K₂MnO₄ 分子。锰酸根取四面体骨架，Mn—O 距离取 1.66 埃。为遵守本项目对金属—非金属相互作用的显示约定，Mn—O 用离子虚线表示；真实锰酸根具有共价与离域特征，虚线只是化学式单元层面的相互作用示意。两个 K⁺ 分别与 O1、O2 相邻，K—O 距离分别取 2.80 和 1.80 埃，也用虚线表示。形式电荷按离子化学式单元分配：2 个 K⁺ 共 +2、Mn 为 +6、四个 O 均为 −2，总电荷为 0；2×(+1)+(+6)+4×(−2)=0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Mn1",
+            "element": "Mn",
+            "label": "锰（+6 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 6,
+            "charge": 6
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              0,
+              0,
+              1.66
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.5651,
+              0,
+              -0.5533
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.7825,
+              1.3553,
+              -0.5533
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.7825,
+              -1.3553,
+              -0.5533
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "K1",
+            "element": "K",
+            "label": "钾离子 K⁺",
+            "position": [
+              0,
+              0,
+              4.46
+            ],
+            "radius": 0.55,
+            "oxidationState": 1,
+            "charge": 1
+          },
+          {
+            "id": "K2",
+            "element": "K",
+            "label": "钾离子 K⁺",
+            "position": [
+              3.3651,
+              0,
+              -0.5533
+            ],
+            "radius": 0.55,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "K1-O1",
+            "atoms": [
+              "K1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.8,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "K2-O2",
+            "atoms": [
+              "K2",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.8,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Mn1-O1",
+            "atoms": [
+              "Mn1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.66,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Mn1-O2",
+            "atoms": [
+              "Mn1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.66,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Mn1-O3",
+            "atoms": [
+              "Mn1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.66,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Mn1-O4",
+            "atoms": [
+              "Mn1",
+              "O4"
+            ],
+            "order": 1,
+            "length": 1.66,
+            "type": "ionic",
+            "style": "dashed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mno2",
+      "coefficient": 1,
+      "state": "s",
+      "color": "黑色",
+      "phenomena": "黑色二氧化锰固体生成，不溶于水，在混合物中呈黑色颗粒或粉末",
+      "testMethod": "可用与浓盐酸共热产生黄绿色氯气的方法检验，但该操作有危险，中学课堂通常不直接进行",
+      "instances": [
+        {
+          "id": "mno2-a",
+          "position": [
+            5.5,
+            -1.7,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            24
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "manganese-dioxide",
+        "name": "二氧化锰（离子晶体化学式单元）",
+        "formula": "MnO2",
+        "description": "MnO₂ 是离子性较强的固态氧化物，不存在独立 MnO₂ 分子。本团簇取 1 个 Mn⁴⁺ 与 2 个 O²⁻，Mn—O 最近邻距离取 1.90 埃，用两根虚线表示静电作用；真实金红石型结构中每个 Mn 与 6 个 O 配位，此处只画两个最近邻作化学式单元示意。Mn 为 +4 价、两个 O 均为 −2 价，代数和为 0。该物种不写 lattice，因为 lattice 只用于单原子无键金属单质。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Mn1",
+            "element": "Mn",
+            "label": "锰（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 4,
+            "charge": 4
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              -1.9,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              1.9,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -2
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Mn1-O1",
+            "atoms": [
+              "Mn1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.9,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Mn1-O2",
+            "atoms": [
+              "Mn1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.9,
+            "type": "ionic",
+            "style": "dashed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "o2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色氧气泡从固体表面逸出，可用带火星木条检验",
+      "testMethod": "将带火星的木条伸入集气瓶，木条复燃，证明是氧气",
+      "instances": [
+        {
+          "id": "o2-a",
+          "position": [
+            0.8,
+            4.6,
+            -0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            28
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "oxygen",
+        "name": "氧气",
+        "formula": "O2",
+        "description": "双原子氧分子，O=O 双键键长 1.208 埃。每个 O 的氧化数为 0、净电荷为 0。按方程式，2 mol KMnO₄ 中的 2 mol 氧原子被氧化并结合成 1 mol O₂；其余氧保留在锰酸钾和二氧化锰中。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              -0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.208,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "加热使高锰酸钾晶格受扰，K⁺ 与高锰酸根的离子作用以及 Mn—O 键排布被打破；随后 Mn、O 原子重新分配，生成锰酸钾、二氧化锰和氧气。按 2 mol KMnO₄ 计，两侧均为 K 2、Mn 2、O 8；Mn 的 +7→+6 与 +7→+4 共得 4 mol 电子，2 mol O 的 −2→0 共失 4 mol 电子。六阶段是固态分解的教学示意，不声称对应六个经实测的基元步骤。整体放热约 282.6 kJ/mol。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "加热，晶格振动加剧",
+        "description": "两个高锰酸钾化学式单元受热，K⁺、MnO₄⁻ 在平衡位置附近振动加剧。先预热再集中加热，是为了使试管均匀受热并减少局部破裂风险。",
+        "atomRefs": [
+          "kmno4:K1",
+          "kmno4:Mn1",
+          "kmno4:O1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "K⁺ 与高锰酸根的离子作用被破坏",
+        "description": "原有离子晶格的最近邻作用被扰乱，示意为 K—O 虚线断开。真实固体中离子键无方向性，动画只选取一个化学式单元说明静电束缚被打破。",
+        "bondRefs": [
+          "kmno4:K1-O1"
+        ],
+        "atomRefs": [
+          "kmno4:K1",
+          "kmno4:O1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "高锰酸根内部 Mn—O 键排布断裂",
+        "description": "四面体高锰酸根的 Mn—O 键排布被进一步破坏，氧原子获得重新组合的机会。此处为教学示意，实际热分解涉及晶格重排与多个固体中间过程，不能理解为四根键在同一瞬间均匀断裂。",
+        "bondRefs": [
+          "kmno4:Mn1-O1",
+          "kmno4:Mn1-O2",
+          "kmno4:Mn1-O3",
+          "kmno4:Mn1-O4"
+        ],
+        "atomRefs": [
+          "kmno4:Mn1",
+          "kmno4:O1",
+          "kmno4:O2",
+          "kmno4:O3",
+          "kmno4:O4"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "锰、氧原子重组并发生电子转移",
+        "description": "1 个 Mn 由 +7 价降为 +6 价进入 K₂MnO₄，得到 1 个电子；另 1 个 Mn 由 +7 价降为 +4 价进入 MnO₂，得到 3 个电子。2 个 O 由 −2 价升为 0 价，共失去 4 个电子并结合成 O₂。得失电子相等，K 的 +1 价不变。",
+        "atomRefs": [
+          "k2mno4:Mn1",
+          "mno2:Mn1",
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "形成锰酸钾、二氧化锰和氧气",
+        "description": "K⁺ 与 MnO₄²⁻ 形成新的离子作用，锰酸根内 Mn—O 键重新排布；Mn⁴⁺ 与 O²⁻ 形成 MnO₂ 的离子作用；两个氧原子形成 O=O 双键。成键与形成新晶格放出的能量大于破坏旧结构吸收的能量，所以总反应放热。",
+        "bondRefs": [
+          "k2mno4:K1-O1",
+          "k2mno4:K2-O2",
+          "k2mno4:Mn1-O1",
+          "mno2:Mn1-O1",
+          "o2:O1-O2"
+        ],
+        "atomRefs": [
+          "k2mno4:K1",
+          "k2mno4:Mn1",
+          "mno2:Mn1",
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1300
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "氧气逸出，固体产物分离",
+        "description": "绿色锰酸钾与黑色二氧化锰留在固体中，无色氧气形成气泡逸出，用带火星木条检验可复燃。按标准生成焓，2 mol KMnO₄(s) 完全分解放热约 282.6 kJ/mol；反应虽放热，开始前仍需加热克服能垒。",
+        "atomRefs": [
+          "k2mno4:Mn1",
+          "mno2:Mn1",
+          "o2:O1"
+        ],
+        "durationMs": 1000
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-decomposition",
+      "title": "考点一：实验室制氧与分解反应",
+      "body": "高锰酸钾受热生成锰酸钾、二氧化锰和氧气：2KMnO₄ →(加热) K₂MnO₄ + MnO₂ + O₂↑。反应物一种、生成物三种，属于分解反应。\n实验室可用排水法收集氧气，因为氧气不易溶于水；也可用向上排空气法，因为氧气密度比空气略大。带火星木条复燃是氧气的重要检验方法。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "speciesId": "o2"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-experiment"
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "考点二：锰降价、氧升价，电子得失守恒",
+      "body": "按 2 mol KMnO₄ 计算：1 mol Mn 从 +7 价降为 K₂MnO₄ 中的 +6 价，得到 1 mol 电子；另 1 mol Mn 从 +7 价降为 MnO₂ 中的 +4 价，得到 3 mol 电子。锰共得 4 mol 电子。\n生成 1 mol O₂ 需要 2 mol 氧原子从 −2 价升到 0 价，每个氧原子失去 2 mol 电子，共失 4 mol 电子。K 始终为 +1 价。得失电子相等，所以这是氧化还原反应。",
+      "category": "classification",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-decomposition",
+        "k-conservation"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点三：放热反应为什么仍要加热",
+      "body": "298.15 K 标准态下，采用 ΔfH°[KMnO₄(s)] = −837.2、ΔfH°[K₂MnO₄(s)] = −1437.3、ΔfH°[MnO₂(s)] = −519.7、ΔfH°[O₂(g)] = 0 kJ/mol，可得 ΔrH° = [−1437.3 + (−519.7) + 0] − [2×(−837.2)] = −282.6 kJ/mol。\nΔH 为负，说明反应放热；但反应物必须吸收活化能才能越过能垒，所以实验仍需先加热。加热是引发和维持温度的条件，不是判断吸放热的依据。不同手册对 K₂MnO₄ 的取值可能略有差异，使用时应整组数据统一口径。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-condition",
+        "k-redox"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "破坏高锰酸钾晶格与旧键排布要吸热，先加热帮助越过能垒"
+        },
+        {
+          "phase": "form",
+          "text": "形成锰酸钾、二氧化锰与O₂会放热，净放热约282.6 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "k-experiment",
+      "title": "实验：固体加热制氧的操作顺序",
+      "body": "装置要点：试管口略向下倾斜，防止药品受潮或冷凝水倒流；试管口可塞一团棉花，防止高锰酸钾粉末进入导管。加热时先预热，再集中加热药品部位。\n用排水法收集时，应等导管口气泡连续、均匀冒出后再收集，避免混入装置中的空气；实验结束先撤出导管，再熄灭酒精灯，防止冷水倒流炸裂试管。收集后可用带火星木条检验。",
+      "category": "experiment",
+      "level": "important",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-safety",
+        "k-condition"
+      ]
+    },
+    {
+      "id": "k-condition",
+      "title": "易错点：条件写加热，不写催化剂",
+      "body": "箭头上方写「加热」，不能把加热写成催化剂。反应物是固体，生成物 K₂MnO₄ 和 MnO₂ 仍是固体，不标 ↓，也不写 precipitation；只有 O₂(g) 标 ↑ 并设置 aggregation=gas。\n热化学方程式必须标出各物质的 (s)、(g) 相态。绿色 K₂MnO₄、黑色 MnO₂ 是固体产物，不能因为看到气泡就把所有产物都写成气体。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-decomposition"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "安全：高锰酸钾是强氧化剂",
+      "body": "高锰酸钾具有强氧化性，不能与有机物、可燃物或还原性粉末随意混合；加热时可能飞溅，应使用规范装置并避免凑近观察。浓溶液有腐蚀性，操作时避免接触皮肤和眼睛。\n氧气本身不燃烧，但能强烈助燃，收集和检验时应远离明火与油脂。若高锰酸钾溶液沾到皮肤或衣物，应及时用大量水冲洗并按规定处理。",
+      "category": "safety",
+      "level": "important",
+      "anchor": {
+        "speciesId": "kmno4"
+      },
+      "relatedIds": [
+        "k-experiment",
+        "k-decomposition"
+      ]
+    },
+    {
+      "id": "k-conservation",
+      "title": "考点四：原子守恒与氧化数守恒同时核对",
+      "body": "从方程式逐项统计：左侧 K 2、Mn 2、O 8，右侧 K₂MnO₄ 提供 K 2、Mn 1、O 4，MnO₂ 提供 Mn 1、O 2，O₂ 提供 O 2，合计仍为 K 2、Mn 2、O 8。\n氧化数账也与电子账一致：锰总降 4 价、氧总升 4 价。原子守恒、电子守恒和电荷守恒是不同层次的检查，不能只检查系数就认为氧化还原分析正确。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-decomposition"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -282.6,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（2 mol KMnO₄(s) 完全分解为 1 mol K₂MnO₄(s)、1 mol MnO₂(s) 与 1 mol O₂(g)，298.15 K 标准态）",
+      "note": "由标准生成焓核算：ΔrH° = (−1437.3 + (−519.7) + 0) − (2×(−837.2)) = −282.6 kJ/mol。O₂(g) 是单质参考态，标准生成焓取 0。K₂MnO₄ 采用与题给 ΔH 对齐的统一表值；不同数据源若给出略有差异的数值，应把生成焓与 ΔH 整套同步更新，不能只改其中一个。实际加热温度下 ΔH 会略有变化，中学计算不作修正。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 200,
+        "unit": "kJ/mol",
+        "basis": "正反应 2KMnO₄(s) → K₂MnO₄(s) + MnO₂(s) + O₂(g)，与 reactionHeat 同口径",
+        "note": "教学示意值，不是实验测定的单一基元反应活化能。固态分解的表观能垒受粒径、升温速率和热传递影响，此处用高于反应物能量的正向曲线表达「先加热才能明显分解」。"
+      },
+      "reverse": {
+        "value": 482.6,
+        "unit": "kJ/mol",
+        "basis": "逆反应 K₂MnO₄(s) + MnO₂(s) + O₂(g) → 2KMnO₄(s)，与正向曲线同口径",
+        "note": "由 ΔH = Ea(正) − Ea(逆) 得 482.6 = 200.0 − (−282.6) kJ/mol，仅用于保持示意曲线自洽，不代表逆反应的实测能垒。"
+      }
+    },
+    "curves": [
+      {
+        "id": "kmno4-heat",
+        "label": "按方程式计量数：2 mol KMnO₄(s) 分解，能垒为教学示意",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：2 mol KMnO₄(s)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.38,
+            "energy": 200,
+            "label": "过渡态（示意）：晶格受扰、旧键排布被打破，Ea(正) ≈ 200 kJ/mol",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -282.6,
+            "label": "生成物：K₂MnO₄(s) + MnO₂(s) + O₂(g)，总能量低 282.6 kJ/mol",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "紫黑色固体逐渐变为绿色与黑色混合物，无色氧气泡逸出，带火星木条复燃；反应总体放热。",
+    "source": "标准生成焓采用统一表值：KMnO₄(s) −837.2、K₂MnO₄(s) −1437.3、MnO₂(s) −519.7、O₂(g) 0 kJ/mol，故 ΔrH° = −282.6 kJ/mol。结构参数：MnO₄⁻ 的 Mn—O 约 1.63 埃、MnO₄²⁻ 的 Mn—O 约 1.66 埃、MnO₂ 的 Mn—O 约 1.90 埃、O=O 1.208 埃；K—O 为化学式单元最近邻示意值。bondLedger 留空，因为离子晶体、共振含氧酸根与晶格能不能用孤立气相键能完整分账，反应热统一用标准生成焓核算。活化能为教学示意值。"
+  }
+}

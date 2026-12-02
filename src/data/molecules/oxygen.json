@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": "oxygen",
+  "name": "氧气",
+  "formula": "O2",
+  "description": "氧气分子由两个氧原子通过 O=O 双键结合，通常条件下为无色气体，液氧呈淡蓝色。",
+  "units": "angstrom",
+  "netCharge": 0,
+  "atomDefaults": {"radius": 0.38},
+  "bondDefaults": {"radius": 0.08},
+  "atoms": [
+    {"id":"O1","element":"O","label":"氧","position":[-0.605,0,0],"oxidationState":0,"charge":0},
+    {"id":"O2","element":"O","label":"氧","position":[0.605,0,0],"oxidationState":0,"charge":0}
+  ],
+  "bonds": [
+    {"id":"O1-O2","atoms":["O1","O2"],"order":2,"type":"covalent","style":"solid","length":1.21}
+  ]
+}

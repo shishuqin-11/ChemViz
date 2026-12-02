@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 2,
+  "id": "carbon-cuo",
+  "name": "碳与氧化铜高温反应",
+  "equation": "C + 2CuO → 2Cu + CO₂↑",
+  "wordEquation": "碳 + 氧化铜 →（高温）铜 + 二氧化碳",
+  "thermochemicalEquation": "C(s) + 2CuO(s) = 2Cu(s) + CO₂(g)  ΔH = −83.1 kJ/mol",
+  "description": "木炭粉与黑色氧化铜粉末混合后高温加热，黑色粉末逐渐出现紫红色铜，生成的无色气体能使澄清石灰水变浑浊。氧化铜中的铜由 +2 价降为 0 价，被还原；碳由 0 价升为 +4 价，被氧化，因此碳是还原剂，氧化铜是氧化剂。该反应由一种单质与一种化合物生成另一种单质和另一种化合物，属于置换反应，同时也是氧化还原反应。按方程式每 1 mol 碳与 2 mol 氧化铜完全反应，生成 2 mol 铜和 1 mol 二氧化碳；298 K 标准态下放热约 83.1 kJ。",
+  "macroscopic": {
+    "reactants": "黑色木炭粉与黑色氧化铜粉末混合均匀，装入试管后用酒精喷灯或高温炉加热",
+    "products": "黑色粉末中逐渐出现紫红色铜，生成的无色气体通入澄清石灰水后使其变浑浊；冷却后可见红色金属铜"
+  },
+  "categories": [
+    "displacement",
+    "redox"
+  ],
+  "grade": "both",
+  "tags": [
+    "木炭还原氧化铜",
+    "置换反应",
+    "氧化还原",
+    "还原剂",
+    "铜",
+    "二氧化碳检验"
+  ],
+  "conditions": {
+    "labels": [
+      "高温"
+    ],
+    "temperatureText": "高温加热，通常用酒精喷灯或高温炉；具体温度随原料粒径、接触情况和装置而变",
+    "energyInput": "高温提供反应所需能量，碳在反应中被氧化",
+    "note": "混合物应研磨并混匀以增大接触面积。生成的铜在高温下也可能继续与氧气反应，实验应尽量减少空气干扰。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "carbon",
+      "coefficient": 1,
+      "state": "s",
+      "color": "黑色",
+      "phenomena": "黑色木炭粉在反应中被氧化为二氧化碳，是还原剂",
+      "scenePosition": [
+        -2.8,
+        0.8,
+        0
+      ],
+      "instances": [
+        {
+          "id": "carbon-a",
+          "position": [
+            -2.8,
+            0.8,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            15,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "carbon",
+        "name": "碳（单质）",
+        "formula": "C",
+        "description": "固态非金属单质，以碳原子示意。反应中碳由 0 价升到 CO₂ 中的 +4 价，失去 4 个电子，被氧化，是还原剂。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳（0 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cuo",
+      "coefficient": 2,
+      "state": "s",
+      "color": "黑色",
+      "phenomena": "黑色氧化铜被碳还原，铜元素由 +2 价降为 0 价",
+      "scenePosition": [
+        -1.6,
+        -0.6,
+        0
+      ],
+      "instances": [
+        {
+          "id": "cuo-a",
+          "position": [
+            -1.55,
+            0.8,
+            -0.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "cuo-b",
+          "position": [
+            -1,
+            -0.8,
+            0.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            180
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-oxide",
+        "name": "氧化铜（化学式单元）",
+        "formula": "CuO",
+        "description": "黑色离子晶体，固态以 Cu²⁺ 与 O²⁻ 的晶格存在，不存在独立 CuO 分子。此处取一个 Cu—O 最近邻单元，用虚线表示离子作用，距离取 1.95 埃；铜为 +2 价、氧为 −2 价。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cu1",
+            "element": "Cu",
+            "label": "铜离子（+2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 2,
+            "charge": 2
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧离子（−2 价）",
+            "position": [
+              1.95,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Cu1-O1",
+            "atoms": [
+              "Cu1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.95,
+            "type": "ionic",
+            "style": "dashed"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "cu",
+      "coefficient": 2,
+      "state": "s",
+      "lattice": {
+        "preset": "cu-fcc",
+        "cells": [
+          2,
+          2,
+          2
+        ],
+        "span": 1.25
+      },
+      "color": "紫红色",
+      "phenomena": "紫红色金属铜生成后向下沉降，铜由 +2 价还原为 0 价",
+      "scenePosition": [
+        2,
+        -2.35,
+        0
+      ],
+      "instances": [
+        {
+          "id": "cu-a",
+          "position": [
+            -0.4,
+            -2.35,
+            0.9
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            20
+          ]
+        },
+        {
+          "id": "cu-b",
+          "position": [
+            4.4,
+            -2.35,
+            -0.9
+          ],
+          "rotationDeg": [
+            0,
+            20,
+            40
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-metal",
+        "name": "铜（金属单质）",
+        "formula": "Cu",
+        "description": "固态金属铜，用面心立方晶格表示金属键，而不是共价键。Cu 由氧化铜中的 +2 价得到电子变为 0 价，2 mol CuO 生成 2 mol Cu。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cu1",
+            "element": "Cu",
+            "label": "铜（0 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.56,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "co2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "生成无色二氧化碳气体，能使澄清石灰水变浑浊",
+      "testMethod": "将气体通入澄清石灰水，石灰水变浑浊，证明生成了二氧化碳",
+      "scenePosition": [
+        2.6,
+        1.1,
+        -0.2
+      ],
+      "instances": [
+        {
+          "id": "co2-a",
+          "position": [
+            2.3,
+            1.3,
+            -0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "carbon-dioxide",
+        "name": "二氧化碳",
+        "formula": "CO2",
+        "description": "直线形分子 O=C=O，键角 180°，C=O 键长 1.161 埃。碳由 0 价升为 +4 价，氧来自氧化铜并保持 −2 价；分子对称，整体不显电性。",
+        "units": "angstrom",
+        "bondAngleDegrees": 180,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -1.161,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.161,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-O1",
+            "atoms": [
+              "C1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.161,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O2",
+            "atoms": [
+              "C1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.161,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "高温下碳与氧化铜接触，CuO 中的 Cu—O 离子作用被破坏，氧与碳结合成 CO₂，铜离子得到电子成为金属铜。2 mol CuO 提供 2 mol Cu 与 2 mol O，其中 1 mol C 与 2 mol O 生成 1 mol CO₂，另有 2 mol Cu 生成；C 1、Cu 2、O 2 全部守恒。碳失 4 mol 电子，2 mol Cu²⁺ 共得 4 mol 电子，电子得失守恒。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "approach｜碳与氧化铜粉末接触",
+        "description": "研磨并混匀的碳与氧化铜在高温下紧密接触，增大反应界面。此阶段主要是靠近，尚未发生明显电子转移。",
+        "atomRefs": [
+          "carbon:C1",
+          "cuo:Cu1",
+          "cuo:O1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "stretch｜Cu—O 离子作用被削弱",
+        "description": "高温使晶格振动加剧，碳与氧接触处的 Cu—O 作用逐渐削弱、距离拉大；为氧转移和铜离子还原创造条件。",
+        "bondRefs": [
+          "cuo:Cu1-O1"
+        ],
+        "atomRefs": [
+          "cuo:Cu1",
+          "cuo:O1",
+          "carbon:C1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "break｜CuO 的离子晶格被破坏",
+        "description": "CuO 中 Cu—O 离子作用断开，氧与碳结合，铜离子获得电子被还原。2 mol CuO 最终生成 2 mol Cu，晶格破坏和后续成键的能量变化统一计入生成焓账。",
+        "bondRefs": [
+          "cuo:Cu1-O1"
+        ],
+        "atomRefs": [
+          "cuo:Cu1",
+          "cuo:O1",
+          "carbon:C1",
+          "cu:Cu1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "rearrange｜碳与氧结合，铜离子还原",
+        "description": "碳由 0 价升到 +4 价，失去 4 个电子；2 个 Cu²⁺各得到 2 个电子，共得到 4 个电子，变为 0 价铜原子。氧仍为 −2 价，与碳形成 CO₂。",
+        "atomRefs": [
+          "carbon:C1",
+          "cuo:Cu1",
+          "co2:C1",
+          "co2:O1",
+          "co2:O2",
+          "cu:Cu1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "form｜形成 CO₂ 分子和金属铜",
+        "description": "碳与氧形成 2 根 C=O 双键，生成直线形 CO₂；铜原子聚集成金属铜晶格。生成 1 mol CO₂ 与 2 mol Cu，原子种类和数目不变。",
+        "bondRefs": [
+          "co2:C1-O1",
+          "co2:C1-O2"
+        ],
+        "atomRefs": [
+          "co2:C1",
+          "co2:O1",
+          "co2:O2",
+          "cu:Cu1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "separate｜二氧化碳逸出，铜留下",
+        "description": "CO₂ 作为气体逸出，可使澄清石灰水变浑浊；生成的紫红色铜晶格向下沉降并留在固体中，不再悬浮在反应区。按方程式碳与氧化铜完全反应，总质量、电子得失和元素组成均守恒。",
+        "atomRefs": [
+          "co2:C1",
+          "cu:Cu1"
+        ],
+        "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+      {
+        "id": "k-reduction",
+        "title": "木炭还原氧化铜",
+        "body": "碳与氧化铜在高温下反应：C + 2CuO → 2Cu + CO₂↑。黑色氧化铜被还原为紫红色铜，同时生成能使澄清石灰水变浑浊的二氧化碳。\n该反应说明碳具有还原性，常用于冶炼金属；但并非所有金属氧化物都能被碳还原，要看金属活动性和反应条件。",
+        "category": "concept",
+        "level": "core",
+        "anchor": {
+          "speciesId": "cuo"
+        },
+        "relatedIds": [
+          "k-redox",
+          "k-type"
+        ],
+        "bubbles": [
+          {
+            "phase": "approach",
+            "text": "碳与氧化铜充分接触，高温使反应界面附近晶格振动加剧"
+          },
+          {
+            "phase": "stretch",
+            "text": "Cu—O 离子作用被削弱，为氧转移和铜离子还原创造条件"
+          },
+          {
+            "phase": "break",
+            "text": "CuO 晶格被破坏：铜离子得电子，碳被氧化"
+          },
+          {
+            "phase": "rearrange",
+            "text": "碳由 0 价升到 +4 价；2 个 Cu²⁺各得 2 个电子变为铜"
+          },
+          {
+            "phase": "form",
+            "text": "形成 CO₂ 的 2 根 C=O 键，同时生成金属铜"
+          },
+          {
+            "phase": "separate",
+            "text": "CO₂ 逸出使石灰水变浑浊，紫红色铜晶格向下沉降并留在固体中"
+          }
+        ]
+      },
+      {
+        "id": "k-redox",
+        "title": "氧化剂、还原剂与电子转移",
+        "body": "碳由 0 价升到 +4 价，失去 4 个电子，被氧化，是还原剂；氧化铜中的铜由 +2 价降到 0 价，得到电子，被还原，氧化铜是氧化剂。\n按方程式每 1 mol 碳参加反应转移 4 mol 电子，恰好使 2 mol Cu²⁺还原为 2 mol Cu。氧化反应与还原反应同时发生，电子得失总数相等。",
+        "category": "classification",
+        "level": "core",
+        "anchor": {
+          "stepId": "s4"
+        },
+        "relatedIds": [
+          "k-reduction",
+          "k-type",
+          "k-energy"
+        ]
+      },
+      {
+        "id": "k-type",
+        "title": "反应类型：置换反应与氧化还原",
+        "body": "反应物是一种单质（C）和一种化合物（CuO），生成物是另一种单质（Cu）和另一种化合物（CO₂），符合置换反应的特征。\n同时碳、铜元素的化合价发生变化，所以也是氧化还原反应。基本反应类型与是否氧化还原是不同分类维度，不能互相排斥。",
+        "category": "classification",
+        "level": "important",
+        "anchor": {
+          "stepId": "s1"
+        },
+        "relatedIds": [
+          "k-reduction",
+          "k-redox"
+        ]
+      },
+      {
+        "id": "k-energy",
+        "title": "能量：放热反应与高温条件",
+        "body": "298 K 标准态下：C(s) + 2CuO(s) = 2Cu(s) + CO₂(g)，ΔH = −83.1 kJ/mol。由生成焓核算：ΔrH° = [0 + (−393.5)] − [0 + 2 × (−155.2)] = −83.1 kJ/mol。\n反应放热，但仍需要高温引发和维持一定反应速率，说明\"需要加热\"不等于\"吸热\"。判断吸放热应看 ΔH 的正负，而不是看反应条件。",
+        "category": "law",
+        "level": "important",
+        "grade": "senior",
+        "anchor": {
+          "stepId": "s5"
+        },
+        "relatedIds": [
+          "k-redox",
+          "k-type"
+        ],
+        "bubbles": [
+          {
+            "phase": "approach",
+            "text": "反应虽放热，但高温用于克服动力学障碍并加快反应"
+          },
+          {
+            "phase": "stretch",
+            "text": "破坏 CuO 晶格需要能量，不能只凭高温判断反应吸热"
+          },
+          {
+            "phase": "break",
+            "text": "晶格破坏吸热，同时伴随电子转移和氧碳结合"
+          },
+          {
+            "phase": "rearrange",
+            "text": "原子重新组合，总原子数不变：C 1、Cu 2、O 2"
+          },
+          {
+            "phase": "form",
+            "text": "成键和形成铜晶格放热，总反应 ΔH = −83.1 kJ/mol"
+          },
+          {
+            "phase": "separate",
+            "text": "气体逸出后仍需适当维持高温；放热不等于无需加热"
+          }
+        ]
+      },
+      {
+        "id": "k-test",
+        "title": "实验现象与二氧化碳检验",
+        "body": "现象：黑色粉末中逐渐出现紫红色固体，生成气体通入澄清石灰水后变浑浊。石灰水变浑浊是因为生成了不溶于水的碳酸钙：CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O。\n若继续通入过量二氧化碳，浑浊又会变清，因为碳酸钙转化为可溶的碳酸氢钙：CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂。",
+        "category": "experiment",
+        "level": "important",
+        "anchor": {
+          "speciesId": "co2"
+        },
+        "relatedIds": [
+          "k-reduction",
+          "k-safety"
+        ]
+      },
+      {
+        "id": "k-safety",
+        "title": "安全与操作",
+        "body": "反应需要高温，应使用规范加热设备并防止烫伤。生成的铜在高温下易与空气中的氧气接触，实验装置和操作应尽量减少空气干扰。\n二氧化碳本身不燃烧，但高浓度时可能造成窒息；澄清石灰水有腐蚀性，避免接触眼睛和皮肤。实验结束先按规范停止加热和冷却，再处理固体和废液。",
+        "category": "safety",
+        "level": "extension",
+        "anchor": {
+          "stepId": "s6"
+        },
+        "relatedIds": [
+          "k-test",
+          "k-energy"
+        ]
+      }
+    ],
+    "energy": {
+      "flow": "exothermic",
+      "reactionHeat": {
+        "value": -83.1,
+        "unit": "kJ/mol",
+        "basis": "1 mol 反应进度（1 mol C 与 2 mol CuO 完全反应，生成 2 mol Cu 和 1 mol CO₂，298 K 标准态）",
+        "note": "由标准生成焓核算：ΔrH° = [2ΔfH°(Cu,s) + ΔfH°(CO₂,g)] − [ΔfH°(C,s) + 2ΔfH°(CuO,s)] = 0 + (−393.5) − 0 − 2 × (−155.2) = −83.1 kJ/mol。C、Cu 为单质参考态，生成焓记 0。不同手册的 CuO 与 CO₂ 表值会有小数差异，数值在 −83 kJ/mol 左右。"
+      },
+      "activationEnergy": {
+        "uncatalyzed": {
+          "value": 120,
+          "unit": "kJ/mol",
+          "basis": "正反应 C + 2CuO → 2Cu + CO₂",
+          "note": "教学示意值，用于表达高温条件与动力学能垒，不参与定量计算；实际表观活化能随原料粒径、接触面积和升温速率变化。"
+        },
+        "reverse": {
+          "value": 203.1,
+          "unit": "kJ/mol",
+          "basis": "逆反应 2Cu + CO₂ → C + 2CuO（仅作能量账对照）",
+          "note": "按 ΔH = Ea(正) − Ea(逆) = 120 − 203.1 = −83.1 kJ/mol 给出，与反应热口径一致。"
+        }
+      },
+      "curves": [
+        {
+          "id": "carbon-cuo",
+          "label": "碳还原氧化铜的教学能量曲线（按方程式计量数）",
+          "isDefault": true,
+          "points": [
+            {
+              "progress": 0,
+              "energy": 0,
+              "label": "反应物：1 mol C(s) + 2 mol CuO(s)"
+            },
+            {
+              "progress": 0.4,
+              "energy": 120,
+              "label": "过渡态（示意）：CuO 晶格破坏与界面电子转移"
+            },
+            {
+              "progress": 1,
+              "energy": -83.1,
+              "label": "生成物：2 mol Cu(s) + 1 mol CO₂(g)，总能量降低 83.1 kJ/mol"
+            }
+          ]
+        }
+      ],
+      "bondLedger": [],
+      "observation": "黑色混合物加热后出现紫红色铜，生成气体使澄清石灰水变浑浊；反应放热，但需高温引发并维持适当反应速率。",
+      "source": "标准生成焓采用普通化学通用值：ΔfH°(CuO,s) = −155.2 kJ/mol，ΔfH°(CO₂,g) = −393.5 kJ/mol；C(s)、Cu(s) 为单质参考态生成焓 0。CO₂ 的 C=O 键长 1.161 埃、直线形 180°，CuO 中 Cu—O 最近邻距离约 1.95 埃为结构数据。活化能和能量曲线为教学示意，不用于定量计算；bondLedger 为空，因为固相晶格能与共价键能不能简单分账，反应热以生成焓核算为准。"
+    }
+}

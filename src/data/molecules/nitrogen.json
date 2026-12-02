@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": "nitrogen",
+  "name": "氮气",
+  "formula": "N2",
+  "description": "氮气分子由两个氮原子通过 N≡N 三键结合，通常条件下为无色气体，化学性质较稳定。",
+  "units": "angstrom",
+  "netCharge": 0,
+  "atomDefaults": {"radius": 0.36},
+  "bondDefaults": {"radius": 0.08},
+  "atoms": [
+    {"id":"N1","element":"N","label":"氮","position":[-0.55,0,0],"oxidationState":0,"charge":0},
+    {"id":"N2","element":"N","label":"氮","position":[0.55,0,0],"oxidationState":0,"charge":0}
+  ],
+  "bonds": [
+    {"id":"N1-N2","atoms":["N1","N2"],"order":3,"type":"covalent","style":"solid","length":1.10}
+  ]
+}

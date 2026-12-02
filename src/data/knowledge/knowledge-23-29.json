@@ -1,0 +1,1593 @@
+[
+  {
+    "id": "k23-s01",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第1项：能与氢气加成的结构",
+    "summary": "苯环、碳碳双键 C=C、碳碳叁键 C≡C 以及醛、酮中的羰基 C=O 都能在适宜催化剂作用下与 H₂ 加成。苯环加氢生成环己烷，烯烃和炔烃分别生成烷烃，醛、酮的羰基加氢生成醇；必须结合具体结构判断，不能把“含 C=O”一律视为可加氢。",
+    "source": {"page": 12, "excerpt": "能与氢气加成的：苯环结构、C=C、C≡C、C=O。"},
+    "tags": ["有机", "加成", "规律"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {"id": "n1", "label": "苯环"},
+        {"id": "n2", "label": "C=C"},
+        {"id": "n3", "label": "C≡C"},
+        {"id": "n4", "label": "醛、酮中的 C=O"}
+      ],
+      "equations": [
+        "C6H6 + 3H2 --Ni，加热--> C6H12",
+        "CH2=CH2 + H2 --Ni，加热--> CH3CH3",
+        "CH≡CH + 2H2 --Ni，加热--> CH3CH3",
+        "CH3CHO + H2 --Ni，加热--> CH3CH2OH"
+      ]
+    }
+  },
+  {
+    "id": "k23-s02",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第1项例外：酯基和羧基中的 C=O 不加氢",
+    "summary": "酯基 R—C(=O)—O—R′ 和羧基 —C(=O)—OH 虽然也含 C=O，但在中学所讨论的催化加氢范围内，它们的碳氧双键不发生普通加氢反应。判断时先辨认完整官能团，不能只凭一个羰基符号下结论。",
+    "source": {"page": 12, "excerpt": "（酯基和羧基中的 C=O 双键不发生加成）"},
+    "tags": ["有机", "官能团", "易错"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {"id": "n1", "label": "醛、酮 R—C(=O)—H/R：可加氢"},
+        {"id": "n2", "label": "酯 R—C(=O)—O—R′：此处不加氢"},
+        {"id": "n3", "label": "羧酸 R—C(=O)—OH：此处不加氢"}
+      ],
+      "edges": ["n1>n2>同含羰基但官能团不同", "n2>n3>均不能按醛酮羰基判断"]
+    }
+  },
+  {
+    "id": "k23-s03",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第2项：能与 NaOH 反应的官能团",
+    "summary": "羧基 —COOH、酚羟基 —OH 和酯基 —COO— 都能与 NaOH 反应。羧酸和酚分别发生中和生成羧酸钠和酚钠；酯在碱性条件下水解生成羧酸盐和醇。醇羟基通常不与 NaOH 发生明显反应。",
+    "source": {"page": 12, "excerpt": "能与 NaOH 反应的：—COOH、酚—OH、酯—COO—。"},
+    "tags": ["有机", "官能团", "酸碱反应"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {"id": "n1", "label": "—COOH / 酚—OH / —COO—"},
+        {"id": "n2", "label": "羧酸盐 / 酚盐 / 羧酸盐＋醇"}
+      ],
+      "edges": ["n1>n2>与 NaOH 反应"],
+      "equations": [
+        "RCOOH + NaOH → RCOONa + H2O",
+        "ArOH + NaOH → ArONa + H2O",
+        "RCOOR′ + NaOH → RCOONa + R′OH"
+      ]
+    }
+  },
+  {
+    "id": "k23-s04",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第3项：能与 NaHCO₃ 反应的官能团",
+    "summary": "在中学常见有机物中，羧基 —COOH 能与 NaHCO₃ 反应并放出 CO₂；酚羟基酸性较弱，不能与 NaHCO₃ 反应。因此可用 NaHCO₃ 检验羧酸，但不能把“与 NaOH 反应”误当作“与 NaHCO₃ 反应”。",
+    "source": {"page": 12, "excerpt": "能与 NaHCO₃ 反应的：—COOH。"},
+    "tags": ["有机", "官能团", "鉴别"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "RCOOH"}, {"id": "n2", "label": "RCOONa＋CO₂↑＋H₂O"}],
+      "edges": ["n1>n2>NaHCO₃"],
+      "equations": ["RCOOH + NaHCO3 → RCOONa + CO2↑ + H2O"]
+    }
+  },
+  {
+    "id": "k23-s05",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第4项：能与金属 Na 反应的官能团",
+    "summary": "羧基、醇羟基和酚羟基都能与金属 Na 反应，羟基上的氢被置换并放出 H₂。三类物质生成的分别是羧酸钠、醇钠和酚钠；没有活泼羟基的醚、酯等通常不与 Na 反应。",
+    "source": {"page": 12, "excerpt": "能与 Na 反应的：—COOH、醇—OH、酚—OH。"},
+    "tags": ["有机", "官能团", "钠"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "羧基、醇羟基、酚羟基"}, {"id": "n2", "label": "相应钠盐＋H₂↑"}],
+      "edges": ["n1>n2>金属 Na"],
+      "equations": [
+        "2RCOOH + 2Na → 2RCOONa + H2↑",
+        "2ROH + 2Na → 2RONa + H2↑",
+        "2ArOH + 2Na → 2ArONa + H2↑"
+      ]
+    }
+  },
+  {
+    "id": "k23-s06",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第5项：能发生加聚反应的物质",
+    "summary": "烯烃、二烯烃、乙炔、苯乙烯以及烯烃和二烯烃的衍生物，只要含有可参与加聚的不饱和键，就能由单体相互加成形成高分子。苯乙烯因同时含苯环和乙烯基，加聚发生在乙烯基的 C=C 上，苯环保留。",
+    "source": {"page": 12, "excerpt": "烯烃、二烯烃、乙炔、苯乙烯、烯烃和二烯烃的衍生物。"},
+    "tags": ["有机", "加聚", "高分子"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {"id": "n1", "label": "烯烃/二烯烃/乙炔/苯乙烯及其衍生物"},
+        {"id": "n2", "label": "加聚高分子"}
+      ],
+      "edges": ["n1>n2>不饱和键相互加成"],
+      "equations": [
+        "n CH2=CH2 → [-CH2-CH2-]n",
+        "n C6H5CH=CH2 → [-CH(C6H5)-CH2-]n"
+      ]
+    }
+  },
+  {
+    "id": "k23-s07",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第6项：银镜反应及新制 Cu(OH)₂ 的补充对象",
+    "summary": "含醛基 —CHO 的醛 R—CHO 都能发生银镜反应；甲酸、甲酸盐和甲酸某酯本身具有H—C(=O)—结构，可直接被氧化，无须先转化为醛。新制 Cu(OH)₂ 除与上述可氧化物质反应外，还会与甲酸、乙酸、丙酸、盐酸、硫酸、氢氟酸等酸性物质发生中和；现象和反应本质不能混淆。",
+    "source": {"page": 12, "excerpt": "凡是分子中有醛基（—CHO）的物质均能发生银镜反应。"},
+    "tags": ["有机", "醛基", "银镜反应"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {"id": "n1", "label": "醛/甲酸/甲酸盐/甲酸酯"},
+        {"id": "n2", "label": "银镜或 Cu₂O 砖红色沉淀"},
+        {"id": "n3", "label": "较强酸：中和 Cu(OH)₂"}
+      ],
+      "edges": ["n1>n2>氧化", "n3>n2>酸碱中和"],
+      "equations": [
+        "RCHO + 2[Ag(NH3)2]OH → RCOONH4 + 2Ag↓ + 3NH3 + H2O",
+        "RCHO + 2Cu(OH)2 --△--> RCOOH + Cu2O↓ + 2H2O"
+      ]
+    }
+  },
+  {
+    "id": "k23-s08",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（有机1）：不饱和烃",
+    "summary": "烯烃、炔烃、二烯烃和苯乙烯等不饱和烃可使溴水褪色，本质是 Br₂ 加到不饱和键上，通常生成加成产物。褪色本身只能说明溴被消耗，具体产物要按各类不饱和键判断。",
+    "source": {"page": 13, "excerpt": "不饱和烃（烯烃、炔烃、二烯烃、苯乙烯等）。"},
+    "tags": ["有机", "溴水", "加成"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "C=C / C≡C"}, {"id": "n2", "label": "溴代加成产物"}],
+      "edges": ["n1>n2>Br₂ 加成，溴水褪色"],
+      "equations": ["CH2=CH2 + Br2 → CH2Br-CH2Br"]
+    }
+  },
+  {
+    "id": "k23-s09",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（有机2）：不饱和烃衍生物",
+    "summary": "烯醇、烯醛、油酸、油酸盐、油酸某酯以及油等含不饱和键的衍生物，可与溴水发生加成反应而褪色。应把分子中的 C=C/C≡C 与羧基、酯基等基团区分开，反应主要发生在不饱和碳碳键上。",
+    "source": {"page": 13, "excerpt": "不饱和烃的衍生物（烯醇、烯醛、油酸、油酸盐、油酸某酯、油等）。"},
+    "tags": ["有机", "溴水", "不饱和衍生物"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "含 C=C/C≡C 的衍生物"}, {"id": "n2", "label": "加成产物，溴水褪色"}],
+      "edges": ["n1>n2>Br₂ 加成"],
+      "equations": ["CH2=CHCOOH + Br2 → CH2Br-CHBrCOOH"]
+    }
+  },
+  {
+    "id": "k23-s10",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（有机3）：石油产品",
+    "summary": "裂化气、裂解气和裂化汽油含烯烃等不饱和成分，能使溴水褪色。直馏汽油主要含烷烃，不能与裂化汽油一概而论；鉴别对象应明确石油产品的加工方式和不饱和成分。",
+    "source": {"page": 13, "excerpt": "石油产品（裂化气、裂解气、裂化汽油等）。"},
+    "tags": ["有机", "溴水", "石油"],
+    "visual": {
+      "type": "concept",
+      "nodes": [
+        {"id": "n1", "label": "裂化气/裂解气/裂化汽油"},
+        {"id": "n2", "label": "含不饱和烃"},
+        {"id": "n3", "label": "Br₂ 加成，褪色"}
+      ],
+      "edges": ["n1>n2>组成", "n2>n3>反应"]
+    }
+  },
+  {
+    "id": "k23-s11",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（有机4）：苯酚及其同系物",
+    "summary": "苯酚及其同系物可与浓溴水发生取代，生成三溴苯酚类白色沉淀，同时使溴水褪色。该现象与烯烃的加成褪色不同；苯环上酚羟基的邻、对位定位作用决定了取代位置。",
+    "source": {"page": 13, "excerpt": "苯酚及其同系物（因为能与溴水取代而生成三溴酚类沉淀）。"},
+    "tags": ["有机", "溴水", "苯酚"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "C6H5OH"}, {"id": "n2", "label": "2,4,6-三溴苯酚白色沉淀"}],
+      "edges": ["n1>n2>浓溴水，取代"],
+      "equations": ["C6H5OH + 3Br2 → C6H2Br3OH↓ + 3HBr"]
+    }
+  },
+  {
+    "id": "k23-s12",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（有机5）：含醛基化合物",
+    "summary": "含醛基的化合物可被溴水氧化，醛基转变为羧基，溴水随之褪色。此过程属于氧化反应，不应与不饱和键的加成反应归为同一类。",
+    "source": {"page": 13, "excerpt": "含醛基的化合物。"},
+    "tags": ["有机", "溴水", "氧化"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "RCHO"}, {"id": "n2", "label": "RCOOH＋2HBr"}],
+      "edges": ["n1>n2>Br₂/H₂O 氧化"],
+      "equations": ["RCHO + Br2 + H2O → RCOOH + 2HBr"]
+    }
+  },
+  {
+    "id": "k23-s13",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（有机6）：天然橡胶",
+    "summary": "天然橡胶是聚异戊二烯，结构单元为 [—CH₂—C(CH₃)=CH—CH₂—]n，分子链中仍保留 C=C，因此能与 Br₂ 加成而使溴水褪色。不能因它是高分子就认为已经饱和。",
+    "source": {"page": 13, "excerpt": "天然橡胶（聚异戊二烯）。"},
+    "tags": ["有机", "溴水", "天然橡胶"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [{"id": "n1", "label": "[-CH2-C(CH3)=CH-CH2-]n"}, {"id": "n2", "label": "链中 C=C 与 Br₂ 加成"}],
+      "edges": ["n1>n2>溴水褪色"]
+    }
+  },
+  {
+    "id": "k23-s14",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（无机1）：−2 价硫",
+    "summary": "H₂S 及硫化物中的硫为 −2 价，可被 Br₂ 氧化，常生成硫单质而使溴水褪色。H₂S 被氧化时生成淡黄色硫沉淀；硫化物则按具体种类写出相应金属盐或离子方程式。",
+    "source": {"page": 13, "excerpt": "−2 价硫（H₂S 及硫化物）。"},
+    "tags": ["无机", "溴水", "硫"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "H₂S / S²⁻（S 为 −2 价）"}, {"id": "n2", "label": "S 单质＋溴离子"}],
+      "edges": ["n1>n2>Br₂ 氧化"],
+      "equations": ["H2S + Br2 → 2HBr + S↓"]
+    }
+  },
+  {
+    "id": "k23-s15",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（无机2）：+4 价硫",
+    "summary": "SO₂、H₂SO₃ 及亚硫酸盐中的硫为 +4 价，可被 Br₂ 氧化为 +6 价的硫酸根，因此能使溴水褪色。该过程属于氧化还原反应，不是 SO₂ 使品红褪色的漂白机理。",
+    "source": {"page": 13, "excerpt": "+4 价硫（SO₂、H₂SO₃ 及亚硫酸盐）。"},
+    "tags": ["无机", "溴水", "硫"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "SO₂/H₂SO₃/SO₃²⁻"}, {"id": "n2", "label": "SO₄²⁻/H₂SO₄"}],
+      "edges": ["n1>n2>Br₂ 氧化，硫由 +4 升至 +6"],
+      "equations": ["SO2 + Br2 + 2H2O → H2SO4 + 2HBr"]
+    }
+  },
+  {
+    "id": "k23-s16",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（无机3）：+2 价铁",
+    "summary": "Fe²⁺ 可被 Br₂ 氧化为 Fe³⁺，使溴水变色或褪色。FeI₂ 与足量 Br₂ 反应时，Fe²⁺ 和 I⁻ 都可被氧化，不能只写铁的转化；三条原图方程式均应保留。",
+    "source": {"page": 13, "excerpt": "+2 价铁：6FeSO₄＋3Br₂＝2Fe₂(SO₄)₃＋2FeBr₃……"},
+    "tags": ["无机", "溴水", "铁"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "Fe²⁺"}, {"id": "n2", "label": "Fe³⁺"}],
+      "edges": ["n1>n2>Br₂ 氧化"],
+      "equations": [
+        "6FeSO4 + 3Br2 → 2Fe2(SO4)3 + 2FeBr3",
+        "6FeCl2 + 3Br2 → 4FeCl3 + 2FeBr3",
+        "2FeI2 + 3Br2 → 2FeBr3 + 2I2"
+      ]
+    }
+  },
+  {
+    "id": "k23-s17",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（无机4）：Zn、Mg 等活泼金属",
+    "summary": "Zn、Mg 等活泼金属可与溴水中的溴反应而使其褪色。原图以 Mg 与 Br₂ 在水存在下生成 MgBr₂ 表示主反应，并指出还有 Mg 与 H⁺、Mg 与 HBrO 的反应；不能把活泼金属只列为与 Br₂ 分子反应。",
+    "source": {"page": 13, "excerpt": "Zn、Mg 等单质，如 Mg＋Br₂（水）→ MgBr₂。"},
+    "tags": ["无机", "溴水", "金属"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "Mg / Zn"}, {"id": "n2", "label": "溴被消耗，溴水褪色"}],
+      "edges": ["n1>n2>与 Br₂、H⁺、HBrO 反应"],
+      "equations": ["Mg + Br2 --H2O--> MgBr2"]
+    }
+  },
+  {
+    "id": "k23-s18",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（无机5）：−1 价碘",
+    "summary": "氢碘酸及碘化物中的 I⁻ 为 −1 价，可被 Br₂ 氧化为 I₂，使溴水变色。生成的 I₂ 可使溶液呈棕黄色，若使用淀粉指示剂还可显蓝色；这与单纯的加成褪色不同。",
+    "source": {"page": 13, "excerpt": "−1 价的碘（氢碘酸及碘化物），变色。"},
+    "tags": ["无机", "溴水", "碘"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "HI / I⁻"}, {"id": "n2", "label": "I₂＋Br⁻"}],
+      "edges": ["n1>n2>Br₂ 氧化"],
+      "equations": ["2I- + Br2 → I2 + 2Br-"]
+    }
+  },
+  {
+    "id": "k23-s19",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（无机6）：NaOH 等强碱",
+    "summary": "Br₂ 与强碱发生歧化反应，生成溴化物和次溴酸盐，因而溴水褪色。冷、稀条件下按生成 BrO⁻ 书写；条件改变时产物可能不同，必须先看温度和浓度。",
+    "source": {"page": 13, "excerpt": "NaOH 等强碱：Br₂＋2OH⁻＝Br⁻＋BrO⁻＋H₂O。"},
+    "tags": ["无机", "溴水", "歧化"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "Br₂＋OH⁻"}, {"id": "n2", "label": "Br⁻＋BrO⁻＋H₂O"}],
+      "edges": ["n1>n2>冷、稀碱中歧化"],
+      "equations": ["Br2 + 2OH- → Br- + BrO- + H2O"]
+    }
+  },
+  {
+    "id": "k23-s20",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第7项溴水分类（无机7）：AgNO₃",
+    "summary": "AgNO₃ 可与溴水中的 Br⁻ 结合生成淡黄色 AgBr 沉淀，因此可用于检验溴离子。该现象的本质是沉淀反应，不应与 Br₂ 的加成或氧化反应混写。",
+    "source": {"page": 13, "excerpt": "AgNO₃。"},
+    "tags": ["无机", "溴水", "沉淀"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "Br⁻＋Ag⁺"}, {"id": "n2", "label": "AgBr 淡黄色沉淀"}],
+      "edges": ["n1>n2>沉淀反应"],
+      "equations": ["Ag+ + Br- → AgBr↓"]
+    }
+  },
+  {
+    "id": "k23-s21",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第8项酸性 KMnO₄ 分类（有机1）：不饱和烃",
+    "summary": "烯烃、炔烃、二烯烃和苯乙烯等不饱和烃可被酸性 KMnO₄ 氧化，使紫色褪去。氧化产物随不饱和键类型、位置和反应条件变化，不能笼统写成某一种固定产物。",
+    "source": {"page": 13, "excerpt": "不饱和烃（烯烃、炔烃、二烯烃、苯乙烯等）。"},
+    "tags": ["有机", "高锰酸钾", "氧化"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "不饱和烃＋酸性 KMnO₄"}, {"id": "n2", "label": "氧化产物＋Mn²⁺，紫色褪去"}],
+      "edges": ["n1>n2>氧化还原"]
+    }
+  },
+  {
+    "id": "k23-s22",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第8项酸性 KMnO₄ 分类（有机2）：苯的同系物",
+    "summary": "甲苯、乙苯等苯的同系物可使酸性 KMnO₄ 褪色，氧化发生在苯环侧链上。与苯环直接相连的碳在通常条件下被氧化为羧基；苯本身不含这样的侧链，不能被酸性 KMnO₄ 氧化。",
+    "source": {"page": 13, "excerpt": "苯的同系物。"},
+    "tags": ["有机", "高锰酸钾", "苯同系物"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "C6H5—R（含可氧化侧链）"}, {"id": "n2", "label": "C6H5—COOH 等氧化产物"}],
+      "edges": ["n1>n2>酸性 KMnO₄ 氧化侧链"],
+      "equations": ["C6H5CH3 --酸性 KMnO4，△--> C6H5COOH（按介质写出锰的还原产物）"]
+    }
+  },
+  {
+    "id": "k23-s23",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第8项酸性 KMnO₄ 分类（有机3）：不饱和烃衍生物",
+    "summary": "烯醇、烯醛、烯酸、油酸、油酸盐和油酸酯等含可氧化不饱和结构的衍生物，可使酸性 KMnO₄ 褪色。原文把“卤代烃”整体列入，范围过宽：普通饱和卤代烃并不因此褪色，只有含可氧化不饱和键或特殊基团时才需按具体结构判断。",
+    "source": {"page": 13, "excerpt": "不饱和烃的衍生物（烯醇、烯醛、烯酸、卤代烃、油酸、油酸盐、油酸酯等）。"},
+    "tags": ["有机", "高锰酸钾", "易错"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {"id": "n1", "label": "含 C=C/C≡C 或可氧化基团：可褪色"},
+        {"id": "n2", "label": "普通饱和卤代烃：不能一概判定"}
+      ],
+      "edges": ["n1>n2>按具体官能团判断"]
+    }
+  },
+  {
+    "id": "k23-s24",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第8项酸性 KMnO₄ 分类（有机4）：含醛基有机物",
+    "summary": "醛、甲酸、甲酸盐和甲酸某酯等含H—C(=O)—结构的有机物，可被酸性 KMnO₄ 氧化而褪色。醛基通常被氧化为羧基；甲酸等还可进一步氧化，不能只写一个通用终点。它们本身已具有可被氧化的结构，不是先转化为醛基。",
+    "source": {"page": 13, "excerpt": "含醛基的有机物（醛、甲酸、甲酸盐、甲酸某酯等）。"},
+    "tags": ["有机", "高锰酸钾", "醛"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "RCHO"}, {"id": "n2", "label": "RCOOH，KMnO₄ 紫色褪去"}],
+      "edges": ["n1>n2>氧化"],
+      "equations": ["RCHO + [O] → RCOOH"]
+    }
+  },
+  {
+    "id": "k23-s25",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第8项酸性 KMnO₄ 分类（有机5）：石油产品",
+    "summary": "裂解气、裂化气和裂化汽油含烯烃等不饱和成分，可被酸性 KMnO₄ 氧化而褪色。能否褪色取决于是否含可氧化结构，不能把名称相近的石油产品混为一类。",
+    "source": {"page": 13, "excerpt": "石油产品（裂解气、裂化气、裂化汽油等）。"},
+    "tags": ["有机", "高锰酸钾", "石油"],
+    "visual": {
+      "type": "concept",
+      "nodes": [
+        {"id": "n1", "label": "裂解气/裂化气/裂化汽油"},
+        {"id": "n2", "label": "不饱和成分被氧化"},
+        {"id": "n3", "label": "酸性 KMnO₄ 褪色"}
+      ],
+      "edges": ["n1>n2>组成", "n2>n3>氧化"]
+    }
+  },
+  {
+    "id": "k23-s26",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第8项酸性 KMnO₄ 分类（有机6）：煤焦油",
+    "summary": "煤焦油含有酚类、不饱和化合物等可被氧化的成分，因此能使酸性 KMnO₄ 褪色。这里不能理解为纯净苯被氧化，褪色来自煤焦油中的具体可氧化组分。",
+    "source": {"page": 13, "excerpt": "煤产品（煤焦油）。"},
+    "tags": ["有机", "高锰酸钾", "煤焦油"],
+    "visual": {
+      "type": "concept",
+      "nodes": [{"id": "n1", "label": "煤焦油"}, {"id": "n2", "label": "酚类/不饱和组分"}, {"id": "n3", "label": "被酸性 KMnO₄ 氧化"}],
+      "edges": ["n1>n2>含有", "n2>n3>褪色"]
+    }
+  },
+  {
+    "id": "k23-s27",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第8项酸性 KMnO₄ 分类（有机7）：天然橡胶",
+    "summary": "天然橡胶聚异戊二烯链中的 C=C 可被酸性 KMnO₄ 氧化，使其紫色褪去，并可能导致分子链断裂。它与溴水反应的共同点是消耗不饱和键，但试剂和产物不同。",
+    "source": {"page": 13, "excerpt": "天然橡胶（聚异戊二烯）。"},
+    "tags": ["有机", "高锰酸钾", "天然橡胶"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [{"id": "n1", "label": "[-CH2-C(CH3)=CH-CH2-]n"}, {"id": "n2", "label": "C=C 被氧化，KMnO₄ 褪色"}],
+      "edges": ["n1>n2>酸性高锰酸钾"]
+    }
+  },
+  {
+    "id": "k23-s28",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第8项酸性 KMnO₄ 分类（无机1）：−2 价硫化合物",
+    "summary": "H₂S、氢硫酸和硫化物中的 −2 价硫具有还原性，可被酸性 KMnO₄ 氧化而使紫色褪去。硫通常被氧化为较高价态，具体产物受碱性和用量影响，答题时应按给定介质配平。",
+    "source": {"page": 13, "excerpt": "−2 价硫的化合物（H₂S、氢硫酸、硫化物）。"},
+    "tags": ["无机", "高锰酸钾", "硫"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "S 为 −2 价"}, {"id": "n2", "label": "硫被氧化，MnO₄⁻ 被还原"}],
+      "edges": ["n1>n2>酸性 KMnO₄，褪色"]
+    }
+  },
+  {
+    "id": "k23-s29",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第8项酸性 KMnO₄ 分类（无机2）：+4 价硫化合物",
+    "summary": "SO₂、H₂SO₃ 及亚硫酸盐中的 +4 价硫可被酸性 KMnO₄ 氧化为 +6 价硫，从而使紫色褪去。该反应与 SO₂ 使溴水褪色类似，都是硫元素化合价升高导致的氧化还原。",
+    "source": {"page": 13, "excerpt": "+4 价硫的化合物（SO₂、H₂SO₃ 及亚硫酸盐）。"},
+    "tags": ["无机", "高锰酸钾", "硫"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "SO₂/H₂SO₃/亚硫酸盐"}, {"id": "n2", "label": "+6 价硫产物"}],
+      "edges": ["n1>n2>酸性 KMnO₄ 氧化"],
+      "equations": ["5SO2 + 2MnO4- + 2H2O → 5SO4^2- + 2Mn2+ + 4H+"]
+    }
+  },
+  {
+    "id": "k23-s30",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第8项酸性 KMnO₄ 分类（无机3）：H₂O₂",
+    "summary": "H₂O₂ 中氧为 −1 价，具有还原性，可被酸性 KMnO₄ 氧化为 O₂，同时使高锰酸钾紫色褪去。配平时既要注意 Mn 的还原，也要注意 H₂O₂ 中氧的氧化。",
+    "source": {"page": 13, "excerpt": "双氧水（H₂O₂，其中氧为 −1 价）。"},
+    "tags": ["无机", "高锰酸钾", "过氧化氢"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "H₂O₂＋MnO₄⁻＋H⁺"}, {"id": "n2", "label": "O₂↑＋Mn²⁺＋H₂O"}],
+      "edges": ["n1>n2>酸性条件，氧化还原"],
+      "equations": ["2MnO4- + 5H2O2 + 6H+ → 2Mn2+ + 5O2↑ + 8H2O"]
+    }
+  },
+  {
+    "id": "k23-s31",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第9项最简式（1）：CH",
+    "summary": "乙炔 C₂H₂ 和苯 C₆H₆ 的实验式都可写成 CH。它们的最简式相同，但分子式和结构不同；不能因实验式相同就认为是同分异构体。",
+    "source": {"page": 13, "excerpt": "CH：C₂H₂ 和 C₆H₆。"},
+    "tags": ["有机", "最简式", "计算"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{"id": "n1", "label": "C₂H₂（乙炔）"}, {"id": "n2", "label": "C₆H₆（苯）"}, {"id": "n3", "label": "实验式均为 CH"}],
+      "edges": ["n1>n3>约去下标", "n2>n3>约去下标"],
+      "equations": ["C2H2 → CH", "C6H6 → CH"]
+    }
+  },
+  {
+    "id": "k23-s32",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第9项最简式（2）：CH₂",
+    "summary": "单烯烃和环烷烃的分子通式均为 CₙH₂ₙ，实验式为 CH₂。例如丙烯 C₃H₆ 和环丙烷 C₃H₆ 还具有相同分子式，属于同分异构体；不同碳数的烯烃与环烷烃则只是实验式相同。",
+    "source": {"page": 13, "excerpt": "CH₂：烯烃和环烷烃。"},
+    "tags": ["有机", "最简式", "同分异构"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{"id": "n1", "label": "烯烃 CₙH₂ₙ"}, {"id": "n2", "label": "环烷烃 CₙH₂ₙ"}, {"id": "n3", "label": "实验式 CH₂"}],
+      "edges": ["n1>n3>通式", "n2>n3>通式"],
+      "equations": ["CH3CH=CH2（C3H6）", "环丙烷（C3H6）"]
+    }
+  },
+  {
+    "id": "k23-s33",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第9项最简式（3）：CH₂O",
+    "summary": "甲醛 HCHO、乙酸 CH₃COOH、甲酸甲酯 HCOOCH₃ 和葡萄糖 C₆H₁₂O₆ 的实验式均为 CH₂O。葡萄糖可看成实验式的整数倍，四者的C:H:O原子个数比均为1:2:1；元素质量比为12×1:1×2:16×1=6:1:8。原子个数比不能写成元素质量比。",
+    "source": {"page": 13, "excerpt": "CH₂O：甲醛、乙酸、甲酸甲酯、葡萄糖。"},
+    "tags": ["有机", "最简式", "糖类"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {"id": "n1", "label": "HCHO"},
+        {"id": "n2", "label": "CH₃COOH"},
+        {"id": "n3", "label": "HCOOCH₃"},
+        {"id": "n4", "label": "C₆H₁₂O₆"},
+        {"id": "n5", "label": "实验式 CH₂O"}
+      ],
+      "edges": ["n1>n5>最简式", "n2>n5>最简式", "n3>n5>最简式", "n4>n5>约去 6"]
+    }
+  },
+  {
+    "id": "k23-s34",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第9项最简式（4）：碳数加倍的醛酮与羧酸酯",
+    "summary": "饱和一元醛或酮可写为 CₙH₂ₙO，碳原子数为其两倍的饱和一元羧酸或酯可写为 C₂ₙH₄ₙO₂，二者实验式相同。原图例子为乙醛 C₂H₄O 与丁酸及其同分异构体 C₄H₈O₂，丁酸的同分异构酯也包括在内。",
+    "source": {"page": 13, "excerpt": "乙醛（C₂H₄O）与丁酸及其异构体（C₄H₈O₂）。"},
+    "tags": ["有机", "最简式", "计算"],
+    "visual": {
+      "type": "formula",
+      "nodes": [{"id": "n1", "label": "醛/酮 CₙH₂ₙO"}, {"id": "n2", "label": "羧酸/酯 C₂ₙH₄ₙO₂"}, {"id": "n3", "label": "实验式相同"}],
+      "edges": ["n1>n3>比较下标", "n2>n3>碳数加倍"],
+      "equations": ["CH3CHO（C2H4O）", "CH3CH2CH2COOH 及其 C4H8O2 同分异构体"]
+    }
+  },
+  {
+    "id": "k23-s35",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第10项：同分异构体的定义",
+    "summary": "几种化合物分子式相同而结构式不同，称为同分异构体。判断必须同时满足“分子式相同”和“结构不同”；同系物、同素异形体以及最简式相同的物质都不自动等于同分异构体。",
+    "source": {"page": 13, "excerpt": "几种化合物具有相同的分子式，但具有不同的结构式。"},
+    "tags": ["有机", "同分异构", "概念"],
+    "visual": {
+      "type": "concept",
+      "nodes": [{"id": "n1", "label": "分子式相同"}, {"id": "n2", "label": "结构不同"}, {"id": "n3", "label": "同分异构体"}],
+      "edges": ["n1>n3>必要条件", "n2>n3>必要条件"]
+    }
+  },
+  {
+    "id": "k23-s36",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第10项异构类型（1）：醇与醚",
+    "summary": "饱和一元醇和醚可具有相同通式 CₙH₂ₙ₊₂O。关键例子是乙醇 CH₃CH₂OH 与二甲醚 CH₃OCH₃，二者均为 C₂H₆O，但官能团和结构不同。",
+    "source": {"page": 13, "excerpt": "醇—醚，CₙH₂ₙ₊₂O。"},
+    "tags": ["有机", "同分异构", "醇醚"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{"id": "n1", "label": "CH₃CH₂OH（乙醇）"}, {"id": "n2", "label": "CH₃OCH₃（二甲醚）"}, {"id": "n3", "label": "C₂H₆O"}],
+      "edges": ["n1>n3>分子式", "n2>n3>分子式"]
+    }
+  },
+  {
+    "id": "k23-s37",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第10项异构类型（2）：醛、酮与环氧烷",
+    "summary": "饱和一元醛、酮和环氧烷（环醚）可具有 CₙH₂ₙO 通式。以 C₃H₆O 为例，丙醛 CH₃CH₂CHO、丙酮 CH₃COCH₃ 和环氧丙烷结构不同，互为同分异构体。",
+    "source": {"page": 13, "excerpt": "醛—酮—环氧烷（环醚），CₙH₂ₙO。"},
+    "tags": ["有机", "同分异构", "醛酮"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {"id": "n1", "label": "CH₃CH₂CHO"},
+        {"id": "n2", "label": "CH₃COCH₃"},
+        {"id": "n3", "label": "环氧丙烷"},
+        {"id": "n4", "label": "均为 C₃H₆O"}
+      ],
+      "edges": ["n1>n4>同分子式", "n2>n4>同分子式", "n3>n4>同分子式"]
+    }
+  },
+  {
+    "id": "k23-s38",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第10项异构类型（3）：羧酸、酯与羟基醛",
+    "summary": "羧酸、酯和羟基醛可具有 CₙH₂ₙO₂ 通式。例如乙酸 CH₃COOH、甲酸甲酯 HCOOCH₃ 和羟基乙醛 HOCH₂CHO 均为 C₂H₄O₂，但分别属于羧酸、酯和羟基醛。",
+    "source": {"page": 14, "excerpt": "羧酸—酯—羟基醛，CₙH₂ₙO₂。"},
+    "tags": ["有机", "同分异构", "羧酸酯"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {"id": "n1", "label": "CH₃COOH"},
+        {"id": "n2", "label": "HCOOCH₃"},
+        {"id": "n3", "label": "HOCH₂CHO"},
+        {"id": "n4", "label": "均为 C₂H₄O₂"}
+      ],
+      "edges": ["n1>n4>同分子式", "n2>n4>同分子式", "n3>n4>同分子式"]
+    }
+  },
+  {
+    "id": "k23-s39",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第10项异构类型（4）：氨基酸与硝基烷",
+    "summary": "氨基酸和硝基烷可以具有相同分子式。例如甘氨酸 NH₂CH₂COOH 与硝基乙烷 CH₃CH₂NO₂ 均为 C₂H₅NO₂，但原子连接顺序和官能团不同，属于同分异构体。",
+    "source": {"page": 14, "excerpt": "氨基酸—硝基烷。"},
+    "tags": ["有机", "同分异构", "氨基酸"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{"id": "n1", "label": "NH₂CH₂COOH（甘氨酸）"}, {"id": "n2", "label": "CH₃CH₂NO₂（硝基乙烷）"}, {"id": "n3", "label": "C₂H₅NO₂"}],
+      "edges": ["n1>n3>分子式", "n2>n3>分子式"]
+    }
+  },
+  {
+    "id": "k23-s40",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第10项异构类型（5）：单烯烃与环烷烃",
+    "summary": "单烯烃和环烷烃的通式均为 CₙH₂ₙ，相同碳数时分子式相同而结构不同。丙烯 CH₃CH=CH₂ 与环丙烷是 C₃H₆ 同分异构体，分别含一个 C=C 和一个环。",
+    "source": {"page": 14, "excerpt": "单烯烃—环烷烃，CₙH₂ₙ。"},
+    "tags": ["有机", "同分异构", "烯烃环烷烃"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [{"id": "n1", "label": "CH₃CH=CH₂"}, {"id": "n2", "label": "环丙烷"}, {"id": "n3", "label": "C₃H₆"}],
+      "edges": ["n1>n3>同分子式", "n2>n3>同分子式"]
+    }
+  },
+  {
+    "id": "k23-s41",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第10项异构类型（6）：二烯烃与炔烃",
+    "summary": "二烯烃和炔烃的通式均为 CₙH₂ₙ₋₂，相同碳数时可互为同分异构体。例如 1,3-丁二烯 CH₂=CH—CH=CH₂ 与 2-丁炔 CH₃C≡CCH₃ 都是 C₄H₆，但不饱和度分配方式不同。",
+    "source": {"page": 14, "excerpt": "二烯烃—炔烃，CₙH₂ₙ₋₂。"},
+    "tags": ["有机", "同分异构", "二烯烃炔烃"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [{"id": "n1", "label": "CH₂=CH—CH=CH₂"}, {"id": "n2", "label": "CH₃C≡CCH₃"}, {"id": "n3", "label": "C₄H₆"}],
+      "edges": ["n1>n3>同分子式", "n2>n3>同分子式"]
+    }
+  },
+  {
+    "id": "k23-s42",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第11项取代条件（1）：烷烃卤代",
+    "summary": "烷烃与卤素单质在光照条件下发生取代，通常写卤素蒸气并光照。反应往往逐步进行，甲烷氯代可生成一氯甲烷、二氯甲烷、三氯甲烷和四氯化碳等混合物，不能默认只生成一种取代物。",
+    "source": {"page": 14, "excerpt": "烷烃与卤素单质：卤素蒸汽、光照。"},
+    "tags": ["有机", "取代", "条件"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CH₄＋Cl₂"}, {"id": "n2", "label": "CH₃Cl＋HCl（继续取代可得多种产物）"}],
+      "edges": ["n1>n2>光照"],
+      "equations": ["CH4 + Cl2 --光照--> CH3Cl + HCl"]
+    }
+  },
+  {
+    "id": "k23-s43",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第11项取代条件（2）：苯的卤代",
+    "summary": "苯及苯的同系物与卤素单质发生苯环取代时，用 Fe 或铁粉作催化剂。该条件与烷烃光照卤代不同；甲苯等若写侧链氯代，则条件又不同，必须看清反应位置。",
+    "source": {"page": 14, "excerpt": "苯及苯的同系物与卤素单质：Fe 作催化剂。"},
+    "tags": ["有机", "取代", "苯"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "C₆H₆＋Cl₂"}, {"id": "n2", "label": "C₆H₅Cl＋HCl"}],
+      "edges": ["n1>n2>Fe 催化，苯环取代"],
+      "equations": ["C6H6 + Cl2 --Fe--> C6H5Cl + HCl"]
+    }
+  },
+  {
+    "id": "k23-s44",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第11项取代条件（3）：苯的硝化",
+    "summary": "苯及苯的同系物与浓硝酸发生硝化时，用浓硫酸作催化剂，并在 50～60℃水浴中加热。温度控制和水浴方式是本题的关键条件，不能写成点燃或高温直接加热。",
+    "source": {"page": 14, "excerpt": "浓硝酸：50～60℃水浴；浓硫酸作催化剂。"},
+    "tags": ["有机", "取代", "硝化"],
+    "visual": {
+      "type": "experiment",
+      "nodes": [{"id": "n1", "label": "苯＋浓 HNO₃"}, {"id": "n2", "label": "硝基苯＋H₂O"}],
+      "edges": ["n1>n2>浓 H₂SO₄ 催化，50～60℃水浴"],
+      "steps": ["加入浓硫酸和浓硝酸配混酸", "50～60℃水浴控制温度", "生成硝基苯并分离粗产物"],
+      "equations": ["C6H6 + HNO3 --浓 H2SO4，50～60℃--> C6H5NO2 + H2O"]
+    }
+  },
+  {
+    "id": "k23-s45",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第11项取代条件（4）：苯的磺化",
+    "summary": "苯及苯的同系物与浓硫酸发生磺化时，需在 70～80℃水浴中加热。磺化与硝化虽都为取代反应，但试剂和温度不同，不能套用同一组条件。",
+    "source": {"page": 14, "excerpt": "浓硫酸：70～80℃水浴。"},
+    "tags": ["有机", "取代", "磺化"],
+    "visual": {
+      "type": "experiment",
+      "nodes": [{"id": "n1", "label": "C₆H₆＋浓 H₂SO₄"}, {"id": "n2", "label": "C₆H₅SO₃H＋H₂O"}],
+      "edges": ["n1>n2>70～80℃水浴，取代"],
+      "equations": ["C6H6 + H2SO4(浓) --70～80℃--> C6H5SO3H + H2O"]
+    }
+  },
+  {
+    "id": "k23-s46",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第11项取代条件（5）：卤代烃水解",
+    "summary": "卤代烃在 NaOH 水溶液中加热，可发生水解（取代）生成醇。必须写“水溶液”；若改用 NaOH 醇溶液并加热，通常发生消去生成烯烃。",
+    "source": {"page": 14, "excerpt": "卤代烃水解：NaOH 的水溶液。"},
+    "tags": ["有机", "取代", "卤代烃"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CH₃CH₂Cl＋NaOH 水溶液"}, {"id": "n2", "label": "CH₃CH₂OH＋NaCl"}],
+      "edges": ["n1>n2>水解（取代）"],
+      "equations": ["CH3CH2Cl + NaOH --水溶液，△--> CH3CH2OH + NaCl"]
+    }
+  },
+  {
+    "id": "k23-s47",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第11项取代条件（6）：醇与氢卤酸",
+    "summary": "醇与新制的氢卤酸在酸性条件下反应，羟基被卤素原子取代，生成卤代烃和水。通常可用 HX 表示氢卤酸；HF 并非中学常用的该转化试剂，不能把 HCl、HBr、HI 的性质无条件推广给 HF。",
+    "source": {"page": 14, "excerpt": "醇与氢卤酸的反应：新制的氢卤酸（酸性条件）。"},
+    "tags": ["有机", "取代", "醇"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "R—OH＋HX"}, {"id": "n2", "label": "R—X＋H₂O"}],
+      "edges": ["n1>n2>新制 HX，酸性条件"],
+      "equations": ["CH3CH2OH + HBr → CH3CH2Br + H2O"]
+    }
+  },
+  {
+    "id": "k23-s48",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第11项取代条件（7）：酯的水解",
+    "summary": "酯类水解可用无机酸或碱催化。酸性条件下生成羧酸和醇；碱性条件下碱参与反应，生成羧酸盐和醇。写方程式时必须区分两种介质和产物。",
+    "source": {"page": 14, "excerpt": "酯类的水解：无机酸或碱催化。"},
+    "tags": ["有机", "取代", "酯水解"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "RCOOR′＋H₂O"}, {"id": "n2", "label": "酸催化：RCOOH＋R′OH"}, {"id": "n3", "label": "碱催化：RCOONa＋R′OH"}],
+      "edges": ["n1>n2>无机酸催化", "n1>n3>碱催化"],
+      "equations": ["CH3COOC2H5 + H2O --H+，△--> CH3COOH + C2H5OH", "CH3COOC2H5 + NaOH --△--> CH3COONa + C2H5OH"]
+    }
+  },
+  {
+    "id": "k23-s49",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第11项取代条件（8）：苯酚与浓溴水",
+    "summary": "苯酚与浓溴水发生取代，不需 Fe 催化，生成三溴苯酚白色沉淀和 HBr。该反应迅速且现象明显，常用于苯酚鉴别；若强调“三溴”必须使用足量浓溴水。",
+    "source": {"page": 14, "excerpt": "酚与浓溴水。"},
+    "tags": ["有机", "取代", "苯酚"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "苯酚＋浓溴水"}, {"id": "n2", "label": "三溴苯酚白色沉淀"}],
+      "edges": ["n1>n2>取代"],
+      "equations": ["C6H5OH + 3Br2(浓) → C6H2Br3OH↓ + 3HBr"]
+    }
+  },
+  {
+    "id": "k23-s50",
+    "chapter": 23,
+    "chapterTitle": "二十三、规律性的知识归纳",
+    "title": "第11项取代条件（9）：乙醇 140℃分子间脱水",
+    "summary": "乙醇与浓硫酸在 140℃时发生分子间脱水，生成乙醚和水，本质上属于取代反应。约 170℃时改为分子内消去生成乙烯；温度不同导致反应类型和产物不同。",
+    "source": {"page": 14, "excerpt": "乙醇与浓硫酸在 140℃时的脱水反应，事实上也是取代反应。"},
+    "tags": ["有机", "取代", "乙醇"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "2C₂H₅OH"}, {"id": "n2", "label": "C₂H₅OC₂H₅＋H₂O"}],
+      "edges": ["n1>n2>浓 H₂SO₄，140℃，分子间脱水"],
+      "equations": ["2C2H5OH --浓 H2SO4，140℃--> C2H5OC2H5 + H2O"]
+    }
+  },
+  {
+    "id": "k24-s01",
+    "chapter": 24,
+    "chapterTitle": "二十四、实验中水的妙用",
+    "title": "水封：液溴和白磷的保存",
+    "summary": "液溴易挥发且有剧毒，在水中溶解度较小且密度比水大，可用水层覆盖以减少挥发。少量白磷保存在冷水中，水层隔绝空气并帮助维持较低温度，使其低于燃点；取用后应按规范重新水封。",
+    "source": {"page": 14, "excerpt": "液溴需要水封，少量白磷放入盛有冷水的广口瓶中保存。"},
+    "tags": ["实验", "水", "保存"],
+    "visual": {
+      "type": "experiment",
+      "nodes": [{"id": "n1", "label": "水层"}, {"id": "n2", "label": "液溴/白磷"}, {"id": "n3", "label": "隔绝空气、减少挥发、控温"}],
+      "edges": ["n1>n2>覆盖", "n1>n3>作用"],
+      "steps": ["广口瓶中加入少量冷水", "白磷浸没在水中并避光保存", "液溴容器以水层覆盖减少挥发"]
+    }
+  },
+  {
+    "id": "k24-s02",
+    "chapter": 24,
+    "chapterTitle": "二十四、实验中水的妙用",
+    "title": "水浴：需要控温的有机实验",
+    "summary": "酚醛树脂制备用沸水浴；硝基苯制备控制 50～60℃；乙酸乙酯水解和蔗糖水解控制 70～80℃；硝酸钾溶解度测定覆盖室温至 100℃并需温度计；银镜反应用温水浴温和加热。水浴能使温度均匀且便于控制。",
+    "source": {"page": 14, "excerpt": "酚醛树脂的制备（沸水浴）；硝基苯的制备（50—60℃）……银镜反应需用温水浴加热即可。"},
+    "tags": ["实验", "水浴", "控温"],
+    "visual": {
+      "type": "experiment",
+      "nodes": [{"id": "n1", "label": "水浴"}, {"id": "n2", "label": "受热均匀、控温"}],
+      "edges": ["n1>n2>实验作用"],
+      "steps": ["酚醛树脂：沸水浴", "硝基苯：50～60℃水浴", "乙酸乙酯水解：70～80℃", "蔗糖水解：70～80℃", "KNO₃ 溶解度测定：室温～100℃，用温度计", "银镜反应：温水浴"],
+      "series": [
+        {"label": "硝基苯下限", "value": 50},
+        {"label": "硝基苯上限", "value": 60},
+        {"label": "两种水解下限", "value": 70},
+        {"label": "两种水解上限", "value": 80},
+        {"label": "KNO₃ 测定上限", "value": 100}
+      ]
+    }
+  },
+  {
+    "id": "k24-s03",
+    "chapter": 24,
+    "chapterTitle": "二十四、实验中水的妙用",
+    "title": "水集：排水集气与饱和食盐水",
+    "summary": "难溶或不溶于水的气体可用排水集气法，原文列出 O₂、H₂、C₂H₄、C₂H₂、CH₄、NO。Cl₂ 能溶于水且与水反应，实验室常用排饱和食盐水法收集，利用同离子效应降低其溶解度；NO 还需避免与空气接触。",
+    "source": {"page": 14, "excerpt": "排水集气法……O₂、H₂、C₂H₄、C₂H₂、CH₄、NO……排饱和食盐水法收集氯气。"},
+    "tags": ["实验", "水", "气体收集"],
+    "visual": {
+      "type": "experiment",
+      "nodes": [{"id": "n1", "label": "水/饱和食盐水"}, {"id": "n2", "label": "难溶气体"}, {"id": "n3", "label": "排水集气"}],
+      "edges": ["n1>n2>降低溶解度", "n2>n3>收集"],
+      "steps": ["集气瓶装满水并倒置在水槽中", "待气泡连续均匀后开始收集", "Cl₂ 改用饱和食盐水", "O₂、H₂、C₂H₄、C₂H₂、CH₄、NO 按条件排水收集"]
+    }
+  },
+  {
+    "id": "k24-s04",
+    "chapter": 24,
+    "chapterTitle": "二十四、实验中水的妙用",
+    "title": "水洗：除去 NO 中的 NO₂ 杂质",
+    "summary": "水能吸收较易溶的 NO₂，而 NO 难溶于水，因此可用水洗法除去 NO 气体中的 NO₂ 杂质。NO₂ 与水反应会生成 HNO₃ 和 NO；净化后的气体仍应按 NO 的性质密封、避免接触空气。",
+    "source": {"page": 14, "excerpt": "用水洗的方法可除去 NO 气体中的 NO₂ 杂质。"},
+    "tags": ["实验", "水洗", "气体净化"],
+    "visual": {
+      "type": "experiment",
+      "nodes": [{"id": "n1", "label": "含 NO₂ 杂质的 NO"}, {"id": "n2", "label": "水洗"}, {"id": "n3", "label": "NO₂ 被水吸收"}],
+      "edges": ["n1>n2>净化", "n2>n3>NO₂ 溶解并反应"],
+      "equations": ["3NO2 + H2O → 2HNO3 + NO"]
+    }
+  },
+  {
+    "id": "k24-s05",
+    "chapter": 24,
+    "chapterTitle": "二十四、实验中水的妙用",
+    "title": "水鉴别：密度、溶解性与溶解热",
+    "summary": "仅用水可区分苯、乙醇和溴乙烷：苯不溶且浮于水面，乙醇与水互溶，溴乙烷不溶且沉于水下。NaOH 溶于水明显放热，NH₄NO₃ 溶于水吸热，NaCl 溶解时温度变化不明显，CaCO₃ 不溶，也可仅用水区分。",
+    "source": {"page": 14, "excerpt": "浮在水上的是苯，溶在水中的是乙醇，沉于水下的是溴乙烷……氢氧化钠、硝酸铵、氯化钠、碳酸钙，仅用水可资鉴别。"},
+    "tags": ["实验", "水", "鉴别"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {"id": "n1", "label": "苯：不溶，浮于水面"},
+        {"id": "n2", "label": "乙醇：与水互溶"},
+        {"id": "n3", "label": "溴乙烷：不溶，沉于水下"},
+        {"id": "n4", "label": "NaOH：溶解放热"},
+        {"id": "n5", "label": "NH₄NO₃：溶解吸热"},
+        {"id": "n6", "label": "NaCl：溶解，温度变化不明显"},
+        {"id": "n7", "label": "CaCO₃：不溶"}
+      ],
+      "steps": ["观察是否分层", "判断有机层在上或在下", "观察固体是否溶解", "感觉并比较溶解过程温度变化"]
+    }
+  },
+  {
+    "id": "k24-s06",
+    "chapter": 24,
+    "chapterTitle": "二十四、实验中水的妙用",
+    "title": "水检漏：利用热胀冷缩检查气密性",
+    "summary": "气体发生装置连接好后，可封闭出口并用手或温水微热容器，使内部气体受热膨胀；若装置不漏气，导管口会冒气泡，停止加热后导管内形成一段稳定水柱。漏气时气泡或水柱不能保持稳定。",
+    "source": {"page": 14, "excerpt": "气体发生装置连好后，应用热胀冷缩原理，可用水检查其是否漏气。"},
+    "tags": ["实验", "水", "气密性"],
+    "visual": {
+      "type": "experiment",
+      "nodes": [{"id": "n1", "label": "气体受热膨胀"}, {"id": "n2", "label": "导管口气泡"}, {"id": "n3", "label": "冷却后稳定水柱"}],
+      "edges": ["n1>n2>装置不漏气", "n2>n3>停止加热后"],
+      "steps": ["连接装置并封闭出气口", "将导管末端浸入水中", "用手微热容器", "观察气泡", "停止加热后观察水柱是否稳定"]
+    }
+  },
+  {
+    "id": "k25-s01",
+    "chapter": 25,
+    "chapterTitle": "二十五、有机物的官能团",
+    "title": "官能团1：碳碳双键",
+    "summary": "碳碳双键 C=C 是烯烃及多种不饱和化合物的特征官能团。它可发生加成、加聚和氧化反应；辨认结构式时应写清两条共价键，不能把双键写成单键。",
+    "source": {"page": 14, "excerpt": "碳碳双键：C=C。"},
+    "tags": ["有机", "官能团", "碳碳双键"],
+    "visual": {"type": "molecule", "nodes": [{"id": "n1", "label": "—C=C—"}, {"id": "n2", "label": "不饱和键，可加成/加聚/氧化"}]}
+  },
+  {
+    "id": "k25-s02",
+    "chapter": 25,
+    "chapterTitle": "二十五、有机物的官能团",
+    "title": "官能团2：碳碳叁键",
+    "summary": "碳碳叁键 C≡C 是炔烃的特征官能团。它由一个 σ 键和两个 π 键构成，能发生加成、加聚和氧化反应；与 H₂ 完全加成时按 1 mol 叁键消耗 2 mol H₂ 判断。",
+    "source": {"page": 14, "excerpt": "碳碳叁键：—C≡C—。"},
+    "tags": ["有机", "官能团", "碳碳叁键"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [{"id": "n1", "label": "—C≡C—"}, {"id": "n2", "label": "不饱和键，可加成/加聚/氧化"}],
+      "equations": ["CH≡CH + 2H2 --Ni，△--> CH3CH3"]
+    }
+  },
+  {
+    "id": "k25-s03",
+    "chapter": 25,
+    "chapterTitle": "二十五、有机物的官能团",
+    "title": "官能团3：卤原子",
+    "summary": "卤素原子 —X（X=F、Cl、Br、I）是卤代烃的官能团。C—X 键的极性使卤代烃能发生水解、与活泼金属反应及一定条件下的消去；不能把 X 当成某一种固定卤素而省略种类。",
+    "source": {"page": 14, "excerpt": "卤（氟、氯、溴、碘）原子：—X。"},
+    "tags": ["有机", "官能团", "卤代烃"],
+    "visual": {"type": "concept", "nodes": [{"id": "n1", "label": "—X（F、Cl、Br、I）"}, {"id": "n2", "label": "水解、消去等性质"}], "edges": ["n1>n2>卤代烃"]}
+  },
+  {
+    "id": "k25-s04",
+    "chapter": 25,
+    "chapterTitle": "二十五、有机物的官能团",
+    "title": "官能团4：醇、酚羟基",
+    "summary": "羟基 —OH 是醇和酚的官能团，但醇羟基与直接连在苯环上的酚羟基性质不同。醇羟基可与 Na 反应、发生酯化和消去；酚羟基酸性较强，可与 NaOH 反应，并使 FeCl₃ 显紫色、与浓溴水生成沉淀。",
+    "source": {"page": 14, "excerpt": "（醇、酚）羟基：—OH。"},
+    "tags": ["有机", "官能团", "羟基"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{"id": "n1", "label": "醇 R—OH"}, {"id": "n2", "label": "酚 Ar—OH"}, {"id": "n3", "label": "共同含 —OH，性质不同"}],
+      "edges": ["n1>n3>羟基连接方式", "n2>n3>羟基连接方式"]
+    }
+  },
+  {
+    "id": "k25-s05",
+    "chapter": 25,
+    "chapterTitle": "二十五、有机物的官能团",
+    "title": "官能团5：醛基",
+    "summary": "醛基 —CHO 是醛类的特征官能团，可发生氧化和加成反应。含醛基的物质通常能发生银镜反应，也能与新制 Cu(OH)₂ 在加热条件下生成砖红色 Cu₂O；结构式应写成 —C(=O)H。",
+    "source": {"page": 14, "excerpt": "醛基：—CHO。"},
+    "tags": ["有机", "官能团", "醛基"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "—C(=O)H"}, {"id": "n2", "label": "氧化为羧基；羰基可加成"}],
+      "edges": ["n1>n2>特征反应"],
+      "equations": ["RCHO + 2Cu(OH)2 --△--> RCOOH + Cu2O↓ + 2H2O"]
+    }
+  },
+  {
+    "id": "k25-s06",
+    "chapter": 25,
+    "chapterTitle": "二十五、有机物的官能团",
+    "title": "官能团6：羧基",
+    "summary": "羧基 —COOH 是羧酸的特征官能团，结构为 —C(=O)—OH。它使有机物具有酸性，可与 NaOH、NaHCO₃ 和活泼金属反应，也可与醇发生酯化；其中与 NaHCO₃ 放出 CO₂ 是常见鉴别依据。",
+    "source": {"page": 14, "excerpt": "羧基：—COOH。"},
+    "tags": ["有机", "官能团", "羧基"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "—C(=O)—OH"}, {"id": "n2", "label": "酸性、酯化"}],
+      "edges": ["n1>n2>羧基性质"],
+      "equations": ["RCOOH + NaHCO3 → RCOONa + CO2↑ + H2O"]
+    }
+  },
+  {
+    "id": "k25-s07",
+    "chapter": 25,
+    "chapterTitle": "二十五、有机物的官能团",
+    "title": "官能团7：酯基",
+    "summary": "酯基可写为 —C(=O)—O—，常简写为 —COO—，通式 RCOOR′。酯可发生水解，在酸性条件下生成羧酸和醇，在碱性条件下生成羧酸盐和醇；写简式时要保留 C=O，不能写成 —OCO— 后误判连接顺序。",
+    "source": {"page": 14, "excerpt": "酯类的基团：—C(=O)—O—。"},
+    "tags": ["有机", "官能团", "酯基"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [{"id": "n1", "label": "R—C(=O)—O—R′"}, {"id": "n2", "label": "—COO—（简写）"}, {"id": "n3", "label": "酸性或碱性水解"}],
+      "edges": ["n1>n2>简写", "n1>n3>性质"],
+      "equations": ["RCOOR′ + H2O --H+，△--> RCOOH + R′OH"]
+    }
+  },
+  {
+    "id": "k26-s01",
+    "chapter": 26,
+    "chapterTitle": "二十六、各类有机物的通式、及主要化学性质",
+    "title": "烷烃：CₙH₂ₙ₊₂ 及主要性质",
+    "summary": "烷烃通式为 CₙH₂ₙ₊₂，只含 C—C 单键和 C—H 键，属于饱和烃。可发生卤代和热分解；在通常条件下不与酸性 KMnO₄、溴水、强酸或强碱反应。",
+    "source": {"page": 14, "excerpt": "烷烃 CₙH₂ₙ₊₂，仅含 C—C 键……不与高锰酸钾、溴水、强酸强碱反应。"},
+    "tags": ["有机", "通式", "烷烃"],
+    "visual": {
+      "type": "formula",
+      "nodes": [{"id": "n1", "label": "CₙH₂ₙ₊₂"}, {"id": "n2", "label": "饱和，仅单键"}],
+      "edges": ["n1>n2>组成特点"],
+      "equations": ["CH4 + Cl2 --光照--> CH3Cl + HCl"]
+    }
+  },
+  {
+    "id": "k26-s02",
+    "chapter": 26,
+    "chapterTitle": "二十六、各类有机物的通式、及主要化学性质",
+    "title": "烯烃：CₙH₂ₙ 及主要性质",
+    "summary": "单烯烃通式为 CₙH₂ₙ，含一个 C=C。可与卤素等发生加成，可被酸性 KMnO₄ 氧化，也可发生聚合和加聚；含一个双键的简单烯烃加聚时，双键打开形成链状高分子。",
+    "source": {"page": 14, "excerpt": "烯烃 CₙH₂ₙ，含 C=C 键……加成反应、与高锰酸钾发生氧化反应、聚合反应、加聚反应。"},
+    "tags": ["有机", "通式", "烯烃"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CₙH₂ₙ，含 C=C"}, {"id": "n2", "label": "加成/氧化/加聚"}],
+      "edges": ["n1>n2>主要性质"],
+      "equations": ["CH2=CH2 + Br2 → CH2BrCH2Br", "n CH2=CH2 → [-CH2-CH2-]n"]
+    }
+  },
+  {
+    "id": "k26-s03",
+    "chapter": 26,
+    "chapterTitle": "二十六、各类有机物的通式、及主要化学性质",
+    "title": "炔烃：CₙH₂ₙ₋₂ 及主要性质",
+    "summary": "炔烃通式为 CₙH₂ₙ₋₂，含 C≡C。可与卤素等发生加成，可被酸性 KMnO₄ 氧化，也可在适宜条件下聚合或加聚；1 mol C≡C 完全加成时通常需要 2 mol 小分子。",
+    "source": {"page": 14, "excerpt": "炔烃 CₙH₂ₙ₋₂，含 C≡C 键……加成反应、与高锰酸钾发生氧化反应、聚合反应。"},
+    "tags": ["有机", "通式", "炔烃"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CₙH₂ₙ₋₂，含 C≡C"}, {"id": "n2", "label": "加成/氧化/聚合"}],
+      "edges": ["n1>n2>主要性质"],
+      "equations": ["CH≡CH + 2Br2 → CHBr2CHBr2"]
+    }
+  },
+  {
+    "id": "k26-s04",
+    "chapter": 26,
+    "chapterTitle": "二十六、各类有机物的通式、及主要化学性质",
+    "title": "苯及苯的同系物：CₙH₂ₙ₋₆ 及主要性质",
+    "summary": "苯及其同系物可写为 CₙH₂ₙ₋₆（n≥6），苯环易发生取代，也可与 H₂ 等发生加成。苯本身不被酸性 KMnO₄ 氧化，但甲苯、乙苯等苯的同系物的侧链可被氧化，这是重要区别。",
+    "source": {"page": 14, "excerpt": "苯（芳香烃）CₙH₂ₙ₋₆……取代反应、与氢气等发生加成反应……甲苯、乙苯等苯的同系物可以与高锰酸钾发生氧化反应。"},
+    "tags": ["有机", "通式", "芳香烃"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CₙH₂ₙ₋₆"}, {"id": "n2", "label": "取代/加氢"}, {"id": "n3", "label": "同系物侧链氧化"}],
+      "edges": ["n1>n2>苯环性质", "n1>n3>含可氧化侧链时"],
+      "equations": ["C6H6 + 3H2 --Ni，△--> C6H12", "C6H6 + Br2 --Fe--> C6H5Br + HBr"]
+    }
+  },
+  {
+    "id": "k26-s05",
+    "chapter": 26,
+    "chapterTitle": "二十六、各类有机物的通式、及主要化学性质",
+    "title": "卤代烃：CₙH₂ₙ₊₁X 及主要性质",
+    "summary": "饱和一元卤代烃通式为 CₙH₂ₙ₊₁X。在 NaOH 水溶液中加热发生水解生成醇，在 NaOH 醇溶液中加热可发生消去生成不饱和烃；试剂的状态不同，产物和反应类型不同。",
+    "source": {"page": 14, "excerpt": "卤代烃：CₙH₂ₙ₊₁X。"},
+    "tags": ["有机", "通式", "卤代烃"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CₙH₂ₙ₊₁X"}, {"id": "n2", "label": "NaOH 水溶液：水解"}, {"id": "n3", "label": "NaOH 醇溶液：消去"}],
+      "edges": ["n1>n2>取代", "n1>n3>消去"],
+      "equations": ["CH3CH2Cl + NaOH --水溶液，△--> CH3CH2OH + NaCl"]
+    }
+  },
+  {
+    "id": "k26-s06",
+    "chapter": 26,
+    "chapterTitle": "二十六、各类有机物的通式、及主要化学性质",
+    "title": "醇：CₙH₂ₙ₊₁OH 及主要性质",
+    "summary": "饱和一元醇可写为 CₙH₂ₙ₊₁OH 或 CₙH₂ₙ₊₂O。醇羟基可与 Na 反应放出 H₂，可与 HX 发生取代，可在浓硫酸加热时消去或分子间脱水，也可在催化氧化时生成醛或酮。",
+    "source": {"page": 14, "excerpt": "醇：CₙH₂ₙ₊₁OH 或 CₙH₂ₙ₊₂O。"},
+    "tags": ["有机", "通式", "醇"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CₙH₂ₙ₊₁OH"}, {"id": "n2", "label": "与 Na/HX 反应、消去、氧化"}],
+      "edges": ["n1>n2>醇羟基性质"],
+      "equations": ["2C2H5OH + 2Na → 2C2H5ONa + H2↑"]
+    }
+  },
+  {
+    "id": "k26-s07",
+    "chapter": 26,
+    "chapterTitle": "二十六、各类有机物的通式、及主要化学性质",
+    "title": "苯酚：C₆H₅OH 及 FeCl₃ 显色",
+    "summary": "苯酚结构为 C₆H₅OH，不能套用普通醇的链状通式。遇 FeCl₃ 溶液显紫色，可与 NaOH 反应，也可与浓溴水发生取代生成白色沉淀；这些性质来自酚羟基和苯环的共同作用。",
+    "source": {"page": 14, "excerpt": "苯酚：遇到 FeCl₃ 溶液显紫色。"},
+    "tags": ["有机", "通式", "苯酚"],
+    "visual": {
+      "type": "color",
+      "nodes": [{"id": "n1", "label": "苯酚＋FeCl₃"}, {"id": "n2", "label": "紫色溶液"}],
+      "edges": ["n1>n2>特征显色"],
+      "steps": ["取少量苯酚溶液", "滴加 FeCl₃ 溶液", "观察紫色显色"]
+    }
+  },
+  {
+    "id": "k26-s08",
+    "chapter": 26,
+    "chapterTitle": "二十六、各类有机物的通式、及主要化学性质",
+    "title": "醛：CₙH₂ₙO 及主要性质",
+    "summary": "饱和一元醛通式为 CₙH₂ₙO，含醛基 —CHO。醛基可发生加成和氧化，含醛基的物质能发生银镜反应，也能与新制 Cu(OH)₂ 加热生成砖红色 Cu₂O。",
+    "source": {"page": 14, "excerpt": "醛：CₙH₂ₙO。"},
+    "tags": ["有机", "通式", "醛"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CₙH₂ₙO，—CHO"}, {"id": "n2", "label": "氧化/加成/银镜反应"}],
+      "edges": ["n1>n2>醛基性质"],
+      "equations": ["CH3CHO + H2 --Ni，△--> CH3CH2OH"]
+    }
+  },
+  {
+    "id": "k26-s09",
+    "chapter": 26,
+    "chapterTitle": "二十六、各类有机物的通式、及主要化学性质",
+    "title": "羧酸：CₙH₂ₙO₂ 及主要性质",
+    "summary": "饱和一元羧酸通式为 CₙH₂ₙO₂，含羧基 —COOH。具有酸性，可与 NaOH、NaHCO₃ 和 Na 反应，也可与醇酯化；与 NaHCO₃ 产生 CO₂ 可区别于酚等较弱酸。",
+    "source": {"page": 14, "excerpt": "羧酸：CₙH₂ₙO₂。"},
+    "tags": ["有机", "通式", "羧酸"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CₙH₂ₙO₂，—COOH"}, {"id": "n2", "label": "酸性、与 NaHCO₃ 放气、酯化"}],
+      "edges": ["n1>n2>羧基性质"],
+      "equations": ["CH3COOH + NaHCO3 → CH3COONa + CO2↑ + H2O"]
+    }
+  },
+  {
+    "id": "k26-s10",
+    "chapter": 26,
+    "chapterTitle": "二十六、各类有机物的通式、及主要化学性质",
+    "title": "酯：CₙH₂ₙO₂ 及主要性质",
+    "summary": "饱和一元酯通式为 CₙH₂ₙO₂，含酯基 —COO—。酯可发生水解，酸催化生成羧酸和醇，碱催化生成羧酸盐和醇；羧酸和酯分子式通式相同，但官能团不同。",
+    "source": {"page": 14, "excerpt": "酯：CₙH₂ₙO₂。"},
+    "tags": ["有机", "通式", "酯"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CₙH₂ₙO₂，RCOOR′"}, {"id": "n2", "label": "水解为羧酸/羧酸盐和醇"}],
+      "edges": ["n1>n2>酸或碱催化"],
+      "equations": ["CH3COOC2H5 + NaOH --△--> CH3COONa + C2H5OH"]
+    }
+  },
+  {
+    "id": "k27-s01",
+    "chapter": 27,
+    "chapterTitle": "二十七、有机反应类型",
+    "title": "有机反应类型1：取代反应",
+    "summary": "取代反应是有机物分子中的某些原子或原子团被其他原子或原子团所代替的反应。判断时比较反应前后同一位置“被替换的基团”，常见实例有烷烃卤代、苯的硝化、卤代烃水解和酯化。",
+    "source": {"page": 15, "excerpt": "有机物分子里的某些原子或原子团被其他原子或原子团所代替的反应。"},
+    "tags": ["有机", "反应类型", "取代"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "原子/原子团 A"}, {"id": "n2", "label": "原子/原子团 B"}],
+      "edges": ["n1>n2>B 取代 A"],
+      "equations": ["CH4 + Cl2 --光照--> CH3Cl + HCl"]
+    }
+  },
+  {
+    "id": "k27-s02",
+    "chapter": 27,
+    "chapterTitle": "二十七、有机反应类型",
+    "title": "有机反应类型2：加成反应",
+    "summary": "加成反应是有机物分子中不饱和碳原子与其他原子或原子团直接结合的反应。常见于 C=C、C≡C 以及醛、酮羰基；反应后不饱和度降低，不能把取代或水解也归为加成。",
+    "source": {"page": 15, "excerpt": "有机物分子里不饱和的碳原子跟其他原子或原子团直接结合的反应。"},
+    "tags": ["有机", "反应类型", "加成"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "不饱和键"}, {"id": "n2", "label": "原子/原子团直接结合"}],
+      "edges": ["n1>n2>不饱和度降低"],
+      "equations": ["CH2=CH2 + Br2 → CH2BrCH2Br"]
+    }
+  },
+  {
+    "id": "k27-s03",
+    "chapter": 27,
+    "chapterTitle": "二十七、有机反应类型",
+    "title": "有机反应类型3：聚合反应",
+    "summary": "聚合反应是由许多小分子形成高分子化合物的总称。原文将其解释为通过不饱和键加成，范围偏窄；规范分类中，除加聚反应外，还有缩聚等聚合方式，应同时看单体连接方式以及是否有小分子脱出。",
+    "source": {"page": 15, "excerpt": "一种单体通过不饱和键相互加成而形成高分子化合物的反应。"},
+    "tags": ["有机", "反应类型", "聚合"],
+    "visual": {
+      "type": "flow",
+      "nodes": [{"id": "n1", "label": "小分子单体"}, {"id": "n2", "label": "高分子化合物"}, {"id": "n3", "label": "加聚"}, {"id": "n4", "label": "缩聚等"}],
+      "edges": ["n1>n2>聚合", "n2>n3>按是否脱小分子分类", "n2>n4>按是否脱小分子分类"]
+    }
+  },
+  {
+    "id": "k27-s04",
+    "chapter": 27,
+    "chapterTitle": "二十七、有机反应类型",
+    "title": "有机反应类型4：加聚反应",
+    "summary": "加聚反应是一种或多种单体通过不饱和键相互加成形成高分子化合物的反应，通常没有小分子副产物。书写聚合物结构简式时，要把双键打开并将重复单元用方括号和下标 n 表示。",
+    "source": {"page": 15, "excerpt": "一种或多种单体通过不饱和键相互加成而形成高分子化合物的反应。"},
+    "tags": ["有机", "反应类型", "加聚"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "一种或多种不饱和单体"}, {"id": "n2", "label": "加聚高分子，无小分子副产物"}],
+      "edges": ["n1>n2>不饱和键加成"],
+      "equations": ["n CH2=CH2 → [-CH2-CH2-]n"]
+    }
+  },
+  {
+    "id": "k27-s05",
+    "chapter": 27,
+    "chapterTitle": "二十七、有机反应类型",
+    "title": "有机反应类型5：消去反应",
+    "summary": "消去反应是从一个分子中脱去水、卤化氢等小分子，从而生成不饱和化合物的反应。例如乙醇在浓硫酸、约 170℃时脱去水生成乙烯；判断重点是“一个分子脱小分子并形成不饱和度”。",
+    "source": {"page": 15, "excerpt": "从一个分子脱去一个小分子（如水、卤化氢），因而生成不饱和化合物的反应。"},
+    "tags": ["有机", "反应类型", "消去"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "C₂H₅OH"}, {"id": "n2", "label": "CH₂=CH₂＋H₂O"}],
+      "edges": ["n1>n2>浓 H₂SO₄，170℃，脱去 H₂O"],
+      "equations": ["CH3CH2OH --浓 H2SO4，170℃--> CH2=CH2↑ + H2O"]
+    }
+  },
+  {
+    "id": "k27-s06",
+    "chapter": 27,
+    "chapterTitle": "二十七、有机反应类型",
+    "title": "有机反应类型6：氧化反应",
+    "summary": "有机物的氧化反应可表现为得氧或去氢。例如醇氧化为醛、醛氧化为羧酸；燃烧也是剧烈的氧化。写方程式时可用 [O] 表示氧的供给，但必须按产物和介质配平。",
+    "source": {"page": 15, "excerpt": "有机物得氧或去氢的反应。"},
+    "tags": ["有机", "反应类型", "氧化"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "醇/醛等"}, {"id": "n2", "label": "得氧或去氢后的产物"}],
+      "edges": ["n1>n2>氧化"],
+      "equations": ["2CH3CH2OH + O2 --Cu，△--> 2CH3CHO + 2H2O"]
+    }
+  },
+  {
+    "id": "k27-s07",
+    "chapter": 27,
+    "chapterTitle": "二十七、有机反应类型",
+    "title": "有机反应类型7：还原反应",
+    "summary": "有机物的还原反应可表现为加氢或去氧，与氧化反应互为逆过程。例如醛、酮加氢生成醇，酯等含氧化合物在特定条件下可转化为醇；不能把“生成 H₂”或“使用 H₂”机械地等同于所有情况下的还原。",
+    "source": {"page": 15, "excerpt": "有机物加氢或去氧的反应。"},
+    "tags": ["有机", "反应类型", "还原"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "醛/酮"}, {"id": "n2", "label": "醇"}],
+      "edges": ["n1>n2>加氢还原"],
+      "equations": ["CH3CHO + H2 --Ni，△--> CH3CH2OH"]
+    }
+  },
+  {
+    "id": "k27-s08",
+    "chapter": 27,
+    "chapterTitle": "二十七、有机反应类型",
+    "title": "有机反应类型8：酯化反应",
+    "summary": "酯化反应是醇和酸作用生成酯和水的反应，通常需要浓硫酸催化并加热，属于可逆取代反应。以乙酸与乙醇为例，产物为乙酸乙酯；反应机理为羧酸提供羟基、醇提供羟基氢。",
+    "source": {"page": 15, "excerpt": "醇和酸起作用生成酯和水的反应。"},
+    "tags": ["有机", "反应类型", "酯化"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CH₃COOH＋C₂H₅OH"}, {"id": "n2", "label": "CH₃COOC₂H₅＋H₂O"}],
+      "edges": ["n1>n2>浓 H₂SO₄，△，可逆"],
+      "equations": ["CH3COOH + C2H5OH --浓 H2SO4，△，可逆--> CH3COOC2H5 + H2O"],
+      "reactionIds": ["esterification"]
+    }
+  },
+  {
+    "id": "k27-s09",
+    "chapter": 27,
+    "chapterTitle": "二十七、有机反应类型",
+    "title": "有机反应类型9：水解反应",
+    "summary": "水解反应是化合物与水反应生成两种或多种物质的反应，常见对象有卤代烃、酯和糖类。卤代烃水解属于取代；酯在酸、碱催化下均可水解，但产物写法不同；糖类水解产物要按具体二糖或多糖判断。",
+    "source": {"page": 15, "excerpt": "化合物和水反应生成两种或多种物质的反应（有卤代烃、酯、糖等）。"},
+    "tags": ["有机", "反应类型", "水解"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "卤代烃/酯/糖＋H₂O"}, {"id": "n2", "label": "两种或多种产物"}],
+      "edges": ["n1>n2>水解"],
+      "equations": ["CH3COOC2H5 + H2O --H+，△--> CH3COOH + C2H5OH"]
+    }
+  },
+  {
+    "id": "k28-s01",
+    "chapter": 28,
+    "chapterTitle": "二十八、有机物燃烧通式",
+    "title": "烃的完全燃烧通式",
+    "summary": "烃 CₓHᵧ 在氧气足量并完全燃烧时，生成 x 个 CO₂ 和 y/2 个 H₂O，消耗 (x+y/4) 个 O₂。配平时先平衡碳、再平衡氢、最后用氧原子守恒确定氧气系数。",
+    "source": {"page": 15, "excerpt": "CₓHᵧ＋(x＋y/4)O₂ → xCO₂＋y/2H₂O。"},
+    "tags": ["有机", "燃烧", "计算"],
+    "visual": {
+      "type": "formula",
+      "nodes": [{"id": "n1", "label": "CₓHᵧ＋O₂"}, {"id": "n2", "label": "CO₂＋H₂O"}],
+      "edges": ["n1>n2>足量 O₂，完全燃烧"],
+      "equations": ["CxHy + (x + y/4)O2 --点燃--> xCO2 + (y/2)H2O", "CH4 + 2O2 --点燃--> CO2 + 2H2O"],
+      "reactionIds": ["ch4-o2-combustion"]
+    }
+  },
+  {
+    "id": "k28-s02",
+    "chapter": 28,
+    "chapterTitle": "二十八、有机物燃烧通式",
+    "title": "烃的含氧衍生物完全燃烧通式",
+    "summary": "烃的含氧衍生物 CₓHᵧO_z 完全燃烧时，生成 x 个 CO₂ 和 y/2 个 H₂O，消耗 (x+y/4−z/2) 个 O₂。分子内已有的 z 个氧原子减少了从外界需要的氧气，因此系数比烃的公式少 z/2。",
+    "source": {"page": 15, "excerpt": "CₓHᵧO_z＋(x＋y/4−z/2)O₂ → xCO₂＋y/2H₂O。"},
+    "tags": ["有机", "燃烧", "计算"],
+    "visual": {
+      "type": "formula",
+      "nodes": [{"id": "n1", "label": "CₓHᵧO_z"}, {"id": "n2", "label": "耗氧量：x＋y/4−z/2"}],
+      "edges": ["n1>n2>完全燃烧配平"],
+      "equations": ["CxHyOz + (x + y/4 - z/2)O2 --点燃--> xCO2 + (y/2)H2O", "C2H6O + 3O2 --点燃--> 2CO2 + 3H2O"]
+    }
+  },
+  {
+    "id": "k29-s01",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "总转化图：烯烃—卤代烃—醇—醛—羧酸—酯",
+    "summary": "总图以烯烃和卤代烃的加成/消去、卤代烃水解、醇醛互变、醛氧化为羧酸以及羧酸酯化和酯水解构成主干。醇还可与羧酸或无机含氧酸直接酯化生成酯。原页总图后仅列出补充1—16，未见编号17；本条总图与16条补充路线构成17个拆分单元，不补造缺失反应。",
+    "source": {"page": 15, "excerpt": "烯烃⇌卤代烃→醇⇌醛→羧酸→酯，并标有加成、消去、水解、氧化、还原、酯化和水解。"},
+    "tags": ["有机", "合成", "转化网络"],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {"id": "n1", "label": "烯烃"},
+        {"id": "n2", "label": "卤代烃"},
+        {"id": "n3", "label": "醇"},
+        {"id": "n4", "label": "醛"},
+        {"id": "n5", "label": "羧酸"},
+        {"id": "n6", "label": "酯"}
+      ],
+      "edges": [
+        "n1>n2>X₂ 或 HX 加成",
+        "n2>n1>消去",
+        "n2>n3>NaOH 水溶液水解",
+        "n3>n4>氧化",
+        "n4>n3>还原",
+        "n4>n5>氧化",
+        "n5>n6>与醇酯化",
+        "n6>n5>水解",
+        "n3>n6>与羧酸或无机含氧酸酯化"
+      ],
+      "steps": ["由不饱和烃制备卤代烃", "卤代烃水解为醇", "控制氧化程度使醇→醛→羧酸", "羧酸与醇酯化", "酯水解回羧酸"]
+    }
+  },
+  {
+    "id": "k29-s02",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充1：2-丙醇脱水生成丙烯",
+    "summary": "2-丙醇 CH₃CH(OH)CH₃ 在浓硫酸、加热条件下发生消去，脱去一分子水，生成丙烯 CH₂=CHCH₃。醇羟基和相邻碳上的氢被脱去，双键形成；该反应是实验室由醇制备不饱和烯烃的典型路线。",
+    "source": {"page": 15, "excerpt": "CH₃—CH—CH₃（OH）在浓硫酸、△下生成 CH₂=CH—CH₃↑＋H₂O。"},
+    "tags": ["有机", "合成", "消去"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CH₃CH(OH)CH₃"}, {"id": "n2", "label": "CH₂=CHCH₃↑＋H₂O"}],
+      "edges": ["n1>n2>浓 H₂SO₄，△，消去"],
+      "equations": ["CH3CH(OH)CH3 --浓 H2SO4，△--> CH2=CHCH3↑ + H2O"]
+    }
+  },
+  {
+    "id": "k29-s03",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充2：2-甲基-1-丙醇催化氧化为 2-甲基丙醛",
+    "summary": "2-甲基-1-丙醇（异丁醇）(CH₃)₂CHCH₂OH 在铜催化、加热并通入氧气时被氧化为 2-甲基丙醛（CH₃)₂CHCHO，同时生成水。羟基所在碳为 —CH₂OH，氧化时脱去两个氢而保留醛基，产物不是丙酮。",
+    "source": {"page": 15, "excerpt": "2 CH₃—CH—CH₂OH（CH₃）＋O₂ 在 Cu、△下生成 2 CH₃—CH—CHO（CH₃）＋2H₂O。"},
+    "tags": ["有机", "合成", "氧化"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "2 (CH₃)₂CHCH₂OH＋O₂"}, {"id": "n2", "label": "2 (CH₃)₂CHCHO＋2H₂O"}],
+      "edges": ["n1>n2>Cu，△，伯醇催化氧化"],
+      "equations": ["2(CH3)2CHCH2OH + O2 --Cu，△--> 2(CH3)2CHCHO + 2H2O"]
+    }
+  },
+  {
+    "id": "k29-s04",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充3：丙烯醛加聚",
+    "summary": "丙烯醛 CH₂=CH—CHO 分子中的 C=C 打开，相互加成形成重复单元为 —CH₂—CH(CHO)— 的高分子。醛基不参与这一次加聚，仍保留在聚合物侧基中。",
+    "source": {"page": 15, "excerpt": "n CH₂=CH—CHO → [-CH₂—CH(CHO)-]n。"},
+    "tags": ["有机", "合成", "加聚"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "n CH₂=CH—CHO"}, {"id": "n2", "label": "[-CH₂—CH(CHO)-]n"}],
+      "edges": ["n1>n2>C=C 加聚"],
+      "equations": ["n CH2=CH-CHO → [-CH2-CH(CHO)-]n"]
+    }
+  },
+  {
+    "id": "k29-s05",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充4：丙烯醛完全加氢生成 1-丙醇",
+    "summary": "丙烯醛 CH₂=CHCHO 与 2 mol H₂ 在 Ni 催化、加热条件下完全加成，碳碳双键和醛基都被还原，生成 1-丙醇 CH₃CH₂CH₂OH。两个不饱和部位共消耗 2 mol H₂，不能把产物误写为仍含 C=C 的烯丙醇。",
+    "source": {"page": 15, "excerpt": "CH₂=CH—CHO＋2H₂ 在 Ni、△下生成 CH₃—CH₂—CH₂OH。"},
+    "tags": ["有机", "合成", "加氢"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CH₂=CH—CHO＋2H₂"}, {"id": "n2", "label": "CH₃CH₂CH₂OH"}],
+      "edges": ["n1>n2>Ni，△，完全加氢"],
+      "equations": ["CH2=CH-CHO + 2H2 --Ni，△--> CH3CH2CH2OH"]
+    }
+  },
+  {
+    "id": "k29-s06",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充5：2-甲基丁酸与甲醇酯化",
+    "summary": "2-甲基丁酸 CH₃CH₂CH(CH₃)COOH 与甲醇在浓硫酸、加热条件下发生酯化，生成 2-甲基丁酸甲酯 CH₃CH₂CH(CH₃)COOCH₃ 和水。原图羧基所在碳还连接一个甲基，不能误读为乳酸。",
+    "source": {"page": 15, "excerpt": "CH₃—CH₂—CH(CH₃)—COOH＋CH₃OH 在浓硫酸、△下生成 CH₃—CH₂—CH(CH₃)—COOCH₃＋H₂O。"},
+    "tags": ["有机", "合成", "酯化"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CH₃CH₂CH(CH₃)COOH＋CH₃OH"}, {"id": "n2", "label": "CH₃CH₂CH(CH₃)COOCH₃＋H₂O"}],
+      "edges": ["n1>n2>浓 H₂SO₄，△，酯化"],
+      "equations": ["CH3CH2CH(CH3)COOH + CH3OH --浓 H2SO4，△--> CH3CH2CH(CH3)COOCH3 + H2O"]
+    }
+  },
+  {
+    "id": "k29-s07",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充6：两分子乳酸形成丙交酯",
+    "summary": "2 分子乳酸在浓硫酸、加热条件下发生分子间酯化，羟基与羧基交替成环，生成六元环状二酯丙交酯 C₆H₈O₄ 和 2 分子水。丙交酯的名称为 3,6-二甲基-1,4-二氧六环-2,5-二酮，不能写成链状聚酯。",
+    "source": {"page": 16, "excerpt": "2 HO—CH(CH₃)—COOH 在浓硫酸、△下生成六元环状二酯＋2H₂O。"},
+    "tags": ["有机", "合成", "环酯"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [{"id": "n1", "label": "2 CH₃CH(OH)COOH"}, {"id": "n2", "label": "丙交酯 C₆H₈O₄（六元环状二酯）"}, {"id": "n3", "label": "2H₂O"}],
+      "edges": ["n1>n2>分子间酯化成环", "n1>n3>脱去两分子水"],
+      "equations": ["2 CH3CH(OH)COOH --浓 H2SO4，△--> C6H8O4（丙交酯） + 2H2O"]
+    }
+  },
+  {
+    "id": "k29-s08",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充7：草酸与甲醇生成草酸二甲酯",
+    "summary": "草酸 HOOC—COOH 含两个羧基，可与 2 分子甲醇在浓硫酸、加热条件下完全酯化，生成草酸二甲酯 CH₃OOC—COOCH₃ 和 2 分子水。配平时必须为两个羧基各配一分子甲醇。",
+    "source": {"page": 16, "excerpt": "HOOC—COOH＋2CH₃OH 在浓硫酸、△下生成 CH₃OOC—COOCH₃＋2H₂O。"},
+    "tags": ["有机", "合成", "酯化"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "HOOC—COOH＋2CH₃OH"}, {"id": "n2", "label": "CH₃OOC—COOCH₃＋2H₂O"}],
+      "edges": ["n1>n2>两个羧基完全酯化"],
+      "equations": ["HOOC-COOH + 2CH3OH --浓 H2SO4，△--> CH3OOC-COOCH3 + 2H2O"]
+    }
+  },
+  {
+    "id": "k29-s09",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充8：甲酸苯酯碱性水解",
+    "summary": "甲酸苯酯 HCOO—C₆H₅ 与 2 mol NaOH 反应，酯基水解生成苯酚钠 C₆H₅ONa 和甲酸钠 HCOONa，并生成 1 分子水。由于苯酚也显酸性，NaOH 的消耗包括酯水解和酚钠生成两个环节。",
+    "source": {"page": 16, "excerpt": "苯环—OOCH＋2NaOH → 苯环—ONa＋HCOONa＋H₂O。"},
+    "tags": ["有机", "合成", "酯水解"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "HCOO—C₆H₅＋2NaOH"}, {"id": "n2", "label": "C₆H₅ONa＋HCOONa＋H₂O"}],
+      "edges": ["n1>n2>碱性水解并生成酚盐"],
+      "equations": ["HCOOC6H5 + 2NaOH → C6H5ONa + HCOONa + H2O"]
+    }
+  },
+  {
+    "id": "k29-s10",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充9：2,3-二羟基苯乙酸甲酯与 NaOH",
+    "summary": "原图底物为苯环上同时含 CH₂COOCH₃ 和两个邻位酚羟基的 2,3-二羟基苯乙酸甲酯。与 3 mol NaOH 反应时，酯基水解、两个酚羟基中和，生成相应的二酚钠羧酸钠、甲醇和 2 分子水，不能用只含一个 NaOH 的通用酯水解式代替。",
+    "source": {"page": 16, "excerpt": "CH₂COOCH₃ 取代的苯环上有两个 OH，与 3NaOH 反应生成 CH₂COONa、两个 ONa、CH₃OH 和 2H₂O。"},
+    "tags": ["有机", "合成", "多官能团水解"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {"id": "n1", "label": "C₆H₃(OH)₂(CH₂COOCH₃)"},
+        {"id": "n2", "label": "C₆H₃(ONa)₂(CH₂COONa)"},
+        {"id": "n3", "label": "CH₃OH＋2H₂O"}
+      ],
+      "edges": ["n1>n2>3NaOH：一酯基、两个酚羟基", "n1>n3>水解产物"],
+      "equations": ["C6H3(OH)2(CH2COOCH3) + 3NaOH → C6H3(ONa)2(CH2COONa) + CH3OH + 2H2O"]
+    }
+  },
+  {
+    "id": "k29-s11",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充10：苯甲醛彻底加氢为环己基甲醇",
+    "summary": "苯甲醛在 Ni 催化、加热并通入 4 mol H₂ 时，苯环和醛基都被加氢，生成环己基甲醇 C₆H₁₁CH₂OH。原图的 4H₂ 不能误读为只还原醛基；若只还原醛基，产物应是苯甲醇 C₆H₅CH₂OH。",
+    "source": {"page": 16, "excerpt": "苯甲醛＋4H₂ 在 Ni、△下生成环己基甲醇。"},
+    "tags": ["有机", "合成", "加氢"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "C₆H₅CHO＋4H₂"}, {"id": "n2", "label": "C₆H₁₁CH₂OH"}],
+      "edges": ["n1>n2>Ni，△，苯环和醛基同时加氢"],
+      "equations": ["C6H5CHO + 4H2 --Ni，△--> C6H11CH2OH"]
+    }
+  },
+  {
+    "id": "k29-s12",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充11：苯酚钠与 CO₂ 反应再生苯酚",
+    "summary": "苯酚钠与 CO₂、H₂O 反应生成苯酚和 NaHCO₃。该转化利用碳酸酸性强于苯酚：CO₂ 提供碳酸，使苯酚游离出来，同时生成碳酸氢盐；产物不是 Na₂CO₃。",
+    "source": {"page": 16, "excerpt": "苯酚钠＋CO₂＋H₂O → 苯酚＋NaHCO₃。"},
+    "tags": ["有机", "合成", "酸碱"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "C₆H₅ONa＋CO₂＋H₂O"}, {"id": "n2", "label": "C₆H₅OH＋NaHCO₃"}],
+      "edges": ["n1>n2>碳酸置换出苯酚"],
+      "equations": ["C6H5ONa + CO2 + H2O → C6H5OH + NaHCO3"]
+    }
+  },
+  {
+    "id": "k29-s13",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充12：3-甲基-2-丁烯醛与 Br₂ 加成",
+    "summary": "3-甲基-2-丁烯醛 CH₃C(CH₃)=CHCHO 与 1 mol Br₂ 在碳碳双键上发生加成，生成 CH₃C(Br)(CH₃)CH(Br)CHO，即 2,3-二溴-3-甲基丁醛。两个 Br 分别加到原双键的两个碳上，醛基保留。",
+    "source": {"page": 16, "excerpt": "CH₃—C(CH₃)=CH—CHO＋Br₂ → CH₃—C(Br)(CH₃)—CH(Br)—CHO。"},
+    "tags": ["有机", "合成", "加成"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "CH₃C(CH₃)=CHCHO＋Br₂"}, {"id": "n2", "label": "CH₃C(Br)(CH₃)CH(Br)CHO"}],
+      "edges": ["n1>n2>C=C 加成"],
+      "equations": ["CH3C(CH3)=CHCHO + Br2 → CH3C(Br)(CH3)CH(Br)CHO"]
+    }
+  },
+  {
+    "id": "k29-s14",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充13：对二甲苯光照侧链氯代",
+    "summary": "对二甲苯 H₃C—C₆H₄—CH₃ 与 Cl₂ 在光照下发生侧链取代，生成对甲基苄氯 H₃C—C₆H₄—CH₂Cl 和 HCl。反应发生在甲基的 C—H 键上，不是苯环氯代；因此不能用 Fe 催化条件代替光照。",
+    "source": {"page": 16, "excerpt": "H₃C—苯环—CH₃＋Cl₂ 光照生成 H₃C—苯环—CH₂Cl＋HCl。"},
+    "tags": ["有机", "合成", "侧链取代"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "对二甲苯＋Cl₂"}, {"id": "n2", "label": "对甲基苄氯＋HCl"}],
+      "edges": ["n1>n2>光照，甲基侧链取代"],
+      "equations": ["H3C-C6H4-CH3 + Cl2 --光照--> H3C-C6H4-CH2Cl + HCl"]
+    }
+  },
+  {
+    "id": "k29-s15",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充14：环己基甲醇脱水生成亚甲基环己烷",
+    "summary": "环己基甲醇 C₆H₁₁CH₂OH 在浓硫酸、加热条件下消去一分子水，生成亚甲基环己烷 C₇H₁₂。双键形成在环上碳与 CH₂ 之间，产物为环外双键，不能误写成环己烯。",
+    "source": {"page": 16, "excerpt": "环己基甲醇在浓硫酸、△下生成亚甲基环己烷＋H₂O。"},
+    "tags": ["有机", "合成", "消去"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [{"id": "n1", "label": "C₆H₁₁CH₂OH"}, {"id": "n2", "label": "亚甲基环己烷 C₇H₁₂"}, {"id": "n3", "label": "H₂O"}],
+      "edges": ["n1>n2>浓 H₂SO₄，△，形成环外 C=C", "n1>n3>脱去一分子水"],
+      "equations": ["C7H14O（环己基甲醇） --浓 H2SO4，△--> C7H12（亚甲基环己烷） + H2O"]
+    }
+  },
+  {
+    "id": "k29-s16",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充15：水杨酸与环戊醇酯化",
+    "summary": "水杨酸（邻羟基苯甲酸）与环戊醇在浓硫酸、加热条件下酯化，生成环戊基水杨酸酯和水。发生酯化的是羧基与环戊醇羟基，苯环上的酚羟基保留；不能把醇误写为甲醇。",
+    "source": {"page": 16, "excerpt": "苯环上含 COOH 和 OH 的水杨酸与环戊醇在浓硫酸、△下生成相应酯＋H₂O。"},
+    "tags": ["有机", "合成", "酯化"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "邻-HO—C₆H₄—COOH＋环戊醇"}, {"id": "n2", "label": "邻-HO—C₆H₄—COO—环戊基＋H₂O"}],
+      "edges": ["n1>n2>浓 H₂SO₄，△，羧基酯化"],
+      "equations": ["C6H4(OH)COOH + C5H9OH --浓 H2SO4，△--> C6H4(OH)COOC5H9 + H2O"]
+    }
+  },
+  {
+    "id": "k29-s17",
+    "chapter": 29,
+    "chapterTitle": "二十九、有机合成路线",
+    "title": "补充16：苯甲醛被新制 Cu(OH)₂ 氧化",
+    "summary": "苯甲醛在加热条件下与新制 Cu(OH)₂ 反应，醛基被氧化为羧基，生成苯甲酸、砖红色 Cu₂O 沉淀和水。原图漏标 Cu(OH)₂ 的系数；按原子守恒配平后，2 mol 苯甲醛需 2 mol Cu(OH)₂。",
+    "source": {"page": 17, "excerpt": "2 苯甲醛＋Cu(OH)₂ 加热生成 2 苯甲酸＋Cu₂O↓＋2H₂O。"},
+    "tags": ["有机", "合成", "氧化"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{"id": "n1", "label": "2C₆H₅CHO＋2Cu(OH)₂"}, {"id": "n2", "label": "2C₆H₅COOH＋Cu₂O↓＋2H₂O"}],
+      "edges": ["n1>n2>△，醛基氧化"],
+      "equations": ["2C6H5CHO + 2Cu(OH)2 --△--> 2C6H5COOH + Cu2O↓ + 2H2O"]
+    }
+  }
+]

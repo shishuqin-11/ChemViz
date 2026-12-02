@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "id": "water",
+  "name": "水分子",
+  "formula": "H2O",
+  "description": "V 形分子，两个 O-H 极性共价键，键角约 104.5°。",
+  "units": "angstrom",
+  "bondAngleDegrees": 104.5,
+  "atomDefaults": {
+    "radius": 0.35
+  },
+  "bondDefaults": {
+    "radius": 0.09
+  },
+  "atoms": [
+    {
+      "id": "O1",
+      "element": "O",
+      "label": "氧",
+      "position": [0, 0, 0],
+      "radius": 0.45,
+      "oxidationState": -2
+    },
+    {
+      "id": "H1",
+      "element": "H",
+      "label": "氢",
+      "position": [0.757, 0.587, 0],
+      "radius": 0.28,
+      "oxidationState": 1
+    },
+    {
+      "id": "H2",
+      "element": "H",
+      "label": "氢",
+      "position": [-0.757, 0.587, 0],
+      "radius": 0.28,
+      "oxidationState": 1
+    }
+  ],
+  "bonds": [
+    {
+      "id": "O1-H1",
+      "atoms": ["O1", "H1"],
+      "order": 1,
+      "type": "covalent",
+      "style": "solid",
+      "length": 0.958
+    },
+    {
+      "id": "O1-H2",
+      "atoms": ["O1", "H2"],
+      "order": 1,
+      "type": "covalent",
+      "style": "solid",
+      "length": 0.958
+    }
+  ]
+}

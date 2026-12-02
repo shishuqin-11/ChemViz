@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 2,
+  "id": "h2-o2-combustion",
+  "name": "氢气燃烧生成水",
+  "equation": "2H₂ + O₂ → 2H₂O",
+  "wordEquation": "氢气 + 氧气 →（点燃）水",
+  "thermochemicalEquation": "2H₂(g) + O₂(g) = 2H₂O(l)  ΔH = −571.6 kJ/mol",
+  "description": "纯净的氢气在空气（或氧气）中安静燃烧，发出淡蓝色火焰，放出大量热，罩在火焰上方的干冷烧杯内壁出现水雾。微观上氢分子分裂成氢原子、氧分子分裂成氧原子，每 2 个氢原子与 1 个氧原子结合成 1 个 V 形水分子。该反应既是化合反应也是氧化还原反应，同时放出大量热，是液氢液氧火箭推进剂的原理，产物只有水，被视为最清洁的能源反应。",
+  "macroscopic": {
+    "reactants": "无色气体：氢气与氧气（或空气）混合，点燃前必须验纯，氢气爆炸极限约 4%~75%（体积分数）",
+    "products": "燃烧时发出淡蓝色火焰，生成无色液滴——用干冷烧杯罩在火焰上方，内壁先起水雾、水雾聚成水珠；烧杯壁发烫，说明放出大量热"
+  },
+  "categories": [
+    "combination",
+    "redox"
+  ],
+  "grade": "both",
+  "tags": [
+    "氢气燃烧",
+    "化合反应",
+    "放热反应",
+    "水的组成",
+    "微观示意图",
+    "液氢火箭燃料"
+  ],
+  "conditions": {
+    "labels": [
+      "点燃"
+    ],
+    "temperatureText": "常温下氢氧混合几乎不反应，点燃（或接触铂、钯）后迅速反应",
+    "energyInput": "点燃：使部分分子获得足够能量成为活化分子，不是催化剂，不改变 ΔH"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "h2",
+      "coefficient": 2,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色无味气体，点燃前必须检验纯度，否则可能爆炸",
+      "testMethod": "验纯：收集一小试管气体，管口向下移近火焰，听到尖锐爆鸣说明不纯，噗的一声说明已纯",
+      "instances": [
+        {
+          "id": "h2-a",
+          "position": [
+            -2.2,
+            0.2,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            10,
+            39
+          ]
+        },
+        {
+          "id": "h2-b",
+          "position": [
+            2.2,
+            0.2,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            -10,
+            -39
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen",
+        "name": "氢分子",
+        "formula": "H2",
+        "description": "两个氢原子以 H—H 单键结合，键长 0.074 nm（0.741 埃），键能 436 kJ/mol。",
+        "units": "angstrom",
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.3707,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.3707,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "H1-H2",
+            "atoms": [
+              "H1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.741,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "o2",
+      "coefficient": 1,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色无味气体，支持燃烧，本身不可燃",
+      "testMethod": "伸入带火星的木条，木条复燃",
+      "instances": [
+        {
+          "id": "o2-a",
+          "position": [
+            0,
+            1.5,
+            0
+          ],
+          "rotationDeg": [
+            15,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "oxygen",
+        "name": "氧分子",
+        "formula": "O2",
+        "description": "两个氧原子以 O=O 双键结合，键长 0.121 nm（1.208 埃），键能 496 kJ/mol。",
+        "units": "angstrom",
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.208,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "h2o",
+      "coefficient": 2,
+      "state": "l",
+      "aggregation": "liquid",
+      "color": "无色",
+      "phenomena": "燃烧时是水蒸气，遇到干冷烧杯液化成水雾；反应放出的热量使烧杯发烫",
+      "testMethod": "无水硫酸铜粉末变蓝，证明有水生成",
+      "instances": [
+        {
+          "id": "h2o-a",
+          "position": [
+            -1.5,
+            -2,
+            -0.3
+          ],
+          "rotationDeg": [
+            0,
+            10,
+            0
+          ]
+        },
+        {
+          "id": "h2o-b",
+          "position": [
+            1.5,
+            -2,
+            0.3
+          ],
+          "rotationDeg": [
+            0,
+            -10,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水分子",
+        "formula": "H2O",
+        "description": "V 形分子，两个 O-H 极性共价键，键角约 104.5°，键长 0.096 nm（0.958 埃）。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "点燃先使 2 个氢分子中的 H—H 键和 1 个氧分子中的 O=O 键全部断裂，得到 4 个氢原子和 2 个氧原子；原子重新组合，每 2 个氢原子与 1 个氧原子各形成 2 个 O—H 键，得到 2 个 V 形水分子。断键共吸收 1368 kJ，成键共释放 1852 kJ，净放出 484 kJ（生成气态水）；水蒸气再液化放出 88 kJ，合计约 572 kJ。整个过程中原子的种类、数目和质量都不变。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "break",
+        "title": "H—H 键断裂",
+        "description": "点燃提供能量，2 个氢分子中的 H—H 键被拉断，得到 4 个可以自由组合的氢原子。断键要吸收能量：2 × 436 = 872 kJ。",
+        "bondRefs": [
+          "h2:H1-H2"
+        ],
+        "atomRefs": [
+          "h2:H1",
+          "h2:H2"
+        ],
+        "durationMs": 1000,
+        "energyDelta": 872
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "O=O 双键断裂",
+        "description": "1 个氧分子中的 O=O 双键同时断裂，得到 2 个氧原子。此时反应物全部变成原子状态，吸收的总能量累计 1368 kJ。",
+        "bondRefs": [
+          "o2:O1-O2"
+        ],
+        "atomRefs": [
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1000,
+        "energyDelta": 496
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "form",
+        "title": "组合成第 1 个水分子",
+        "description": "2 个氢原子与 1 个氧原子结合，形成 2 个 O—H 键，构成 1 个键角约 104.5° 的 V 形水分子，成键释放 2 × 463 = 926 kJ。",
+        "bondRefs": [
+          "h2o:O1-H1",
+          "h2o:O1-H2"
+        ],
+        "atomRefs": [
+          "o2:O1",
+          "h2:H1"
+        ],
+        "durationMs": 1200,
+        "energyDelta": -926
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "组合成第 2 个水分子",
+        "description": "剩下的 2 个氢原子和 1 个氧原子同样结合成第 2 个水分子。至此成键共释放 1852 kJ，多于断键吸收的 1368 kJ，所以反应整体放热。",
+        "bondRefs": [
+          "h2o:O1-H1",
+          "h2o:O1-H2"
+        ],
+        "atomRefs": [
+          "o2:O2",
+          "h2:H2"
+        ],
+        "durationMs": 1200,
+        "energyDelta": -926
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "水分子散开，蒸气液化",
+        "description": "2 个水分子彼此远离，高温下以水蒸气存在；遇到干冷烧杯液化成水雾，额外放出 2 × 44 = 88 kJ。反应前后原子种类与数目不变，符合质量守恒定律。",
+        "durationMs": 1000,
+        "energyDelta": -88
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-combination",
+      "title": "考点一：化合反应与氧化还原反应",
+      "body": "两种或两种以上物质生成另一种物质，即「多变一」，属于化合反应；本反应 2H₂ + O₂ → 2H₂O 是典型的化合反应。\n判断化合反应只看物质种数变化，与是否有氧气参加无关；有氧气参加只是氧化反应的常见情形。本反应中氢从 0 价升到 +1 价、氧从 0 价降到 −2 价，所以它同时也是氧化还原反应——两套分类是不同维度，可以并存。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-micro",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点二：反应中的能量变化",
+      "body": "反应物总能量高于生成物总能量，为放热反应；从键能看，断键吸收 1368 kJ 小于成键释放 1852 kJ，差值即放出的热量。\n三种常见口径：键能估算得 ΔH ≈ −484 kJ（生成气态水，2 mol H₂O）；水蒸气液化再放 88 kJ，得 ΔH = −571.6 kJ（生成液态水）；氢的燃烧热为 ΔH = −285.8 kJ/mol（以 1 mol 可燃物计）。\n「点燃」的作用是提供活化能、使分子活化，它不是催化剂：既不能降低活化能，也不能改变 ΔH。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-micro",
+        "k-h2-energy"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "断键吸热：拆开 2 根 H—H 与 1 根 O=O，共吸收 1368 kJ"
+        },
+        {
+          "phase": "form",
+          "text": "成键放热：形成 4 根 H—O 释放 1852 kJ，比吸收的多 484 kJ"
+        }
+      ]
+    },
+    {
+      "id": "k-micro",
+      "title": "考点三：微观示意图与质量守恒",
+      "body": "化学变化中分子可分、原子不可分：氢分子和氧分子分裂成原子，原子重新组合成水分子。\n所以「一定改变」的是分子种类和物质种类，「一定不变」的是原子种类、原子数目、原子质量以及元素种类和质量，宏观上总质量不变——这就是质量守恒定律的微观解释。\n微观示意图的粒子个数比即化学计量数之比：氢分子 : 氧分子 : 水分子 = 2 : 1 : 2。注意 2 个氢分子和 1 个氧分子不能简单拼成 2 个水分子中的原子分配错误，每个水分子是 1 个氧原子加 2 个氢原子。",
+      "category": "exam",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-combination"
+      ]
+    },
+    {
+      "id": "k-experiment",
+      "title": "实验：氢气燃烧的现象与安全",
+      "body": "在空气中点燃纯净的氢气：安静燃烧，产生淡蓝色火焰，放出大量热，罩在火焰上方的干冷烧杯内壁出现水雾，触摸烧杯感到发烫。\n氢气中若混入空气或氧气，点燃时急速燃烧使气体体积骤然膨胀，会发生爆炸，因此点燃氢气前一定要检验纯度；验纯时听到尖锐爆鸣说明不纯，很轻的「噗」声说明已纯。",
+      "category": "experiment",
+      "level": "important",
+      "anchor": {
+        "speciesId": "h2"
+      },
+      "relatedIds": [
+        "k-safety"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "易错点：点燃 ≠ 催化剂",
+      "body": "写方程式时「点燃」必须标在箭头上方，它是反应条件而不是催化剂，不能写成催化剂，也不能省。\n另外注意描述现象与描述结论的区别：只能说「烧杯内壁出现水雾」，不能说「生成了氢气和氧气」；火焰颜色是淡蓝色而不是蓝色或蓝紫色（蓝紫色火焰是硫在氧气中燃烧）。",
+      "category": "pitfall",
+      "level": "important",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-experiment"
+      ]
+    },
+    {
+      "id": "k-h2-energy",
+      "title": "拓展：最清洁的能源与液氢火箭",
+      "body": "氢气燃烧产物只有水，不产生二氧化碳和污染物，且单位质量放热高（约 143 kJ/g，远高于汽油），因此氢能被看作理想能源；长征系列火箭使用液氢和液氧作推进剂。\n短板是制取（目前多来自化石能源）与储存运输成本高，用催化剂分解水制氢是重要研究方向——那正是本反应的逆过程，需要吸收能量。",
+      "category": "life",
+      "level": "extension",
+      "anchor": {
+        "speciesId": "h2o"
+      },
+      "relatedIds": [
+        "k-energy"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -571.6,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（2 mol H₂ 完全燃烧生成液态水）",
+      "note": "生成气态水时 ΔH ≈ −484 kJ，可用键能收支核算（断键 1368 − 成键 1852）；两者相差的 88 kJ 是 2 mol 水蒸气液化多放出的热量（ΔH汽化 = +44 kJ/mol）。以 1 mol 氢气计即燃烧热 ΔH = −285.8 kJ/mol。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 334.4,
+        "unit": "kJ/mol",
+        "basis": "正反应，按方程式计量数 2H₂(g) + O₂(g) = 2H₂O(l) 计（1 mol 反应进度），与 reactionHeat 同口径",
+        "note": "教材习题常按 1 mol 气态水给口径：Ea(正) = 167.2 kJ/mol（H₂ + 1/2O₂ = H₂O(g)），需由点燃或火花提供这部分能量才能开始反应。本字段把它乘以 2 换成 as-written 口径的 334.4 kJ/mol，好与 ΔH = −571.6 kJ/mol 在同一根轴上核对，也直接对应默认曲线的过渡态高度。"
+      },
+      "reverse": {
+        "value": 906,
+        "unit": "kJ/mol",
+        "basis": "逆反应，按 2H₂O(l) = 2H₂(g) + O₂(g) 计（1 mol 反应进度）",
+        "note": "ΔH = Ea(正) − Ea(逆) = 334.4 − 906.0 = −571.6 kJ/mol，与 reactionHeat 完全同口径。若只按气态水（2H₂O(g) = 2H₂ + O₂）计，逆反应能垒是 818.0 kJ/mol；两者相差的 88 kJ 正是 2 mol 水先汽化（ΔH汽化 = +44 kJ/mol）才回到气态产物那条路，所以从液态水出发的能垒更高。换回教材的 1 mol 气态水口径即 167.2 与 409.0，差为 −241.8 kJ/mol。"
+      }
+    },
+    "curves": [
+      {
+        "id": "as-written",
+        "label": "按方程式计量数：2 mol H₂ + 1 mol O₂ → 2 mol H₂O(l)，与 reactionHeat 同轴",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：2 mol H₂(g) + 1 mol O₂(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.45,
+            "energy": 334.4,
+            "label": "过渡态：H—H 与 O=O 被拉伸，Ea(正) = 2 × 167.2 kJ（按 2 mol 反应进度计）",
+            "kind": "transition"
+          },
+          {
+            "progress": 0.78,
+            "energy": -483.6,
+            "label": "中间态：2 mol H₂O(g)，键能法收支约 −484 kJ",
+            "kind": "intermediate"
+          },
+          {
+            "progress": 1,
+            "energy": -571.6,
+            "label": "生成物：2 mol H₂O(l)，水蒸气液化再放 88 kJ",
+            "kind": "product"
+          }
+        ]
+      },
+      {
+        "id": "uncatalyzed",
+        "label": "教材习题口径：H₂(g) + 1/2O₂(g) = H₂O(g)，基准 1 mol 气态水（与 reactionHeat 相差两倍）",
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：1 mol H₂ + 1/2 mol O₂",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.45,
+            "energy": 167.2,
+            "label": "过渡态：H—H 与 O=O 被拉伸，需点燃提供活化能",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -241.8,
+            "label": "生成物：1 mol H₂O(g)，放热故终点低于起点",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [
+      {
+        "bondRef": "h2:H1-H2",
+        "label": "H—H（氢分子）",
+        "role": "break",
+        "count": 2,
+        "bondEnergy": 436
+      },
+      {
+        "bondRef": "o2:O1-O2",
+        "label": "O=O（氧分子）",
+        "role": "break",
+        "count": 1,
+        "bondEnergy": 496
+      },
+      {
+        "bondRef": "h2o:O1-H1",
+        "label": "O—H（水分子）",
+        "role": "form",
+        "count": 2,
+        "bondEnergy": 463
+      },
+      {
+        "bondRef": "h2o:O1-H2",
+        "label": "O—H（水分子）",
+        "role": "form",
+        "count": 2,
+        "bondEnergy": 463
+      }
+    ],
+    "observation": "淡蓝色火焰，放出大量热，干冷烧杯内壁出现水雾，触摸烧杯发烫。",
+    "source": "键能取人教版选择性必修1 常用值：H—H 436、O=O 496、O—H 463 kJ/mol；ΔH(液态水) −571.6 kJ、ΔH(气态水) −484 kJ、氢的燃烧热 −285.8 kJ/mol、水的汽化焓 +44 kJ/mol 均为教材与习题通用数值；活化能 167.2 kJ/mol 与逆反应 409.0 kJ/mol 取自教材配套习题对 H₂(g)+1/2O₂(g)=H₂O(g) 的口径。键能收支与 process 各步 energyDelta 按方程式计量数（生成 2 mol H₂O）计，能量曲线按生成 1 mol H₂O(g) 计，两者相差两倍。"
+  }
+}

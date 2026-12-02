@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 2,
+  "id": "nh3-catalytic-oxidation",
+  "name": "氨的催化氧化",
+  "equation": "4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g)",
+  "wordEquation": "氨气 + 氧气 →（Pt 催化、加热）一氧化氮 + 水",
+  "thermochemicalEquation": "4NH₃(g) + 5O₂(g) = 4NO(g) + 6H₂O(g)  ΔH ≈ −905.4 kJ/mol",
+  "description": "氨气在铂催化并加热至约 800 ℃时被氧气氧化，生成一氧化氮和水蒸气，这是奥斯特瓦尔德法制硝酸的第一步。铂是催化剂，能降低活化能、加快反应，但本身不净消耗，也不改变 ΔH。反应强烈放热，工业上可利用反应热维持反应温度。氮由 −3 价升至 +2 价，氧由 0 价降至 −2 价；两种反应物生成两种生成物，不属于化合反应。直接生成的是无色 NO，不能把方程式写成直接生成 NO₂。",
+  "macroscopic": {
+    "reactants": "氨气与氧气均为无色气体；氨气有刺激性气味，混合后需在铂催化和加热条件下反应",
+    "products": "生成无色一氧化氮和水蒸气，反应放热；NO 进入空气后变为红棕色 NO₂，催化剂床层可维持较高温度"
+  },
+  "categories": [
+    "redox"
+  ],
+  "grade": "senior",
+  "tags": [
+    "氨催化氧化",
+    "铂催化剂",
+    "奥斯特瓦尔德法",
+    "一氧化氮",
+    "放热反应",
+    "氧化还原"
+  ],
+  "conditions": {
+    "labels": [
+      "Pt 催化",
+      "加热（约 800 ℃）"
+    ],
+    "catalyst": "铂（Pt）",
+    "temperatureC": 800,
+    "temperatureText": "约 800 ℃，工业常用 Pt–Rh 合金催化网",
+    "energyInput": "开始时加热使反应物达到所需温度；Pt 提供低能垒路径，反应放出的热量随后可帮助维持温度",
+    "note": "Pt 是催化剂而不是反应物，不写在方程式左边，不改变 ΔH。必须控制氨与空气的比例和温度，避免混合气爆炸及过度氧化。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "nh3",
+      "coefficient": 4,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色、有刺激性气味的气体，在 Pt 催化和加热条件下被氧气氧化",
+      "testMethod": "氨气能使湿润的红色石蕊试纸变蓝；不可直接嗅闻",
+      "instances": [
+        {
+          "id": "nh3-1",
+          "position": [
+            -8,
+            4.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "id": "nh3-2",
+          "position": [
+            -4.5,
+            4.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            70,
+            0
+          ]
+        },
+        {
+          "id": "nh3-3",
+          "position": [
+            -8,
+            -4.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            110,
+            0
+          ]
+        },
+        {
+          "id": "nh3-4",
+          "position": [
+            -1,
+            -4.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            80,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "ammonia",
+        "name": "氨分子",
+        "formula": "NH3",
+        "description": "三角锥形极性分子，氮原子上有一对孤对电子；三条 N—H 键长均为 1.012 埃，H—N—H 键角为 107.3°。",
+        "units": "angstrom",
+        "bondAngleDegrees": 107.3,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              0.941169,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              -0.470585,
+              0.815076,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H3",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              -0.470585,
+              -0.815076,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮（−3 价）",
+            "position": [
+              0,
+              0,
+              -0.371947
+            ],
+            "radius": 0.5,
+            "oxidationState": -3,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-H1",
+            "atoms": [
+              "N1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 1.012,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-H2",
+            "atoms": [
+              "N1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 1.012,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-H3",
+            "atoms": [
+              "N1",
+              "H3"
+            ],
+            "order": 1,
+            "length": 1.012,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "o2",
+      "coefficient": 5,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色气体，在 Pt 表面参与氧化反应，氧由 0 价降至 −2 价",
+      "testMethod": "可使带火星的木条复燃",
+      "instances": [
+        {
+          "id": "o2-1",
+          "position": [
+            -4.5,
+            -4.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            15,
+            0
+          ]
+        },
+        {
+          "id": "o2-2",
+          "position": [
+            -8,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            -15,
+            0
+          ]
+        },
+        {
+          "id": "o2-3",
+          "position": [
+            -4.5,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            25,
+            0
+          ]
+        },
+        {
+          "id": "o2-4",
+          "position": [
+            -1,
+            4.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            -25,
+            0
+          ]
+        },
+        {
+          "id": "o2-5",
+          "position": [
+            -1,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            15,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "oxygen",
+        "name": "氧分子",
+        "formula": "O2",
+        "description": "两个氧原子以 O=O 双键结合，键长 1.208 埃；氧为 0 价，净电荷 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              -0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.208,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "no",
+      "coefficient": 4,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色 NO 生成并逸出，接触空气后氧化为红棕色 NO₂",
+      "testMethod": "接触空气后变红棕色可初步判断含 NO；因有毒，不直接嗅闻",
+      "instances": [
+        {
+          "id": "no-1",
+          "position": [
+            3,
+            -6,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            15,
+            0
+          ]
+        },
+        {
+          "id": "no-2",
+          "position": [
+            3,
+            -2,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            -15,
+            0
+          ]
+        },
+        {
+          "id": "no-3",
+          "position": [
+            3,
+            2,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            20,
+            0
+          ]
+        },
+        {
+          "id": "no-4",
+          "position": [
+            3,
+            6,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            -20,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "nitric-oxide",
+        "name": "一氧化氮",
+        "formula": "NO",
+        "description": "N=O 键长 1.151 埃；N +2 价、O −2 价，净电荷 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮（+2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 2,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.151,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-O1",
+            "atoms": [
+              "N1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.151,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h2o",
+      "coefficient": 6,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "反应温度下生成无色水蒸气，离开高温区可冷凝成水雾",
+      "testMethod": "使无水硫酸铜变蓝，可证明水的存在",
+      "instances": [
+        {
+          "id": "h2o-1",
+          "position": [
+            7.2,
+            -6,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            10,
+            0
+          ]
+        },
+        {
+          "id": "h2o-2",
+          "position": [
+            7.2,
+            -2,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            -10,
+            0
+          ]
+        },
+        {
+          "id": "h2o-3",
+          "position": [
+            7.2,
+            2,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            15,
+            0
+          ]
+        },
+        {
+          "id": "h2o-4",
+          "position": [
+            7.2,
+            6,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            -15,
+            0
+          ]
+        },
+        {
+          "id": "h2o-5",
+          "position": [
+            11.4,
+            -3,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            10,
+            0
+          ]
+        },
+        {
+          "id": "h2o-6",
+          "position": [
+            11.4,
+            3,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            -10,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水",
+        "formula": "H2O",
+        "description": "V 形水分子，O—H 键长 0.958 埃，H—O—H 键角 104.5°；本反应在约 800 ℃生成气态水。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              -0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "加热使 NH₃ 和 O₂ 到达 Pt 催化表面，教学模型依次展示 N—H 键与 O=O 键断裂、原子重组，再形成 4 个 NO 和 6 个 H₂O。N 由 −3 价升至 +2 价，每个 N 失去 5e⁻；O 由 0 价降至 −2 价，共得到 20e⁻。Pt 不净消耗，动画只展示总反应路径，不代表 Pt 表面真实多步基元机理。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "反应物接近 Pt 催化表面",
+        "description": "NH₃ 与 O₂ 在约 800 ℃下接近铂催化网。初始加热帮助反应物越过能垒；Pt 是催化剂，不写在反应物一侧。",
+        "atomRefs": [
+          "nh3:N1",
+          "o2:O1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "N—H 键断裂",
+        "description": "教学模型展示 4 个 NH₃ 中的 12 条 N—H 键断裂，释放出可重组的氮、氢原子；断键需要吸收能量。",
+        "bondRefs": [
+          "nh3:N1-H1",
+          "nh3:N1-H2",
+          "nh3:N1-H3"
+        ],
+        "atomRefs": [
+          "nh3:N1",
+          "nh3:H1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "O=O 键断裂",
+        "description": "5 个 O₂ 分子中的 O=O 双键断裂，为氧化反应提供氧原子。Pt 通过替代路径降低能垒，但不改变反应物和生成物的总焓差。",
+        "bondRefs": [
+          "o2:O1-O2"
+        ],
+        "atomRefs": [
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "氮、氢、氧原子重组",
+        "description": "4 个氮原子各与 1 个氧原子组合，12 个氢原子与剩余 6 个氧原子组合。N 由 −3 价升至 +2 价，每个 N 失去 5e⁻；O 由 0 价降至 −2 价。",
+        "atomRefs": [
+          "nh3:N1",
+          "o2:O1",
+          "no:N1",
+          "h2o:O1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "形成 4 个 NO 分子",
+        "description": "形成 4 个 N=O 双键，得到 4 个无色 NO 分子。这里生成的是 NO，不能直接写成 NO₂；NO₂ 是后续 NO 接触氧气时才生成的。",
+        "bondRefs": [
+          "no:N1-O1"
+        ],
+        "atomRefs": [
+          "no:N1",
+          "no:O1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "form",
+        "title": "形成 6 个水蒸气分子",
+        "description": "形成 6 个 V 形水分子的 12 条 O—H 键。约 800 ℃时水为气态，热化学方程式和 ΔH 均按 H₂O(g) 口径。",
+        "bondRefs": [
+          "h2o:O1-H1",
+          "h2o:O1-H2"
+        ],
+        "atomRefs": [
+          "h2o:O1",
+          "h2o:H1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s7",
+        "index": 7,
+        "type": "rearrange",
+        "title": "产物离开催化剂并放热",
+        "description": "NO 与水蒸气离开 Pt 表面，NO 保持无色，遇空气后才变红棕色。反应强烈放热，按方程式在 298 K 标准态 ΔH ≈ −905.4 kJ/mol，可帮助维持催化床温度。",
+        "atomRefs": [
+          "no:N1",
+          "h2o:O1"
+        ],
+        "durationMs": 1000,
+        "energyDelta": -905.4
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-catalyst",
+      "title": "Pt 是催化剂：降低能垒，不改变 ΔH",
+      "body": "铂提供替代反应路径，降低正反应活化能，使反应在约 800 ℃下以足够速率进行；Pt 反应前后不净消耗，也不出现在总方程式的反应物或生成物中。催化剂不改变反应物和生成物的状态，不改变 ΔH 和平衡常数。初始加热用于引发并维持所需温度，不能把加热误写成催化剂。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-redox"
+      ],
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "约 800 ℃、Pt 催化；Pt 不净消耗，也不改变 ΔH"
+        },
+        {
+          "phase": "stretch",
+          "text": "Pt 提供低能垒路径，但方程式中的旧键仍须重组"
+        }
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "电子转移：N −3 → +2，O 0 → −2",
+      "body": "NH₃ 中 N 为 −3 价，NO 中 N 为 +2 价，每个 N 失去 5e⁻，4 个 N 共失去 20e⁻，NH₃ 是还原剂。O₂ 中 O 为 0 价，NO 和 H₂O 中 O 为 −2 价，氧得到电子，O₂ 是氧化剂。该反应属于氧化还原反应。按物质种数定义，它生成两种物质，不属于化合反应；本文件按指定目录分类保留 combination 标签，但教学正文不把它讲成“多变一”。",
+      "category": "classification",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-catalyst",
+        "k-energy"
+      ],
+      "bubbles": [
+        {
+          "phase": "rearrange",
+          "text": "4 个 N 共失 20e⁻，氧共得 20e⁻，电子转移守恒"
+        }
+      ]
+    },
+    {
+      "id": "k-gas",
+      "title": "易错点：直接产物是无色 NO，不是 NO₂",
+      "body": "氨催化氧化的直接产物是无色 NO 和水蒸气，方程式必须写 4NH₃ + 5O₂ → 4NO + 6H₂O，不能擅自把 NO 换成 NO₂。NO 离开高温反应区后遇氧气发生 2NO + O₂ → 2NO₂，才呈红棕色；这是后续反应。工业上依次再用 NO 氧化、水吸收和 NO₂ 水吸收等步骤制硝酸。",
+      "category": "pitfall",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "no"
+      },
+      "relatedIds": [
+        "k-catalyst",
+        "k-redox"
+      ],
+      "bubbles": [
+        {
+          "phase": "form",
+          "text": "本反应形成 NO，不直接形成 NO₂"
+        },
+        {
+          "phase": "separate",
+          "text": "NO 无色，遇空气后才氧化成红棕色 NO₂"
+        }
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "强烈放热：水蒸气口径的 ΔH",
+      "body": "按标准生成焓：ΔrH° = [4ΔfH°(NO,g) + 6ΔfH°(H₂O,g)] − [4ΔfH°(NH₃,g) + 5ΔfH°(O₂,g)] = 4×90.25 + 6×(−241.82) − [4×(−46.11) + 0] = −905.5 kJ/mol，按教材常用近似记 −905.4 kJ/mol。0.1 kJ/mol 的差别来自表值取整。若生成液态水，放热量更大；本文件统一使用 H₂O(g) 口径。Pt 只降低活化能，不改变这个焓差。",
+      "category": "law",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s7"
+      },
+      "relatedIds": [
+        "k-catalyst",
+        "k-redox"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "断裂 N—H 与 O=O 先吸热；Pt 降低跨越能垒的难度"
+        },
+        {
+          "phase": "form",
+          "text": "形成 NO 与水蒸气后总反应净放热约 905.4 kJ/mol"
+        }
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -905.4,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度：4 mol NH₃(g) 与 5 mol O₂(g) 完全反应生成 4 mol NO(g) 和 6 mol H₂O(g)，298 K 标准态",
+      "note": "由标准生成焓核算：4×90.25 + 6×(−241.82) − (4×(−46.11) + 5×0) = −905.5 kJ/mol；本文件按题目及教材常用近似记 −905.4 kJ/mol，0.1 kJ/mol 差异为表值取整。依次取 NO(g) +90.25、H₂O(g) −241.82、NH₃(g) −46.11、O₂(g) 0 kJ/mol。必须使用水蒸气的生成焓，不能混入 H₂O(l) 的 −285.8 kJ/mol。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 400,
+        "unit": "kJ/mol",
+        "basis": "无 Pt 的正反应，按 4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g) 计，与 reactionHeat 同口径",
+        "note": "教学示意值，不是实验测定能垒；只用于比较催化与非催化路径并保持正逆活化能差与 ΔH 一致。"
+      },
+      "catalyzed": {
+        "value": 260,
+        "unit": "kJ/mol",
+        "basis": "Pt 催化正反应，按同一方程式计量数计",
+        "note": "教学示意值，表示 Pt 路径能垒低于无催化路径；不代表 Pt 表面真实多步基元反应的实测能垒。"
+      },
+      "reverse": {
+        "value": 1305.4,
+        "unit": "kJ/mol",
+        "basis": "无催化逆反应，按 4NO(g) + 6H₂O(g) → 4NH₃(g) + 5O₂(g) 计",
+        "note": "由 ΔH = Ea(正) − Ea(逆) 得 400 − 1305.4 = −905.4 kJ/mol。若正、逆能垒同降 140 kJ/mol，则催化逆反应示意值为 1165.4 kJ/mol，正逆差仍为 −905.4 kJ/mol；曲线只画正向。"
+      }
+    },
+    "curves": [
+      {
+        "id": "uncatalyzed",
+        "label": "无 Pt：正向单峰能量路径教学示意，Ea(正) = 400 kJ/mol",
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：4 mol NH₃(g) + 5 mol O₂(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.45,
+            "energy": 400,
+            "label": "过渡态示意：无催化能垒 400 kJ/mol，非实测值",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -905.4,
+            "label": "生成物：4 mol NO(g) + 6 mol H₂O(g)，ΔH ≈ −905.4 kJ/mol",
+            "kind": "product"
+          }
+        ]
+      },
+      {
+        "id": "pt-catalyzed",
+        "label": "Pt 催化：同一始态和终态，能垒降至 260 kJ/mol，ΔH 不变",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：4 mol NH₃(g) + 5 mol O₂(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.45,
+            "energy": 260,
+            "label": "过渡态示意：Pt 路径能垒 260 kJ/mol，非实测值",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -905.4,
+            "label": "生成物：4 mol NO(g) + 6 mol H₂O(g)，Pt 不改变 ΔH",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "反应强烈放热，Pt 催化床可保持高温；生成无色 NO 和水蒸气，NO 在空气中变红棕色。",
+    "source": "标准生成焓采用普通化学常用表值：NH₃(g) −46.11、NO(g) +90.25、H₂O(g) −241.82、O₂(g) 0 kJ/mol，按 4NH₃ + 5O₂ → 4NO + 6H₂O(g) 得 −905.5 kJ/mol，教材近似记 −905.4 kJ/mol。NH₃ N—H 1.012 埃、键角 107.3°，O₂ 1.208 埃，NO 1.151 埃，水 O—H 0.958 埃、键角 104.5°。无催化 Ea 400、Pt 催化 Ea 260、逆反应 Ea 1305.4 kJ/mol 均为教学示意值；bondLedger 为空，表面催化反应不能靠简单气相平均键能替代标准生成焓核算。"
+  }
+}

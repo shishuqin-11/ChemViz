@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 2,
+  "id": "no-oxidation",
+  "name": "一氧化氮氧化生成二氧化氮",
+  "equation": "2NO(g) + O₂(g) → 2NO₂(g)",
+  "wordEquation": "一氧化氮 + 氧气 →（常温）二氧化氮",
+  "thermochemicalEquation": "2NO(g) + O₂(g) = 2NO₂(g)  ΔH = −114.1 kJ/mol",
+  "description": "无色的一氧化氮在空气中迅速与氧气反应，生成红棕色的二氧化氮。氮元素由 +2 价升至 +4 价，氧元素由 0 价降至 −2 价，因此属于氧化还原反应；两种反应物生成一种生成物，也属于化合反应。该反应不需要点燃，常温即可进行，并放出热量。二氧化氮有毒，实验观察应避免直接大量吸入。",
+  "macroscopic": {
+    "reactants": "一氧化氮和氧气均为无色气体，混合前无法凭颜色区分；一氧化氮有毒，不能直接嗅闻",
+    "products": "无色气体逐渐变为红棕色，生成二氧化氮；反应放热，密闭容器中的温度和压强可能升高"
+  },
+  "categories": [
+    "combination",
+    "redox"
+  ],
+  "grade": "senior",
+  "tags": [
+    "一氧化氮",
+    "二氧化氮",
+    "常温氧化",
+    "化合反应",
+    "氧化还原",
+    "红棕色气体"
+  ],
+  "conditions": {
+    "labels": [
+      "常温"
+    ],
+    "temperatureText": "常温即可迅速反应，不需要点燃",
+    "note": "本反应与空气或氧气接触即发生；2NO + O₂ → 2NO₂ 是总反应，真实机理涉及中间体，动画只作断键—重组—成键的教学简化。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "no",
+      "coefficient": 2,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色气体，在空气中迅速被氧化为红棕色二氧化氮",
+      "testMethod": "接触空气后变红棕色可初步判断含 NO；因有毒，不采用直接嗅闻",
+      "instances": [
+        {
+          "id": "no-1",
+          "position": [
+            -6,
+            2.2,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            25,
+            0
+          ]
+        },
+        {
+          "id": "no-2",
+          "position": [
+            -6,
+            -2.2,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            -25,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "nitric-oxide",
+        "name": "一氧化氮",
+        "formula": "NO",
+        "description": "双原子分子，N=O 键长 1.151 埃；N 为 +2 价、O 为 −2 价，净电荷 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮（+2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 2,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.151,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-O1",
+            "atoms": [
+              "N1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.151,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "o2",
+      "coefficient": 1,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色气体，将 NO 氧化为 NO₂，本身被还原",
+      "testMethod": "可使带火星的木条复燃",
+      "instances": [
+        {
+          "id": "o2-1",
+          "position": [
+            -2.4,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            15,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "oxygen",
+        "name": "氧分子",
+        "formula": "O2",
+        "description": "两个氧原子以 O=O 双键结合，键长 1.208 埃；氧为 0 价，净电荷 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              -0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.208,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "no2",
+      "coefficient": 2,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "红棕色",
+      "phenomena": "红棕色有毒气体，由无色 NO 接触氧气后生成",
+      "testMethod": "红棕色且有毒可初步识别；NO₂ 溶于水生成硝酸和 NO，不能用带火星木条检验",
+      "instances": [
+        {
+          "id": "no2-1",
+          "position": [
+            4,
+            2.2,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            20,
+            0
+          ]
+        },
+        {
+          "id": "no2-2",
+          "position": [
+            4,
+            -2.2,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            -20,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "nitrogen-dioxide",
+        "name": "二氧化氮",
+        "formula": "NO2",
+        "description": "弯曲形分子，O—N—O 键角约 134°。真实 NO₂ 的两个 N—O 键等价，键级约 1.5，氮原子含一个未配对电子；3D 模型中的单键与双键只是两个共振结构式之一，不代表两条键实际不同。",
+        "units": "angstrom",
+        "bondAngleDegrees": 134,
+        "netCharge": 0,
+        "resonance": {
+          "label": "共振杂化体",
+          "forms": ["O=N–O•", "•O–N=O"],
+          "note": "模型显示其中一个共振结构式；真实 NO₂ 的两个 N—O 键等价，键级约 1.5。"
+        },
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.193,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.8315,
+              0.8605,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-O1",
+            "atoms": [
+              "N1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.193,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-O2",
+            "atoms": [
+              "N1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.197,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "2 个 NO 分子与 1 个 O₂ 分子靠近，旧键断裂后氮、氧原子重新组合，每个氮原子与 2 个氧原子结合形成 2 个弯曲形 NO₂ 分子。氮由 +2 价升至 +4 价，每个氮失去 2 个电子；氧由 0 价降至 −2 价。动画是总反应的教学简化，不代表真实基元机理。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "NO 与 O₂ 在常温下接近",
+        "description": "2 个 NO 分子与 1 个 O₂ 分子相互接近并发生有效碰撞。该反应常温即可进行，不需要点燃。",
+        "atomRefs": [
+          "no:N1",
+          "o2:O1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "旧键断裂",
+        "description": "教学模型展示 2 个 N=O 键和 1 个 O=O 键断裂，为原子重组做准备。断键需要吸收能量，但不表示常温下必须先整体加热。",
+        "bondRefs": [
+          "no:N1-O1",
+          "o2:O1-O2"
+        ],
+        "atomRefs": [
+          "no:N1",
+          "o2:O1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "氮、氧原子重新排布",
+        "description": "2 个氮原子与 4 个氧原子重新分配，每个氮原子对应 2 个氧原子；原子总数和种类均不变。",
+        "atomRefs": [
+          "no:N1",
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "形成第一个 NO₂ 分子",
+        "description": "一个氮原子与两个氧原子形成两条 N—O 键，得到键角约 134° 的弯曲形 NO₂ 分子。",
+        "bondRefs": [
+          "no2:N1-O1",
+          "no2:N1-O2"
+        ],
+        "atomRefs": [
+          "no2:N1",
+          "no2:O1",
+          "no2:O2"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "形成第二个 NO₂ 分子",
+        "description": "剩余原子形成第二个 NO₂ 分子。按方程式共得到 2 mol NO₂；氮失电子、氧得电子，电子转移守恒。",
+        "bondRefs": [
+          "no2:N1-O1",
+          "no2:N1-O2"
+        ],
+        "atomRefs": [
+          "no2:N1",
+          "no2:O1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "NO₂ 扩散并显红棕色",
+        "description": "生成物彼此远离，宏观上由无色逐渐变为红棕色。298 K 标准态按方程式放热约 114.1 kJ，该值是总反应热，不是某一步单独放出的热量。",
+        "atomRefs": [
+          "no2:N1",
+          "no2:O1"
+        ],
+        "durationMs": 900,
+        "energyDelta": -114.1
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-redox",
+      "title": "化合价变化与电子转移",
+      "body": "NO 中 N 为 +2 价，NO₂ 中 N 为 +4 价，每个 N 失去 2 个电子，NO 是还原剂；O₂ 中 O 为 0 价，生成物中 O 为 −2 价，氧得到电子，O₂ 是氧化剂。按 2NO + O₂ → 2NO₂ 计，共失去 4 mol e⁻、得到 4 mol e⁻。两种反应物生成一种生成物，因此同时属于化合反应。",
+      "category": "classification",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-color",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-color",
+      "title": "无色变红棕：不要颠倒产物",
+      "body": "刚生成的一氧化氮是无色气体，进入空气后发生 2NO + O₂ → 2NO₂，才出现红棕色。因此观察铜与稀硝酸等现象时，应描述为“产生无色气体，在空气中变红棕色”，不能直接说生成红棕色气体。NO 和 NO₂ 均有毒，实验应保持通风。",
+      "category": "experiment",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "no2"
+      },
+      "relatedIds": [
+        "k-redox"
+      ],
+      "bubbles": [
+        {
+          "phase": "separate",
+          "text": "NO 本身无色，遇氧气才生成红棕色 NO₂"
+        }
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "常温放热与能量曲线",
+      "body": "ΔrH° = 2ΔfH°(NO₂,g) − [2ΔfH°(NO,g) + ΔfH°(O₂,g)] = 2×33.18 − (2×90.25 + 0) = −114.14 kJ/mol，约为 −114.1 kJ/mol。生成物总能量低于反应物，所以反应放热。活化能曲线为教学示意；该反应速率对温度的依赖较复杂，不能把曲线中的能垒当成实验测定值。",
+      "category": "law",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-redox"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "断键吸热：2 个 N=O 与 1 个 O=O 旧键断裂"
+        },
+        {
+          "phase": "form",
+          "text": "成键放热：形成 2 个 NO₂，总反应净放热约 114.1 kJ/mol"
+        }
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -114.1,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度：2 mol NO(g) 与 1 mol O₂(g) 完全反应生成 2 mol NO₂(g)，298 K 标准态",
+      "note": "由标准生成焓核算：2×33.18 − (2×90.25 + 1×0) = −114.14 kJ/mol，四舍五入记 −114.1 kJ/mol。依次取 NO₂(g) +33.18、NO(g) +90.25、O₂(g) 0 kJ/mol；O₂ 是标准态单质，生成焓为 0。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 80,
+        "unit": "kJ/mol",
+        "basis": "按 2NO(g) + O₂(g) → 2NO₂(g) 计，与 reactionHeat 同口径",
+        "note": "教学示意能垒，不是实验测定值；用于说明反应物与生成物的能量差，不用于计算真实反应速率。"
+      },
+      "reverse": {
+        "value": 194.1,
+        "unit": "kJ/mol",
+        "basis": "逆反应 2NO₂(g) → 2NO(g) + O₂(g)，按同一反应进度计",
+        "note": "由 ΔH = Ea(正) − Ea(逆) 得 80 − 194.1 = −114.1 kJ/mol，仅为示意曲线的反向能垒。"
+      }
+    },
+    "curves": [
+      {
+        "id": "no-oxidation",
+        "label": "一氧化氮氧化：按方程式计量数的教学能量示意",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：2 mol NO(g) + 1 mol O₂(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.45,
+            "energy": 80,
+            "label": "过渡态示意：Ea(正) = 80 kJ/mol，非实测值",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -114.1,
+            "label": "生成物：2 mol NO₂(g)，ΔH = −114.1 kJ/mol",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "无色气体逐渐变为红棕色，反应放热；NO₂ 有毒，应在通风条件下观察。",
+    "source": "标准生成焓采用普通化学常用表值：NO(g) +90.25、NO₂(g) +33.18、O₂(g) 0 kJ/mol。NO 键长 1.151 埃、O₂ 键长 1.208 埃、NO₂ 键角约 134° 与 N—O 键长约 1.19~1.20 埃为结构化学常用值。Ea 正 80、Ea 逆 194.1 kJ/mol 均为教学示意值；bondLedger 为空，因为该反应涉及复杂气相机理，简单平均键能不能替代标准生成焓核算。"
+  }
+}

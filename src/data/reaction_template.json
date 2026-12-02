@@ -1,0 +1,709 @@
+{
+  "schemaVersion": 2,
+  "id": "h2o2-decomposition",
+  "name": "过氧化氢分解（实验室制氧气）",
+  "equation": "2H₂O₂ → 2H₂O + O₂↑",
+  "wordEquation": "过氧化氢 →(二氧化锰) 水 + 氧气",
+  "thermochemicalEquation": "2H₂O₂(aq) = 2H₂O(l) + O₂(g)  ΔH = −204 kJ/mol（键能收支估算）",
+  "description": "过氧化氢在二氧化锰催化下常温分解为水和氧气，是实验室制取氧气的常用方法，也是讲解催化剂、断键成键与反应热的标准案例。",
+  "macroscopic": {
+    "reactants": "无色溶液（过氧化氢溶液，俗称双氧水），常温不加催化剂也在缓慢放出气泡",
+    "products": "加入二氧化锰后迅速产生大量无色气泡，带火星的木条伸入复燃；锥形瓶壁发热，反应后瓶内残留无色液体，二氧化锰仍是黑色固体"
+  },
+  "categories": [
+    "decomposition",
+    "redox"
+  ],
+  "grade": "both",
+  "tags": [
+    "实验室制氧气",
+    "双氧水",
+    "催化剂",
+    "放热反应"
+  ],
+  "conditions": {
+    "labels": [
+      "MnO₂ 作催化剂",
+      "常温"
+    ],
+    "catalyst": "MnO₂（二氧化锰）",
+    "temperatureText": "常温（约 25 ℃）",
+    "solvent": "水",
+    "concentration": "质量分数 3%~10% 的 H₂O₂ 溶液"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "h2o2",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色溶液，撒入二氧化锰后立即产生大量气泡",
+      "scenePosition": [
+        -3,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "h2o2-a",
+          "position": [
+            -3,
+            2.5,
+            -0.3
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            8
+          ]
+        },
+        {
+          "id": "h2o2-b",
+          "position": [
+            -3,
+            -2.5,
+            0.3
+          ],
+          "rotationDeg": [
+            0,
+            -12,
+            -8
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "h2o2",
+        "name": "过氧化氢分子",
+        "formula": "H2O2",
+        "description": "H-O-O-H 链状结构，二面角约 111.5°，O-O 单键是分子中最脆弱的键。",
+        "units": "angstrom",
+        "bondAngleDegrees": 94.8,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -1
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              1.475,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -1
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.079,
+              0.947,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              1.554,
+              -0.347,
+              0.881
+            ],
+            "radius": 0.28,
+            "oxidationState": 1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.475,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.95,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O2-H2",
+            "atoms": [
+              "O2",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.95,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "h2o",
+      "coefficient": 2,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "瓶壁残留无色液体",
+      "scenePosition": [
+        1.6,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "h2o-a",
+          "position": [
+            1.6,
+            2.2,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            15,
+            0
+          ]
+        },
+        {
+          "id": "h2o-b",
+          "position": [
+            1.6,
+            -2.2,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            -15,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水分子",
+        "formula": "H2O",
+        "description": "V 形分子，两个 O-H 极性共价键，键角约 104.5°。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "o2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "产生能使带火星木条复燃的气体",
+      "testMethod": "用排水法收集，伸入带火星的木条，木条复燃",
+      "scenePosition": [
+        4.2,
+        0,
+        1.4
+      ],
+      "instances": [
+        {
+          "id": "o2-a",
+          "position": [
+            4.2,
+            0,
+            1.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            25
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "oxygen",
+        "name": "氧气分子",
+        "formula": "O2",
+        "description": "两个氧原子以 O=O 双键结合，键长 1.208 埃，键能 496 kJ/mol。",
+        "units": "angstrom",
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.208,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "催化剂表面先拉断脆弱的 O-O 单键，O-H 键随后断裂并释放出氢原子；氢原子与另一碎片结合形成水中更强的 O-H 键，剩下的两个氧原子拼成 O=O 双键并以气泡逸出。断键吸收 1218 kJ，成键释放 1422 kJ，整体放热。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "break",
+        "title": "O-O 单键断裂",
+        "description": "H2O2 吸附在 MnO2 表面，键能最低的 O-O 单键（146 kJ/mol）先被拉断，分子裂成两个高活性的 -OH 碎片。",
+        "bondRefs": [
+          "h2o2:O1-O2"
+        ],
+        "atomRefs": [
+          "h2o2:O1",
+          "h2o2:O2"
+        ],
+        "durationMs": 1400,
+        "energyDelta": 292
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "部分 O-H 键断裂",
+        "description": "每个碎片上远离中心的 O-H 键继续断裂，2 个氢原子被释放出来，断键需要吸收能量。",
+        "bondRefs": [
+          "h2o2:O2-H2"
+        ],
+        "atomRefs": [
+          "h2o2:H2"
+        ],
+        "durationMs": 1000,
+        "energyDelta": 926
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "form",
+        "title": "形成水中新的 O-H 键",
+        "description": "释放出的氢原子转移到另一个氧原子上，形成 2 个更强的 O-H 键，构成水分子，成键过程释放能量。",
+        "bondRefs": [
+          "h2o:O1-H1",
+          "h2o:O1-H2"
+        ],
+        "atomRefs": [
+          "h2o:H2"
+        ],
+        "durationMs": 1000,
+        "energyDelta": -926
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "形成 O=O 双键",
+        "description": "剩下的两个氧原子互相靠近，共用两对电子形成 O=O 双键，生成氧气分子。",
+        "bondRefs": [
+          "o2:O1-O2"
+        ],
+        "atomRefs": [
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1200,
+        "energyDelta": -496
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "氧气逸出，催化剂再生",
+        "description": "氧气分子聚集成气泡逸出液面，MnO2 在反应前后质量和化学性质不变，可继续催化下一个 H2O2 分子。",
+        "durationMs": 800
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-catalyst",
+      "title": "催化剂：一变二不变",
+      "body": "催化剂能改变化学反应速率，而本身的质量和化学性质在反应前后都不改变。\n本反应中 MnO2 只加快反应，不改变生成氧气的总质量；过氧化氢不放催化剂也会分解，只是慢到几乎看不见气泡。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-path",
+        "k-trap-1"
+      ]
+    },
+    {
+      "id": "k-path",
+      "title": "催化剂改变反应路径",
+      "body": "同一反应可以走不同路径：不加催化剂时，H2O2 一步越过 75 kJ/mol 的能垒；加入 MnO2 后反应分成两步——先在催化剂表面解离出中间态（MnO3 + H2O），再被第二个 H2O2 还原，较高的一个过渡态只需 49 kJ/mol，能垒降低使活化分子百分数增大，气泡明显变多。\n路径只改变曲线的最高点，不改变起点与终点：ΔH = Ea(正) − Ea(逆)，无催化为 75 − 279 = −204，催化为 49 − 253 = −204，两条路径反应热相同，生成的氧气总量也相同。",
+      "category": "concept",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-catalyst",
+        "k-trap-1",
+        "k-exam-1"
+      ]
+    },
+    {
+      "id": "k-bond-heat",
+      "title": "断键吸热，成键放热",
+      "body": "拆开化学键要吸收能量，形成化学键会释放能量。\n反应热 = 断键吸收的总能量 - 成键释放的总能量 = 1218 - 1422 = -204 kJ，成键释放得更多，所以该反应放热。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-oo-weak",
+        "k-path"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "断键吸热：键能最低的 O—O（146 kJ/mol）先在 MnO₂ 表面被拉断"
+        },
+        {
+          "phase": "form",
+          "text": "成键放热：更强的 O—H 与 O=O 共释放 1422 kJ，多于吸收的 1218 kJ"
+        }
+      ]
+    },
+    {
+      "id": "k-oo-weak",
+      "title": "为什么先断 O-O 键",
+      "body": "同一种分子里，键能最小的键最先断裂。\nO-O 单键键能只有 146 kJ/mol，远低于 O-H 的 463 kJ/mol 和 O=O 的 496 kJ/mol，因此过氧化氢的 O-O 骨架最脆弱，这也是它具备强氧化性的结构原因。",
+      "category": "concept",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "bondRefs": [
+          "h2o2:O1-O2"
+        ]
+      },
+      "relatedIds": [
+        "k-bond-heat"
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "既是分解反应，也是氧化还原反应",
+      "body": "氧元素在 H2O2 中为 -1 价，反应后一部分降到 -2 价（H2O），一部分升到 0 价（O2）。\n同种元素化合价既升高又降低，属于歧化反应；不能因为它同时是分解反应就否认它是氧化还原反应。",
+      "category": "classification",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "h2o2"
+      },
+      "relatedIds": [
+        "k-exam-1"
+      ]
+    },
+    {
+      "id": "k-o2-test",
+      "title": "氧气的检验",
+      "body": "用排水法收集一试管气体，伸入带火星的木条，木条复燃说明是氧气。\n加催化剂后气泡产生速率明显加快，但收集到的氧气体积不变，可用于对比实验。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "speciesId": "o2"
+      },
+      "relatedIds": [
+        "k-safety"
+      ]
+    },
+    {
+      "id": "k-trap-1",
+      "title": "易错点：催化剂不改变能量终态",
+      "body": "催化剂降低活化能、改变反应路径，但反应物和生成物的总能量不变，因此反应热 ΔH 不变。\n同理，催化剂不能增加生成物的量，只能让它更快出现。",
+      "category": "pitfall",
+      "level": "core",
+      "grade": "senior",
+      "relatedIds": [
+        "k-catalyst",
+        "k-exam-1"
+      ]
+    },
+    {
+      "id": "k-exam-1",
+      "title": "考法：读能量曲线",
+      "body": "曲线起点是反应物总能量，终点是生成物总能量，最高点是过渡态。\n正反应活化能 Ea(正) = 过渡态 - 反应物，ΔH = Ea(正) - Ea(逆)。放热反应表现为终点低于起点。",
+      "category": "exam",
+      "level": "important",
+      "grade": "senior",
+      "relatedIds": [
+        "k-bond-heat",
+        "k-trap-1"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "实验安全",
+      "body": "高浓度过氧化氢有强氧化性和腐蚀性，接触皮肤会造成白色灼伤；实验室制氧气用 3%~10% 的稀溶液。\n反应用于密闭容器时压强迅速升高，导管要先撤出液面再停止加热。",
+      "category": "safety",
+      "level": "extension",
+      "anchor": {
+        "speciesId": "h2o2"
+      },
+      "relatedIds": [
+        "k-o2-test"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -204,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（2 mol H2O2 完全分解）",
+      "note": "按气相键能收支估算：断键吸收 1218 kJ，成键释放 1422 kJ。若按液态标准生成焓计算约为 -196 kJ，差异来自键能的气相近似。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 75,
+        "unit": "kJ/mol",
+        "basis": "正反应，无催化剂",
+        "note": "教学常用近似值，不同文献在 70~80 kJ/mol 之间。"
+      },
+      "catalyzed": {
+        "value": 49,
+        "unit": "kJ/mol",
+        "basis": "正反应，MnO2 催化",
+        "note": "催化路径拆成两步，此处取较高一个过渡态的活化能。"
+      }
+    },
+    "curves": [
+      {
+        "id": "uncatalyzed",
+        "label": "无催化剂（一步路径）",
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "2 mol H2O2",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.45,
+            "energy": 75,
+            "label": "过渡态：O-O 键拉伸断裂",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -204,
+            "label": "2 mol H2O + 1 mol O2",
+            "kind": "product"
+          }
+        ]
+      },
+      {
+        "id": "catalyzed",
+        "label": "MnO2 催化（两步路径）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "2 mol H2O2",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.28,
+            "energy": 49,
+            "label": "过渡态 I：H2O2 在 MnO2 表面解离",
+            "kind": "transition"
+          },
+          {
+            "progress": 0.52,
+            "energy": -18,
+            "label": "中间态：MnO3 + H2O",
+            "kind": "intermediate"
+          },
+          {
+            "progress": 0.74,
+            "energy": 41,
+            "label": "过渡态 II：MnO3 被第二个 H2O2 还原",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -204,
+            "label": "2 mol H2O + 1 mol O2",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [
+      {
+        "bondRef": "h2o2:O1-O2",
+        "label": "O-O（过氧化氢）",
+        "role": "break",
+        "count": 2,
+        "bondEnergy": 146
+      },
+      {
+        "bondRef": "h2o2:O2-H2",
+        "label": "O-H（过氧化氢）",
+        "role": "break",
+        "count": 2,
+        "bondEnergy": 463
+      },
+      {
+        "bondRef": "h2o:O1-H2",
+        "label": "O-H（水中新形成）",
+        "role": "form",
+        "count": 2,
+        "bondEnergy": 463
+      },
+      {
+        "bondRef": "o2:O1-O2",
+        "label": "O=O（氧气）",
+        "role": "form",
+        "count": 1,
+        "bondEnergy": 496
+      }
+    ],
+    "observation": "常温下迅速产生大量气泡，锥形瓶壁发热，反应前后二氧化锰的质量与化学性质不变。",
+    "source": "键能与标准生成焓取常用教材数值；催化路径的中间态能量为教学示意，仅保证各步活化能低于无催化路径。"
+  }
+}

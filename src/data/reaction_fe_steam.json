@@ -1,0 +1,915 @@
+{
+  "schemaVersion": 2,
+  "id": "fe-steam",
+  "name": "铁与水蒸气高温反应",
+  "equation": "3Fe + 4H₂O(g) → Fe₃O₄ + 4H₂",
+  "wordEquation": "铁 + 水 →（高温）四氧化三铁 + 氢气",
+  "thermochemicalEquation": "3Fe(s) + 4H₂O(g) = Fe₃O₄(s) + 4H₂(g)  ΔH = −153.0 kJ/mol",
+  "description": "红热的铁与水蒸气在高温下反应，生成黑色的四氧化三铁并放出氢气。铁是金属晶体，Fe₃O₄ 是反尖晶石型离子晶体，均无独立分子。按 FeO·Fe₂O₃ 理解，3 个铁原子中有 1 个变为 +2 价、2 个变为 +3 价，共失去 8 个电子；4 个水分子中的 8 个 +1 价氢变为 0 价氢，共得到 8 个电子。该反应符合「单质 + 化合物 → 另一种单质 + 另一种化合物」，属于置换反应，同时也是氧化还原反应。",
+  "macroscopic": {
+    "reactants": "银白色铁粉或红热铁丝与无色水蒸气，在高温反应管中接触",
+    "products": "生成黑色固体四氧化三铁，同时放出无色可燃的氢气；点燃氢气前必须先验纯"
+  },
+  "categories": [
+    "displacement",
+    "redox"
+  ],
+  "grade": "senior",
+  "tags": [
+    "水蒸气",
+    "高温反应",
+    "四氧化三铁",
+    "氧化还原",
+    "氢气",
+    "电子守恒"
+  ],
+  "conditions": {
+    "labels": [
+      "高温",
+      "H₂O(g)"
+    ],
+    "temperatureText": "铁粉或铁丝加热至红热后通入水蒸气；常温下铁与水蒸气不按此方程式明显反应",
+    "energyInput": "先加热铁再通入水蒸气，引发反应；停止加热后反应通常难以继续",
+    "note": "铁与液态水常温下不反应，也不能把本反应的产物写成 Fe₂O₃ 或 Fe(OH)₃。水蒸气必须干燥，装置应防止冷凝水倒流到热玻璃管上。氢气与空气混合点燃可能爆炸，应先验纯。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "fe",
+      "coefficient": 3,
+      "state": "s",
+      "lattice": {
+        "preset": "fe-bcc",
+        "cells": [
+          2,
+          2,
+          2
+        ],
+        "span": 1
+      },
+      "color": "银白色",
+      "phenomena": "银白色金属铁，加热后红热，反应后表面生成黑色 Fe₃O₄",
+      "scenePosition": [
+        -4.8,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "fe-a",
+          "position": [
+            -4.8,
+            2.95,
+            -0.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "fe-b",
+          "position": [
+            -4.8,
+            0,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            15,
+            0
+          ]
+        },
+        {
+          "id": "fe-c",
+          "position": [
+            -4.8,
+            -2.95,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            -15,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "iron-metal",
+        "name": "铁（金属单质）",
+        "formula": "Fe",
+        "description": "金属铁不存在独立分子，场景用 α-Fe 体心立方晶格表示金属键，单个原子仅代表一份化学计量。反应时铁由 0 价被氧化，3 个铁原子共失去 8 个电子。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Fe1",
+            "element": "Fe",
+            "label": "铁（0 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.56,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "h2o",
+      "coefficient": 4,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色水蒸气，遇冷凝结成液滴；其中的 +1 价氢被还原为氢气",
+      "scenePosition": [
+        -1.8,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "h2o-a",
+          "position": [
+            -1.8,
+            2.7,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "h2o-b",
+          "position": [
+            -1.8,
+            0.9,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            20,
+            0
+          ]
+        },
+        {
+          "id": "h2o-c",
+          "position": [
+            -1.8,
+            -0.9,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            -20,
+            0
+          ]
+        },
+        {
+          "id": "h2o-d",
+          "position": [
+            -1.8,
+            -2.7,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水分子",
+        "formula": "H2O",
+        "description": "水蒸气分子为 V 形，O—H 键长 0.957 埃，H—O—H 键角 104.5°。氧为 −2 价、氢为 +1 价，均取形式电荷 0；高温下 O—H 键断裂，氢被还原为 H₂。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              0.7566,
+              0.5859,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              -0.7566,
+              0.5859,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.957,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.957,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "fe3o4",
+      "coefficient": 1,
+      "state": "s",
+      "color": "黑色",
+      "phenomena": "黑色固体四氧化三铁，具有磁性，能被磁铁吸引；不是沉淀，不标 ↓",
+      "testMethod": "加入稀盐酸溶解，所得溶液含 Fe²⁺ 与 Fe³⁺，滴入 KSCN 溶液变红证明含 Fe³⁺",
+      "scenePosition": [
+        2.6,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "fe3o4-a",
+          "position": [
+            2.6,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            8,
+            12,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "iron(II,III)-oxide",
+        "name": "四氧化三铁（离子晶体化学式单元）",
+        "formula": "Fe3O4",
+        "description": "Fe₃O₄ 为反尖晶石型离子晶体，可读作 FeO·Fe₂O₃，含 1 个 Fe²⁺、2 个 Fe³⁺ 和 4 个 O²⁻，电荷代数和为 0。真实晶体没有独立分子，本团簇用 7 个离子交替排列表示一个化学式单元，最近 Fe—O 约 1.70 埃；9 条虚线仅表示本团簇内局部 Fe—O 离子配位，不表示方向性共价键，也不代表完整晶格。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Fe1",
+            "element": "Fe",
+            "label": "亚铁离子 Fe²⁺",
+            "position": [
+              -0.85,
+              -0.85,
+              -0.85
+            ],
+            "radius": 0.5,
+            "oxidationState": 2,
+            "charge": 2
+          },
+          {
+            "id": "Fe2",
+            "element": "Fe",
+            "label": "铁离子 Fe³⁺",
+            "position": [
+              0.85,
+              0.85,
+              -0.85
+            ],
+            "radius": 0.46,
+            "oxidationState": 3,
+            "charge": 3
+          },
+          {
+            "id": "Fe3",
+            "element": "Fe",
+            "label": "铁离子 Fe³⁺",
+            "position": [
+              0.85,
+              -0.85,
+              0.85
+            ],
+            "radius": 0.46,
+            "oxidationState": 3,
+            "charge": 3
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              0.85,
+              -0.85,
+              -0.85
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              -0.85,
+              0.85,
+              -0.85
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              -0.85,
+              -0.85,
+              0.85
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              0.85,
+              0.85,
+              0.85
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Fe1-O1",
+            "atoms": ["Fe1", "O1"],
+            "order": 1,
+            "length": 1.7,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe1-O2",
+            "atoms": ["Fe1", "O2"],
+            "order": 1,
+            "length": 1.7,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe1-O3",
+            "atoms": ["Fe1", "O3"],
+            "order": 1,
+            "length": 1.7,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe2-O1",
+            "atoms": ["Fe2", "O1"],
+            "order": 1,
+            "length": 1.7,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe2-O2",
+            "atoms": ["Fe2", "O2"],
+            "order": 1,
+            "length": 1.7,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe2-O4",
+            "atoms": ["Fe2", "O4"],
+            "order": 1,
+            "length": 1.7,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe3-O1",
+            "atoms": ["Fe3", "O1"],
+            "order": 1,
+            "length": 1.7,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe3-O3",
+            "atoms": ["Fe3", "O3"],
+            "order": 1,
+            "length": 1.7,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe3-O4",
+            "atoms": ["Fe3", "O4"],
+            "order": 1,
+            "length": 1.7,
+            "type": "ionic",
+            "style": "dashed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "coefficient": 4,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色无味、密度最小的可燃气体，点燃时呈淡蓝色火焰；点燃前必须验纯",
+      "testMethod": "收集一小试管气体，管口移近火焰，轻微噗声为纯，尖锐爆鸣为不纯；纯氢燃烧产物能使无水硫酸铜变蓝",
+      "scenePosition": [
+        5.6,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "h2-a",
+          "position": [
+            5.6,
+            2.7,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            15
+          ]
+        },
+        {
+          "id": "h2-b",
+          "position": [
+            5.6,
+            0.9,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "id": "h2-c",
+          "position": [
+            5.6,
+            -0.9,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            45
+          ]
+        },
+        {
+          "id": "h2-d",
+          "position": [
+            5.6,
+            -2.7,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            -45
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen",
+        "name": "氢分子",
+        "formula": "H2",
+        "description": "两个氢原子以 H—H 单键结合，键长 0.741 埃，键能 436 kJ/mol。氢由水中的 +1 价被还原为 0 价，每个氢原子得到 1 个电子。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢（0 价）",
+            "position": [
+              -0.3705,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢（0 价）",
+            "position": [
+              0.3705,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "H1-H2",
+            "atoms": [
+              "H1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.741,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "高温下 4 个水分子靠近铁表面，8 个 O—H 键断裂，铁原子离开金属晶格；3 个铁原子共失去 8e⁻，其中 1 个变为 Fe²⁺、2 个变为 Fe³⁺，8 个氢原子共得到 8e⁻，两两结合成 4 个 H₂；铁离子与氧离子形成 Fe₃O₄ 离子晶体。4 mol 水断裂 8 mol O—H 吸热 8×463 = 3704 kJ，形成 4 mol H—H 放热 4×436 = 1744 kJ，金属键与晶格能另计入生成焓账。反应前后 Fe 3、O 4、H 8 守恒，失电子 8e⁻ 等于得电子 8e⁻。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "水蒸气靠近红热铁表面",
+        "description": "4 个水分子随气流扩散到红热铁表面，与铁原子充分接触。此阶段没有旧键断裂，只有靠近与碰撞。",
+        "atomRefs": [
+          "h2o:O1",
+          "fe:Fe1"
+        ],
+        "durationMs": 800
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "rearrange",
+        "title": "O—H 键与金属表面受热活化",
+        "description": "高温使水分子取向并靠近铁表面，O—H 键和铁的金属晶格逐渐被活化，为后续断键与电子转移创造条件。",
+        "atomRefs": [
+          "h2o:O1",
+          "h2o:H1",
+          "fe:Fe1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "4 个水分子的 8 个 O—H 键断裂",
+        "description": "每个水分子断裂 2 个 O—H 键，4 个水分子共断裂 8 个，按 463 kJ/mol 计吸收 8×463 = 3704 kJ。氧进入铁的氧化物，氢随后被还原。",
+        "bondRefs": [
+          "h2o:O1-H1",
+          "h2o:O1-H2"
+        ],
+        "atomRefs": [
+          "h2o:O1",
+          "h2o:H1",
+          "h2o:H2"
+        ],
+        "durationMs": 1300,
+        "energyDelta": 3704
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "break",
+        "title": "铁原子脱离金属晶格",
+        "description": "3 个铁原子部分破坏金属键进入界面，金属键没有统一定向键能，吸收能量并入固相生成焓账，不列入共价键键能表。",
+        "atomRefs": [
+          "fe:Fe1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "电子转移：铁失 8e⁻，氢得 8e⁻",
+        "description": "3 个 Fe 由 0 价分别变为 1 个 +2 价和 2 个 +3 价，共失 2 + 2×3 = 8e⁻；8 个 H 由 +1 价变为 0 价，共得 8e⁻。铁是还原剂，水是氧化剂，失电子总数与得电子总数相等。",
+        "atomRefs": [
+          "fe:Fe1",
+          "h2o:H1",
+          "fe3o4:Fe1",
+          "fe3o4:Fe2",
+          "fe3o4:Fe3",
+          "h2:H1"
+        ],
+        "durationMs": 1300
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "form",
+        "title": "形成 Fe₃O₄ 离子晶体",
+        "description": "1 个 Fe²⁺、2 个 Fe³⁺ 与 4 个 O²⁻ 通过静电作用形成 Fe₃O₄ 离子晶体，铁氧最近接触距离约 1.70 埃。该步骤主要为离子晶格形成，以虚线表示局部 Fe—O 配位，不画方向性共价键，晶格能并入生成焓账。",
+        "atomRefs": [
+          "fe3o4:Fe1",
+          "fe3o4:Fe2",
+          "fe3o4:Fe3",
+          "fe3o4:O1",
+          "fe3o4:O4"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s7",
+        "index": 7,
+        "type": "form",
+        "title": "氢原子两两形成 H—H 键",
+        "description": "8 个氢原子两两结合成 4 个 H₂，每个 H—H 键长 0.741 埃，形成 4 mol H—H 释放 4×436 = 1744 kJ。此数值只是一共价键项，不等于整个反应的 ΔH。",
+        "bondRefs": [
+          "h2:H1-H2"
+        ],
+        "atomRefs": [
+          "h2:H1",
+          "h2:H2"
+        ],
+        "durationMs": 1100,
+        "energyDelta": -1744
+      },
+      {
+        "id": "s8",
+        "index": 8,
+        "type": "rearrange",
+        "title": "氢气逸出，黑色固体留下",
+        "description": "H₂ 在铁表面聚成气泡逸出，黑色 Fe₃O₄ 留在反应管中。反应物已有水蒸气，生成 H₂ 不标 ↑；反应物有固体铁，Fe₃O₄ 不标 ↓。",
+        "atomRefs": [
+          "h2:H1",
+          "fe3o4:Fe1"
+        ],
+        "durationMs": 800
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-redox",
+      "title": "铁与水蒸气的电子转移",
+      "body": "3Fe → Fe₃O₄ 时，铁由 0 价变为 +2、+3 价，共失去 2 + 2×3 = 8e⁻；4H₂O 中 8 个 +1 价氢变为 H₂ 中的 0 价，共得到 8e⁻。铁是还原剂，水蒸气是氧化剂。不能只写「铁失 3e⁻」，因为产物中同时有 Fe²⁺ 和 Fe³⁺。",
+      "category": "classification",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-product",
+        "k-balance"
+      ]
+    },
+    {
+      "id": "k-product",
+      "title": "产物为什么是 Fe₃O₄",
+      "body": "铁在高温水蒸气中反应生成黑色 Fe₃O₄，不是铁在潮湿空气中缓慢生锈的主要成分 Fe₂O₃·xH₂O。Fe₃O₄ 可写成 FeO·Fe₂O₃，其中 Fe 的平均化合价为 +8/3，但绝不能因此认为每个铁都是 +8/3 价；实际是 1 个 +2 价和 2 个 +3 价。",
+      "category": "pitfall",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "fe3o4"
+      },
+      "relatedIds": [
+        "k-redox"
+      ]
+    },
+    {
+      "id": "k-balance",
+      "title": "守恒检查与箭头标注",
+      "body": "反应前后 Fe 均为 3、O 均为 4、H 均为 8，原子守恒；两侧均为电中性，电荷守恒；失电子 8e⁻ 等于得电子 8e⁻。反应物已有气体 H₂O(g)，所以生成的 H₂ 后不标 ↑；铁和 Fe₃O₄ 都是固体，Fe₃O₄ 后不标 ↓。该反应不属于置换反应，因为反应物没有单质。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s8"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-safety"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "实验操作与氢气安全",
+      "body": "一般先加热铁粉或铁丝至红热，再通入干燥水蒸气；停止实验时先撤去水蒸气，继续处理至反应管冷却，防止倒吸。氢气与空气混合达到爆炸极限时点燃会爆炸，收集检验前必须验纯：轻微「噗」声表示较纯，尖锐爆鸣声表示不纯。",
+      "category": "safety",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "h2"
+      },
+      "relatedIds": [
+        "k-balance"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "能量账：气态水决定 ΔH 的数值",
+      "body": "以 298 K 标准生成焓计算：ΔH = [−1118.4 + 4×0] − [3×0 + 4×(−241.8)] = −153.0 kJ/mol，基准是 3 mol Fe 与 4 mol H₂O(g) 完全反应。若把 H₂O(g) 错换成 H₂O(l)，生成焓改为 −285.8 kJ/mol，结果会变成 +226.9 kJ/mol，因此相态不能省略。",
+      "category": "law",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s7"
+      },
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "4 个水蒸气分子靠近红热铁表面，先碰撞再反应"
+        },
+        {
+          "phase": "stretch",
+          "text": "高温活化 O—H 键和金属表面，旧键开始拉伸"
+        },
+        {
+          "phase": "break",
+          "text": "8 个 O—H 断裂吸热 3704 kJ；金属键吸热另计"
+        },
+        {
+          "phase": "rearrange",
+          "text": "铁共失 8e⁻，8 个氢共得 8e⁻，得失电子相等"
+        },
+        {
+          "phase": "form",
+          "text": "生成 4 个 H—H 放热 1744 kJ；净 ΔH 由生成焓核算"
+        },
+        {
+          "phase": "separate",
+          "text": "黑色 Fe₃O₄ 留下，H₂ 逸出；两种箭头都不标"
+        }
+      ],
+      "relatedIds": [
+        "k-redox",
+        "k-balance"
+      ]
+    },
+    {
+      "id": "k-pitfall",
+      "title": "易错：把气态水写成液态水",
+      "body": "本反应明确使用 H₂O(g)，热化学方程式与 ΔH 都必须与气态水对应。H₂O(l) 与 H₂O(g) 的生成焓相差 44.0 kJ/mol，4 mol 水会使 ΔH 相差 176 kJ，足以改变放热与吸热的判断。常温铁与水不反应、高温铁与水蒸气反应，条件也不能漏写。",
+      "category": "pitfall",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "h2o"
+      },
+      "relatedIds": [
+        "k-energy"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -153.0,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（3 mol Fe 固体与 4 mol H₂O(g) 完全反应，生成 1 mol Fe₃O₄ 固体与 4 mol H₂ 气体）",
+      "note": "由 298 K 标准生成焓核算：ΔH = [−1118.4 + 4×0] − [3×0 + 4×(−241.8)] = −153.0 kJ/mol。Fe(s)、H₂(g) 为单质参考态，生成焓为 0。这里必须使用 H₂O(g) 的 −241.8 kJ/mol，不能使用 H₂O(l) 的 −285.8 kJ/mol；若用液态水同一算式的表值结果约为 +226.9 kJ/mol，属于另一基准。高温实际反应热另有热容修正，本曲线使用标准状态基准。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 160,
+        "unit": "kJ/mol",
+        "basis": "正反应 3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)，教学示意能垒",
+        "note": "教材没有统一的实测活化能，160 kJ/mol 仅用于说明先加热至红热才能引发、能垒较高，不用于定量计算。实际表观能垒随铁的表面状态、蒸气流量与温度变化。"
+      },
+      "reverse": {
+        "value": 313.0,
+        "unit": "kJ/mol",
+        "basis": "逆反应 Fe₃O₄(s) + 4H₂(g) → 3Fe(s) + 4H₂O(g)，仅作能量账对照",
+        "note": "按 ΔH = Ea(正) − Ea(逆) = 160 − 313 = −153.0 kJ/mol 给出，与反应热一致。逆反应通常条件下不易发生，该能垒不是实验测定值。"
+      }
+    },
+    "curves": [
+      {
+        "id": "fe-steam",
+        "label": "铁与水蒸气（298 K 标准状态基准，能垒为示意）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "3 mol Fe(s) + 4 mol H₂O(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 160,
+            "label": "过渡态：O—H 断裂与界面电子转移（示意）",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -153.0,
+            "label": "1 mol Fe₃O₄(s) + 4 mol H₂(g)",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [
+      {
+        "bondRef": "h2o:O1-H1",
+        "label": "O—H（水蒸气）",
+        "role": "break",
+        "count": 8,
+        "bondEnergy": 463
+      },
+      {
+        "bondRef": "h2:H1-H2",
+        "label": "H—H（氢气）",
+        "role": "form",
+        "count": 4,
+        "bondEnergy": 436
+      }
+    ],
+    "observation": "红热铁表面逐渐变黑，生成黑色 Fe₃O₄，同时产生无色氢气。虽然反应需要高温引发，但按气态水基准计算的 ΔH 为负，属于放热反应，不能由「需要加热」直接判断为吸热反应。",
+    "source": "ΔfH°(298 K)：H₂O(g) = −241.8 kJ/mol、Fe₃O₄(s) = −1118.4 kJ/mol、Fe(s) 与 H₂(g) 为 0，取普通化学标准生成焓表。O—H 键能 463 kJ/mol、H—H 键能 436 kJ/mol 取常用键能表，仅用于共价键收支展示；金属铁与 Fe₃O₄ 的金属键、晶格能不能由该表推算。水分子键长 0.957 埃、键角 104.5°，H₂ 键长 0.741 埃为常用结构数据；Fe₃O₄ 团簇为离子晶体最近邻示意。活化能为教学示意，不参与 ΔH 核算。"
+  }
+}

@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": 2,
+  "id": "na2s2o3-h2so4",
+  "name": "硫代硫酸钠溶液与稀硫酸（析硫与二氧化硫）",
+  "equation": "Na₂S₂O₃ + H₂SO₄ → Na₂SO₄ + S↓ + SO₂↑ + H₂O",
+  "wordEquation": "硫代硫酸钠 + 稀硫酸 → 硫酸钠 + 硫 + 二氧化硫 + 水",
+  "ionicEquation": "S₂O₃²⁻ + 2H⁺ → S↓ + SO₂↑ + H₂O",
+  "thermochemicalEquation": "Na₂S₂O₃(aq) + H₂SO₄(aq) = Na₂SO₄(aq) + S(s) + SO₂(g) + H₂O(l)  ΔH = +61.7 kJ/mol",
+  "description": "无色澄清的硫代硫酸钠溶液与稀硫酸混合后，溶液逐渐变乳白并析出淡黄色硫，同时放出无色、有刺激性气味的二氧化硫。Na₂S₂O₃ 与 H₂SO₄ 在水溶液中都是强电解质，拆成 Na⁺、S₂O₃²⁻、2H⁺ 与 SO₄²⁻；真正参加反应的是 S₂O₃²⁻ 与 H⁺，Na⁺ 和 SO₄²⁻ 两侧种类、数目完全对称，是旁观离子。教材上可看作先生成不稳定的硫代硫酸 H₂S₂O₃，随即分解为 S、SO₂ 和 H₂O。本文件统一采用 S₂O₃²⁻ 的形式氧化数分配：中心 S 为 +5、端基 S 为 −1；中心硫降到 SO₂ 中的 +4，端基硫升到单质硫的 0，同一离子中的硫既被氧化又被还原。因此正反应是硫元素歧化，逆过程是硫元素归中方向；绝不能把三种产物或全部反应硫都写成 +4。",
+  "macroscopic": {
+    "reactants": "两支试管中均为无色澄清溶液：硫代硫酸钠溶液与稀硫酸，混合前没有沉淀和气泡",
+    "products": "混合后逐渐出现乳白色浑浊，淡黄色硫微粒聚集成沉淀并下沉；同时逸出无色、有刺激性气味的 SO₂ 气体，溶液最终呈无色"
+  },
+  "categories": [
+    "redox",
+    "other"
+  ],
+  "grade": "both",
+  "tags": [
+    "硫代硫酸钠",
+    "析硫",
+    "二氧化硫",
+    "歧化",
+    "归中",
+    "离子反应",
+    "氧化还原",
+    "反应速率"
+  ],
+  "conditions": {
+    "labels": [
+      "常温",
+      "稀硫酸"
+    ],
+    "temperatureText": "常温即可反应；升温、增大 H⁺ 浓度或增大 S₂O₃²⁻ 浓度都会加快浑浊出现，但不改变反应热",
+    "solvent": "水",
+    "concentration": "稀溶液；例如 0.10 mol/L Na₂S₂O₃ 与适量稀 H₂SO₄ 混合",
+    "note": "必须用稀硫酸。浓硫酸的强氧化性会改变反应产物与途径，不能套用本方程式。SO₂ 有毒且有刺激性，应在通风橱或开放、通风良好的环境中少量实验，不直接闻气味，也不要密闭收集。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "s2o3",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色的硫代硫酸根离子，是实际被消耗的反应物；遇酸析出淡黄色硫并放出 SO₂",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "thiosulfate-ion",
+        "name": "硫代硫酸根离子 S₂O₃²⁻",
+        "formula": "S2O3-2",
+        "description": "以中心 S 与三个 O、一个端基 S 构成四面体配位骨架。采用常用的形式氧化数分配：中心 S 为 +5，端基 S 为 −1，三个 O 均为 −2，代数和 +5−1−6 = −2，与净电荷一致；它不是两个都为 +2 的等价硫，也不是所有硫都为 +4。中心 S 与端基 S 的 S—S 是共价单键，键长约 2.05 埃，用实线表示；硫代硫酸根不是配位化合物，不能把 S—S 画成配位虚线。中心 S=O 取 1.43 埃，其余两个 S—O 单键取 1.49 埃；氧的形式电荷依次为 0、−1、−1，端基 S 为 −1，中心 S 为 0，总形式电荷为 −2。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": -2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "中心硫 +5",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 5,
+            "charge": 0
+          },
+          {
+            "id": "S2",
+            "element": "S",
+            "label": "端基硫 −1",
+            "position": [
+              -2.05,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": -1,
+            "charge": -1
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "双键氧",
+            "position": [
+              0.4766667,
+              1.3434618,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "单键氧 −1",
+            "position": [
+              0.4966667,
+              -0.7071068,
+              1.2247449
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "单键氧 −1",
+            "position": [
+              0.4966667,
+              -0.7071068,
+              -1.2247449
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-S2",
+            "atoms": [
+              "S1",
+              "S2"
+            ],
+            "order": 1,
+            "length": 2.05,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.43,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O3",
+            "atoms": [
+              "S1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        -3.2,
+        1.1,
+        -0.3
+      ],
+      "instances": [
+        {
+          "id": "s2o3-a",
+          "position": [
+            -3.2,
+            1.1,
+            -0.3
+          ],
+          "rotationDeg": [
+            8,
+            -12,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h-plus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "稀硫酸电离出的水合质子，与 S₂O₃²⁻ 反应后进入 H₂O",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen-ion",
+        "name": "氢离子 H⁺",
+        "formula": "H+",
+        "description": "中学离子方程式中的 H⁺ 代表水合质子，严格说是 H₃O⁺ 及其水合簇。H 为 +1 价，反应前后不变；本反应提供酸性条件并最终成为水中的 H。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.22,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      },
+      "scenePosition": [
+        -3.2,
+        -1.5,
+        0.4
+      ],
+      "instances": [
+        {
+          "id": "h-plus-a",
+          "position": [
+            -3.2,
+            -1.5,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "h-plus-b",
+          "position": [
+            -1.7,
+            -2,
+            -0.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "na-plus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色的水合钠离子，反应前后种类、电荷与数目都不变",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子 Na⁺",
+        "formula": "Na+",
+        "description": "Na₂S₂O₃ 在水中完全电离产生的阳离子。Na 为 +1 价、带 1 个单位正电荷，以水合离子形式存在；本反应中不参加电子转移，是旁观离子。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Na1",
+            "element": "Na",
+            "label": "钠离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      },
+      "scenePosition": [
+        -5.4,
+        1.6,
+        0.2
+      ],
+      "instances": [
+        {
+          "id": "na-plus-a",
+          "position": [
+            -5.4,
+            1.6,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "na-plus-b",
+          "position": [
+            -5.8,
+            -0.9,
+            -0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "spectator": true
+    },
+    {
+      "id": "so4",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色硫酸根离子，反应前后结构与数目都不变",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfate-ion",
+        "name": "硫酸根离子 SO₄²⁻",
+        "formula": "SO4-2",
+        "description": "正四面体结构，中心 S 为 +6 价，4 个 S—O 键等价，键长 149 pm（1.49 埃），O—S—O 键角 109°28′。实际 S—O 键有离域，图中按 4 根共价单键示意，并把 2 个单位负电荷平均分给 4 个氧。整个离子是旁观离子，不能把其中 +6 价硫的变化算进本反应。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": -2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "硫酸根中的硫 +6",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 6,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              -0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              -0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O3",
+            "atoms": [
+              "S1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O4",
+            "atoms": [
+              "S1",
+              "O4"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        -0.9,
+        1.9,
+        0.2
+      ],
+      "instances": [
+        {
+          "id": "so4-a",
+          "position": [
+            -0.9,
+            1.9,
+            0.2
+          ],
+          "rotationDeg": [
+            6,
+            14,
+            0
+          ]
+        }
+      ],
+      "spectator": true
+    }
+  ],
+  "products": [
+    {
+      "id": "na-plus-aq",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "与反应侧完全相同的两个旁观钠离子，继续留在无色溶液中",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子 Na⁺",
+        "formula": "Na+",
+        "description": "与反应物一侧完全相同的 Na⁺，化合价 +1、净电荷 +1。两侧数目都为 2，写净离子方程式时删去；所谓 Na₂SO₄ 在水溶液中就是 Na⁺ 与 SO₄²⁻ 共存，蒸干后才析出晶体。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Na1",
+            "element": "Na",
+            "label": "钠离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      },
+      "scenePosition": [
+        2.8,
+        -1.7,
+        0.4
+      ],
+      "instances": [
+        {
+          "id": "na-plus-aq-a",
+          "position": [
+            2.8,
+            -1.7,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "na-plus-aq-b",
+          "position": [
+            3.3,
+            1.7,
+            -0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "spectator": true
+    },
+    {
+      "id": "so4-aq",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "与反应侧完全相同的旁观硫酸根，继续留在溶液中",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfate-ion",
+        "name": "硫酸根离子 SO₄²⁻",
+        "formula": "SO4-2",
+        "description": "正四面体，S 为 +6 价，S—O 键长 1.49 埃，O—S—O 为 109°28′。其结构、电荷和计量数均未改变，是净离子方程式中删去的旁观离子。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": -2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "硫酸根中的硫 +6",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 6,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              -0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              -0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O3",
+            "atoms": [
+              "S1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O4",
+            "atoms": [
+              "S1",
+              "O4"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        5.2,
+        0.3,
+        0.5
+      ],
+      "instances": [
+        {
+          "id": "so4-aq-a",
+          "position": [
+            5.2,
+            0.3,
+            0.5
+          ],
+          "rotationDeg": [
+            -6,
+            -14,
+            0
+          ]
+        }
+      ],
+      "spectator": true
+    },
+    {
+      "id": "sulfur",
+      "coefficient": 1,
+      "state": "s",
+      "aggregation": "precipitate",
+      "color": "淡黄色",
+      "phenomena": "淡黄色硫微粒使溶液变乳白，聚集成沉淀并逐渐下沉",
+      "testMethod": "取浑浊液过滤，滤纸上得到淡黄色固体；单质硫不溶于水，可溶于 CS₂（中学实验不要求操作有毒的 CS₂）",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfur",
+        "name": "单质硫 S",
+        "formula": "S",
+        "description": "用单原子化学式单元表示析出的单质硫，S 的氧化数为 0、净电荷为 0。实际固态硫常由 S₈ 环状分子构成，场景中的单球是化学式单元示意，不是把宏观硫沉淀说成孤立硫原子。它由硫代硫酸根中 −1 价的端基硫失去 1 个电子而来。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "单质硫 0",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      },
+      "scenePosition": [
+        2.6,
+        0.1,
+        -0.4
+      ],
+      "instances": [
+        {
+          "id": "sulfur-a",
+          "position": [
+            2.6,
+            0.1,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "so2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "逸出无色、有刺激性气味的有毒气体，能使溶液中的硫微粒更快分散",
+      "testMethod": "可使酸性高锰酸钾溶液褪色，也可使品红溶液褪色；加热褪色后的品红溶液可复红，但 SO₂ 有毒，检验应在通风条件下进行",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfur-dioxide",
+        "name": "二氧化硫 SO₂",
+        "formula": "SO2",
+        "description": "V 形分子，S 为 +4 价，两个 O 均为 −2 价，净电荷为 0。两根 S—O 键因共振而等价，键长约 1.43 埃，O—S—O 键角约 119.5°；教材结构式常写为 O=S=O。这里的 +4 只属于中心硫转化来的 SO₂，不适用于端基硫生成的 S，也不适用于旁观 SO₄²⁻ 中的 +6 价硫。",
+        "units": "angstrom",
+        "bondAngleDegrees": 119.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "二氧化硫中的硫 +4",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.7042,
+              1.2446,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.7042,
+              -1.2446,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.43,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.43,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        5.1,
+        2.4,
+        -0.3
+      ],
+      "instances": [
+        {
+          "id": "so2-a",
+          "position": [
+            5.1,
+            2.4,
+            -0.3
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h2o",
+      "coefficient": 1,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "生成的水进入大量溶剂中，宏观上不形成可单独观察的液滴",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水 H₂O",
+        "formula": "H2O",
+        "description": "V 形水分子，两根 O—H 极性共价键长 0.958 埃，键角 104.5°。H 为 +1 价，O 为 −2 价，净电荷为 0。反应在水溶液中进行，生成的水与原有溶剂混在一起，因此不写 aggregation=liquid，也不标 ↑ 或 ↓。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        5.7,
+        -2,
+        0.4
+      ],
+      "instances": [
+        {
+          "id": "h2o-a",
+          "position": [
+            5.7,
+            -2,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "process": {
+    "summary": "六阶段按教材分解视角展开：Na₂S₂O₃ 与稀 H₂SO₄ 先完全电离，反应物靠近；H⁺ 接近端基硫并拉伸 S—S 键；S—S 断裂，端基硫由 −1 价升到 0 价析出；中心硫由 +5 价降到 SO₂ 中的 +4 价；氧与氢重组生成 SO₂ 和 H₂O；最后淡黄色硫聚沉、无色 SO₂ 逸出。每 1 mol S₂O₃²⁻ 按 +5/−1 口径内部转移 1 mol 电子。原子核对：两侧 Na 2、S 3、O 7、H 2；净离子式两侧电荷均为 0；Na⁺ 与 SO₄²⁻ 两侧对称，是旁观离子。该六步是教学示意，不声称每一步都是经实验证实的基元反应。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "ionize",
+        "title": "强电解质电离，反应物靠近",
+        "description": "Na₂S₂O₃(aq) 拆为 2Na⁺ 与 S₂O₃²⁻，稀 H₂SO₄(aq) 拆为 2H⁺ 与 SO₄²⁻。溶液中没有完整的 Na₂S₂O₃ 或 H₂SO₄ 分子；Na⁺ 与 SO₄²⁻ 是两侧等量的旁观离子。阶段动画先让这些实际存在的离子靠近。",
+        "bondRefs": [],
+        "atomRefs": [
+          "na-plus:Na1",
+          "s2o3:S1",
+          "s2o3:S2",
+          "h-plus:H1",
+          "so4:S1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "H⁺ 接近端基硫，S—S 键拉伸",
+        "description": "酸性条件下可看作端基硫先被质子化，形成瞬间存在、随即分解的 H₂S₂O₃；S—S 共价单键被拉伸、削弱。端基硫标 −1 价，中心硫标 +5 价，这一步还没有把它们误写成两个 +4 价硫。",
+        "bondRefs": [
+          "s2o3:S1-S2"
+        ],
+        "atomRefs": [
+          "h-plus:H1",
+          "s2o3:S1",
+          "s2o3:S2"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "S—S 断裂，端基硫被氧化为 S",
+        "description": "端基 S 由 −1 价升到 0 价，失去 1 个电子，发生氧化：S(−1) − e⁻ → S(0)。生成的硫原子聚成 S₈ 等单质硫结构，宏观上是淡黄色沉淀。失去的电子在同一个硫代硫酸根内部交给中心硫，不把 H⁺ 误认为还原剂。",
+        "bondRefs": [
+          "s2o3:S1-S2"
+        ],
+        "atomRefs": [
+          "s2o3:S2",
+          "sulfur:S1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "中心硫被还原，重组为 SO₂",
+        "description": "中心 S 得到端基硫失去的那 1 个电子，由 +5 价降到 +4 价，发生还原：S(+5) + e⁻ → S(+4)。它与原有氧重组为 V 形 SO₂。失 1 e⁻ 与得 1 e⁻ 相等；旁观 SO₄²⁻ 中的 S 始终为 +6 价，与这一步无关。",
+        "bondRefs": [],
+        "atomRefs": [
+          "s2o3:S1",
+          "s2o3:O1",
+          "so2:S1",
+          "so2:O1",
+          "so2:O2"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "形成 SO₂ 的 S—O 键与水的 O—H 键",
+        "description": "重组后的中心硫与两个氧形成等价的 S—O 键，两个 H⁺ 与余下的氧结合形成 V 形 H₂O。H 始终为 +1 价，O 始终为 −2 价；发生电子转移的只有那两颗形式氧化数不同的硫。整个方程式按 1:1 计量，不需要额外系数。",
+        "bondRefs": [
+          "so2:S1-O1",
+          "so2:S1-O2",
+          "h2o:O1-H1",
+          "h2o:O1-H2"
+        ],
+        "atomRefs": [
+          "so2:S1",
+          "h2o:O1",
+          "h2o:H1",
+          "h2o:H2"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "析硫、逸气，完成三守恒核对",
+        "description": "淡黄色硫微粒聚集成沉淀，aggregation=precipitate；无色 SO₂ 以气泡逸出，aggregation=gas；水进入溶剂，不另画液滴。原子：Na 2、S 3、O 7、H 2 两侧相等；净离子式电荷：左 −2+2=0，右 0；电子：端基硫失 1 e⁻、中心硫得 1 e⁻。Na⁺ 与 SO₄²⁻ 两侧各 2 个和 1 个，完全对称。",
+        "bondRefs": [],
+        "atomRefs": [
+          "sulfur:S1",
+          "so2:S1",
+          "na-plus-aq:Na1",
+          "so4-aq:S1",
+          "h2o:O1"
+        ],
+        "durationMs": 1000
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-ionic",
+      "title": "考点一：拆强电解质，删对称的旁观离子",
+      "body": "完整离子式为：2Na⁺ + S₂O₃²⁻ + 2H⁺ + SO₄²⁻ → 2Na⁺ + SO₄²⁻ + S↓ + SO₂↑ + H₂O。Na⁺ 与 SO₄²⁻ 在左右两侧种类和数目都相同，删去后得 S₂O₃²⁻ + 2H⁺ → S↓ + SO₂↑ + H₂O。\n检查顺序：先查原子 Na、S、O、H，再查净离子式两侧总电荷都为 0，最后查得失电子。不能把 H₂SO₄ 分子、Na₂SO₄ 分子直接留在水溶液离子方程式中。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-conservation"
+      ],
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "先拆强电解质：Na⁺与SO₄²⁻只是旁观者"
+        }
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "考点二：同一硫代硫酸根中的歧化",
+      "body": "本文件采用 +5/−1 形式分配：S₂O₃²⁻ 中中心 S(+5) 得到 1 e⁻，降为 SO₂ 中的 S(+4)，被还原；端基 S(−1) 失去 1 e⁻，升为单质 S(0)，被氧化。二者都在 S₂O₃²⁻ 内，因此它既是氧化剂又是还原剂，每 1 mol S₂O₃²⁻ 转移 1 mol 电子。\n正向是歧化，逆反应 S + SO₂ → S₂O₃²⁻ 是归中方向。也可用平均 +2 的教材口径分析，但不能在同一份数据里混用；本文件所有原子标注与电子账均坚持 +5/−1，且与产物 +4、0 和旁观硫酸根 +6 明确区分。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "speciesId": "s2o3",
+        "atomRefs": [
+          "s2o3:S1",
+          "s2o3:S2"
+        ]
+      },
+      "relatedIds": [
+        "k-trap-valence",
+        "k-conservation",
+        "k-energy"
+      ],
+      "bubbles": [
+        {
+          "phase": "stretch",
+          "text": "端基S为−1、中心S为+5，不能都写成+4"
+        },
+        {
+          "phase": "break",
+          "text": "端基S失1e⁻成S⁰，是同一离子内部的歧化"
+        },
+        {
+          "phase": "rearrange",
+          "text": "中心S得1e⁻由+5降到+4，进入SO₂"
+        }
+      ]
+    },
+    {
+      "id": "k-mechanism",
+      "title": "考点三：H₂S₂O₃ 是短暂中间体，不是最终产物",
+      "body": "总反应可理解为 S₂O₃²⁻ + 2H⁺ → H₂S₂O₃，随后 H₂S₂O₃ → S↓ + SO₂↑ + H₂O。硫代硫酸不稳定，不能装瓶分离，所以方程式右侧不写 H₂S₂O₃。\n六阶段过程用于串联「电离—靠近—拉伸—断裂—重组—成键—分离」的动画，并不表示已经实测出六个基元步骤。真正需要掌握的是净离子方程式、现象和氧化数变化。",
+      "category": "concept",
+      "level": "important",
+      "anchor": {
+        "stepId": "s2"
+      },
+      "relatedIds": [
+        "k-ionic",
+        "k-redox"
+      ]
+    },
+    {
+      "id": "k-phenomenon",
+      "title": "考点四：乳白色浑浊、淡黄色沉淀与无色气体",
+      "body": "刚混合时生成极细的硫微粒，光散射使溶液呈乳白色；静置后微粒聚集，形成淡黄色沉淀并下沉。同时产生的 SO₂ 是无色气体，不能把刺激性气味当成可见现象，更不能说生成黄绿色气体。\n该实验常用「出现浑浊所需时间」比较反应速率：在浓度与体积等条件受控时，升温或增大反应物浓度，浑浊出现更快。这里描述的是速率变化，不是平衡移动，也不说明反应变为放热。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "speciesId": "sulfur"
+      },
+      "relatedIds": [
+        "k-safety",
+        "k-energy"
+      ],
+      "bubbles": [
+        {
+          "phase": "separate",
+          "text": "淡黄色S下沉，无色SO₂逸出，水留在溶剂中"
+        }
+      ]
+    },
+    {
+      "id": "k-conservation",
+      "title": "考点五：质量、电荷、电子三本账",
+      "body": "按化学方程式逐项统计：左侧 Na 2、S 3、O 7、H 2；右侧 Na 2、S 3、O 7、H 2，原子守恒。净离子式左侧总电荷 (−2) + 2×(+1) = 0，右侧 S、SO₂、H₂O 均为电中性，电荷守恒。\n按 +5/−1 分配：端基 S 失 1 e⁻、中心 S 得 1 e⁻，每摩尔反应转移 1 mol 电子。溶液整体始终由旁观离子与反应离子共同保持电中性，不能只看净离子式某一侧局部电荷就断言不守恒。",
+      "category": "law",
+      "level": "core",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-ionic",
+        "k-redox",
+        "k-trap-valence"
+      ]
+    },
+    {
+      "id": "k-trap-valence",
+      "title": "易错一：三种硫环境，三种氧化数",
+      "body": "反应物 S₂O₃²⁻：中心 S +5、端基 S −1；产物 SO₂：S +4；产物单质 S：0；旁观 SO₄²⁻：S +6，反应前后不变。Na 为 +1、H 为 +1、O 为 −2，也都没有变价。\n如果写「所有硫都从 +4 变为 +4」，既看不到歧化，也无法配得失电子。若另选平均 +2 口径，必须整套重写并说明，不能一半保留 +5/−1、一半又套用平均 +2 的 2 电子账。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "speciesId": "so2"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-conservation"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点六：净反应吸热，正逆能垒差等于 ΔH",
+      "body": "用净离子式的标准生成焓核算：ΔH = [0 + (−296.8) + (−285.8)] − [(−644.3) + 2×0] = +61.7 kJ/mol。Na⁺ 与 SO₄²⁻ 两侧完全抵消，H⁺(aq) 的标准生成焓取 0，S 取斜方硫参考态 0。\n反应物总能量低于生成物，是吸热反应。教学曲线取 Ea(正) = 95.0 kJ/mol、Ea(逆) = 33.3 kJ/mol，因此 95.0−33.3 = +61.7 kJ/mol = ΔH。能垒只是示意值，不用于速率计算；溶液稀释、电离与水合过程可能影响手温，不能只凭「摸起来凉或热」判断本反应热。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-phenomenon"
+      ],
+      "bubbles": [
+        {
+          "phase": "form",
+          "text": "生成焓核算净吸热61.7 kJ/mol，能垒仅为教学示意"
+        }
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "安全：SO₂ 有毒，不能闻气味",
+      "body": "SO₂ 对眼、鼻、咽喉有强烈刺激，并有毒。实验只能少量进行，保持通风，必要时在通风橱中操作；不能用鼻子直接闻气体，也不要把产生 SO₂ 的试管密封后摇晃或加热。\n稀硫酸仍有腐蚀性，避免接触皮肤与眼睛。若出现明显刺激或不适，应立即停止实验、离开污染区并通风。处理多余硫代硫酸钠或含硫废液应按实验室规定收集，不随意倒入下水道。",
+      "category": "safety",
+      "level": "important",
+      "anchor": {
+        "speciesId": "so2"
+      },
+      "relatedIds": [
+        "k-phenomenon",
+        "k-experiment"
+      ]
+    },
+    {
+      "id": "k-experiment",
+      "title": "考法：用「 cross 法」比较反应速率",
+      "body": "在相同规格容器背面放黑色交叉标记，从混合开始计时，到浊液恰好遮住标记为止。比较时间前必须控制变量：只改变温度，或只改变 Na₂S₂O₃ 浓度，或只改变 H⁺ 浓度；总液体体积等无关条件应尽量一致。\n本反应常温即可进行，不需点燃。升温或提高反应物浓度通常使浑浊更早出现，说明速率更快，但不改变方程式系数，也不改变标准生成焓算出的 ΔH。",
+      "category": "exam",
+      "level": "important",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-phenomenon",
+        "k-energy",
+        "k-safety"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "endothermic",
+    "reactionHeat": {
+      "value": 61.7,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol S₂O₃²⁻ 与 2 mol H⁺ 完全反应），净离子方程式 S₂O₃²⁻ + 2H⁺ → S + SO₂ + H₂O",
+      "note": "由 298.15 K 标准生成焓核算：ΔfH°[S(s，斜方硫)] = 0、ΔfH°[SO₂(g)] = −296.8、ΔfH°[H₂O(l)] = −285.8、ΔfH°[S₂O₃²⁻(aq)] = −644.3、ΔfH°[H⁺(aq)] = 0 kJ/mol。ΔH = 0 + (−296.8) + (−285.8) − (−644.3) − 0 = +61.7 kJ/mol。Na⁺ 与 SO₄²⁻ 两侧完全抵消，不进入净反应核算。取一位小数的通用表值，故结果保留一位小数；实际稀溶液中还伴随稀释与水合，手温不能代替量热数据。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 95,
+        "unit": "kJ/mol",
+        "basis": "正反应 S₂O₃²⁻ + 2H⁺ → S + SO₂ + H₂O",
+        "note": "教学示意值，只用于画出一条合理的吸热反应能量曲线，不是实验测定值，也不参与速率计算。实际表观能垒随温度、pH、浓度与测量方法而变。"
+      },
+      "reverse": {
+        "value": 33.3,
+        "unit": "kJ/mol",
+        "basis": "逆反应 S + SO₂ + H₂O → S₂O₃²⁻ + 2H⁺（归中方向，仅作能量账对照）",
+        "note": "按 ΔH = Ea(正) − Ea(逆) = 95.0 − 33.3 = +61.7 kJ/mol 给出，与反应热严格一致。吸热反应的正反应能垒高于逆反应能垒，但两者都必须为正。"
+      }
+    },
+    "curves": [
+      {
+        "id": "na2s2o3-h2so4",
+        "label": "硫代硫酸根在酸中分解（吸热，能垒教学示意）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "1 mol S₂O₃²⁻(aq) + 2 mol H⁺(aq)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.35,
+            "energy": 95,
+            "label": "过渡态：质子化与 S—S 键断裂（示意）",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": 61.7,
+            "label": "1 mol S(s) + 1 mol SO₂(g) + 1 mol H₂O(l)",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "混合液由澄清逐渐变乳白，淡黄色硫聚沉；无色 SO₂ 气泡逸出并有刺激性。按标准生成焓净吸热约 61.7 kJ/mol，不能仅凭手温判断；能垒曲线为教学示意。",
+    "source": "生成焓采用 NBS 热力学表与 NIST Chemistry WebBook 的通用表值并统一保留一位小数：S₂O₃²⁻(aq) −644.3、SO₂(g) −296.8、H₂O(l) −285.8 kJ/mol；H⁺(aq) 与斜方硫 S(s) 的标准生成焓取 0。Na⁺ 与 SO₄²⁻ 在两侧抵消。结构参数：S₂O₃²⁻ 的 S—S 约 2.05 埃、S—O 约 1.43~1.49 埃，SO₂ 的 S—O 约 1.43 埃、键角约 119.5°，H₂O 的 O—H 0.958 埃、键角 104.5°。bondLedger 留空：本反应在水溶液中进行，质子转移、S—S 断裂、共振 S—O 键、沉淀与气体逸出不能靠孤立气相键能完整核算，反应热以上述生成焓链为准。"
+  }
+}

@@ -1,0 +1,949 @@
+{
+  "schemaVersion": 2,
+  "id": "al-naoh",
+  "name": "铝与氢氧化钠溶液",
+  "equation": "2Al + 2NaOH + 2H₂O → 2NaAlO₂ + 3H₂↑",
+  "wordEquation": "铝 + 氢氧化钠 → 偏铝酸钠 + 氢气",
+  "ionicEquation": "2Al + 2OH⁻ + 2H₂O → 2AlO₂⁻ + 3H₂↑",
+  "thermochemicalEquation": "2Al(s) + 2NaOH(aq) + 2H₂O(l) = 2NaAlO₂(aq) + 3H₂(g)  ΔH = −338.3 kJ/mol",
+  "description": "铝与氢氧化钠溶液反应产生大量气泡，铝片逐渐溶解，生成偏铝酸钠并放出氢气。净离子方程式为 2Al + 2OH⁻ + 2H₂O → 2AlO₂⁻ + 3H₂↑，Na⁺ 是旁观离子。Al 0→+3，2Al 失 6e⁻；H +1→0，6H 得 6e⁻。铝表面的致密氧化膜先被强碱作用，随后内层铝参与反应；因此不宜把该反应简单归为「铝置换氢」的单一置换反应。",
+  "macroscopic": {
+    "reactants": "银白色铝片浸入无色氢氧化钠溶液中，表面有氧化膜",
+    "products": "铝片逐渐溶解并产生大量无色气泡，生成可溶于水的偏铝酸钠，溶液保持无色"
+  },
+  "categories": [
+    "redox"
+  ],
+  "grade": "senior",
+  "tags": [
+    "铝",
+    "氢氧化钠",
+    "偏铝酸钠",
+    "氢气",
+    "氧化还原",
+    "两性金属"
+  ],
+  "conditions": {
+    "labels": [
+      "常温",
+      "NaOH 溶液"
+    ],
+    "temperatureText": "常温即可反应",
+    "solvent": "水",
+    "concentration": "氢氧化钠溶液",
+    "note": "先除去或破坏铝表面氧化膜；目录沿用 NaAlO₂ 教材简写，强碱水溶液中实际为水合铝酸根。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "al",
+      "coefficient": 2,
+      "state": "s",
+      "lattice": {
+        "preset": "al-fcc",
+        "cells": [
+          2,
+          2,
+          2
+        ],
+        "span": 1
+      },
+      "color": "银白色",
+      "phenomena": "铝片逐渐溶解，表面产生气泡。",
+      "scenePosition": [
+        -5,
+        1.4,
+        0
+      ],
+      "instances": [
+        {
+          "id": "al-1",
+          "position": [
+            -5,
+            1.45,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "al-2",
+          "position": [
+            -5,
+            -1.45,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "aluminum-metal",
+        "name": "铝",
+        "formula": "Al",
+        "description": "面心立方金属晶体，无独立分子，用晶格表示；Al 0 价、电荷 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "A1",
+            "element": "Al",
+            "label": "铝",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "na-plus-r",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "Na⁺ 反应前后种类、数目不变。",
+      "spectator": true,
+      "scenePosition": [
+        -2.6,
+        2,
+        -1
+      ],
+      "instances": [
+        {
+          "id": "na-plus-r-1",
+          "position": [
+            -2.6,
+            2,
+            -1
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "na-plus-r-2",
+          "position": [
+            -2.6,
+            -2,
+            -1
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子",
+        "formula": "Na+1",
+        "description": "Na⁺ 在水中以水合离子存在；+1 价、电荷 +1，反应前后不变。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "A1",
+            "element": "Na",
+            "label": "钠离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.4,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "oh-minus-r",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "OH⁻ 参与反应并被消耗。",
+      "scenePosition": [
+        -1.8,
+        1.4,
+        1
+      ],
+      "instances": [
+        {
+          "id": "oh-minus-r-1",
+          "position": [
+            -1.8,
+            1.4,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "oh-minus-r-2",
+          "position": [
+            -1.8,
+            -1.4,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydroxide-ion",
+        "name": "氢氧根",
+        "formula": "OH-1",
+        "description": "OH⁻ 取 O—H 0.96 埃；O −2 价、H +1 价，电荷取 O −1、H 0，总和 −1。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.7567,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.96,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h2o-r",
+      "coefficient": 2,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "水提供反应所需氢、氧。",
+      "scenePosition": [
+        0,
+        2,
+        0
+      ],
+      "instances": [
+        {
+          "id": "h2o-r-1",
+          "position": [
+            0,
+            2.05,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "h2o-r-2",
+          "position": [
+            0,
+            -2.05,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水",
+        "formula": "H2O",
+        "description": "V 形水分子，O—H 0.957 埃，H—O—H 104.5°；H +1 价、O −2 价，形式电荷均 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.7567,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.7567,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.957,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.957,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ],
+        "bondAngleDegrees": 104.5
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "na-plus-p",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "Na⁺ 反应前后种类、数目不变。",
+      "spectator": true,
+      "scenePosition": [
+        4.6,
+        2,
+        -1
+      ],
+      "instances": [
+        {
+          "id": "na-plus-p-1",
+          "position": [
+            4.6,
+            2,
+            -1
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "na-plus-p-2",
+          "position": [
+            4.6,
+            -2,
+            -1
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子",
+        "formula": "Na+1",
+        "description": "Na⁺ 在水中以水合离子存在；+1 价、电荷 +1，反应前后不变。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "A1",
+            "element": "Na",
+            "label": "钠离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.4,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "alo2-minus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "偏铝酸根留在溶液中。",
+      "scenePosition": [
+        2.4,
+        1.6,
+        1
+      ],
+      "instances": [
+        {
+          "id": "alo2-minus-1",
+          "position": [
+            2.4,
+            1.6,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "alo2-minus-2",
+          "position": [
+            2.4,
+            -1.6,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "aluminate-ion",
+        "name": "偏铝酸根",
+        "formula": "AlO2-1",
+        "description": "目录按教材简写 AlO₂⁻。强碱水中的真实物种包含水合，本团簇只示 AlO₂⁻ 组成，Al—O 1.75 埃实线表示简化含氧阴离子内部的极性共价结合，不宣称是孤立气态离子的实测结构。Al +3 价、O −2 价；形式电荷 Al 0、一个 O −1、一个 O 0，总和 −1。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Al1",
+            "element": "Al",
+            "label": "铝",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.44,
+            "oxidationState": 3,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              1.75,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -1.75,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Al1-O1",
+            "atoms": [
+              "Al1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.75,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "Al1-O2",
+            "atoms": [
+              "Al1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.75,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "coefficient": 3,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "产生大量无色可燃气体。",
+      "testMethod": "验纯后点燃呈淡蓝色火焰。",
+      "scenePosition": [
+        7,
+        2,
+        0
+      ],
+      "instances": [
+        {
+          "id": "h2-1",
+          "position": [
+            7,
+            2,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "h2-2",
+          "position": [
+            7,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        },
+        {
+          "id": "h2-3",
+          "position": [
+            7,
+            -2,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            34,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen",
+        "name": "氢气",
+        "formula": "H2",
+        "description": "H—H 单键 0.741 埃，键能 436 kJ/mol；两个 H 均 0 价、电荷 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.3705,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.3705,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "H1-H2",
+            "atoms": [
+              "H1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.741,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "六阶段表示总过程：强碱先作用铝表面氧化膜，随后 Al 失电子、水中与 OH⁻ 中的 +1 价 H 得电子形成 H₂，铝转为 AlO₂⁻，Na⁺ 不变。左右 Al2、Na2、O4、H6；净离子式电荷均为 −2。2Al 失 6e⁻、6H 得 6e⁻，标准态放热 338.3 kJ/mol。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "靠近：NaOH 溶液润湿铝表面",
+        "description": "氢氧化钠完全电离为 Na⁺ 与 OH⁻，水分子与 OH⁻ 接触铝表面的致密 Al₂O₃ 膜；Na⁺ 是旁观离子。",
+        "atomRefs": [
+          "al:A1",
+          "oh-minus-r:O1",
+          "na-plus-r:A1"
+        ],
+        "durationMs": 700
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "拉伸：氧化膜与 O—H 键受作用",
+        "description": "强碱先破坏表面氧化膜，使新鲜铝暴露；同时水与 OH⁻ 的 O—H 键被极化、拉伸。此处为六阶段教学示意，不把总方程式当作基元机理。",
+        "bondRefs": [
+          "h2o-r:O1-H1",
+          "oh-minus-r:O1-H1"
+        ],
+        "atomRefs": [
+          "al:A1",
+          "h2o-r:H1"
+        ],
+        "durationMs": 800
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "断裂与电子转移：Al 失电子，H 得电子",
+        "description": "Al 0→+3，每个 Al 失 3e⁻，2Al 共失 6e⁻；6 个 +1 价 H 各得 1e⁻，共得 6e⁻。电子在铝与溶液界面转移。",
+        "bondRefs": [
+          "h2o-r:O1-H2"
+        ],
+        "atomRefs": [
+          "al:A1",
+          "alo2-minus:Al1",
+          "h2:H1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "重组：AlO₂⁻、Na⁺ 与氢原子",
+        "description": "铝转为目录简写的 AlO₂⁻（实际为水合铝酸根），Na⁺ 留在溶液中；6 个氢原子两两靠近。左侧 Al2、Na2、O4、H6，右侧相同，净离子式两侧电荷均为 −2。",
+        "atomRefs": [
+          "alo2-minus:Al1",
+          "na-plus-p:A1",
+          "h2:H1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "成键：Al—O 共价结合与 H—H 生成",
+        "description": "生成目录简写 AlO₂⁻ 内部的 Al—O 极性共价实线，同时形成 3 个 H—H 键（各 0.741 埃）。AlO₂⁻ 与 Na⁺ 在水中自由水合，彼此不画离子虚线；真实溶液为水合铝酸根，溶液总热由生成焓核算。",
+        "bondRefs": [
+          "alo2-minus:Al1-O1",
+          "alo2-minus:Al1-O2",
+          "h2:H1-H2"
+        ],
+        "atomRefs": [
+          "alo2-minus:Al1",
+          "h2:H1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "分离：氢气逸出，偏铝酸钠留在溶液",
+        "description": "H₂ 聚成气泡逸出，Na⁺ 与 AlO₂⁻ 留在溶液中。按方程式计量，298 K 标准态净放热 338.3 kJ/mol，这是整个反应的生成焓差。",
+        "atomRefs": [
+          "h2:H1",
+          "alo2-minus:Al1"
+        ],
+        "durationMs": 900,
+        "energyDelta": -338.3
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-redox",
+      "title": "电子守恒：Al 失 6e⁻，H 得 6e⁻",
+      "body": "Al：0→+3，2Al 失 6e⁻，铝是还原剂；H：+1→0，6H 得 6e⁻，水与 OH⁻ 是氧化剂，H₂ 是还原产物。Na 在反应前后均为 +1 价，不参与电子转移。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-ionic",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-ionic",
+      "title": "离子方程式：删去 2 个 Na⁺",
+      "body": "2Al + 2Na⁺ + 2OH⁻ + 2H₂O → 2Na⁺ + 2AlO₂⁻ + 3H₂↑，删去两边相同的 2Na⁺，得 2Al + 2OH⁻ + 2H₂O → 2AlO₂⁻ + 3H₂↑。两侧 Al2、O4、H6，电荷均为 −2。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "speciesId": "na-plus-p"
+      },
+      "relatedIds": [
+        "k-redox"
+      ]
+    },
+    {
+      "id": "k-pitfall",
+      "title": "易错：目录简写与反应类型",
+      "body": "本目录按教材写 NaAlO₂，净离子式写 AlO₂⁻；强碱溶液中实际存在水合铝酸根，不能把 AlO₂⁻ 当作孤立气态分子的实测结构。该反应有单质参加也有单质生成，但反应物有两种化合物参与，不宜简单套用「单质 + 化合物 → 新单质 + 新化合物」的单一置换定义；确定的是氧化还原反应。",
+      "category": "pitfall",
+      "level": "important",
+      "anchor": {
+        "speciesId": "alo2-minus"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-ionic"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "能量账：以 NaAlO₂(aq) 生成焓为准",
+      "body": "取 298 K 标准生成焓 NaOH(aq)=−469.6、H₂O(l)=−285.8、NaAlO₂(aq)=−924.55 kJ/mol，则 ΔrH° = 2×(−924.55) + 0 − 0 − 2×(−469.6) − 2×(−285.8) = −338.3 kJ/mol。NaAlO₂(aq) 数值由 Al₂O₃(s)+2NaOH(aq)→2NaAlO₂(aq)+H₂O(l) 的 −520 kJ/mol 及 ΔfH°(Al₂O₃)=−1675.7 推得。曲线终点低 338.3 kJ；Ea 正取 50 kJ/mol 教学示意值，Ea 逆=50−(−338.3)=388.3 kJ/mol。形成 3 mol H—H 的键能账只是其中一项，不能替代生成焓。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-redox"
+      ],
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "NaOH 已电离，OH⁻ 与水接触铝表面，Na⁺ 是旁观离子"
+        },
+        {
+          "phase": "stretch",
+          "text": "强碱先作用氧化膜，O—H 键被极化拉伸；此为总过程示意"
+        },
+        {
+          "phase": "break",
+          "text": "2Al 失 6e⁻，6 个 +1 价 H 得 6e⁻，得失电子守恒"
+        },
+        {
+          "phase": "rearrange",
+          "text": "铝转为 AlO₂⁻ 目录简式，Na⁺ 不变，6 个氢原子两两靠近"
+        },
+        {
+          "phase": "form",
+          "text": "形成 Al—O 共价实线与 3 根 H—H；自由水合离子之间不连线"
+        },
+        {
+          "phase": "separate",
+          "text": "标准态净放 338.3 kJ/mol，曲线终点比起点低 338.3 kJ"
+        }
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -338.3,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（2 mol Al、2 mol NaOH 与 2 mol 水完全反应，298 K 标准态）",
+      "note": "由标准生成焓核算：2×(−924.55) + 0 − 0 − 2×(−469.6) − 2×(−285.8) = −338.3 kJ/mol。取 ΔfH°(NaAlO₂,aq)=−924.55、NaOH(aq)=−469.6、H₂O(l)=−285.8 kJ/mol，Al(s)、H₂(g) 为 0。NaAlO₂(aq) 由反应 Al₂O₃(s)+2NaOH(aq)→2NaAlO₂(aq)+H₂O(l) 的 ΔH=−520 及 ΔfH°(Al₂O₃)=−1675.7 推得。水合铝酸根口径与浓度会影响表值，本数据明确采用目录 NaAlO₂(aq) 简式。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 50,
+        "unit": "kJ/mol",
+        "basis": "正反应 2Al + 2OH⁻ + 2H₂O → 2AlO₂⁻ + 3H₂",
+        "note": "教学示意值，只用于曲线说明，不参与定量计算；实际能垒受表面氧化膜影响。"
+      },
+      "reverse": {
+        "value": 388.3,
+        "unit": "kJ/mol",
+        "basis": "逆反应 2AlO₂⁻ + 3H₂ → 2Al + 2OH⁻ + 2H₂O（实际不发生，仅作能量账）",
+        "note": "按 ΔH=Ea(正)−Ea(逆)，Ea(逆)=50−(−338.3)=388.3 kJ/mol，与反应热自洽。"
+      }
+    },
+    "curves": [
+      {
+        "id": "al-naoh",
+        "label": "铝与 NaOH 溶液（298 K 标准态）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "2 mol Al(s) + 2 mol NaOH(aq) + 2 mol H₂O(l)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 50,
+            "label": "过渡态（示意）：表面氧化膜受作用、界面电子转移",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -338.3,
+            "label": "2 mol NaAlO₂(aq) + 3 mol H₂(g)",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [
+      {
+        "bondRef": "h2:H1-H2",
+        "label": "H—H",
+        "role": "form",
+        "count": 3,
+        "bondEnergy": 436
+      }
+    ],
+    "observation": "铝片逐渐溶解，产生大量无色气泡；Na⁺ 与铝酸根留在溶液中。",
+    "source": "采用 298 K 标准生成焓：NaOH(aq) −469.6、H₂O(l) −285.8、Al₂O₃(s) −1675.7 kJ/mol；由教材热化学题中 Al₂O₃+2NaOH→2NaAlO₂+H₂O 的 ΔH=−520 kJ/mol 推得 ΔfH°(NaAlO₂,aq)=−924.55，进而得本反应 −338.3 kJ/mol。H—H 键长 0.741 埃、键能 436 kJ/mol；Al—O 1.75 埃仅为目录简式内部的极性共价结合示意。Ea=50 为教学示意值，Ea逆由能量差推出；bondLedger 只列 H—H，净热以生成焓为准。"
+  }
+}

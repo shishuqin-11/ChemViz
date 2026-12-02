@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 2,
+  "id": "cao-water",
+  "name": "生石灰与水",
+  "equation": "CaO(s) + H₂O(l) → Ca(OH)₂(s)",
+  "wordEquation": "生石灰 + 水 → 熟石灰",
+  "thermochemicalEquation": "CaO(s) + H₂O(l) = Ca(OH)₂(s)  ΔH ≈ −65.2 kJ/mol",
+  "description": "生石灰与少量水接触后剧烈放热，固体崩解、结成粉末或块状熟石灰，甚至能使少量水汽化。CaO 是碱性氧化物，与水反应生成 Ca(OH)₂，属于化合反应，也体现碱性氧化物与水生成碱的酸碱反应；它不是溶液中的复分解反应。微观上，氧化钙提供的 O²⁻ 接受水给出的质子，形成新的 O—H 键，同时钙离子与氢氧根重新组成固体离子结构。Ca(OH)₂ 微溶于水，但本反应在少量水存在下直接生成固体，不写离子方程式，也不把固体产品标成沉淀。按方程式每 1 mol CaO 反应放热约 65.2 kJ。",
+  "macroscopic": {
+    "reactants": "白色块状或粉末状生石灰与少量水接触，表面迅速润湿并伴随明显放热",
+    "products": "生石灰崩解成白色粉末或块状熟石灰，容器发烫，少量水可能汽化；熟石灰微溶于水，但主体仍是固体"
+  },
+  "categories": ["combination", "acid-base"],
+  "grade": "junior",
+  "tags": ["化合反应", "生石灰", "熟石灰", "放热反应", "碱性氧化物", "微溶"],
+  "conditions": {
+    "labels": ["常温", "少量水"],
+    "temperatureText": "常温下接触即迅速反应，放热可使局部水温升高",
+    "concentration": "只加入少量水；若加入过量水，未溶的 Ca(OH)₂ 可形成悬浊液，上层清液为石灰水",
+    "note": "反应剧烈放热，应分次加水并避免皮肤接触，防止飞溅烫伤。Ca(OH)₂ 虽微溶，本反应仍按固相产物处理，不写 ionicEquation，也不设 precipitation aggregation。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "cao",
+      "coefficient": 1,
+      "state": "s",
+      "color": "白色",
+      "phenomena": "白色生石灰遇水崩解并明显放热",
+      "testMethod": "取样加水后触摸容器发烫，所得澄清液能使无色酚酞变红",
+      "scenePosition": [-4.4, 0, 0.2],
+      "instances": [
+        {"id": "cao-a", "position": [-4.4, 0, 0.2], "rotationDeg": [0, 0, 20]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "calcium-oxide",
+        "name": "氧化钙（离子晶体化学式单元）",
+        "formula": "CaO",
+        "description": "CaO 是岩盐型离子晶体，没有独立分子。本团簇取 1 个 Ca²⁺ 与 1 个 O²⁻，Ca—O 最近距离约 2.40 埃；两者之间用 1 根虚线表示局部离子配位，不表示独立 CaO 分子，也不代表完整晶格。Ca 为 +2 价、O 为 −2 价，净电荷为 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Ca1", "element": "Ca", "label": "钙离子", "position": [-1.2, 0, 0], "radius": 0.55, "oxidationState": 2, "charge": 2},
+          {"id": "O1", "element": "O", "label": "氧离子", "position": [1.2, 0, 0], "radius": 0.62, "oxidationState": -2, "charge": -2}
+        ],
+        "bonds": [
+          {"id": "Ca1-O1", "atoms": ["Ca1", "O1"], "order": 1, "length": 2.4, "type": "ionic", "style": "dashed"}
+        ]
+      }
+    },
+    {
+      "id": "h2o",
+      "coefficient": 1,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "少量水与生石灰接触并参与反应，局部可因放热而汽化",
+      "scenePosition": [-0.2, 0, -0.2],
+      "instances": [
+        {"id": "h2o-a", "position": [-0.2, 0, -0.2], "rotationDeg": [0, 14, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水",
+        "formula": "H2O",
+        "description": "V 形分子，O—H 键长 0.958 埃、键角约 104.5°。反应中 O1 与原有 H1 保留 O—H 键，H2 作为质子转移到氧化钙的氧上；水整体不带电。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "O1", "element": "O", "label": "水中的氧", "position": [0, 0, 0], "radius": 0.45, "oxidationState": -2, "charge": 0},
+          {"id": "H1", "element": "H", "label": "保留的氢", "position": [0.757, 0.587, 0], "radius": 0.28, "oxidationState": 1, "charge": 0},
+          {"id": "H2", "element": "H", "label": "转移的氢", "position": [-0.757, 0.587, 0], "radius": 0.28, "oxidationState": 1, "charge": 0}
+        ],
+        "bonds": [
+          {"id": "O1-H1", "atoms": ["O1", "H1"], "order": 1, "length": 0.958, "type": "covalent", "style": "solid"},
+          {"id": "O1-H2", "atoms": ["O1", "H2"], "order": 1, "length": 0.958, "type": "covalent", "style": "solid"}
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "caoh2",
+      "coefficient": 1,
+      "state": "s",
+      "color": "白色",
+      "phenomena": "生成白色熟石灰；微溶于水，但本反应直接得到固体，不标沉淀",
+      "testMethod": "加水后的上层清液能使无色酚酞变红，说明呈碱性；通入二氧化碳可变浑浊",
+      "scenePosition": [2.8, 0, 0],
+      "instances": [
+        {"id": "caoh2-a", "position": [2.8, 0, 0], "rotationDeg": [0, 0, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "calcium-hydroxide",
+        "name": "氢氧化钙（离子晶体化学式单元）",
+        "formula": "Ca(OH)2",
+        "description": "固体 Ca(OH)₂ 由 Ca²⁺ 与 OH⁻ 组成，不是独立分子。团簇取 1 个 Ca²⁺ 和 2 个 OH⁻：Ca—O 用虚线表示最近邻离子作用，取 2.40 埃；O—H 为 0.96 埃共价键。真实晶体中层状结构比本团簇复杂。O1 来自水，O2 来自 CaO；Ca 为 +2 价、O 为 −2 价、H 为 +1 价，代数和为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 180,
+        "netCharge": 0,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Ca1", "element": "Ca", "label": "钙离子", "position": [0, 0, 0], "radius": 0.55, "oxidationState": 2, "charge": 2},
+          {"id": "O1", "element": "O", "label": "来自水的氧", "position": [0, 2.4, 0], "radius": 0.45, "oxidationState": -2, "charge": -1},
+          {"id": "H1", "element": "H", "label": "保留的氢", "position": [0, 3.36, 0], "radius": 0.28, "oxidationState": 1, "charge": 0},
+          {"id": "O2", "element": "O", "label": "来自氧化钙的氧", "position": [0, -2.4, 0], "radius": 0.45, "oxidationState": -2, "charge": -1},
+          {"id": "H2", "element": "H", "label": "转移的氢", "position": [0, -3.36, 0], "radius": 0.28, "oxidationState": 1, "charge": 0}
+        ],
+        "bonds": [
+          {"id": "Ca1-O1", "atoms": ["Ca1", "O1"], "order": 1, "length": 2.4, "type": "ionic", "style": "dashed"},
+          {"id": "Ca1-O2", "atoms": ["Ca1", "O2"], "order": 1, "length": 2.4, "type": "ionic", "style": "dashed"},
+          {"id": "O1-H1", "atoms": ["O1", "H1"], "order": 1, "length": 0.96, "type": "covalent", "style": "solid"},
+          {"id": "O2-H2", "atoms": ["O2", "H2"], "order": 1, "length": 0.96, "type": "covalent", "style": "solid"}
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "水与 CaO 接触后，水的一根 O—H 键受极化并发生质子转移：水中的氧保留一个氢形成 OH⁻，CaO 中的 O²⁻ 接受质子形成第二个 OH⁻；Ca²⁺ 与两个 OH⁻ 重新组成固体 Ca(OH)₂。CaO 原有的离子晶格作用被重组，但不表示它在水中完全电离。原子守恒：Ca 1、O 2、H 2；净电荷始终为 0；各元素化合价不变。断键吸热小于形成新 O—H 键和固体结构所放出的能量，净放热约 65.2 kJ/mol。",
+    "steps": [
+      {
+        "id": "s1", "index": 1, "type": "rearrange", "title": "少量水接触生石灰表面",
+        "description": "水分子靠近 CaO 表面的 O²⁻，开始与钙离子和氧离子作用。此阶段只是接触，尚未形成完整熟石灰结构。",
+        "atomRefs": ["cao:O1", "cao:Ca1", "h2o:O1", "h2o:H2"], "durationMs": 900
+      },
+      {
+        "id": "s2", "index": 2, "type": "break", "title": "水的一根 O—H 键极化断裂",
+        "description": "水的 O1—H2 键被界面拉长并断裂，H2 以质子方式转移给 CaO 中的 O1；O1 保留 H1 成为 OH⁻。CaO 原有的 Ca—O 离子配位虚线随晶格重排断开，它不是方向性共价键。断键吸热。",
+        "bondRefs": ["h2o:O1-H2"], "atomRefs": ["h2o:O1", "h2o:H1", "h2o:H2", "cao:O1"], "durationMs": 1200
+      },
+      {
+        "id": "s3", "index": 3, "type": "rearrange", "title": "质子转移并重组离子位置",
+        "description": "转移的 H2 与 CaO 的 O1 接近；Ca²⁺ 被两个 OH⁻ 包围，水中的 O1 与 CaO 的 O1 分别成为产物中的 O1、O2。各元素化合价不变。",
+        "atomRefs": ["h2o:H2", "cao:Ca1", "cao:O1", "caoh2:Ca1", "caoh2:O2", "caoh2:H2"], "durationMs": 1000
+      },
+      {
+        "id": "s4", "index": 4, "type": "form", "title": "形成 O—H 键和熟石灰固体结构",
+        "description": "CaO 提供的氧接受 H2，形成新的 O2—H2 共价键；水原有的 O1—H1 保留。Ca²⁺ 与两个 OH⁻ 通过离子作用组成固体 Ca(OH)₂，两根 Ca—O 虚线表示最近邻静电联系。新键与固体结构的形成放热多于断键吸热。",
+        "bondRefs": ["caoh2:O2-H2", "caoh2:Ca1-O1", "caoh2:Ca1-O2"], "atomRefs": ["caoh2:Ca1", "caoh2:O1", "caoh2:O2", "caoh2:H2"], "durationMs": 1300
+      },
+      {
+        "id": "s5", "index": 5, "type": "rearrange", "title": "固体崩解放热，熟石灰保持固态",
+        "description": "生成 Ca(OH)₂ 并伴随剧烈放热，固体崩解成粉末或块。Ca(OH)₂ 只微溶，少量水不足以使它全部进入溶液；本反应不是溶液复分解，因此没有 ionicEquation，也不给固体产品 precipitation aggregation。",
+        "bondRefs": [], "atomRefs": ["caoh2:Ca1", "caoh2:O1", "caoh2:O2"], "durationMs": 1000
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-type", "title": "化合反应与碱性氧化物", "body": "CaO + H₂O → Ca(OH)₂ 由两种物质生成一种物质，属于化合反应。CaO 是碱性氧化物，与水反应生成碱 Ca(OH)₂，因此也归入酸碱反应；但反应物不是酸与碱，不能把它讲成中和反应，也不是溶液中的复分解反应。", "category": "classification", "level": "core", "grade": "junior", "anchor": {"speciesId": "cao"}, "relatedIds": ["k-energy", "k-solubility"]
+    },
+    {
+      "id": "k-redox-check", "title": "不是氧化还原反应", "body": "Ca 在 CaO 与 Ca(OH)₂ 中均为 +2 价，O 均为 −2 价，H 在 H₂O 与 Ca(OH)₂ 中均为 +1 价。没有化合价升降，也没有电子转移，因此不属于氧化还原反应；不能因为反应放热剧烈就误标 redox。", "category": "concept", "level": "important", "anchor": {"stepId": "s3"}, "relatedIds": ["k-type"]
+    },
+    {
+      "id": "k-solubility", "title": "微溶不等于沉淀反应", "body": "Ca(OH)₂ 在水中的溶解度不大，但本反应是 CaO 固体与液态水直接生成 Ca(OH)₂ 固体，反应物一侧本来就有固体，产品主体也不是从溶液里析出的沉淀。因此方程式不标 ↓、不写 ionicEquation、不设 precipitation aggregation。若加水过量，可得到熟石灰悬浊液，上层清液是石灰水。", "category": "pitfall", "level": "core", "anchor": {"speciesId": "caoh2"}, "relatedIds": ["k-type"]
+    },
+    {
+      "id": "k-energy", "title": "放热与能量曲线", "body": "CaO(s) + H₂O(l) → Ca(OH)₂(s) 的 ΔH ≈ −65.2 kJ/mol。用生成焓核算：ΔH = ΔfH°(Ca(OH)₂,s) − ΔfH°(CaO,s) − ΔfH°(H₂O,l) ≈ −65.2 kJ/mol。反应物总能量高于生成物，形成新 O—H 键和固体结构释放的能量大于断键与晶格重组吸收的能量。", "category": "law", "level": "important", "anchor": {"stepId": "s4"}, "relatedIds": ["k-type", "k-safety"], "bubbles": [{"phase": "break", "text": "水的一根 O—H 极化断裂，质子转移给 O²⁻；断键吸热"}, {"phase": "form", "text": "形成新 O—H 与 Ca(OH)₂ 固体结构，净放热约 65.2 kJ/mol"}]}
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -65.2,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol CaO(s) 与 1 mol H₂O(l) 完全反应生成 1 mol Ca(OH)₂(s)）",
+      "note": "由标准生成焓核算：ΔH = ΔfH°(Ca(OH)₂,s) − ΔfH°(CaO,s) − ΔfH°(H₂O,l) = (−986.09) − (−635.09) − (−285.83) = −65.17 kJ/mol，四舍五入为 −65.2 kJ/mol。该值对应固体熟石灰，不把少量 Ca(OH)₂ 溶于水的额外水合热混入本反应。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {"value": 50, "unit": "kJ/mol", "basis": "正反应 CaO(s) + H₂O(l) → Ca(OH)₂(s)", "note": "教学示意值，只说明界面反应存在能垒但常温即可快速发生；实际数值随 CaO 粒径、孔隙率、水量和温度变化，不参与定量计算。"},
+      "reverse": {"value": 115.2, "unit": "kJ/mol", "basis": "逆反应 Ca(OH)₂(s) → CaO(s) + H₂O(l)（需强热，仅作能量账对照）", "note": "由 ΔH = Ea(正) − Ea(逆) 得 50 − 115.2 = −65.2 kJ/mol，与反应热一致；逆反应对应熟石灰加热脱水。"}
+    },
+    "curves": [
+      {
+        "id": "cao-water", "label": "生石灰与水（固相界面反应）", "isDefault": true,
+        "points": [
+          {"progress": 0, "energy": 0, "label": "1 mol CaO(s) + 1 mol H₂O(l)", "kind": "reactant"},
+          {"progress": 0.4, "energy": 50, "label": "过渡态（示意）：水分子在 CaO 界面发生质子转移", "kind": "transition"},
+          {"progress": 1, "energy": -65.2, "label": "1 mol Ca(OH)₂(s)，总能量降低约 65.2 kJ", "kind": "product"}
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "生石灰遇少量水剧烈放热、崩解成白色熟石灰，容器明显发烫，局部水可汽化；熟石灰主体仍为固体。",
+    "source": "生成焓取常用标准值：ΔfH°(CaO,s) = −635.09、H₂O(l) = −285.83、Ca(OH)₂,s = −986.09 kJ/mol，得 ΔH = −65.17 ≈ −65.2 kJ/mol；不同晶体数据表会给 −65.1 至 −65.3 的轻微差异。CaO 中 Ca—O 最近距离约 2.40 埃，Ca(OH)₂ 团簇 Ca—O 取 2.40 埃、O—H 取 0.96 埃，水 O—H 取 0.958 埃。活化能是教学示意值。bondLedger 为空：晶格重组、界面水合与固相结构能不能用简单键能完整核算，反应热以生成焓为准。"
+  }
+}

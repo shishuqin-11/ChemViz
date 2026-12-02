@@ -1,0 +1,764 @@
+{
+  "schemaVersion": 2,
+  "id": "no2-water",
+  "name": "二氧化氮与水反应",
+  "equation": "3NO₂(g) + H₂O(l) → 2HNO₃(aq) + NO(g)",
+  "wordEquation": "二氧化氮 + 水 → 硝酸 + 一氧化氮",
+  "ionicEquation": "3NO₂ + H₂O → 2H⁺ + 2NO₃⁻ + NO",
+  "thermochemicalEquation": "3NO₂(g) + H₂O(l) = 2H⁺(aq) + 2NO₃⁻(aq) + NO(g)  ΔH = −138.3 kJ/mol",
+  "description": "二氧化氮溶于水发生歧化反应，生成硝酸和一氧化氮。氮元素一部分由 +4 价升至硝酸中的 +5 价，另一部分由 +4 价降至 NO 中的 +2 价，得失电子守恒。硝酸是强酸，在水中完全电离为 H⁺ 与 NO₃⁻，因此离子方程式写成 3NO₂ + H₂O → 2H⁺ + 2NO₃⁻ + NO。3D 终态用 HNO₃ 分子结构示意展示 O–H 键，并在图例中标明完全电离的模型边界。生成的 NO 无色，接触空气后再变为红棕色。",
+  "macroscopic": {
+    "reactants": "红棕色的二氧化氮气体与无色液态水接触，二氧化氮有毒并有刺激性",
+    "products": "气体部分溶解形成无色硝酸溶液，同时放出无色的一氧化氮；气体接触空气后逐渐变红棕色，反应放热"
+  },
+  "categories": [
+    "redox",
+    "other"
+  ],
+  "grade": "senior",
+  "tags": [
+    "二氧化氮",
+    "硝酸",
+    "一氧化氮",
+    "歧化反应",
+    "离子方程式",
+    "强酸电离"
+  ],
+  "conditions": {
+    "labels": [
+      "常温"
+    ],
+    "temperatureText": "常温即可与水反应",
+    "solvent": "水",
+    "note": "HNO₃ 是强电解质，在水中拆成 H⁺ 与 NO₃⁻；离子方程式两侧原子数和电荷均守恒。NO 逸出后遇空气变红棕色是后续氧化，不并入本方程式。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "no2",
+      "coefficient": 3,
+      "state": "g",
+      "color": "红棕色",
+      "phenomena": "红棕色有毒气体，通入水中逐渐溶解并反应",
+      "testMethod": "利用其红棕色、毒性和溶于水生成硝酸的性质识别；不可直接嗅闻",
+      "instances": [
+        {
+          "id": "no2-1",
+          "position": [
+            -8,
+            2.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            20,
+            0
+          ]
+        },
+        {
+          "id": "no2-2",
+          "position": [
+            -5,
+            -0.8,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            -25,
+            0
+          ]
+        },
+        {
+          "id": "no2-3",
+          "position": [
+            -8,
+            -3.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            35,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "nitrogen-dioxide",
+        "name": "二氧化氮",
+        "formula": "NO2",
+        "description": "弯曲形分子，O—N—O 键角约 134°。真实 NO₂ 的两个 N—O 键等价，键级约 1.5，氮原子含一个未配对电子；3D 模型中的单键与双键只是两个共振结构式之一，不代表两条键实际不同。",
+        "units": "angstrom",
+        "bondAngleDegrees": 134,
+        "netCharge": 0,
+        "resonance": {
+          "label": "共振杂化体",
+          "forms": ["O=N–O•", "•O–N=O"],
+          "note": "模型显示其中一个共振结构式；真实 NO₂ 的两个 N—O 键等价，键级约 1.5。"
+        },
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.193,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.8315,
+              0.8605,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-O1",
+            "atoms": [
+              "N1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.193,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-O2",
+            "atoms": [
+              "N1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.197,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h2o",
+      "coefficient": 1,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "无色液体，参与反应并提供氢、氧原子",
+      "testMethod": "用无水硫酸铜检验水，无水硫酸铜变蓝",
+      "instances": [
+        {
+          "id": "h2o-1",
+          "position": [
+            -2,
+            2.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            10,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水",
+        "formula": "H2O",
+        "description": "V 形水分子，O—H 键长 0.958 埃，H—O—H 键角 104.5°；H 为 +1 价、O 为 −2 价，净电荷 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              -0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "hno3",
+      "coefficient": 2,
+      "state": "aq",
+      "ionizesInWater": true,
+      "color": "无色",
+      "phenomena": "硝酸溶于水形成无色溶液；画面用分子结构示意展示 O–H 键，实际完全电离为 H⁺ 与 NO₃⁻",
+      "testMethod": "硝酸溶液呈酸性，可使蓝色石蕊试纸变红",
+      "instances": [
+        {
+          "id": "hno3-1",
+          "position": [
+            3.5,
+            2.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "hno3-2",
+          "position": [
+            7,
+            -3,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "nitric-acid",
+        "name": "硝酸",
+        "formula": "HNO3",
+        "description": "平面分子，N—OH 约 1.406 埃、N=O 约 1.194 埃、O–H 约 0.964 埃，O—N—O 约 120°。两个非羟基氧等价，结构式用一个双键和一个单键表示共振；N 为 +5 价、O 为 −2 价、H 为 +1 价，净电荷 0。",
+        "modelBoundary": "HNO₃ 分子结构示意 · 水中实际完全电离为 H⁺ 和 NO₃⁻",
+        "units": "angstrom",
+        "bondAngleDegrees": 120,
+        "netCharge": 0,
+        "resonance": {
+          "label": "硝酸根骨架共振",
+          "forms": [
+            "HO–N⁺(=O)–O⁻",
+            "HO–N⁺(–O⁻)=O"
+          ],
+          "note": "两个非羟基氧等价；3D 显示其中一个共振结构式，O–H 键属于羟基氧。"
+        },
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮（+5 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 5,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "羟基氧（−2 价）",
+            "position": [
+              1.406,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "羰基氧（−2 价）",
+            "position": [
+              -0.597,
+              1.034,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "共振氧（−2 价）",
+            "position": [
+              -0.597,
+              -1.034,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "羟基氢（+1 价）",
+            "position": [
+              2.37,
+              0,
+              0
+            ],
+            "radius": 0.22,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-O1",
+            "atoms": [
+              "N1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.406,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-O2",
+            "atoms": [
+              "N1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.194,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "N1-O3",
+            "atoms": [
+              "N1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.194,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.964,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "no",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色 NO 逸出，接触空气后变为红棕色 NO₂",
+      "testMethod": "气体在空气中变红棕色可初步判断为 NO；因有毒，不直接嗅闻",
+      "instances": [
+        {
+          "id": "no-1",
+          "position": [
+            10,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            15,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "nitric-oxide",
+        "name": "一氧化氮",
+        "formula": "NO",
+        "description": "N=O 键长 1.151 埃；N +2 价、O −2 价，净电荷 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "N1",
+            "element": "N",
+            "label": "氮（+2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 2,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              1.151,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "N1-O1",
+            "atoms": [
+              "N1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.151,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "3 个 NO₂ 与 1 个水分子接近，旧键断裂后原子重新组合：2 个氮原子形成硝酸、1 个氮原子形成 NO。画面用 HNO₃ 分子结构示意展示 O–H 键，同时明确硝酸在水中实际完全电离为 H⁺ 与 NO₃⁻。3 个氮中 2 个由 +4 价升至 +5 价、1 个由 +4 价降至 +2 价，属于歧化反应；该动画不表示真实基元机理。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "NO₂ 与水接近",
+        "description": "红棕色 NO₂ 与液态水接触并逐渐溶解。常温即可反应，水既作溶剂又作反应物。",
+        "atomRefs": [
+          "no2:N1",
+          "h2o:O1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "旧键断裂",
+        "description": "教学模型展示 NO₂ 的 N—O 连接与水分子的 O—H 键断裂，为原子重组和质子转移做准备；断键需要吸收能量。",
+        "bondRefs": [
+          "no2:N1-O2",
+          "h2o:O1-H1"
+        ],
+        "atomRefs": [
+          "no2:N1",
+          "h2o:H1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "原子重组与电子转移",
+        "description": "3 个氮原子分成两组：2 个氮的氧化数由 +4 升至 +5，各失去 1 个电子；另 1 个氮由 +4 降至 +2，得到 2 个电子。",
+        "atomRefs": [
+          "no2:N1",
+          "hno3:N1",
+          "no:N1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "形成硝酸的 O–H 键",
+        "description": "2 个 HNO₃ 各形成 1 根 O–H 共价键，并形成 N—O 骨架；另 1 个氮形成 N=O 双键的 NO。为便于观察硝酸结构，画面采用分子结构示意。",
+        "bondRefs": [
+          "hno3:N1-O1",
+          "hno3:N1-O2",
+          "hno3:N1-O3",
+          "hno3:O1-H1",
+          "no:N1-O1"
+        ],
+        "atomRefs": [
+          "hno3:N1",
+          "hno3:H1",
+          "no:N1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "ionize",
+        "title": "硝酸在水中完全电离",
+        "description": "HNO₃ 是强酸，在水中实际完全电离为 H⁺ 与 NO₃⁻，H⁺ 以水合质子形式存在。终态保留分子结构仅用于看清 O–H 键，不代表溶液中存在大量独立 HNO₃ 分子；离子方程式见资料页。",
+        "atomRefs": [
+          "hno3:O1",
+          "hno3:H1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "无色 NO 逸出",
+        "description": "HNO₃ 结构示意留在溶液区，无色 NO 聚成气泡逸出；接触空气后才变红棕色。按方程式在 298 K 标准态净放热约 138.3 kJ/mol。",
+        "atomRefs": [
+          "no:N1",
+          "hno3:N1",
+          "hno3:H1"
+        ],
+        "durationMs": 900,
+        "energyDelta": -138.3
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-redox",
+      "title": "歧化反应：同种元素既升又降",
+      "body": "NO₂ 中 N 为 +4 价，HNO₃ 中 N 为 +5 价，NO 中 N 为 +2 价。3 个 N 中 2 个各失 1e⁻，共失 2e⁻；另 1 个得 2e⁻。氮元素既被氧化又被还原，属于歧化反应，也是氧化还原反应。按基本反应类型定义，它不是化合、分解或复分解，故 categories 另标 other。",
+      "category": "classification",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-ionic",
+        "k-gas"
+      ]
+    },
+    {
+      "id": "k-ionic",
+      "title": "强酸拆离子与电荷守恒",
+      "body": "完整分子方程式为 3NO₂ + H₂O → 2HNO₃ + NO。HNO₃ 是强酸，完全电离，因此离子方程式为 3NO₂ + H₂O → 2H⁺ + 2NO₃⁻ + NO。两侧 N 均为 3、H 均为 2、O 均为 7；右侧电荷为 2×(+1) + 2×(−1) = 0，与左侧相同。水是弱电解质，不能拆成 H⁺ 和 OH⁻。3D 终态用 HNO₃ 分子结构示意展示 O–H 键，图例已标明实际完全电离，不能据此把硝酸溶液写成独立分子。",
+      "category": "concept",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "hno3"
+      },
+      "relatedIds": [
+        "k-redox"
+      ],
+      "bubbles": [
+        {
+          "phase": "rearrange",
+          "text": "2 个 N 由 +4 升至 +5，1 个 N 由 +4 降至 +2"
+        },
+        {
+          "phase": "form",
+          "text": "结构示意可见 O–H 键；水中实际完全电离"
+        }
+      ]
+    },
+    {
+      "id": "k-gas",
+      "title": "NO 无色，遇空气才变红棕",
+      "body": "本反应直接生成的是无色 NO，不是红棕色 NO₂。NO 逸出后发生 2NO + O₂ → 2NO₂，才会出现红棕色。写现象时要把“无色气体生成”和“在空气中变红棕色”分开；NO、NO₂ 均有毒，实验须通风，不可直接嗅闻。",
+      "category": "experiment",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "no"
+      },
+      "relatedIds": [
+        "k-redox"
+      ],
+      "bubbles": [
+        {
+          "phase": "separate",
+          "text": "直接生成无色 NO；逸出后遇氧才变红棕色"
+        }
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "标准生成焓核算放热",
+      "body": "以离子口径核算：ΔrH° = [2ΔfH°(H⁺,aq) + 2ΔfH°(NO₃⁻,aq) + ΔfH°(NO,g)] − [3ΔfH°(NO₂,g) + ΔfH°(H₂O,l)] = 2×0 + 2×(−207.4) + 90.3 − [3×33.2 + (−285.8)] = −138.3 kJ/mol。H⁺(aq) 生成焓按惯例为 0。曲线终点低于起点 138.3 kJ/mol，活化能仅为教学示意。",
+      "category": "law",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-redox"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "旧键断裂与质子转移先吸热，不代表总反应吸热"
+        },
+        {
+          "phase": "form",
+          "text": "形成 HNO₃ 结构骨架与 NO；标准态总反应净放热 138.3 kJ/mol"
+        }
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -138.3,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度：3 mol NO₂(g) 与 1 mol H₂O(l) 反应生成 2 mol HNO₃(aq) 和 1 mol NO(g)，298 K 标准态",
+      "note": "由标准生成焓按离子口径核算：2×0 + 2×(−207.4) + 90.3 − (3×33.2 + (−285.8)) = −138.3 kJ/mol。依次取 H⁺(aq) 0、NO₃⁻(aq) −207.4、NO(g) +90.3、NO₂(g) +33.2、H₂O(l) −285.8 kJ/mol；H⁺(aq) 生成焓按惯例为 0，HNO₃(aq) 用 H⁺ 与 NO₃⁻ 的生成焓之和表示。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 60,
+        "unit": "kJ/mol",
+        "basis": "按 3NO₂(g) + H₂O(l) → 2H⁺(aq) + 2NO₃⁻(aq) + NO(g) 计，与 reactionHeat 同口径",
+        "note": "教学示意值，不是实测能垒；溶液反应还包含溶解、电离和水合，曲线只表达总能量变化。"
+      },
+      "reverse": {
+        "value": 198.3,
+        "unit": "kJ/mol",
+        "basis": "逆反应按同一反应进度计",
+        "note": "由 ΔH = Ea(正) − Ea(逆) 得 60 − 198.3 = −138.3 kJ/mol，仅为示意曲线的反向能垒。"
+      }
+    },
+    "curves": [
+      {
+        "id": "no2-water",
+        "label": "二氧化氮与水：按方程式计量数的教学能量示意",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：3 mol NO₂(g) + 1 mol H₂O(l)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.45,
+            "energy": 60,
+            "label": "过渡态示意：Ea(正) = 60 kJ/mol，非实测值",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -138.3,
+            "label": "生成物：2 mol H⁺(aq) + 2 mol NO₃⁻(aq) + 1 mol NO(g)，ΔH = −138.3 kJ/mol",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "红棕色气体溶于水形成无色溶液，放出无色 NO；NO 在空气中变红棕色，反应放热。",
+    "source": "标准生成焓采用普通化学常用表值：NO₂(g) +33.2、H₂O(l) −285.8、NO(g) +90.3、NO₃⁻(aq) −207.4、H⁺(aq) 0 kJ/mol，按离子口径得 −138.3 kJ/mol。NO₂ 键角约 134°、N—O 约 1.19~1.20 埃，HNO₃ 的 N—OH 1.406 埃、N=O 1.194 埃、O–H 0.964 埃，NO 键长 1.151 埃，水 O–H 0.958 埃。Ea 正 60、Ea 逆 198.3 kJ/mol 均为教学示意值；bondLedger 为空，溶液总热以标准生成焓为准。"
+  }
+}

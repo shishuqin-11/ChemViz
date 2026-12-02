@@ -1,0 +1,6573 @@
+[
+  {
+    "id": "k01-s01",
+    "chapter": 1,
+    "chapterTitle": "一、俗名",
+    "title": "钠盐俗名与烧碱",
+    "summary": "纯碱、苏打、天然碱、口碱均指Na₂CO₃；小苏打是NaHCO₃；大苏打是Na₂S₂O₃；烧碱、火碱、苛性钠均指NaOH；芒硝是Na₂SO₄·7H₂O，可作缓泻剂；绿矾为FeSO₄·7H₂O。PDF的“FaSO₄”已校正。原文排版已规范。",
+    "source": {
+      "page": 1,
+      "excerpt": "纯碱、苏打、天然碱、口碱：Na2CO3；小苏打：NaHCO3；大苏打：Na2S2O3；烧碱、火碱、苛性钠：NaOH；绿矾：FaSO4·7H2O"
+    },
+    "tags": [
+      "俗名",
+      "无机",
+      "钠盐"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "纯碱 Na₂CO₃"
+        },
+        {
+          "id": "n2",
+          "label": "小苏打 NaHCO₃"
+        },
+        {
+          "id": "n3",
+          "label": "大苏打 Na₂S₂O₃"
+        },
+        {
+          "id": "n4",
+          "label": "烧碱 NaOH"
+        },
+        {
+          "id": "n5",
+          "label": "芒硝 Na₂SO₄·7H₂O"
+        },
+        {
+          "id": "n6",
+          "label": "绿矾 FeSO₄·7H₂O"
+        }
+      ],
+      "edges": [
+        "n1>n2>阴离子不同",
+        "n4>n5>不是同一种物质"
+      ]
+    }
+  },
+  {
+    "id": "k01-s02",
+    "chapter": 1,
+    "chapterTitle": "一、俗名",
+    "title": "钙盐俗名与石膏",
+    "summary": "石膏（生石膏）为CaSO₄·2H₂O；熟石膏写成2CaSO₄·H₂O，即CaSO₄·0.5H₂O；石灰石、大理石为CaCO₃；生石灰为CaO；熟石灰、消石灰为Ca(OH)₂。原文排版已规范。",
+    "source": {
+      "page": 1,
+      "excerpt": "石膏（生石膏）：CaSO4.2H2O；熟石膏：2CaSO4·.H2O；石灰石、大理石：CaCO3；生石灰：CaO；熟石灰、消石灰：Ca(OH)2"
+    },
+    "tags": [
+      "俗名",
+      "无机",
+      "钙盐"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "生石膏 CaSO₄·2H₂O"
+        },
+        {
+          "id": "n2",
+          "label": "熟石膏 2CaSO₄·H₂O"
+        },
+        {
+          "id": "n3",
+          "label": "石灰石 CaCO₃"
+        },
+        {
+          "id": "n4",
+          "label": "生石灰 CaO"
+        },
+        {
+          "id": "n5",
+          "label": "熟石灰 Ca(OH)₂"
+        }
+      ],
+      "edges": [
+        "n1>n2>脱水",
+        "n3>n4>高温分解",
+        "n4>n5>与水反应"
+      ]
+    }
+  },
+  {
+    "id": "k01-s03",
+    "chapter": 1,
+    "chapterTitle": "一、俗名",
+    "title": "常见无机俗名",
+    "summary": "食盐NaCl；“莹石”规范为萤石CaF₂；重晶石BaSO₄，无毒；碳铵NH₄HCO₃；干冰CO₂；双氧水H₂O₂。原文排版已规范。",
+    "source": {
+      "page": 1,
+      "excerpt": "重晶石：BaSO4（无毒）；碳铵：NH4HCO3；干冰：CO2；双氧水：H2O2"
+    },
+    "tags": [
+      "俗名",
+      "无机"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "萤石 CaF₂"
+        },
+        {
+          "id": "n2",
+          "label": "重晶石 BaSO₄"
+        },
+        {
+          "id": "n3",
+          "label": "碳铵 NH₄HCO₃"
+        },
+        {
+          "id": "n4",
+          "label": "干冰 CO₂"
+        },
+        {
+          "id": "n5",
+          "label": "双氧水 H₂O₂"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k01-s04",
+    "chapter": 1,
+    "chapterTitle": "一、俗名",
+    "title": "矾类与结晶水",
+    "summary": "明矾KAl(SO₄)₂·12H₂O；泻盐MgSO₄·7H₂O；胆矾、蓝矾CuSO₄·5H₂O；皓矾ZnSO₄·7H₂O；硫酸亚铁铵Fe(NH₄)₂(SO₄)₂为淡蓝绿色，溶于水后呈淡绿色。",
+    "source": {
+      "page": 1,
+      "excerpt": "明矾：KAl(SO4)2·12H2O；泻盐：MgSO4·7H2O；胆矾、蓝矾：CuSO4·5H2O；皓矾：ZnSO4·7H2O；硫酸亚铁铵（淡蓝绿色）：Fe(NH4)2(SO4)2"
+    },
+    "tags": [
+      "俗名",
+      "无机",
+      "矾"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "明矾"
+        },
+        {
+          "id": "n2",
+          "label": "泻盐"
+        },
+        {
+          "id": "n3",
+          "label": "胆矾/蓝矾"
+        },
+        {
+          "id": "n4",
+          "label": "皓矾"
+        },
+        {
+          "id": "n5",
+          "label": "硫酸亚铁铵"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k01-s05",
+    "chapter": 1,
+    "chapterTitle": "一、俗名",
+    "title": "硅、铝化合物俗名",
+    "summary": "硅石、石英为SiO₂；刚玉为Al₂O₃；水玻璃、泡花碱、矿物胶为Na₂SiO₃。",
+    "source": {
+      "page": 1,
+      "excerpt": "硅石、石英：SiO2；刚玉：Al2O3；水玻璃、泡花碱、矿物胶：Na2SiO3"
+    },
+    "tags": [
+      "俗名",
+      "无机",
+      "硅酸盐"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "硅石/石英 SiO₂"
+        },
+        {
+          "id": "n2",
+          "label": "刚玉 Al₂O₃"
+        },
+        {
+          "id": "n3",
+          "label": "水玻璃 Na₂SiO₃"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k01-s06",
+    "chapter": 1,
+    "chapterTitle": "一、俗名",
+    "title": "铁、铜矿物俗名",
+    "summary": "铁红、铁矿为Fe₂O₃；磁铁矿Fe₃O₄；黄铁矿、硫铁矿FeS₂；铜绿、孔雀石Cu₂(OH)₂CO₃；菱铁矿FeCO₃；赤铜矿Cu₂O。",
+    "source": {
+      "page": 1,
+      "excerpt": "铁红、铁矿：Fe2O3；磁铁矿：Fe3O4；黄铁矿、硫铁矿：FeS2；铜绿、孔雀石：Cu2(OH)2CO3；菱铁矿：FeCO3；赤铜矿：Cu2O"
+    },
+    "tags": [
+      "俗名",
+      "矿物",
+      "无机"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "铁红 Fe₂O₃"
+        },
+        {
+          "id": "n2",
+          "label": "磁铁矿 Fe₃O₄"
+        },
+        {
+          "id": "n3",
+          "label": "黄铁矿 FeS₂"
+        },
+        {
+          "id": "n4",
+          "label": "铜绿 Cu₂(OH)₂CO₃"
+        },
+        {
+          "id": "n5",
+          "label": "菱铁矿 FeCO₃"
+        },
+        {
+          "id": "n6",
+          "label": "赤铜矿 Cu₂O"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k01-s07",
+    "chapter": 1,
+    "chapterTitle": "一、俗名",
+    "title": "混合物与化工产品俗名",
+    "summary": "漂白粉是Ca(ClO)₂与CaCl₂的混合物；波尔多液由Ca(OH)₂和CuSO₄配制；石硫合剂由Ca(OH)₂和S配制；玻璃主要含Na₂SiO₃、CaSiO₃、SiO₂。过磷酸钙主要成分为Ca(H₂PO₄)₂和CaSO₄，重过磷酸钙主要成分为Ca(H₂PO₄)₂。原文排版已规范。",
+    "source": {
+      "page": 1,
+      "excerpt": "漂白粉：Ca(ClO)2、CaCl2（混和物）；波尔多液：Ca(OH)2和CuSO4；石硫合剂：Ca(OH)2和S；过磷酸钙（主要成分）：Ca(H2PO4)2和CaSO4"
+    },
+    "tags": [
+      "俗名",
+      "混合物",
+      "化工"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "漂白粉"
+        },
+        {
+          "id": "n2",
+          "label": "波尔多液"
+        },
+        {
+          "id": "n3",
+          "label": "石硫合剂"
+        },
+        {
+          "id": "n4",
+          "label": "玻璃"
+        },
+        {
+          "id": "n5",
+          "label": "过磷酸钙"
+        },
+        {
+          "id": "n6",
+          "label": "重过磷酸钙"
+        }
+      ],
+      "edges": [
+        "n1>n2>有效成分不同",
+        "n5>n6>是否含CaSO₄"
+      ]
+    }
+  },
+  {
+    "id": "k01-s08",
+    "chapter": 1,
+    "chapterTitle": "一、俗名",
+    "title": "气体、烟雾与特殊试剂俗名",
+    "summary": "天然气、沼气、坑气主要成分为CH₄；水煤气为CO和H₂；光化学烟雾是NO₂在光照下参与形成的有毒气体（按原文表述）；王水由浓HNO₃与浓HCl按体积比1:3混合；铝热剂为Al与Fe₂O₃或其他氧化物的混合物；尿素CO(NH₂)₂。原文排版已规范。",
+    "source": {
+      "page": 1,
+      "excerpt": "天然气、沼气、坑气（主要成分）：CH4；水煤气：CO和H2；王水：浓HNO3：浓HCl按体积比1：3混合而成；铝热剂：Al+Fe2O3或其它氧化物；尿素：CO(NH2)2"
+    },
+    "tags": [
+      "俗名",
+      "气体",
+      "试剂"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "天然气/沼气 CH₄"
+        },
+        {
+          "id": "n2",
+          "label": "水煤气 CO+H₂"
+        },
+        {
+          "id": "n3",
+          "label": "王水 HNO₃+HCl"
+        },
+        {
+          "id": "n4",
+          "label": "铝热剂 Al+Fe₂O₃"
+        },
+        {
+          "id": "n5",
+          "label": "尿素 CO(NH₂)₂"
+        }
+      ],
+      "reactionIds": [
+        "al-fe2o3-thermite"
+      ]
+    }
+  },
+  {
+    "id": "k01-s09",
+    "chapter": 1,
+    "chapterTitle": "一、俗名",
+    "title": "有机溶剂与基础俗名",
+    "summary": "氯仿CHCl₃；电石CaC₂；电石气即乙炔C₂H₂；TNT即三硝基甲苯；氟氯烃可作制冷剂，原文称其有毒，并会破坏臭氧层；酒精、乙醇C₂H₅OH；醋酸即乙酸CH₃COOH，冰醋酸为纯乙酸，食醋为乙酸稀溶液。",
+    "source": {
+      "page": 1,
+      "excerpt": "氯仿：CHCl3；电石：CaC2；电石气：C2H2（乙炔）；TNT：三硝基甲苯；酒精、乙醇：C2H5OH；醋酸：冰醋酸、食醋 CH3COOH"
+    },
+    "tags": [
+      "俗名",
+      "有机",
+      "溶剂"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "氯仿"
+        },
+        {
+          "id": "n2",
+          "label": "电石"
+        },
+        {
+          "id": "n3",
+          "label": "电石气/乙炔"
+        },
+        {
+          "id": "n4",
+          "label": "TNT"
+        },
+        {
+          "id": "n5",
+          "label": "乙醇"
+        },
+        {
+          "id": "n6",
+          "label": "醋酸/乙酸"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k01-s10",
+    "chapter": 1,
+    "chapterTitle": "一、俗名",
+    "title": "干馏、裂化气与多元醇",
+    "summary": "石油裂化所得裂解气可含烯烃、烷烃、炔烃、H₂S、CO₂、CO等；煤干馏焦炉气含H₂、CH₄、乙烯、CO等；甘油即丙三醇C₃H₈O₃；石炭酸即苯酚；蚁醛即甲醛HCHO；福尔马林是35%—40%的甲醛水溶液；蚁酸即甲酸HCOOH。",
+    "source": {
+      "page": 1,
+      "excerpt": "裂解气成分（石油裂化）：烯烃、烷烃、炔烃、H2S、CO2、CO等；焦炉气成分（煤干馏）：H2、CH4、乙烯、CO等；福尔马林：35%—40%的甲醛水溶液"
+    },
+    "tags": [
+      "俗名",
+      "有机",
+      "气体"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "裂解气"
+        },
+        {
+          "id": "n2",
+          "label": "焦炉气"
+        },
+        {
+          "id": "n3",
+          "label": "甘油/丙三醇"
+        },
+        {
+          "id": "n4",
+          "label": "石炭酸/苯酚"
+        },
+        {
+          "id": "n5",
+          "label": "蚁醛/甲醛"
+        },
+        {
+          "id": "n6",
+          "label": "蚁酸/甲酸"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k01-s11",
+    "chapter": 1,
+    "chapterTitle": "一、俗名",
+    "title": "糖类与高级脂肪酸俗名",
+    "summary": "葡萄糖、果糖均为C₆H₁₂O₆；蔗糖、麦芽糖均为C₁₂H₂₂O₁₁；淀粉为(C₆H₁₀O₅)ₙ。硬脂酸C₁₇H₃₅COOH，油酸C₁₇H₃₃COOH，软脂酸C₁₅H₃₁COOH。",
+    "source": {
+      "page": 1,
+      "excerpt": "葡萄糖：C6H12O6；果糖：C6H12O6；蔗糖：C12H22O11；麦芽糖：C12H22O11；淀粉：（C6H10O5）n；硬脂酸：C17H35COOH；油酸：C17H33COOH；软脂酸：C15H31COOH"
+    },
+    "tags": [
+      "俗名",
+      "有机",
+      "糖",
+      "脂肪酸"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "葡萄糖/果糖"
+        },
+        {
+          "id": "n2",
+          "label": "蔗糖/麦芽糖"
+        },
+        {
+          "id": "n3",
+          "label": "淀粉"
+        },
+        {
+          "id": "n4",
+          "label": "硬脂酸"
+        },
+        {
+          "id": "n5",
+          "label": "油酸"
+        },
+        {
+          "id": "n6",
+          "label": "软脂酸"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k01-s12",
+    "chapter": 1,
+    "chapterTitle": "一、俗名",
+    "title": "草酸的性质",
+    "summary": "草酸即乙二酸HOOC—COOH，具有强酸性，能使蓝墨水褪色；受热分解生成CO₂和H₂O，并能使酸性KMnO₄溶液褪色。原文排版已规范。",
+    "source": {
+      "page": 1,
+      "excerpt": "草酸：乙二酸 HOOC—COOH（能使蓝墨水褪色，呈强酸性，受热分解成CO2和水，使KMnO4酸性溶液褪色）"
+    },
+    "tags": [
+      "俗名",
+      "有机",
+      "草酸"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "草酸 HOOC—COOH"
+        },
+        {
+          "id": "n2",
+          "label": "酸性 KMnO₄"
+        },
+        {
+          "id": "n3",
+          "label": "CO₂ 与 H₂O"
+        },
+        {
+          "id": "n4",
+          "label": "溶液褪色"
+        }
+      ],
+      "edges": [
+        "n1>n2>还原KMnO₄",
+        "n1>n3>受热分解"
+      ]
+    }
+  },
+  {
+    "id": "k02-s01",
+    "chapter": 2,
+    "chapterTitle": "二、颜色",
+    "title": "铁及其化合物的颜色",
+    "summary": "铁粉黑色，整块固体铁银白色；Fe²⁺浅绿色，Fe³⁺黄色；Fe₃O₄黑色晶体，FeO黑色粉末，Fe₂O₃红棕色粉末；Fe(OH)₂白色沉淀，Fe(OH)₃红褐色沉淀；Fe(SCN)₃呈血红色溶液；Fe(NH₄)₂(SO₄)₂淡蓝绿色。",
+    "source": {
+      "page": 1,
+      "excerpt": "铁：铁粉是黑色的；一整块的固体铁是银白色的。Fe2+——浅绿色；Fe3+——黄色；Fe2O3——红棕色粉末"
+    },
+    "tags": [
+      "颜色",
+      "铁",
+      "无机"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "铁粉 黑"
+        },
+        {
+          "id": "n2",
+          "label": "块状铁 银白"
+        },
+        {
+          "id": "n3",
+          "label": "Fe²⁺ 浅绿"
+        },
+        {
+          "id": "n4",
+          "label": "Fe³⁺ 黄"
+        },
+        {
+          "id": "n5",
+          "label": "Fe(OH)₂ 白"
+        },
+        {
+          "id": "n6",
+          "label": "Fe(OH)₃ 红褐"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k02-s02",
+    "chapter": 2,
+    "chapterTitle": "二、颜色",
+    "title": "铜及其化合物的颜色",
+    "summary": "单质铜紫红色；Cu²⁺蓝色；CuO黑色，Cu₂O红色；无水CuSO₄白色，CuSO₄·5H₂O蓝色；Cu₂(OH)₂CO₃绿色；Cu(OH)₂蓝色；[Cu(NH₃)₄]SO₄深蓝色溶液。",
+    "source": {
+      "page": 1,
+      "excerpt": "铜：单质是紫红色；Cu2+——蓝色；CuO——黑色；Cu2O——红色；CuSO4（无水）—白色；CuSO4·5H2O——蓝色"
+    },
+    "tags": [
+      "颜色",
+      "铜",
+      "无机"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Cu 紫红"
+        },
+        {
+          "id": "n2",
+          "label": "Cu²⁺ 蓝"
+        },
+        {
+          "id": "n3",
+          "label": "CuO 黑"
+        },
+        {
+          "id": "n4",
+          "label": "Cu₂O 红"
+        },
+        {
+          "id": "n5",
+          "label": "无水CuSO₄ 白"
+        },
+        {
+          "id": "n6",
+          "label": "CuSO₄·5H₂O 蓝"
+        },
+        {
+          "id": "n7",
+          "label": "Cu(OH)₂ 蓝"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k02-s03",
+    "chapter": 2,
+    "chapterTitle": "二、颜色",
+    "title": "白色沉淀与胶状沉淀",
+    "summary": "FeS为黑色固体。BaSO₄、BaCO₃、Ag₂CO₃、CaCO₃、AgCl、Mg(OH)₂、三溴苯酚均为白色沉淀；Al(OH)₃为白色絮状沉淀；H₄SiO₄（原硅酸）为白色胶状沉淀。",
+    "source": {
+      "page": 1,
+      "excerpt": "BaSO4、BaCO3、Ag2CO3、CaCO3、AgCl、Mg(OH)2、三溴苯酚均是白色沉淀；Al(OH)3白色絮状沉淀；H4SiO4（原硅酸）白色胶状沉淀"
+    },
+    "tags": [
+      "颜色",
+      "沉淀",
+      "无机"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "BaSO₄"
+        },
+        {
+          "id": "n2",
+          "label": "BaCO₃"
+        },
+        {
+          "id": "n3",
+          "label": "Ag₂CO₃"
+        },
+        {
+          "id": "n4",
+          "label": "CaCO₃"
+        },
+        {
+          "id": "n5",
+          "label": "AgCl"
+        },
+        {
+          "id": "n6",
+          "label": "Mg(OH)₂"
+        },
+        {
+          "id": "n7",
+          "label": "Al(OH)₃"
+        },
+        {
+          "id": "n8",
+          "label": "H₄SiO₄"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k02-s04",
+    "chapter": 2,
+    "chapterTitle": "二、颜色",
+    "title": "卤素单质与卤化氢的颜色",
+    "summary": "Cl₂、氯水黄绿色；F₂淡黄绿色气体；Br₂深红棕色液体；I₂紫黑色固体；HF、HCl、HBr、HI均为无色气体，在空气中形成白雾；CCl₄为无色液体，密度大于水且与水不互溶。",
+    "source": {
+      "page": 1,
+      "excerpt": "Cl2、氯水——黄绿色；F2——淡黄绿色气体；Br2——深红棕色液体；I2——紫黑色固体；CCl4——无色的液体，密度大于水，与水不互溶"
+    },
+    "tags": [
+      "颜色",
+      "卤素",
+      "有机溶剂"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Cl₂/氯水 黄绿"
+        },
+        {
+          "id": "n2",
+          "label": "F₂ 淡黄绿"
+        },
+        {
+          "id": "n3",
+          "label": "Br₂ 深红棕"
+        },
+        {
+          "id": "n4",
+          "label": "I₂ 紫黑"
+        },
+        {
+          "id": "n5",
+          "label": "卤化氢 无色白雾"
+        },
+        {
+          "id": "n6",
+          "label": "CCl₄ 无色"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k02-s05",
+    "chapter": 2,
+    "chapterTitle": "二、颜色",
+    "title": "淡黄色与黄色固体",
+    "summary": "Na₂O₂为淡黄色固体；S为黄色固体；AgBr为浅黄色沉淀；Ag₃PO₄、AgI均为黄色沉淀。",
+    "source": {
+      "page": 2,
+      "excerpt": "Na2O2—淡黄色固体；Ag3PO4—黄色沉淀；S—黄色固体；AgBr—浅黄色沉淀；AgI—黄色沉淀"
+    },
+    "tags": [
+      "颜色",
+      "固体",
+      "沉淀"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Na₂O₂ 淡黄"
+        },
+        {
+          "id": "n2",
+          "label": "S 黄"
+        },
+        {
+          "id": "n3",
+          "label": "AgBr 浅黄"
+        },
+        {
+          "id": "n4",
+          "label": "Ag₃PO₄ 黄"
+        },
+        {
+          "id": "n5",
+          "label": "AgI 黄"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k02-s06",
+    "chapter": 2,
+    "chapterTitle": "二、颜色",
+    "title": "氮、硫氧化物与臭氧",
+    "summary": "O₃淡蓝色；SO₂无色、有刺激性气味且有毒；SO₃无色固体，沸点44.8℃；N₂O₄和NO无色，NO₂红棕色；NH₃无色、有刺激性气味。",
+    "source": {
+      "page": 2,
+      "excerpt": "O3—淡蓝色气体；SO2—无色，有刺激性气味、有毒的气体；SO3—无色固体（沸点44.8度）；N2O4、NO——无色气体；NO2——红棕色气体"
+    },
+    "tags": [
+      "颜色",
+      "气体",
+      "氧化物"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "O₃ 淡蓝"
+        },
+        {
+          "id": "n2",
+          "label": "SO₂ 无色刺激"
+        },
+        {
+          "id": "n3",
+          "label": "SO₃ 无色固体"
+        },
+        {
+          "id": "n4",
+          "label": "N₂O₄/NO 无色"
+        },
+        {
+          "id": "n5",
+          "label": "NO₂ 红棕"
+        },
+        {
+          "id": "n6",
+          "label": "NH₃ 无色刺激"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k02-s07",
+    "chapter": 2,
+    "chapterTitle": "二、颜色",
+    "title": "指示剂与含锰物质的颜色",
+    "summary": "品红溶液红色；KMnO₄和MnO₄⁻均呈紫色；HF能腐蚀玻璃。",
+    "source": {
+      "page": 2,
+      "excerpt": "品红溶液——红色；氢氟酸：HF——腐蚀玻璃；KMnO4——紫色；MnO4-——紫色"
+    },
+    "tags": [
+      "颜色",
+      "指示剂",
+      "锰"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "品红 红"
+        },
+        {
+          "id": "n2",
+          "label": "KMnO₄ 紫"
+        },
+        {
+          "id": "n3",
+          "label": "MnO₄⁻ 紫"
+        },
+        {
+          "id": "n4",
+          "label": "HF 腐蚀玻璃"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k03-s01",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象1：反应吸热与放热",
+    "summary": "铝片与盐酸反应放热；Ba(OH)₂与NH₄Cl反应吸热。",
+    "source": {
+      "page": 2,
+      "excerpt": "铝片与盐酸反应是放热的，Ba(OH)2与NH4Cl反应是吸热的"
+    },
+    "tags": [
+      "现象",
+      "反应热"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Al + HCl 放热"
+        },
+        {
+          "id": "n2",
+          "label": "Ba(OH)₂ + NH₄Cl 吸热"
+        }
+      ],
+      "edges": [
+        "n1>n2>热效应相反"
+      ]
+    }
+  },
+  {
+    "id": "k03-s02",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象2：钠与水反应的熔浮游嘶红",
+    "summary": "Na与水（滴有酚酞）反应，钠熔成小球、浮于水面、四处游动、发出嘶声并放出气体，溶液变红。2Na+2H₂O→2NaOH+H₂↑。",
+    "source": {
+      "page": 2,
+      "excerpt": "Na与H2O（放有酚酞）反应，熔化、浮于水面、转动、有气体放出；（熔、浮、游、嘶、红）"
+    },
+    "tags": [
+      "现象",
+      "钠",
+      "实验"
+    ],
+    "visual": {
+      "type": "experiment",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "熔"
+        },
+        {
+          "id": "n2",
+          "label": "浮"
+        },
+        {
+          "id": "n3",
+          "label": "游"
+        },
+        {
+          "id": "n4",
+          "label": "嘶"
+        },
+        {
+          "id": "n5",
+          "label": "红"
+        }
+      ],
+      "edges": [
+        "n1>n2>放热且熔点低",
+        "n3>n4>生成H₂推动钠球",
+        "n5>n2>生成NaOH"
+      ],
+      "equations": [
+        "2Na + 2H₂O → 2NaOH + H₂↑"
+      ],
+      "steps": [
+        "滤纸吸干钠表面煤油",
+        "放入滴有酚酞的水中",
+        "观察熔、浮、游、嘶、红"
+      ],
+      "reactionIds": [
+        "na-h2o"
+      ]
+    }
+  },
+  {
+    "id": "k03-s03",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象3：焰色反应",
+    "summary": "Na呈黄色，K呈紫色且需透过蓝色钴玻璃观察，Cu呈绿色，Ca呈砖红色；Na⁺黄色、K⁺紫色。",
+    "source": {
+      "page": 2,
+      "excerpt": "焰色反应：Na黄色、K紫色（透过蓝色的钴玻璃）、Cu绿色、Ca砖红、Na+（黄色）、K+（紫色）"
+    },
+    "tags": [
+      "现象",
+      "焰色",
+      "检验"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Na/Na⁺ 黄"
+        },
+        {
+          "id": "n2",
+          "label": "K/K⁺ 紫"
+        },
+        {
+          "id": "n3",
+          "label": "Cu 绿"
+        },
+        {
+          "id": "n4",
+          "label": "Ca 砖红"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k03-s04",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象4：铜、氢气在氯气中燃烧",
+    "summary": "Cu丝在Cl₂中燃烧产生棕色烟；H₂在Cl₂中燃烧呈苍白色火焰。",
+    "source": {
+      "page": 2,
+      "excerpt": "Cu丝在Cl2中燃烧产生棕色的烟；H2在Cl2中燃烧是苍白色的火焰"
+    },
+    "tags": [
+      "现象",
+      "燃烧",
+      "氯气"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Cu + Cl₂ 棕色烟"
+        },
+        {
+          "id": "n2",
+          "label": "H₂ + Cl₂ 苍白色火焰"
+        }
+      ],
+      "edges": [
+        "n1>n2>烟与火焰不同"
+      ],
+      "equations": [
+        "Cu + Cl₂ → CuCl₂",
+        "H₂ + Cl₂ → 2HCl"
+      ]
+    }
+  },
+  {
+    "id": "k03-s05",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象5：钠、磷在氯气中燃烧",
+    "summary": "Na在Cl₂中燃烧产生大量白烟；P在Cl₂中燃烧产生大量白色烟雾。",
+    "source": {
+      "page": 2,
+      "excerpt": "Na在Cl2中燃烧产生大量的白烟；P在Cl2中燃烧产生大量的白色烟雾"
+    },
+    "tags": [
+      "现象",
+      "燃烧",
+      "氯气"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Na + Cl₂ 白烟"
+        },
+        {
+          "id": "n2",
+          "label": "P + Cl₂ 白色烟雾"
+        }
+      ],
+      "edges": [
+        "n1>n2>烟与烟雾不同"
+      ],
+      "equations": [
+        "2Na + Cl₂ → 2NaCl",
+        "2P + 3Cl₂ → 2PCl₃"
+      ]
+    }
+  },
+  {
+    "id": "k03-s06",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象6：二氧化硫使品红褪色及加热复色",
+    "summary": "SO₂通入品红溶液先褪色，加热后恢复原色，体现漂白的可逆性。",
+    "source": {
+      "page": 2,
+      "excerpt": "SO2通入品红溶液先褪色，加热后恢复原色"
+    },
+    "tags": [
+      "现象",
+      "二氧化硫",
+      "漂白"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "品红红色"
+        },
+        {
+          "id": "n2",
+          "label": "通入SO₂褪色"
+        },
+        {
+          "id": "n3",
+          "label": "加热"
+        },
+        {
+          "id": "n4",
+          "label": "恢复红色"
+        }
+      ],
+      "edges": [
+        "n1>n2>化合漂白",
+        "n2>n3>加热",
+        "n3>n4>恢复"
+      ]
+    }
+  },
+  {
+    "id": "k03-s07",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象7：氨与氯化氢相遇",
+    "summary": "NH₃与HCl相遇生成NH₄Cl固体小颗粒，产生大量白烟。",
+    "source": {
+      "page": 2,
+      "excerpt": "NH3与HCl相遇产生大量的白烟"
+    },
+    "tags": [
+      "现象",
+      "氨",
+      "氯化氢"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "NH₃"
+        },
+        {
+          "id": "n2",
+          "label": "HCl"
+        },
+        {
+          "id": "n3",
+          "label": "NH₄Cl 白烟"
+        }
+      ],
+      "edges": [
+        "n1>n2>相遇",
+        "n1>n3>生成固体小颗粒"
+      ],
+      "equations": [
+        "NH₃ + HCl → NH₄Cl"
+      ]
+    }
+  },
+  {
+    "id": "k03-s08",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象8：铝在氧气中燃烧",
+    "summary": "铝箔在氧气中激烈燃烧，发出刺眼白光，生成Al₂O₃。",
+    "source": {
+      "page": 2,
+      "excerpt": "铝箔在氧气中激烈燃烧产生刺眼的白光"
+    },
+    "tags": [
+      "现象",
+      "燃烧",
+      "铝"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Al"
+        },
+        {
+          "id": "n2",
+          "label": "O₂"
+        },
+        {
+          "id": "n3",
+          "label": "刺眼白光"
+        },
+        {
+          "id": "n4",
+          "label": "Al₂O₃"
+        }
+      ],
+      "edges": [
+        "n1>n2>点燃",
+        "n3>n4>生成氧化铝"
+      ],
+      "equations": [
+        "4Al + 3O₂ → 2Al₂O₃"
+      ]
+    }
+  },
+  {
+    "id": "k03-s09",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象9：镁在空气和二氧化碳中燃烧",
+    "summary": "镁条在空气中燃烧发出刺眼白光；在CO₂中燃烧生成白色MgO粉末并产生黑烟（碳）。",
+    "source": {
+      "page": 2,
+      "excerpt": "镁条在空气中燃烧产生刺眼白光，在CO2中燃烧生成白色粉末（MgO），产生黑烟"
+    },
+    "tags": [
+      "现象",
+      "燃烧",
+      "镁"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Mg + 空气 白光"
+        },
+        {
+          "id": "n2",
+          "label": "Mg + CO₂ 白光"
+        },
+        {
+          "id": "n3",
+          "label": "白色 MgO"
+        },
+        {
+          "id": "n4",
+          "label": "黑色 C"
+        }
+      ],
+      "edges": [
+        "n1>n3>生成白色固体",
+        "n2>n3>生成白色粉末",
+        "n2>n4>析出黑烟"
+      ],
+      "equations": [
+        "2Mg + O₂ → 2MgO",
+        "2Mg + CO₂ → 2MgO + C"
+      ],
+      "reactionIds": [
+        "mg-o2-combustion"
+      ]
+    }
+  },
+  {
+    "id": "k03-s10",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象10：铁丝在氯气中燃烧",
+    "summary": "铁丝在Cl₂中燃烧产生棕色烟，生成FeCl₃。",
+    "source": {
+      "page": 2,
+      "excerpt": "铁丝在Cl2中燃烧，产生棕色的烟"
+    },
+    "tags": [
+      "现象",
+      "燃烧",
+      "铁"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Fe"
+        },
+        {
+          "id": "n2",
+          "label": "Cl₂"
+        },
+        {
+          "id": "n3",
+          "label": "棕色烟"
+        },
+        {
+          "id": "n4",
+          "label": "FeCl₃"
+        }
+      ],
+      "edges": [
+        "n1>n2>点燃",
+        "n3>n4>固体小颗粒"
+      ],
+      "equations": [
+        "2Fe + 3Cl₂ → 2FeCl₃"
+      ]
+    }
+  },
+  {
+    "id": "k03-s11",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象11：氢氟酸腐蚀玻璃",
+    "summary": "HF与SiO₂反应生成SiF₄和H₂O，因此氢氟酸能腐蚀玻璃。",
+    "source": {
+      "page": 2,
+      "excerpt": "HF腐蚀玻璃：4HF + SiO2 = SiF4 + 2H2O"
+    },
+    "tags": [
+      "现象",
+      "氟化氢",
+      "玻璃"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "HF"
+        },
+        {
+          "id": "n2",
+          "label": "SiO₂"
+        },
+        {
+          "id": "n3",
+          "label": "SiF₄"
+        },
+        {
+          "id": "n4",
+          "label": "H₂O"
+        }
+      ],
+      "edges": [
+        "n1>n2>反应",
+        "n2>n3>生成气体"
+      ],
+      "equations": [
+        "4HF + SiO₂ → SiF₄ + 2H₂O"
+      ]
+    }
+  },
+  {
+    "id": "k03-s12",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象12：氢氧化亚铁被空气氧化",
+    "summary": "Fe(OH)₂在空气中由白色变为灰绿色，最终变为红褐色Fe(OH)₃。",
+    "source": {
+      "page": 2,
+      "excerpt": "Fe(OH)2在空气中被氧化：由白色变为灰绿最后变为红褐色"
+    },
+    "tags": [
+      "现象",
+      "铁",
+      "氧化"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Fe(OH)₂ 白色"
+        },
+        {
+          "id": "n2",
+          "label": "中间灰绿色"
+        },
+        {
+          "id": "n3",
+          "label": "Fe(OH)₃ 红褐色"
+        }
+      ],
+      "edges": [
+        "n1>n2>空气中氧化",
+        "n2>n3>继续氧化"
+      ],
+      "equations": [
+        "4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃"
+      ]
+    }
+  },
+  {
+    "id": "k03-s13",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象13：铁和铝的钝化",
+    "summary": "常温下Fe、Al在浓H₂SO₄和浓HNO₃中发生钝化，表面形成致密氧化膜。",
+    "source": {
+      "page": 2,
+      "excerpt": "在常温下：Fe、Al在浓H2SO4和浓HNO3中钝化"
+    },
+    "tags": [
+      "现象",
+      "钝化",
+      "铁",
+      "铝"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Fe 或 Al"
+        },
+        {
+          "id": "n2",
+          "label": "冷浓H₂SO₄/HNO₃"
+        },
+        {
+          "id": "n3",
+          "label": "致密氧化膜"
+        },
+        {
+          "id": "n4",
+          "label": "钝化"
+        }
+      ],
+      "edges": [
+        "n1>n2>接触",
+        "n2>n3>表面氧化",
+        "n3>n4>阻碍继续反应"
+      ]
+    }
+  },
+  {
+    "id": "k03-s14",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象14：苯酚的显色与空气氧化",
+    "summary": "向苯酚溶液滴入FeCl₃溶液，溶液呈紫色；苯酚遇空气呈粉红色。",
+    "source": {
+      "page": 2,
+      "excerpt": "向盛有苯酚溶液的试管中滴入FeCl3溶液，溶液呈紫色；苯酚遇空气呈粉红色"
+    },
+    "tags": [
+      "现象",
+      "苯酚",
+      "显色"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "苯酚 + FeCl₃ 紫色"
+        },
+        {
+          "id": "n2",
+          "label": "苯酚 + 空气 粉红色"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k03-s15",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象15：蛋白质的特征现象",
+    "summary": "蛋白质遇浓HNO₃变黄，被灼烧时有烧焦羽毛气味。",
+    "source": {
+      "page": 2,
+      "excerpt": "蛋白质遇浓HNO3变黄，被灼烧时有烧焦羽毛气味"
+    },
+    "tags": [
+      "现象",
+      "蛋白质",
+      "检验"
+    ],
+    "visual": {
+      "type": "experiment",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "蛋白质"
+        },
+        {
+          "id": "n2",
+          "label": "浓HNO₃ 变黄"
+        },
+        {
+          "id": "n3",
+          "label": "灼烧"
+        },
+        {
+          "id": "n4",
+          "label": "烧焦羽毛气味"
+        }
+      ],
+      "edges": [
+        "n1>n2>显色",
+        "n1>n3>灼烧",
+        "n3>n4>气味检验"
+      ]
+    }
+  },
+  {
+    "id": "k03-s16",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象18：空气中燃烧火焰颜色",
+    "summary": "S在空气中呈微弱淡蓝色火焰；H₂、H₂S在空气中呈淡蓝色火焰；CO呈蓝色火焰；CH₄燃烧火焰明亮并呈蓝色。",
+    "source": {
+      "page": 2,
+      "excerpt": "在空气中燃烧：S——微弱的淡蓝色火焰；H2——淡蓝色火焰；H2S——淡蓝色火焰；CO——蓝色火焰；CH4——明亮并呈蓝色的火焰"
+    },
+    "tags": [
+      "现象",
+      "燃烧",
+      "火焰"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "S 微弱淡蓝"
+        },
+        {
+          "id": "n2",
+          "label": "H₂ 淡蓝"
+        },
+        {
+          "id": "n3",
+          "label": "H₂S 淡蓝"
+        },
+        {
+          "id": "n4",
+          "label": "CO 蓝"
+        },
+        {
+          "id": "n5",
+          "label": "CH₄ 明亮蓝"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k03-s17",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象18：硫在氧气中燃烧",
+    "summary": "S在O₂中燃烧比在空气中更剧烈，呈明亮蓝紫色火焰。",
+    "source": {
+      "page": 2,
+      "excerpt": "S在O2中燃烧——明亮的蓝紫色火焰"
+    },
+    "tags": [
+      "现象",
+      "燃烧",
+      "硫"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "S + O₂"
+        },
+        {
+          "id": "n2",
+          "label": "明亮蓝紫色火焰"
+        },
+        {
+          "id": "n3",
+          "label": "SO₂"
+        }
+      ],
+      "edges": [
+        "n1>n2>点燃",
+        "n2>n3>生成二氧化硫"
+      ],
+      "equations": [
+        "S + O₂ → SO₂"
+      ],
+      "reactionIds": [
+        "s-o2-combustion"
+      ]
+    }
+  },
+  {
+    "id": "k03-s18",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象19：氢氧化亚铁特征转化",
+    "summary": "白色Fe(OH)₂沉淀在空气中逐步转为红褐色Fe(OH)₃，是判断Fe²⁺被氧化的特征现象。",
+    "source": {
+      "page": 2,
+      "excerpt": "19．特征反应现象：白色沉淀[Fe(OH)2] 空气→红褐色[Fe(OH)3]"
+    },
+    "tags": [
+      "现象",
+      "特征反应",
+      "铁"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "白色Fe(OH)₂"
+        },
+        {
+          "id": "n2",
+          "label": "空气/O₂"
+        },
+        {
+          "id": "n3",
+          "label": "灰绿中间态"
+        },
+        {
+          "id": "n4",
+          "label": "红褐Fe(OH)₃"
+        }
+      ],
+      "edges": [
+        "n1>n2>氧化",
+        "n2>n3>颜色变化",
+        "n3>n4>最终产物"
+      ],
+      "equations": [
+        "4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃"
+      ]
+    }
+  },
+  {
+    "id": "k03-s19",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象20：浅黄色固体",
+    "summary": "常见浅黄色固体包括S、Na₂O₂和AgBr；记忆时同时联系它们的颜色与类别。",
+    "source": {
+      "page": 2,
+      "excerpt": "20．浅黄色固体：S或Na2O2或AgBr"
+    },
+    "tags": [
+      "现象",
+      "颜色",
+      "固体"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "S 黄色"
+        },
+        {
+          "id": "n2",
+          "label": "Na₂O₂ 淡黄色"
+        },
+        {
+          "id": "n3",
+          "label": "AgBr 浅黄色"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k03-s20",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象21：使品红褪色的两类气体",
+    "summary": "SO₂使品红褪色，加热后恢复红色；Cl₂使品红褪色，加热后不恢复红色。前者可逆，后者为氧化漂白。",
+    "source": {
+      "page": 2,
+      "excerpt": "21．使品红溶液褪色的气体：SO2（加热后又恢复红色）、Cl2（加热后不恢复红色）"
+    },
+    "tags": [
+      "现象",
+      "漂白",
+      "检验"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "SO₂漂白"
+        },
+        {
+          "id": "n2",
+          "label": "加热"
+        },
+        {
+          "id": "n3",
+          "label": "恢复红色"
+        },
+        {
+          "id": "n4",
+          "label": "Cl₂漂白"
+        },
+        {
+          "id": "n5",
+          "label": "加热不恢复"
+        }
+      ],
+      "edges": [
+        "n1>n2>可逆",
+        "n2>n3>复色",
+        "n4>n5>不可逆"
+      ]
+    }
+  },
+  {
+    "id": "k03-s21",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象22：有色溶液",
+    "summary": "Fe²⁺浅绿色、Fe³⁺黄色、Cu²⁺蓝色、MnO₄⁻紫色。",
+    "source": {
+      "page": 2,
+      "excerpt": "有色溶液：Fe2+（浅绿色）、Fe3+（黄色）、Cu2+（蓝色）、MnO4-（紫色）"
+    },
+    "tags": [
+      "现象",
+      "颜色",
+      "溶液"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Fe²⁺ 浅绿"
+        },
+        {
+          "id": "n2",
+          "label": "Fe³⁺ 黄"
+        },
+        {
+          "id": "n3",
+          "label": "Cu²⁺ 蓝"
+        },
+        {
+          "id": "n4",
+          "label": "MnO₄⁻ 紫"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k03-s22",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象22：有色固体",
+    "summary": "红色固体有Cu、Cu₂O、Fe₂O₃；红褐色为Fe(OH)₃；蓝色为Cu(OH)₂；黑色有CuO、FeO、FeS、CuS、Ag₂S、PbS；黄色有AgI、Ag₃PO₄；白色有Fe(OH)₂、CaCO₃、BaSO₄、AgCl、BaSO₃。原文排版已规范。",
+    "source": {
+      "page": 2,
+      "excerpt": "有色固体：红色（Cu、Cu2O、Fe2O3）；红褐色[Fe(OH)3]；蓝色[Cu(OH)2]；黑色（CuO、FeO、FeS、CuS、Ag2S、PbS）；黄色（AgI、Ag3PO4）；白色[Fe(0H)2、CaCO3、BaSO4、AgCl、BaSO3]"
+    },
+    "tags": [
+      "现象",
+      "颜色",
+      "固体"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "红 Cu/Cu₂O/Fe₂O₃"
+        },
+        {
+          "id": "n2",
+          "label": "红褐Fe(OH)₃"
+        },
+        {
+          "id": "n3",
+          "label": "蓝Cu(OH)₂"
+        },
+        {
+          "id": "n4",
+          "label": "黑CuO/FeO/FeS"
+        },
+        {
+          "id": "n5",
+          "label": "黄AgI/Ag₃PO₄"
+        },
+        {
+          "id": "n6",
+          "label": "白Fe(OH)₂/CaCO₃"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k03-s23",
+    "chapter": 3,
+    "chapterTitle": "三、现象",
+    "title": "现象22：有色气体",
+    "summary": "Cl₂为黄绿色气体，NO₂为红棕色气体。",
+    "source": {
+      "page": 2,
+      "excerpt": "有色气体：Cl2（黄绿色）、NO2（红棕色）"
+    },
+    "tags": [
+      "现象",
+      "颜色",
+      "气体"
+    ],
+    "visual": {
+      "type": "color",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Cl₂ 黄绿色"
+        },
+        {
+          "id": "n2",
+          "label": "NO₂ 红棕色"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s01",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律1：溶解性规律",
+    "summary": "溶解性规律应结合溶解性表判断，重点用于复分解反应、沉淀生成和离子共存分析；本页仅提示查表，未另列完整表。",
+    "source": {
+      "page": 2,
+      "excerpt": "溶解性规律——见溶解性表"
+    },
+    "tags": [
+      "规律",
+      "溶解性"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "查溶解性表"
+        },
+        {
+          "id": "n2",
+          "label": "判断溶解性"
+        },
+        {
+          "id": "n3",
+          "label": "预测沉淀或共存"
+        }
+      ],
+      "edges": [
+        "n1>n2>按物质检索",
+        "n2>n3>用于离子反应"
+      ]
+    }
+  },
+  {
+    "id": "k04-s02",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律2：酸碱指示剂变色范围",
+    "summary": "甲基橙：pH<3.1红色，3.1—4.4橙色，>4.4黄色；酚酞：pH<8.0无色，8.0—10.0浅红色，>10.0红色；石蕊：pH<5.1红色，5.1—8.0紫色，>8.0蓝色。原文排版已规范。",
+    "source": {
+      "page": 2,
+      "excerpt": "甲基橙＜3.1红色 3.1——4.4橙色＞4.4黄色；酚酞＜8.0无色 8.0——10.0浅红色＞10.0红色；石蕊＜5.1红色 5.1——8.0紫色＞8.0蓝色"
+    },
+    "tags": [
+      "规律",
+      "指示剂",
+      "pH"
+    ],
+    "visual": {
+      "type": "chart",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "甲基橙 酸红碱黄"
+        },
+        {
+          "id": "n2",
+          "label": "酚酞 酸无色碱红"
+        },
+        {
+          "id": "n3",
+          "label": "石蕊 酸红中紫碱蓝"
+        }
+      ],
+      "series": [
+        {
+          "label": "甲基橙酸性界限pH",
+          "value": 3.1
+        },
+        {
+          "label": "甲基橙碱性界限pH",
+          "value": 4.4
+        },
+        {
+          "label": "石蕊酸性界限pH",
+          "value": 5.1
+        },
+        {
+          "label": "石蕊碱性界限pH",
+          "value": 8.0
+        },
+        {
+          "label": "酚酞开始变色pH",
+          "value": 8.0
+        },
+        {
+          "label": "酚酞红色界限pH",
+          "value": 10.0
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s03",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律3：阴极放电顺序",
+    "summary": "惰性电极电解时，阴极得电子能力顺序为Au³⁺>Ag⁺>Hg²⁺>Cu²⁺>Pb²⁺>Fe²⁺>Zn²⁺>H⁺>Al³⁺>Mg²⁺>Na⁺>Ca²⁺>K⁺。PDF的“Fa²⁺”已规范为Fe²⁺。原文排版已规范。",
+    "source": {
+      "page": 2,
+      "excerpt": "阴极（夺电子的能力）：Au3+＞Ag+＞Hg2+＞Cu2+＞Pb2+＞Fa2+＞Zn2+＞H+＞Al3+＞Mg2+＞Na+＞Ca2+＞K+"
+    },
+    "tags": [
+      "规律",
+      "电解",
+      "放电顺序"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Au³⁺"
+        },
+        {
+          "id": "n2",
+          "label": "Ag⁺"
+        },
+        {
+          "id": "n3",
+          "label": "Cu²⁺"
+        },
+        {
+          "id": "n4",
+          "label": "Fe²⁺"
+        },
+        {
+          "id": "n5",
+          "label": "H⁺"
+        },
+        {
+          "id": "n6",
+          "label": "Al³⁺"
+        },
+        {
+          "id": "n7",
+          "label": "Na⁺"
+        },
+        {
+          "id": "n8",
+          "label": "K⁺"
+        }
+      ],
+      "edges": [
+        "n1>n2>更易先放电",
+        "n2>n3>氧化性更强",
+        "n4>n5>排序位置"
+      ]
+    }
+  },
+  {
+    "id": "k04-s04",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律3：阳极放电顺序与金属阳极",
+    "summary": "惰性电极阳极失电子顺序为S²⁻>I⁻>Br⁻>Cl⁻>OH⁻>含氧酸根。若用金属作阳极，除Pt、Au外，阳极本身通常先被氧化。",
+    "source": {
+      "page": 2,
+      "excerpt": "阳极（失电子的能力）：S2-＞I-＞Br-＞Cl-＞OH-＞含氧酸根；若用金属作阳极，电解时阳极本身发生氧化还原反应（Pt、Au除外）"
+    },
+    "tags": [
+      "规律",
+      "电解",
+      "阳极"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "S²⁻"
+        },
+        {
+          "id": "n2",
+          "label": "I⁻"
+        },
+        {
+          "id": "n3",
+          "label": "Br⁻"
+        },
+        {
+          "id": "n4",
+          "label": "Cl⁻"
+        },
+        {
+          "id": "n5",
+          "label": "OH⁻"
+        },
+        {
+          "id": "n6",
+          "label": "含氧酸根"
+        }
+      ],
+      "edges": [
+        "n1>n2>更易先失电子",
+        "n4>n5>卤素离子先于OH⁻"
+      ]
+    }
+  },
+  {
+    "id": "k04-s05",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律4：双水解方程式的书写",
+    "summary": "左侧写发生水解的离子，右侧写水解产物；先配电荷，再配其他原子；H、O不平衡时在相应一侧加水。",
+    "source": {
+      "page": 2,
+      "excerpt": "双水解离子方程式的书写：（1）左边写出水解的离子，右边写出水解产物；（2）配平：在左边先配平电荷，再在右边配平其它原子；（3）H、O不平则在那边加水"
+    },
+    "tags": [
+      "规律",
+      "双水解",
+      "离子方程式"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "写水解离子"
+        },
+        {
+          "id": "n2",
+          "label": "写水解产物"
+        },
+        {
+          "id": "n3",
+          "label": "先配电荷"
+        },
+        {
+          "id": "n4",
+          "label": "再配原子"
+        },
+        {
+          "id": "n5",
+          "label": "缺水补水"
+        }
+      ],
+      "edges": [
+        "n1>n2>按事实写",
+        "n2>n3>电荷守恒",
+        "n3>n4>原子守恒",
+        "n4>n5>检查H/O"
+      ]
+    }
+  },
+  {
+    "id": "k04-s06",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律4：碳酸钠与氯化铝双水解",
+    "summary": "Na₂CO₃与AlCl₃溶液混合时，CO₃²⁻与Al³⁺强烈双水解，生成Al(OH)₃沉淀和CO₂气体。",
+    "source": {
+      "page": 2,
+      "excerpt": "当Na2CO3与AlCl3溶液混和时：3CO32-+2Al3++3H2O=2Al(OH)3↓+3CO2↑"
+    },
+    "tags": [
+      "规律",
+      "双水解",
+      "例子"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "CO₃²⁻"
+        },
+        {
+          "id": "n2",
+          "label": "Al³⁺"
+        },
+        {
+          "id": "n3",
+          "label": "H₂O"
+        },
+        {
+          "id": "n4",
+          "label": "Al(OH)₃↓"
+        },
+        {
+          "id": "n5",
+          "label": "CO₂↑"
+        }
+      ],
+      "edges": [
+        "n1>n2>混合",
+        "n2>n3>水解",
+        "n3>n4>沉淀",
+        "n3>n5>气体"
+      ],
+      "equations": [
+        "3CO₃²⁻ + 2Al³⁺ + 3H₂O → 2Al(OH)₃↓ + 3CO₂↑"
+      ]
+    }
+  },
+  {
+    "id": "k04-s07",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律5：电解总反应方程式的书写",
+    "summary": "先分析电解质的反应物和生成物，再结合电极放电顺序配平；关键是判断哪种离子在阴极、阳极放电。",
+    "source": {
+      "page": 2,
+      "excerpt": "写电解总反应方程式的方法：（1）分析：反应物、生成物是什么；（2）配平"
+    },
+    "tags": [
+      "规律",
+      "电解",
+      "方程式"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "分析反应物"
+        },
+        {
+          "id": "n2",
+          "label": "分析生成物"
+        },
+        {
+          "id": "n3",
+          "label": "确定电极放电"
+        },
+        {
+          "id": "n4",
+          "label": "配平并检查"
+        }
+      ],
+      "edges": [
+        "n1>n2>物质分析",
+        "n2>n3>结合放电顺序",
+        "n3>n4>原子与电荷守恒"
+      ]
+    }
+  },
+  {
+    "id": "k04-s08",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律5：电解氯化钾溶液",
+    "summary": "电解KCl溶液生成H₂、Cl₂和KOH。阴极H⁺放电生成H₂，阳极Cl⁻放电生成Cl₂。",
+    "source": {
+      "page": 2,
+      "excerpt": "例：电解KCl溶液：2KCl + 2H2O == H2↑ + Cl2↑ + 2KOH"
+    },
+    "tags": [
+      "规律",
+      "电解",
+      "例子"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "KCl溶液"
+        },
+        {
+          "id": "n2",
+          "label": "阴极H₂↑"
+        },
+        {
+          "id": "n3",
+          "label": "阳极Cl₂↑"
+        },
+        {
+          "id": "n4",
+          "label": "KOH"
+        }
+      ],
+      "edges": [
+        "n1>n2>阴极还原",
+        "n1>n3>阳极氧化",
+        "n2>n4>溶液中生成碱"
+      ],
+      "equations": [
+        "2KCl + 2H₂O → H₂↑ + Cl₂↑ + 2KOH"
+      ]
+    }
+  },
+  {
+    "id": "k04-s09",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律6：由总反应拆分电极反应",
+    "summary": "先按电子得失写两个半反应，再判断酸性或碱性环境，最后使两边原子数和电荷数相等。",
+    "source": {
+      "page": 3,
+      "excerpt": "将一个化学反应方程式分写成二个电极反应的方法：（1）按电子得失写出二个半反应式；（2）再考虑反应时的环境（酸性或碱性）；（3）使二边的原子数、电荷数相等"
+    },
+    "tags": [
+      "规律",
+      "电极反应",
+      "配平"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "电子得失"
+        },
+        {
+          "id": "n2",
+          "label": "半反应"
+        },
+        {
+          "id": "n3",
+          "label": "判断酸碱性"
+        },
+        {
+          "id": "n4",
+          "label": "补H⁺/H₂O/OH⁻"
+        },
+        {
+          "id": "n5",
+          "label": "检查原子和电荷"
+        }
+      ],
+      "edges": [
+        "n1>n2>拆分",
+        "n2>n3>确定介质",
+        "n3>n4>配平",
+        "n4>n5>复核"
+      ]
+    }
+  },
+  {
+    "id": "k04-s10",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律6：铅蓄电池放电",
+    "summary": "总反应Pb+PbO₂+2H₂SO₄→2PbSO₄+2H₂O。放电时负极Pb+SO₄²⁻-2e⁻→PbSO₄；正极PbO₂+4H⁺+SO₄²⁻+2e⁻→PbSO₄+2H₂O。原文排版已规范。",
+    "source": {
+      "page": 3,
+      "excerpt": "负极：Pb + SO42- -2e- = PbSO4；正极：PbO2 + 4H+ + SO42- +2e- = PbSO4 + 2H2O"
+    },
+    "tags": [
+      "规律",
+      "原电池",
+      "铅蓄电池"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Pb负极"
+        },
+        {
+          "id": "n2",
+          "label": "PbO₂正极"
+        },
+        {
+          "id": "n3",
+          "label": "PbSO₄"
+        },
+        {
+          "id": "n4",
+          "label": "H₂O"
+        }
+      ],
+      "edges": [
+        "n1>n2>电子经外电路",
+        "n1>n3>氧化",
+        "n2>n3>还原"
+      ],
+      "equations": [
+        "Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O",
+        "Pb + SO₄²⁻ - 2e⁻ → PbSO₄",
+        "PbO₂ + 4H⁺ + SO₄²⁻ + 2e⁻ → PbSO₄ + 2H₂O"
+      ]
+    }
+  },
+  {
+    "id": "k04-s11",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律6：铅蓄电池充电",
+    "summary": "充电时上述放电半反应反转：阴极PbSO₄+2e⁻→Pb+SO₄²⁻；阳极PbSO₄+2H₂O-2e⁻→PbO₂+4H⁺+SO₄²⁻。",
+    "source": {
+      "page": 3,
+      "excerpt": "当是充电时则是电解，电极反应则为以上电极反应的倒转：阴极：PbSO4+2e-=Pb+SO42-；阳极：PbSO4+2H2O-2e-=PbO2+4H++SO42-"
+    },
+    "tags": [
+      "规律",
+      "电解池",
+      "铅蓄电池"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "PbSO₄"
+        },
+        {
+          "id": "n2",
+          "label": "阴极Pb"
+        },
+        {
+          "id": "n3",
+          "label": "阳极PbO₂"
+        },
+        {
+          "id": "n4",
+          "label": "SO₄²⁻"
+        }
+      ],
+      "edges": [
+        "n1>n2>阴极还原",
+        "n1>n3>阳极氧化"
+      ],
+      "equations": [
+        "PbSO₄ + 2e⁻ → Pb + SO₄²⁻",
+        "PbSO₄ + 2H₂O - 2e⁻ → PbO₂ + 4H⁺ + SO₄²⁻"
+      ]
+    }
+  },
+  {
+    "id": "k04-s12",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律7：计算题常用恒等关系",
+    "summary": "常用原子、离子、电子、电荷、电量恒等；非氧化还原反应多用原子守恒、电荷平衡、物料平衡，氧化还原反应尤其常用电子守恒。",
+    "source": {
+      "page": 3,
+      "excerpt": "在解计算题中常用到的恒等：原子恒等、离子恒等、电子恒等、电荷恒等、电量恒等"
+    },
+    "tags": [
+      "规律",
+      "计算",
+      "守恒"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "原子恒等"
+        },
+        {
+          "id": "n2",
+          "label": "离子恒等"
+        },
+        {
+          "id": "n3",
+          "label": "电子恒等"
+        },
+        {
+          "id": "n4",
+          "label": "电荷恒等"
+        },
+        {
+          "id": "n5",
+          "label": "电量恒等"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s13",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律7：计算题常用方法",
+    "summary": "常用质量守恒、差量法、归一法、极限法、关系法、十字交法和估算法；应根据已知量与待求量选择。",
+    "source": {
+      "page": 3,
+      "excerpt": "用到的方法有：质量守恒、差量法、归一法、极限法、关系法、十字交法和估算法"
+    },
+    "tags": [
+      "规律",
+      "计算",
+      "方法"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "质量守恒"
+        },
+        {
+          "id": "n2",
+          "label": "差量法"
+        },
+        {
+          "id": "n3",
+          "label": "归一法"
+        },
+        {
+          "id": "n4",
+          "label": "极限法"
+        },
+        {
+          "id": "n5",
+          "label": "关系法"
+        },
+        {
+          "id": "n6",
+          "label": "十字交法"
+        },
+        {
+          "id": "n7",
+          "label": "估算法"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s14",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律8：等电子离子的半径",
+    "summary": "电子层结构相同的离子，核电荷数越多，对核外电子吸引越强，离子半径越小。",
+    "source": {
+      "page": 3,
+      "excerpt": "电子层结构相同的离子，核电荷数越多，离子半径越小"
+    },
+    "tags": [
+      "规律",
+      "半径",
+      "离子"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "相同电子层结构"
+        },
+        {
+          "id": "n2",
+          "label": "核电荷数增大"
+        },
+        {
+          "id": "n3",
+          "label": "半径减小"
+        }
+      ],
+      "edges": [
+        "n1>n2>比较前提",
+        "n2>n3>吸引增强"
+      ]
+    }
+  },
+  {
+    "id": "k04-s15",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律9：晶体熔点的一般比较",
+    "summary": "通常原子晶体>离子晶体>分子晶体；中学常见原子晶体有Si、SiC、SiO₂和金刚石。",
+    "source": {
+      "page": 3,
+      "excerpt": "晶体的熔点：原子晶体＞离子晶体＞分子晶体；中学学到的原子晶体有：Si、SiC、SiO2和金刚石"
+    },
+    "tags": [
+      "规律",
+      "晶体",
+      "熔点"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "原子晶体"
+        },
+        {
+          "id": "n2",
+          "label": "离子晶体"
+        },
+        {
+          "id": "n3",
+          "label": "分子晶体"
+        }
+      ],
+      "edges": [
+        "n1>n2>通常熔点更高",
+        "n2>n3>通常熔点更低"
+      ]
+    }
+  },
+  {
+    "id": "k04-s16",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律9：原子晶体熔点的键长解释",
+    "summary": "金刚石>SiC>Si的熔点顺序应按键长判断：C—C键最短，Si—C次之，Si—Si较长。原文“原子半径：Si>C>O”比较对象混乱，已按C—C、Si—C、Si—Si键长规范。原文排版已规范。",
+    "source": {
+      "page": 3,
+      "excerpt": "金刚石＞SiC＞Si（因为原子半径：Si＞C＞O）"
+    },
+    "tags": [
+      "规律",
+      "晶体",
+      "键长"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "金刚石 C—C"
+        },
+        {
+          "id": "n2",
+          "label": "SiC Si—C"
+        },
+        {
+          "id": "n3",
+          "label": "Si Si—Si"
+        }
+      ],
+      "edges": [
+        "n1>n2>键更短更强",
+        "n2>n3>键长增大"
+      ],
+      "equations": [
+        "键长：C—C < Si—C < Si—Si"
+      ]
+    }
+  },
+  {
+    "id": "k04-s17",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律10：分子晶体的熔沸点",
+    "summary": "组成和结构相似的分子晶体，相对分子质量越大，分子间作用力通常越强，熔、沸点越高；比较时须先满足结构相似这一前提。",
+    "source": {
+      "page": 3,
+      "excerpt": "分子晶体的熔、沸点：组成和结构相似的物质，分子量越大熔、沸点越高"
+    },
+    "tags": [
+      "规律",
+      "分子晶体",
+      "熔沸点"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "组成结构相似"
+        },
+        {
+          "id": "n2",
+          "label": "相对分子质量增大"
+        },
+        {
+          "id": "n3",
+          "label": "分子间作用力增强"
+        },
+        {
+          "id": "n4",
+          "label": "熔沸点升高"
+        }
+      ],
+      "edges": [
+        "n1>n2>同系列",
+        "n2>n3>作用增强",
+        "n3>n4>结果"
+      ]
+    }
+  },
+  {
+    "id": "k04-s18",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律11：胶体粒子的带电规律",
+    "summary": "一般金属氢氧化物、金属氧化物胶体粒子带正电；非金属氧化物、金属硫化物胶体粒子带负电。",
+    "source": {
+      "page": 3,
+      "excerpt": "胶体的带电：一般说来，金属氢氧化物、金属氧化物的胶体粒子带正电，非金属氧化物、金属硫化物的胶体粒子带负电"
+    },
+    "tags": [
+      "规律",
+      "胶体",
+      "电荷"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "金属氢氧化物胶体 正电"
+        },
+        {
+          "id": "n2",
+          "label": "金属氧化物胶体 正电"
+        },
+        {
+          "id": "n3",
+          "label": "非金属氧化物胶体 负电"
+        },
+        {
+          "id": "n4",
+          "label": "金属硫化物胶体 负电"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s19",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律12：常见氧化性强弱顺序",
+    "summary": "PDF给出的氧化性顺序为MnO₄⁻>Cl₂>Br₂>Fe³⁺>I₂>SO₂（“S=4”表示+4价硫，已规范为SO₂）。例：I₂+SO₂+H₂O→H₂SO₄+2HI。原文排版已规范。",
+    "source": {
+      "page": 3,
+      "excerpt": "氧化性：MnO4-＞Cl2＞Br2＞Fe3+＞I2＞S=4(+4价的S)；例：I2+SO2+H2O=H2SO4+2HI"
+    },
+    "tags": [
+      "规律",
+      "氧化性",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "MnO₄⁻"
+        },
+        {
+          "id": "n2",
+          "label": "Cl₂"
+        },
+        {
+          "id": "n3",
+          "label": "Br₂"
+        },
+        {
+          "id": "n4",
+          "label": "Fe³⁺"
+        },
+        {
+          "id": "n5",
+          "label": "I₂"
+        },
+        {
+          "id": "n6",
+          "label": "SO₂"
+        }
+      ],
+      "edges": [
+        "n1>n2>氧化性更强",
+        "n4>n5>I₂可氧化SO₂"
+      ],
+      "equations": [
+        "I₂ + SO₂ + H₂O → H₂SO₄ + 2HI"
+      ]
+    }
+  },
+  {
+    "id": "k04-s20",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律13：含Fe³⁺溶液一般呈酸性",
+    "summary": "含Fe³⁺的溶液一般因Fe³⁺水解而呈酸性。",
+    "source": {
+      "page": 3,
+      "excerpt": "含有Fe3+的溶液一般呈酸性"
+    },
+    "tags": [
+      "规律",
+      "水解",
+      "铁"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Fe³⁺"
+        },
+        {
+          "id": "n2",
+          "label": "H₂O"
+        },
+        {
+          "id": "n3",
+          "label": "Fe(OH)₃胶体/沉淀"
+        },
+        {
+          "id": "n4",
+          "label": "H⁺"
+        }
+      ],
+      "edges": [
+        "n1>n2>水解",
+        "n2>n3>生成弱碱",
+        "n2>n4>释放H⁺"
+      ]
+    }
+  },
+  {
+    "id": "k04-s21",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律14：能形成氢键的物质",
+    "summary": "H₂O、NH₃、HF、CH₃CH₂OH能形成氢键。",
+    "source": {
+      "page": 3,
+      "excerpt": "能形成氢键的物质：H2O、NH3、HF、CH3CH2OH"
+    },
+    "tags": [
+      "规律",
+      "氢键"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "H₂O"
+        },
+        {
+          "id": "n2",
+          "label": "NH₃"
+        },
+        {
+          "id": "n3",
+          "label": "HF"
+        },
+        {
+          "id": "n4",
+          "label": "CH₃CH₂OH"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s22",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律15：氨水与硫酸的密度",
+    "summary": "氨水和乙醇溶液密度小于1，浓度越大密度越小；硫酸密度大于1，浓度越大密度越大；98%浓硫酸密度约1.84 g/cm³。",
+    "source": {
+      "page": 3,
+      "excerpt": "氨水（乙醇溶液一样）的密度小于1，浓度越大，密度越小，硫酸的密度大于1，浓度越大，密度越大，98%的浓硫酸的密度为：1.84g/cm3"
+    },
+    "tags": [
+      "规律",
+      "密度",
+      "溶液"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "氨水 ρ<1"
+        },
+        {
+          "id": "n2",
+          "label": "乙醇溶液 ρ<1"
+        },
+        {
+          "id": "n3",
+          "label": "硫酸 ρ>1"
+        },
+        {
+          "id": "n4",
+          "label": "98%硫酸 1.84g/cm³"
+        }
+      ],
+      "edges": [
+        "n1>n2>浓度增大密度减小",
+        "n3>n4>浓度增大密度增大"
+      ]
+    }
+  },
+  {
+    "id": "k04-s23",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律16：离子共存的五类判断",
+    "summary": "判断离子能否共存，要看是否生成沉淀或气体、弱电解质，是否发生氧化还原、生成络离子，以及是否发生双水解。",
+    "source": {
+      "page": 3,
+      "excerpt": "离子是否共存：（1）是否有沉淀生成、气体放出；（2）是否有弱电解质生成；（3）是否发生氧化还原反应；（4）是否生成络离子；（5）是否发生双水解"
+    },
+    "tags": [
+      "规律",
+      "离子共存"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "沉淀或气体"
+        },
+        {
+          "id": "n2",
+          "label": "弱电解质"
+        },
+        {
+          "id": "n3",
+          "label": "氧化还原"
+        },
+        {
+          "id": "n4",
+          "label": "络离子"
+        },
+        {
+          "id": "n5",
+          "label": "双水解"
+        }
+      ],
+      "edges": [
+        "n1>n2>逐项排查",
+        "n2>n3>任一发生即不能大量共存"
+      ]
+    }
+  },
+  {
+    "id": "k04-s24",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律16：络离子举例",
+    "summary": "Fe³⁺与SCN⁻可形成血红色络合物，Ag⁺与NH₃形成[Ag(NH₃)₂]⁺，Cu²⁺与过量NH₃形成[Cu(NH₃)₄]²⁺；这些反应会使自由离子浓度显著下降。原文排版已规范。",
+    "source": {
+      "page": 3,
+      "excerpt": "是否生成络离子 [Fe(SCN)2、Fe(SCN)3、Ag(NH3)+、[Cu(NH3)4]2+ 等]"
+    },
+    "tags": [
+      "规律",
+      "络合",
+      "离子共存"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Fe³⁺ + SCN⁻ 血红色"
+        },
+        {
+          "id": "n2",
+          "label": "Ag⁺ + NH₃ 银氨络离子"
+        },
+        {
+          "id": "n3",
+          "label": "Cu²⁺ + NH₃ 深蓝络离子"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s25",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律17：地壳含量与最强酸",
+    "summary": "地壳中含量最多的金属元素是Al，含量最多的非金属元素是O；HClO₄（高氯酸）是常见无机含氧酸中最强的酸。",
+    "source": {
+      "page": 3,
+      "excerpt": "地壳中：含量最多的金属元素是—Al；含量最多的非金属元素是—O；HClO4（高氯酸）—是最强的酸"
+    },
+    "tags": [
+      "规律",
+      "元素",
+      "酸"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Al 地壳最多金属"
+        },
+        {
+          "id": "n2",
+          "label": "O 地壳最多非金属"
+        },
+        {
+          "id": "n3",
+          "label": "HClO₄ 最强常见无机含氧酸"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s26",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律18：金属熔点与密度极值",
+    "summary": "熔点最低的金属是Hg（-38.9℃），熔点最高的是W（约3410℃）；常见金属中密度最小的是K，密度最大的是Pt。",
+    "source": {
+      "page": 3,
+      "excerpt": "熔点最低的金属是Hg（-38.9C），熔点最高的是W（钨3410c）；密度最小（常见）的是K；密度最大（常见）是Pt"
+    },
+    "tags": [
+      "规律",
+      "金属",
+      "物性"
+    ],
+    "visual": {
+      "type": "chart",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Hg 熔点-38.9℃"
+        },
+        {
+          "id": "n2",
+          "label": "W 熔点约3410℃"
+        },
+        {
+          "id": "n3",
+          "label": "K 密度最小"
+        },
+        {
+          "id": "n4",
+          "label": "Pt 密度最大"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s27",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律19：酸雨",
+    "summary": "雨水pH<5.6称为酸雨。",
+    "source": {
+      "page": 3,
+      "excerpt": "雨水的PH值小于5.6时就成为了酸雨"
+    },
+    "tags": [
+      "规律",
+      "酸雨",
+      "pH"
+    ],
+    "visual": {
+      "type": "chart",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "正常雨水 pH约5.6"
+        },
+        {
+          "id": "n2",
+          "label": "pH<5.6 酸雨"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s28",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律20：有机酸酸性顺序",
+    "summary": "PDF给出的酸性顺序为乙二酸>甲酸>苯甲酸>乙酸>碳酸>苯酚>HCO₃⁻；其中HCO₃⁻列在末尾是酸性比较，不表示其本身为酸。原文排版已规范。",
+    "source": {
+      "page": 3,
+      "excerpt": "有机酸酸性的强弱：乙二酸＞甲酸＞苯甲酸＞乙酸＞碳酸＞苯酚＞HCO3-"
+    },
+    "tags": [
+      "规律",
+      "酸性",
+      "有机酸"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "乙二酸"
+        },
+        {
+          "id": "n2",
+          "label": "甲酸"
+        },
+        {
+          "id": "n3",
+          "label": "苯甲酸"
+        },
+        {
+          "id": "n4",
+          "label": "乙酸"
+        },
+        {
+          "id": "n5",
+          "label": "碳酸"
+        },
+        {
+          "id": "n6",
+          "label": "苯酚"
+        },
+        {
+          "id": "n7",
+          "label": "HCO₃⁻"
+        }
+      ],
+      "edges": [
+        "n1>n2>酸性更强",
+        "n5>n6>碳酸强于苯酚"
+      ]
+    }
+  },
+  {
+    "id": "k04-s29",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律21：用水鉴别三种有机物",
+    "summary": "乙酸乙酯不溶于水且浮于水面；溴苯不溶于水且沉于水底；乙醛与水互溶。用水即可按分层与密度鉴别。",
+    "source": {
+      "page": 3,
+      "excerpt": "鉴别：乙酸乙酯（不溶于水，浮）、溴苯（不溶于水，沉）、乙醛（与水互溶），则可用水"
+    },
+    "tags": [
+      "规律",
+      "鉴别",
+      "水"
+    ],
+    "visual": {
+      "type": "experiment",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "乙酸乙酯 浮"
+        },
+        {
+          "id": "n2",
+          "label": "溴苯 沉"
+        },
+        {
+          "id": "n3",
+          "label": "乙醛 互溶"
+        }
+      ],
+      "edges": [
+        "n1>n2>均为不溶但密度不同",
+        "n2>n3>溶解性不同"
+      ]
+    }
+  },
+  {
+    "id": "k04-s30",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律22：取代反应的类型",
+    "summary": "取代反应包括卤代、硝化、磺化、卤代烃水解、酯的水解和酯化反应等；判断时看原子或原子团是否被替代。",
+    "source": {
+      "page": 3,
+      "excerpt": "取代反应包括：卤代、硝化、磺化、卤代烃水解、酯的水解、酯化反应等"
+    },
+    "tags": [
+      "规律",
+      "有机",
+      "取代反应"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "卤代"
+        },
+        {
+          "id": "n2",
+          "label": "硝化"
+        },
+        {
+          "id": "n3",
+          "label": "磺化"
+        },
+        {
+          "id": "n4",
+          "label": "卤代烃水解"
+        },
+        {
+          "id": "n5",
+          "label": "酯水解"
+        },
+        {
+          "id": "n6",
+          "label": "酯化"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s31",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律23：最简式相同混合物的燃烧恒等",
+    "summary": "最简式相同的有机物，无论以何比例混合，只要总质量一定，完全燃烧生成的CO₂、H₂O及消耗O₂的量不变，等同于该质量下任一纯组分。",
+    "source": {
+      "page": 3,
+      "excerpt": "最简式相同的有机物，不论以何种比例混合，只要混和物总质量一定，完全燃烧生成的CO2、H2O及耗O2的量是不变的"
+    },
+    "tags": [
+      "规律",
+      "有机",
+      "燃烧"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "最简式相同"
+        },
+        {
+          "id": "n2",
+          "label": "总质量一定"
+        },
+        {
+          "id": "n3",
+          "label": "碳氢氧质量分数相同"
+        },
+        {
+          "id": "n4",
+          "label": "CO₂/H₂O/O₂量不变"
+        }
+      ],
+      "edges": [
+        "n1>n2>比例可变",
+        "n2>n3>元素质量固定",
+        "n3>n4>燃烧量固定"
+      ]
+    }
+  },
+  {
+    "id": "k04-s32",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律24：溴水褪色的不同机理",
+    "summary": "烯、炔等不饱和烃因加成褪色；苯酚因取代褪色；醛、甲酸、草酸、葡萄糖等因氧化褪色；CCl₄、氯仿、溴苯、CS₂及烃、苯、苯的同系物、酯等可萃取溴而褪色。原文将乙醇列入氧化褪色名单，但乙醇在通常条件下不能使溴水褪色，已作教学性纠正。原文排版已规范。",
+    "source": {
+      "page": 3,
+      "excerpt": "可使溴水褪色的物质：烯、炔等不饱和烃（加成褪色）、苯酚（取代褪色）、乙醇、醛、甲酸、草酸、葡萄糖等（发生氧化褪色）、有机溶剂发生了萃取而褪色"
+    },
+    "tags": [
+      "规律",
+      "溴水",
+      "褪色"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "不饱和烃 加成"
+        },
+        {
+          "id": "n2",
+          "label": "苯酚 取代"
+        },
+        {
+          "id": "n3",
+          "label": "醛等 氧化"
+        },
+        {
+          "id": "n4",
+          "label": "有机溶剂 萃取"
+        }
+      ],
+      "edges": [
+        "n1>n2>机理不同",
+        "n3>n4>褪色不等于同一种反应"
+      ]
+    }
+  },
+  {
+    "id": "k04-s33",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律25：银镜反应的物质与计量",
+    "summary": "醛、甲酸、甲酸盐、甲酰胺HCONH₂、葡萄糖、果糖、麦芽糖可发生银镜反应，也可与新制Cu(OH)₂反应。一般—CHO对应2Ag；银氨溶液足量时甲醛可对应4Ag。原文将“甲酰铵”规范为甲酰胺HCONH₂，并修正“葡萄溏”。原文排版已规范。",
+    "source": {
+      "page": 3,
+      "excerpt": "能发生银镜反应的有：醛、甲酸、甲酸盐、甲酰铵（HCNH2O）、葡萄溏、果糖、麦芽糖；—CHO——2Ag；HCHO——4Ag↓+H2CO3"
+    },
+    "tags": [
+      "规律",
+      "银镜",
+      "有机"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "一般—CHO → 2Ag"
+        },
+        {
+          "id": "n2",
+          "label": "足量银氨下HCHO → 4Ag"
+        },
+        {
+          "id": "n3",
+          "label": "葡萄糖/果糖/麦芽糖"
+        }
+      ],
+      "edges": [
+        "n1>n2>甲醛可继续氧化",
+        "n2>n3>同有还原性基团"
+      ]
+    }
+  },
+  {
+    "id": "k04-s34",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律25：甲醛的银镜反应方程式",
+    "summary": "HCHO+4[Ag(NH₃)₂]OH→(NH₄)₂CO₃+4Ag↓+6NH₃↑+2H₂O。",
+    "source": {
+      "page": 4,
+      "excerpt": "反应式为：HCHO+4[Ag(NH3)2]OH=(NH4)2CO3+4Ag↓+6NH3↑+2H2O"
+    },
+    "tags": [
+      "规律",
+      "银镜",
+      "方程式"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "HCHO"
+        },
+        {
+          "id": "n2",
+          "label": "银氨溶液"
+        },
+        {
+          "id": "n3",
+          "label": "(NH₄)₂CO₃"
+        },
+        {
+          "id": "n4",
+          "label": "Ag↓"
+        },
+        {
+          "id": "n5",
+          "label": "NH₃↑"
+        },
+        {
+          "id": "n6",
+          "label": "H₂O"
+        }
+      ],
+      "edges": [
+        "n1>n2>氧化",
+        "n2>n3>碳酸盐",
+        "n2>n4>银镜"
+      ],
+      "equations": [
+        "HCHO + 4[Ag(NH₃)₂]OH → (NH₄)₂CO₃ + 4Ag↓ + 6NH₃↑ + 2H₂O"
+      ]
+    }
+  },
+  {
+    "id": "k04-s35",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律26：胶体聚沉与常见胶体",
+    "summary": "聚沉方法有加入电解质、加入电性相反的胶体、加热。液溶胶如Fe(OH)₃、AgI、牛奶、豆浆、粥；气溶胶如雾、云、烟；固溶胶如有色玻璃、烟水晶。",
+    "source": {
+      "page": 4,
+      "excerpt": "胶体的聚沉方法：（1）加入电解质；（2）加入电性相反的胶体；（3）加热。常见的胶体：液溶胶……气溶胶……固溶胶……"
+    },
+    "tags": [
+      "规律",
+      "胶体",
+      "聚沉"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "电解质聚沉"
+        },
+        {
+          "id": "n2",
+          "label": "异性胶体聚沉"
+        },
+        {
+          "id": "n3",
+          "label": "加热聚沉"
+        },
+        {
+          "id": "n4",
+          "label": "液溶胶"
+        },
+        {
+          "id": "n5",
+          "label": "气溶胶"
+        },
+        {
+          "id": "n6",
+          "label": "固溶胶"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s36",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律27：大气污染物与酸雨",
+    "summary": "污染大气的常见气体有SO₂、CO、NO₂、NO，其中SO₂和NO₂可形成酸雨。",
+    "source": {
+      "page": 4,
+      "excerpt": "污染大气气体：SO2、CO、NO2、NO，其中SO2、NO2形成酸雨"
+    },
+    "tags": [
+      "规律",
+      "污染",
+      "酸雨"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "SO₂ 酸雨"
+        },
+        {
+          "id": "n2",
+          "label": "NO₂ 酸雨"
+        },
+        {
+          "id": "n3",
+          "label": "CO 有毒"
+        },
+        {
+          "id": "n4",
+          "label": "NO 有毒"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s37",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律28：环境污染与工业三废",
+    "summary": "环境污染包括大气、水、土壤、食品、固体废弃物和噪声污染；工业三废为废渣、废水、废气。",
+    "source": {
+      "page": 4,
+      "excerpt": "环境污染：大气污染、水污染、土壤污染、食品污染、固体废弃物污染、噪声污染。工业三废：废渣、废水、废气"
+    },
+    "tags": [
+      "规律",
+      "环境",
+      "污染"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "大气污染"
+        },
+        {
+          "id": "n2",
+          "label": "水污染"
+        },
+        {
+          "id": "n3",
+          "label": "土壤污染"
+        },
+        {
+          "id": "n4",
+          "label": "食品污染"
+        },
+        {
+          "id": "n5",
+          "label": "固体废弃物"
+        },
+        {
+          "id": "n6",
+          "label": "噪声污染"
+        },
+        {
+          "id": "n7",
+          "label": "工业三废"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s38",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律29：室温溶解性分级",
+    "summary": "20℃时以每100 g水最多溶解溶质的质量计：溶解度大于10 g为易溶，1–10 g为可溶，0.01–1 g为微溶，小于0.01 g为难溶。边界按区间统一，避免原文“大于1 g可溶”和“小于1 g微溶”在1 g处重叠。原文排版已规范，分级边界已按常用口径补全。",
+    "source": {
+      "page": 4,
+      "excerpt": "在室温（20C）时溶解度在10克以上——易溶；大于1克的——可溶；小于1克的——微溶；小于0.01克的——难溶"
+    },
+    "tags": [
+      "规律",
+      "溶解性",
+      "分级"
+    ],
+    "visual": {
+      "type": "chart",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": ">10 g 易溶"
+        },
+        {
+          "id": "n2",
+          "label": ">1 g 可溶"
+        },
+        {
+          "id": "n3",
+          "label": "<1 g 微溶"
+        },
+        {
+          "id": "n4",
+          "label": "<0.01 g 难溶"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s39",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律30：水资源与矿物燃料",
+    "summary": "人体水约占人体质量2/3；地面淡水总量不到总水量1%；三大矿物燃料为煤、石油、天然气；石油主要含C、H元素。",
+    "source": {
+      "page": 4,
+      "excerpt": "人体含水约占人体质量的2/3。地面淡水总量不到总水量的1%。当今世界三大矿物燃料是：煤、石油、天然气。石油主要含C、H元素"
+    },
+    "tags": [
+      "规律",
+      "资源",
+      "燃料"
+    ],
+    "visual": {
+      "type": "chart",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "人体含水约2/3"
+        },
+        {
+          "id": "n2",
+          "label": "地面淡水不足1%"
+        },
+        {
+          "id": "n3",
+          "label": "煤"
+        },
+        {
+          "id": "n4",
+          "label": "石油 C/H"
+        },
+        {
+          "id": "n5",
+          "label": "天然气"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s40",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律31：生铁、钢与粗盐",
+    "summary": "生铁含碳量2%—4.3%，钢0.03%—2%；粗盐是含MgCl₂和CaCl₂杂质的NaCl，因MgCl₂吸水而容易潮解。",
+    "source": {
+      "page": 4,
+      "excerpt": "生铁的含C量在：2%——4.3%；钢的含C量在：0.03%——2%；粗盐：是NaCl中含有MgCl2和CaCl2，因为MgCl2吸水，所以粗盐易潮解"
+    },
+    "tags": [
+      "规律",
+      "合金",
+      "粗盐"
+    ],
+    "visual": {
+      "type": "chart",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "生铁 C 2%—4.3%"
+        },
+        {
+          "id": "n2",
+          "label": "钢 C 0.03%—2%"
+        },
+        {
+          "id": "n3",
+          "label": "粗盐 NaCl+MgCl₂+CaCl₂"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k04-s41",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律31：铵盐、浓硝酸与固体氢氧化钠",
+    "summary": "铵盐与碱共热放出NH₃；能分解释放NH₃的铵盐与潮湿空气作用时可产生白雾，不能泛指所有铵盐在空气中都形成白雾。固体NaOH在空气中易吸水形成溶液，即潮解。原文对白雾的表述过度概括，已补充适用条件。",
+    "source": {
+      "page": 4,
+      "excerpt": "铵盐：在空气中也形成白雾。固体NaOH在空气中易吸水形成溶液"
+    },
+    "tags": [
+      "规律",
+      "铵盐",
+      "潮解"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "铵盐 + 碱"
+        },
+        {
+          "id": "n2",
+          "label": "NH₃↑"
+        },
+        {
+          "id": "n3",
+          "label": "浓HNO₃ 空气中白雾"
+        },
+        {
+          "id": "n4",
+          "label": "固体NaOH 潮解"
+        }
+      ],
+      "edges": [
+        "n1>n2>与碱反应",
+        "n2>n3>生成氨",
+        "n3>n4>联系挥发性与吸湿性"
+      ]
+    }
+  },
+  {
+    "id": "k04-s42",
+    "chapter": 4,
+    "chapterTitle": "四、考试中经常用到的规律",
+    "title": "规律32：气体溶解度",
+    "summary": "气体溶解度指在一定压强和温度下，1体积水里达到饱和状态时所溶解气体的体积。",
+    "source": {
+      "page": 4,
+      "excerpt": "气体溶解度：在一定的压强和温度下，1体积水里达到饱和状态时气体的体积"
+    },
+    "tags": [
+      "规律",
+      "气体",
+      "溶解度"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "一定温度压强"
+        },
+        {
+          "id": "n2",
+          "label": "1体积水"
+        },
+        {
+          "id": "n3",
+          "label": "达到饱和"
+        },
+        {
+          "id": "n4",
+          "label": "溶解气体体积"
+        }
+      ],
+      "edges": [
+        "n1>n2>条件固定",
+        "n2>n3>饱和",
+        "n3>n4>定义"
+      ]
+    }
+  },
+  {
+    "id": "k05-s01",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征1：与碱反应产生气体的铝和硅",
+    "summary": "Al、Si与强碱溶液反应放出H₂：2Al+2NaOH+2H₂O→2NaAlO₂+3H₂↑；Si+2NaOH+H₂O→Na₂SiO₃+2H₂↑。",
+    "source": {
+      "page": 4,
+      "excerpt": "（1）单质：Al、Si + 碱 → H2↑；2Al+2NaOH+2H2O=2NaAlO2+3H2↑；Si+2NaOH+H2O=Na2SiO3+2H2↑"
+    },
+    "tags": [
+      "特征反应",
+      "铝",
+      "硅",
+      "气体"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Al/Si"
+        },
+        {
+          "id": "n2",
+          "label": "强碱"
+        },
+        {
+          "id": "n3",
+          "label": "NaAlO₂/Na₂SiO₃"
+        },
+        {
+          "id": "n4",
+          "label": "H₂↑"
+        }
+      ],
+      "edges": [
+        "n1>n2>反应",
+        "n2>n3>盐",
+        "n2>n4>气体"
+      ],
+      "equations": [
+        "2Al + 2NaOH + 2H₂O → 2NaAlO₂ + 3H₂↑",
+        "Si + 2NaOH + H₂O → Na₂SiO₃ + 2H₂↑"
+      ],
+      "reactionIds": [
+        "al-naoh"
+      ]
+    }
+  },
+  {
+    "id": "k05-s02",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征1：与碱反应产生气体的铵盐",
+    "summary": "铵盐与碱共热生成氨气：NH₄⁺+OH⁻→NH₃↑+H₂O。",
+    "source": {
+      "page": 4,
+      "excerpt": "（2）铵盐：NH4+ + OH- → NH3↑ + H2O"
+    },
+    "tags": [
+      "特征反应",
+      "铵盐",
+      "气体"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "NH₄⁺"
+        },
+        {
+          "id": "n2",
+          "label": "OH⁻"
+        },
+        {
+          "id": "n3",
+          "label": "NH₃↑"
+        },
+        {
+          "id": "n4",
+          "label": "H₂O"
+        }
+      ],
+      "edges": [
+        "n1>n2>加热",
+        "n1>n3>气体",
+        "n2>n4>水"
+      ],
+      "equations": [
+        "NH₄⁺ + OH⁻ → NH₃↑ + H₂O"
+      ]
+    }
+  },
+  {
+    "id": "k05-s03",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征2：金属与酸反应产生气体",
+    "summary": "金属与盐酸反应通常放出H₂；与浓H₂SO₄反应可放出SO₂；与硝酸反应可放出NO₂或NO。产物取决于金属、酸种类和浓度。",
+    "source": {
+      "page": 4,
+      "excerpt": "与酸反应产生气体：金属 + HCl → H2↑；金属 + 浓H2SO4 → SO2↑；金属 + HNO3 → NO2↑、NO↑"
+    },
+    "tags": [
+      "特征反应",
+      "酸",
+      "气体"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "金属+HCl H₂↑"
+        },
+        {
+          "id": "n2",
+          "label": "金属+浓H₂SO₄ SO₂↑"
+        },
+        {
+          "id": "n3",
+          "label": "金属+HNO₃ NO/NO₂↑"
+        }
+      ],
+      "edges": [
+        "n1>n2>非氧化性酸",
+        "n2>n3>氧化性酸"
+      ]
+    }
+  },
+  {
+    "id": "k05-s04",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征2：非金属与酸反应产生气体",
+    "summary": "C与浓H₂SO₄反应生成CO₂、SO₂和H₂O；C与浓HNO₃反应生成CO₂、NO₂和H₂O；S与浓H₂SO₄反应生成SO₂和H₂O；S与浓HNO₃反应生成H₂SO₄、NO₂和H₂O。原文排版已规范。",
+    "source": {
+      "page": 4,
+      "excerpt": "非金属与浓H2SO4、浓HNO3反应产生SO2↑、CO2↑、NO2↑等"
+    },
+    "tags": [
+      "特征反应",
+      "非金属",
+      "浓酸"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "C+浓H₂SO₄ CO₂/SO₂"
+        },
+        {
+          "id": "n2",
+          "label": "C+浓HNO₃ CO₂/NO₂"
+        },
+        {
+          "id": "n3",
+          "label": "S+浓H₂SO₄ SO₂"
+        },
+        {
+          "id": "n4",
+          "label": "S+浓HNO₃ SO₂/NO₂"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k05-s05",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征2：化合物与酸反应产生气体",
+    "summary": "CO₃²⁻（HCO₃⁻）遇H⁺生成CO₂↑；S²⁻（HS⁻）遇H⁺生成H₂S↑；SO₃²⁻（HSO₃⁻）遇H⁺生成SO₂↑。",
+    "source": {
+      "page": 4,
+      "excerpt": "化合物与H+反应：CO32-（HCO3-）→CO2↑；S2-（HS-）→H2S↑；SO32-（HSO3-）→SO2↑"
+    },
+    "tags": [
+      "特征反应",
+      "离子",
+      "气体"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "CO₃²⁻/HCO₃⁻ → CO₂↑"
+        },
+        {
+          "id": "n2",
+          "label": "S²⁻/HS⁻ → H₂S↑"
+        },
+        {
+          "id": "n3",
+          "label": "SO₃²⁻/HSO₃⁻ → SO₂↑"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k05-s06",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征3：硫代硫酸钠与酸反应",
+    "summary": "Na₂S₂O₃与酸反应同时产生硫沉淀和SO₂气体：S₂O₃²⁻+2H⁺→S↓+SO₂↑+H₂O。",
+    "source": {
+      "page": 4,
+      "excerpt": "Na2S2O3与酸反应既产生沉淀又产生气体：S2O32-+2H+=S↓+SO2↑+H2O"
+    },
+    "tags": [
+      "特征反应",
+      "硫代硫酸钠",
+      "沉淀"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "S₂O₃²⁻"
+        },
+        {
+          "id": "n2",
+          "label": "H⁺"
+        },
+        {
+          "id": "n3",
+          "label": "S↓"
+        },
+        {
+          "id": "n4",
+          "label": "SO₂↑"
+        },
+        {
+          "id": "n5",
+          "label": "H₂O"
+        }
+      ],
+      "edges": [
+        "n1>n2>酸化",
+        "n2>n3>沉淀",
+        "n2>n4>气体"
+      ],
+      "equations": [
+        "S₂O₃²⁻ + 2H⁺ → S↓ + SO₂↑ + H₂O"
+      ],
+      "reactionIds": [
+        "na2s2o3-h2so4"
+      ]
+    }
+  },
+  {
+    "id": "k05-s07",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征4：单质与水反应产生气体",
+    "summary": "Na与水生成NaOH和H₂；F₂与水生成HF和O₂。",
+    "source": {
+      "page": 4,
+      "excerpt": "（1）单质：2Na+2H2O=2NaOH+H2↑；2F2+2H2O=4HF+O2↑"
+    },
+    "tags": [
+      "特征反应",
+      "水",
+      "单质"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Na+H₂O NaOH+H₂↑"
+        },
+        {
+          "id": "n2",
+          "label": "F₂+H₂O HF+O₂↑"
+        }
+      ],
+      "edges": [
+        "n1>n2>产物不同"
+      ],
+      "equations": [
+        "2Na + 2H₂O → 2NaOH + H₂↑",
+        "2F₂ + 2H₂O → 4HF + O₂↑"
+      ],
+      "reactionIds": [
+        "na-h2o"
+      ]
+    }
+  },
+  {
+    "id": "k05-s08",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征4：化合物与水反应产生气体",
+    "summary": "Na₂O₂与水生成NaOH和O₂；Mg₃N₂与水生成Mg(OH)₂沉淀和NH₃；Al₂S₃与水生成Al(OH)₃沉淀和H₂S；CaC₂与水生成Ca(OH)₂和C₂H₂。",
+    "source": {
+      "page": 4,
+      "excerpt": "（2）化合物：2Na2O2+2H2O=4NaOH+O2↑；Mg3N2+3H2O=3Mg(OH)2↓+2NH3↑；Al2S3+6H2O=2Al(OH)3↓+3H2S↑；CaC2+2H2O=Ca(OH)2+C2H2↑"
+    },
+    "tags": [
+      "特征反应",
+      "水",
+      "化合物"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Na₂O₂+H₂O O₂↑"
+        },
+        {
+          "id": "n2",
+          "label": "Mg₃N₂+H₂O NH₃↑"
+        },
+        {
+          "id": "n3",
+          "label": "Al₂S₃+H₂O H₂S↑"
+        },
+        {
+          "id": "n4",
+          "label": "CaC₂+H₂O C₂H₂↑"
+        }
+      ],
+      "edges": [
+        "n1>n2>均为水解放出气体"
+      ],
+      "equations": [
+        "2Na₂O₂ + 2H₂O → 4NaOH + O₂↑",
+        "Mg₃N₂ + 3H₂O → 3Mg(OH)₂↓ + 2NH₃↑",
+        "Al₂S₃ + 6H₂O → 2Al(OH)₃↓ + 3H₂S↑",
+        "CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂↑"
+      ]
+    }
+  },
+  {
+    "id": "k05-s09",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征5：铝离子的强烈双水解",
+    "summary": "Al³⁺与CO₃²⁻/HCO₃⁻生成Al(OH)₃↓和CO₂↑；与S²⁻/HS⁻生成Al(OH)₃↓和H₂S↑；与AlO₂⁻在水中生成Al(OH)₃↓。原文排版已规范。",
+    "source": {
+      "page": 5,
+      "excerpt": "强烈双水解：Al3+与CO32-（HCO3-）→CO2↑+Al(OH)3↓；Al3+与S2-（HS-）→H2S↑+Al(OH)3↓；Al3+与AlO2-→Al(OH)3↓"
+    },
+    "tags": [
+      "特征反应",
+      "双水解",
+      "铝"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Al³⁺"
+        },
+        {
+          "id": "n2",
+          "label": "CO₃²⁻/HCO₃⁻"
+        },
+        {
+          "id": "n3",
+          "label": "S²⁻/HS⁻"
+        },
+        {
+          "id": "n4",
+          "label": "AlO₂⁻"
+        },
+        {
+          "id": "n5",
+          "label": "Al(OH)₃↓"
+        }
+      ],
+      "edges": [
+        "n1>n2>双水解",
+        "n1>n3>双水解",
+        "n1>n4>双水解"
+      ],
+      "equations": [
+        "3CO₃²⁻ + 2Al³⁺ + 3H₂O → 2Al(OH)₃↓ + 3CO₂↑",
+        "2Al³⁺ + 3S²⁻ + 6H₂O → 2Al(OH)₃↓ + 3H₂S↑",
+        "Al³⁺ + 3AlO₂⁻ + 6H₂O → 4Al(OH)₃↓"
+      ]
+    }
+  },
+  {
+    "id": "k05-s10",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征6：既能与酸又能与碱反应的物质",
+    "summary": "单质Al及化合物Al₂O₃、Al(OH)₃、弱酸弱碱盐、弱酸的酸式盐、氨基酸既能与酸反应，又能与碱反应。",
+    "source": {
+      "page": 5,
+      "excerpt": "既能酸反应，又能与碱反应：（1）单质：Al；（2）化合物：Al2O3、Al(OH)3、弱酸弱碱盐、弱酸的酸式盐、氨基酸"
+    },
+    "tags": [
+      "特征反应",
+      "两性",
+      "铝"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Al"
+        },
+        {
+          "id": "n2",
+          "label": "Al₂O₃"
+        },
+        {
+          "id": "n3",
+          "label": "Al(OH)₃"
+        },
+        {
+          "id": "n4",
+          "label": "弱酸弱碱盐"
+        },
+        {
+          "id": "n5",
+          "label": "弱酸酸式盐"
+        },
+        {
+          "id": "n6",
+          "label": "氨基酸"
+        }
+      ],
+      "edges": [
+        "n1>n2>均能与酸碱反应"
+      ]
+    }
+  },
+  {
+    "id": "k05-s11",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征7：过氧化钠与水和二氧化碳反应",
+    "summary": "Na₂O₂与水反应生成NaOH和O₂，与CO₂反应生成Na₂CO₃和O₂。",
+    "source": {
+      "page": 5,
+      "excerpt": "与Na2O2反应：H2O → O2↑+NaOH；CO2 → O2↑+Na2CO3"
+    },
+    "tags": [
+      "特征反应",
+      "过氧化钠"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Na₂O₂"
+        },
+        {
+          "id": "n2",
+          "label": "H₂O"
+        },
+        {
+          "id": "n3",
+          "label": "CO₂"
+        },
+        {
+          "id": "n4",
+          "label": "NaOH/Na₂CO₃"
+        },
+        {
+          "id": "n5",
+          "label": "O₂↑"
+        }
+      ],
+      "edges": [
+        "n1>n2>水",
+        "n1>n3>二氧化碳",
+        "n2>n4>碱",
+        "n3>n4>盐"
+      ],
+      "equations": [
+        "2Na₂O₂ + 2H₂O → 4NaOH + O₂↑",
+        "2Na₂O₂ + 2CO₂ → 2Na₂CO₃ + O₂"
+      ]
+    }
+  },
+  {
+    "id": "k05-s12",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征8：氯化铁氧化硫化氢",
+    "summary": "2FeCl₃+H₂S→2FeCl₂+S↓+2HCl；Fe³⁺被还原为Fe²⁺，H₂S被氧化为S。",
+    "source": {
+      "page": 5,
+      "excerpt": "2FeCl3+H2S=2FeCl2+S↓+2HCl"
+    },
+    "tags": [
+      "特征反应",
+      "氧化还原",
+      "铁"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "FeCl₃"
+        },
+        {
+          "id": "n2",
+          "label": "H₂S"
+        },
+        {
+          "id": "n3",
+          "label": "FeCl₂"
+        },
+        {
+          "id": "n4",
+          "label": "S↓"
+        },
+        {
+          "id": "n5",
+          "label": "HCl"
+        }
+      ],
+      "edges": [
+        "n1>n3>Fe³⁺还原",
+        "n2>n4>硫氧化"
+      ],
+      "equations": [
+        "2FeCl₃ + H₂S → 2FeCl₂ + S↓ + 2HCl"
+      ]
+    }
+  },
+  {
+    "id": "k05-s13",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征9：三类电解反应",
+    "summary": "电解水生成H₂和O₂；电解熔融Al₂O₃制Al并放出O₂；电解NaCl溶液生成NaOH、Cl₂和H₂。原文排版已规范。",
+    "source": {
+      "page": 5,
+      "excerpt": "电解：H2O → H2↑+O2↑；Al2O3（熔融）→Al+O2↑；NaCl溶液→NaOH+Cl2↑+H2↑"
+    },
+    "tags": [
+      "特征反应",
+      "电解"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "电解水 H₂/O₂"
+        },
+        {
+          "id": "n2",
+          "label": "熔融Al₂O₃ Al/O₂"
+        },
+        {
+          "id": "n3",
+          "label": "NaCl溶液 NaOH/Cl₂/H₂"
+        }
+      ],
+      "edges": [
+        "n1>n2>水溶液与熔融盐不同"
+      ],
+      "equations": [
+        "2H₂O → 2H₂↑ + O₂↑",
+        "2Al₂O₃（熔融）→ 4Al + 3O₂↑",
+        "2NaCl + 2H₂O → 2NaOH + H₂↑ + Cl₂↑"
+      ],
+      "reactionIds": [
+        "water-electrolysis"
+      ]
+    }
+  },
+  {
+    "id": "k05-s14",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征10：铝热反应",
+    "summary": "铝与金属氧化物在高温下反应生成对应金属和Al₂O₃，并放出大量热。",
+    "source": {
+      "page": 5,
+      "excerpt": "铝热反应：Al+金属氧化物 高温→金属+Al2O3"
+    },
+    "tags": [
+      "特征反应",
+      "铝热反应",
+      "置换"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Al"
+        },
+        {
+          "id": "n2",
+          "label": "金属氧化物"
+        },
+        {
+          "id": "n3",
+          "label": "金属"
+        },
+        {
+          "id": "n4",
+          "label": "Al₂O₃"
+        }
+      ],
+      "edges": [
+        "n1>n2>高温",
+        "n2>n3>置换出金属",
+        "n1>n4>生成氧化铝"
+      ],
+      "equations": [
+        "2Al + Fe₂O₃ 高温→ 2Fe + Al₂O₃"
+      ],
+      "reactionIds": [
+        "al-fe2o3-thermite"
+      ]
+    }
+  },
+  {
+    "id": "k05-s15",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征11：铝三角转化",
+    "summary": "Al³⁺与OH⁻生成Al(OH)₃↓，Al(OH)₃与强碱生成AlO₂⁻和水；AlO₂⁻与少量酸生成Al(OH)₃↓，Al(OH)₃与强酸生成Al³⁺。原文排版已规范。",
+    "source": {
+      "page": 5,
+      "excerpt": "Al3+ ⇌ Al(OH)3 ⇌ AlO2-"
+    },
+    "tags": [
+      "特征反应",
+      "铝三角",
+      "两性"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Al³⁺"
+        },
+        {
+          "id": "n2",
+          "label": "Al(OH)₃"
+        },
+        {
+          "id": "n3",
+          "label": "AlO₂⁻"
+        }
+      ],
+      "edges": [
+        "n1>n2>加OH⁻",
+        "n2>n3>加强碱",
+        "n3>n2>加少量H⁺",
+        "n2>n1>加强酸"
+      ],
+      "equations": [
+        "Al³⁺ + 3OH⁻ → Al(OH)₃↓",
+        "Al(OH)₃ + OH⁻ → AlO₂⁻ + 2H₂O",
+        "AlO₂⁻ + H⁺ + H₂O → Al(OH)₃↓",
+        "Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O"
+      ]
+    }
+  },
+  {
+    "id": "k05-s16",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征12：归中反应",
+    "summary": "归中反应是同一种元素的不同价态反应后生成中间价态。例：2H₂S+SO₂→3S+2H₂O；4NH₃+6NO在催化剂作用下→4N₂+6H₂O。",
+    "source": {
+      "page": 5,
+      "excerpt": "归中反应：2H2S+SO2=3S+2H2O；4NH3+6NO 催化剂→4N2+6H2O"
+    },
+    "tags": [
+      "特征反应",
+      "归中",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "H₂S中S -2"
+        },
+        {
+          "id": "n2",
+          "label": "SO₂中S +4"
+        },
+        {
+          "id": "n3",
+          "label": "S 0"
+        },
+        {
+          "id": "n4",
+          "label": "NH₃中N -3"
+        },
+        {
+          "id": "n5",
+          "label": "NO中N +2"
+        },
+        {
+          "id": "n6",
+          "label": "N₂ 0"
+        }
+      ],
+      "edges": [
+        "n1>n3>归中",
+        "n2>n3>归中",
+        "n4>n6>归中",
+        "n5>n6>归中"
+      ],
+      "equations": [
+        "2H₂S + SO₂ → 3S + 2H₂O",
+        "4NH₃ + 6NO → 4N₂ + 6H₂O（催化剂）"
+      ]
+    }
+  },
+  {
+    "id": "k05-s17",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征13：金属置换金属",
+    "summary": "金属与盐可发生金属置换金属的反应；铝热反应也属于置换反应。判断时结合金属活动性。",
+    "source": {
+      "page": 5,
+      "excerpt": "置换反应：（1）金属→金属：金属+盐→金属+盐；铝热反应"
+    },
+    "tags": [
+      "特征反应",
+      "置换",
+      "金属"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "较活泼金属"
+        },
+        {
+          "id": "n2",
+          "label": "盐"
+        },
+        {
+          "id": "n3",
+          "label": "较不活泼金属"
+        },
+        {
+          "id": "n4",
+          "label": "新盐"
+        }
+      ],
+      "edges": [
+        "n1>n2>置换",
+        "n2>n3>析出金属"
+      ],
+      "equations": [
+        "Fe + CuSO₄ → FeSO₄ + Cu"
+      ],
+      "reactionIds": [
+        "fe-cuso4"
+      ]
+    }
+  },
+  {
+    "id": "k05-s18",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征13：金属置换非金属",
+    "summary": "活泼金属Na、Mg、Fe与酸或水反应可放出H₂；Mg在CO₂中燃烧置换出C：2Mg+CO₂→2MgO+C。",
+    "source": {
+      "page": 5,
+      "excerpt": "（2）金属→非金属：活泼金属（Na、Mg、Fe）+H+或H2O→H2↑；2Mg+CO2 点燃→2MgO+C"
+    },
+    "tags": [
+      "特征反应",
+      "置换",
+      "金属"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "金属+酸/水 H₂↑"
+        },
+        {
+          "id": "n2",
+          "label": "Mg+CO₂ MgO+C"
+        }
+      ],
+      "edges": [
+        "n1>n2>非金属产物不同"
+      ]
+    }
+  },
+  {
+    "id": "k05-s19",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征13：非金属置换非金属",
+    "summary": "F₂与水生成O₂；C与SiO₂高温反应生成Si和CO；C与水蒸气高温反应生成CO和H₂；Cl₂（Br₂、I₂）与H₂S反应生成S和相应卤化氢。",
+    "source": {
+      "page": 5,
+      "excerpt": "（3）非金属→非金属：2F2+2H2O=4HF+O2↑；2C+SiO2 高温→Si+2CO；C+H2O 高温→CO+H2；Cl2（Br2、I2）+H2S=S+2HCl（HBr、HI）"
+    },
+    "tags": [
+      "特征反应",
+      "置换",
+      "非金属"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "F₂+H₂O O₂"
+        },
+        {
+          "id": "n2",
+          "label": "C+SiO₂ Si"
+        },
+        {
+          "id": "n3",
+          "label": "C+H₂O H₂"
+        },
+        {
+          "id": "n4",
+          "label": "Cl₂+H₂S S"
+        }
+      ],
+      "edges": [
+        "n1>n2>均生成新非金属单质"
+      ]
+    }
+  },
+  {
+    "id": "k05-s20",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征13：非金属置换金属",
+    "summary": "H₂或C在高温下还原金属氧化物，生成金属和H₂O或CO₂。",
+    "source": {
+      "page": 5,
+      "excerpt": "（4）非金属→金属：H2+金属氧化物 高温→金属+H2O；C+金属氧化物 高温→金属+CO2"
+    },
+    "tags": [
+      "特征反应",
+      "置换",
+      "还原"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "H₂/C"
+        },
+        {
+          "id": "n2",
+          "label": "金属氧化物"
+        },
+        {
+          "id": "n3",
+          "label": "金属"
+        },
+        {
+          "id": "n4",
+          "label": "H₂O/CO₂"
+        }
+      ],
+      "edges": [
+        "n1>n2>高温还原",
+        "n2>n3>得到金属"
+      ],
+      "equations": [
+        "H₂ + CuO → Cu + H₂O",
+        "C + 2CuO → 2Cu + CO₂↑"
+      ],
+      "reactionIds": [
+        "h2-cuo-reduction",
+        "carbon-cuo"
+      ]
+    }
+  },
+  {
+    "id": "k05-s21",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特殊类型14：化合物+单质→化合物+化合物",
+    "summary": "Cl₂+H₂O、H₂S+O₂、NH₃+O₂、CH₄+O₂、Cl₂+FeBr₂等可表现为反应物为化合物和单质、生成物为两种化合物。原文排版已规范。",
+    "source": {
+      "page": 5,
+      "excerpt": "化合物+单质→化合物+化合物，如：Cl2+H2O、H2S+O2、NH3+O2、CH4+O2、Cl2+FeBr2"
+    },
+    "tags": [
+      "特征反应",
+      "反应类型"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Cl₂+H₂O"
+        },
+        {
+          "id": "n2",
+          "label": "H₂S+O₂"
+        },
+        {
+          "id": "n3",
+          "label": "NH₃+O₂"
+        },
+        {
+          "id": "n4",
+          "label": "CH₄+O₂"
+        },
+        {
+          "id": "n5",
+          "label": "Cl₂+FeBr₂"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k05-s22",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特殊类型14：化合物+化合物→化合物+单质",
+    "summary": "NH₃+NO、H₂S+SO₂、Na₂O₂+H₂O、NaH+H₂O、Na₂O₂+CO₂、CO+H₂O等可生成单质。原文将“CO+H₂”校正为CO+H₂O。原文排版已规范。",
+    "source": {
+      "page": 5,
+      "excerpt": "化合物+化合物→化合物+单质：NH3+NO、H2S+SO2、Na2O2+H2O、NaH+H2O、Na2O2+CO2、CO+H2O"
+    },
+    "tags": [
+      "特征反应",
+      "反应类型"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "NH₃+NO N₂"
+        },
+        {
+          "id": "n2",
+          "label": "H₂S+SO₂ S"
+        },
+        {
+          "id": "n3",
+          "label": "Na₂O₂+H₂O O₂"
+        },
+        {
+          "id": "n4",
+          "label": "Na₂O₂+CO₂ O₂"
+        },
+        {
+          "id": "n5",
+          "label": "CO+H₂O H₂"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k05-s23",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特殊类型14：化合物+单质→化合物",
+    "summary": "PCl₃+Cl₂、Na₂SO₃+O₂、FeCl₃+Fe、FeCl₂+Cl₂、CO+O₂、Na₂O+O₂等属于化合物与单质生成化合物的反应。其中FeCl₃+Fe需配平为2FeCl₃+Fe→3FeCl₂。原文排版已规范。",
+    "source": {
+      "page": 5,
+      "excerpt": "化合物+单质→化合物：PCl3+Cl2、Na2SO3+O2、FeCl3+Fe、FeCl2+Cl2、CO+O2、Na2O+O2"
+    },
+    "tags": [
+      "特征反应",
+      "反应类型"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "PCl₃+Cl₂"
+        },
+        {
+          "id": "n2",
+          "label": "Na₂SO₃+O₂"
+        },
+        {
+          "id": "n3",
+          "label": "2FeCl₃+Fe"
+        },
+        {
+          "id": "n4",
+          "label": "FeCl₂+Cl₂"
+        },
+        {
+          "id": "n5",
+          "label": "CO+O₂"
+        },
+        {
+          "id": "n6",
+          "label": "Na₂O+O₂"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k05-s24",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "三角转化14：氯三角",
+    "summary": "氯三角以Cl₂、HCl、HClO三种含氯物质相互联系，体现氯元素价态和氧化还原、水解等转化。",
+    "source": {
+      "page": 5,
+      "excerpt": "Cl2⇌HCl⇌HClO"
+    },
+    "tags": [
+      "特征反应",
+      "三角转化"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Cl₂"
+        },
+        {
+          "id": "n2",
+          "label": "HCl"
+        },
+        {
+          "id": "n3",
+          "label": "HClO"
+        }
+      ],
+      "edges": [
+        "n1>n2>与H₂反应",
+        "n2>n3>氧化",
+        "n3>n1>分解或氧化"
+      ]
+    }
+  },
+  {
+    "id": "k05-s25",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "三角转化14：硫网络",
+    "summary": "硫网络涉及S、H₂S、SO₂、SO₃、H₂SO₄，核心是硫元素不同价态之间的转化：S与H₂S、SO₂互转，SO₂继续氧化为SO₃，再与水生成H₂SO₄。",
+    "source": {
+      "page": 5,
+      "excerpt": "S⇌H2S、S⇌SO2⇌SO3⇌H2SO4"
+    },
+    "tags": [
+      "特征反应",
+      "三角转化"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "S/H₂S"
+        },
+        {
+          "id": "n2",
+          "label": "SO₂"
+        },
+        {
+          "id": "n3",
+          "label": "SO₃"
+        },
+        {
+          "id": "n4",
+          "label": "H₂SO₄"
+        }
+      ],
+      "edges": [
+        "n1>n2>燃烧或还原",
+        "n2>n3>催化氧化",
+        "n3>n4>与水反应"
+      ],
+      "equations": [
+        "2SO₂ + O₂ ⇌ 2SO₃"
+      ],
+      "reactionIds": [
+        "so2-oxidation"
+      ]
+    }
+  },
+  {
+    "id": "k05-s26",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "三角转化14：氮网络",
+    "summary": "氮网络为N₂、NH₃、NO、NO₂、HNO₃：N₂可与H₂合成NH₃，也可在放电条件下生成NO；NO氧化为NO₂，NO₂与水生成HNO₃。",
+    "source": {
+      "page": 5,
+      "excerpt": "N2⇌NH3、N2⇌NO⇌NO2⇌HNO3"
+    },
+    "tags": [
+      "特征反应",
+      "三角转化"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "N₂"
+        },
+        {
+          "id": "n2",
+          "label": "NH₃"
+        },
+        {
+          "id": "n3",
+          "label": "NO"
+        },
+        {
+          "id": "n4",
+          "label": "NO₂"
+        },
+        {
+          "id": "n5",
+          "label": "HNO₃"
+        }
+      ],
+      "edges": [
+        "n1>n2>合成氨",
+        "n1>n3>放电",
+        "n3>n4>氧化",
+        "n4>n5>与水反应"
+      ],
+      "equations": [
+        "N₂ + 3H₂ ⇌ 2NH₃",
+        "2NO + O₂ → 2NO₂"
+      ],
+      "reactionIds": [
+        "haber-process",
+        "no-oxidation"
+      ]
+    }
+  },
+  {
+    "id": "k05-s27",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "三角转化14：碳三角",
+    "summary": "碳三角为C、CO、CO₂：C不完全燃烧生成CO，CO继续燃烧生成CO₂；CO₂在高温下可被C还原为CO。",
+    "source": {
+      "page": 5,
+      "excerpt": "C⇌CO⇌CO2"
+    },
+    "tags": [
+      "特征反应",
+      "三角转化"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "C"
+        },
+        {
+          "id": "n2",
+          "label": "CO"
+        },
+        {
+          "id": "n3",
+          "label": "CO₂"
+        }
+      ],
+      "edges": [
+        "n1>n2>氧气不足",
+        "n2>n3>继续燃烧",
+        "n3>n2>高温下被C还原"
+      ],
+      "equations": [
+        "C + O₂ → CO₂",
+        "2C + O₂ → 2CO",
+        "C + CO₂ → 2CO"
+      ],
+      "reactionIds": [
+        "c-o2-combustion"
+      ]
+    }
+  },
+  {
+    "id": "k05-s28",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "三角转化14：钠三角",
+    "summary": "钠三角为Na、Na₂O₂、NaOH：Na氧化生成Na₂O₂，Na₂O₂与水生成NaOH和O₂，NaOH又联系钠与水的反应。原文排版已规范。",
+    "source": {
+      "page": 5,
+      "excerpt": "Na⇌Na2O2⇌NaOH"
+    },
+    "tags": [
+      "特征反应",
+      "三角转化"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Na"
+        },
+        {
+          "id": "n2",
+          "label": "Na₂O₂"
+        },
+        {
+          "id": "n3",
+          "label": "NaOH"
+        }
+      ],
+      "edges": [
+        "n1>n2>氧化",
+        "n2>n3>与水反应",
+        "n3>n1>联系Na与H₂O"
+      ],
+      "equations": [
+        "2Na + O₂ → Na₂O₂",
+        "2Na₂O₂ + 2H₂O → 4NaOH + O₂↑"
+      ]
+    }
+  },
+  {
+    "id": "k05-s29",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "三角转化14：碳酸氢盐三角",
+    "summary": "钠的碳酸盐与碳酸氢盐相互转化：NaOH通入适量CO₂生成Na₂CO₃，继续通入过量CO₂生成NaHCO₃；NaHCO₃受热又可生成Na₂CO₃。",
+    "source": {
+      "page": 5,
+      "excerpt": "NaOH⇌Na2CO3⇌NaHCO3"
+    },
+    "tags": [
+      "特征反应",
+      "三角转化"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "NaOH"
+        },
+        {
+          "id": "n2",
+          "label": "Na₂CO₃"
+        },
+        {
+          "id": "n3",
+          "label": "NaHCO₃"
+        }
+      ],
+      "edges": [
+        "n1>n2>通入适量CO₂",
+        "n2>n3>继续通CO₂",
+        "n3>n2>受热分解"
+      ],
+      "equations": [
+        "2NaOH + CO₂ → Na₂CO₃ + H₂O",
+        "Na₂CO₃ + CO₂ + H₂O → 2NaHCO₃",
+        "2NaHCO₃ → Na₂CO₃ + CO₂↑ + H₂O"
+      ],
+      "reactionIds": [
+        "nahco3-decomposition"
+      ]
+    }
+  },
+  {
+    "id": "k05-s30",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "三角转化14：铝四角网络",
+    "summary": "铝网络为Al、Al³⁺、Al(OH)₃、AlO₂⁻，既联系铝与酸、碱的反应，也联系Al³⁺和AlO₂⁻的双水解。",
+    "source": {
+      "page": 5,
+      "excerpt": "Al⇌Al3+⇌Al(OH)3⇌AlO2-"
+    },
+    "tags": [
+      "特征反应",
+      "三角转化"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Al/Al³⁺"
+        },
+        {
+          "id": "n2",
+          "label": "Al(OH)₃"
+        },
+        {
+          "id": "n3",
+          "label": "AlO₂⁻"
+        }
+      ],
+      "edges": [
+        "n1>n2>酸碱调节",
+        "n2>n3>强碱溶解",
+        "n3>n2>酸化"
+      ]
+    }
+  },
+  {
+    "id": "k05-s31",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "三角转化14：铁三角",
+    "summary": "铁三角为Fe、Fe²⁺、Fe³⁺：Fe被弱氧化剂氧化为Fe²⁺，被强氧化剂氧化为Fe³⁺；Fe³⁺又可被Fe等还原为Fe²⁺。",
+    "source": {
+      "page": 5,
+      "excerpt": "Fe⇌Fe2+⇌Fe3+"
+    },
+    "tags": [
+      "特征反应",
+      "三角转化"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Fe"
+        },
+        {
+          "id": "n2",
+          "label": "Fe²⁺"
+        },
+        {
+          "id": "n3",
+          "label": "Fe³⁺"
+        }
+      ],
+      "edges": [
+        "n1>n2>Fe→Fe²⁺",
+        "n2>n3>Fe²⁺→Fe³⁺",
+        "n3>n2>Fe³⁺→Fe²⁺"
+      ]
+    }
+  },
+  {
+    "id": "k05-s32",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征15：铵盐受热产生多种气体",
+    "summary": "NH₄HCO₃[(NH₄)₂CO₃]受热生成NH₃、CO₂和H₂O；NH₄HSO₃[(NH₄)₂SO₃]生成NH₃、SO₂和H₂O；NH₄HS[(NH₄)₂S]生成NH₃和H₂S。原文排版已规范。",
+    "source": {
+      "page": 6,
+      "excerpt": "（1）铵盐：NH4HCO3→NH3↑+CO2↑+H2O；NH4HSO3→NH3↑+SO2↑+H2O；NH4HS→NH3↑+H2S↑"
+    },
+    "tags": [
+      "特征反应",
+      "热分解",
+      "铵盐"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "碳酸氢铵"
+        },
+        {
+          "id": "n2",
+          "label": "亚硫酸氢铵"
+        },
+        {
+          "id": "n3",
+          "label": "硫氢化铵"
+        },
+        {
+          "id": "n4",
+          "label": "NH₃↑"
+        },
+        {
+          "id": "n5",
+          "label": "CO₂/SO₂/H₂S↑"
+        },
+        {
+          "id": "n6",
+          "label": "H₂O"
+        }
+      ],
+      "edges": [
+        "n1>n4>均放出氨",
+        "n1>n5>不同阴离子气体不同"
+      ],
+      "equations": [
+        "NH₄HCO₃ → NH₃↑ + CO₂↑ + H₂O",
+        "NH₄HSO₃ → NH₃↑ + SO₂↑ + H₂O",
+        "NH₄HS → NH₃↑ + H₂S↑"
+      ],
+      "reactionIds": [
+        "nahco3-decomposition"
+      ]
+    }
+  },
+  {
+    "id": "k05-s33",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征15：硝酸盐受热产生多种气体",
+    "summary": "2Cu(NO₃)₂受热→2CuO+4NO₂↑+O₂↑；2AgNO₃受热→2Ag+2NO₂↑+O₂↑。",
+    "source": {
+      "page": 6,
+      "excerpt": "（2）硝酸盐：2Cu(NO3)2→2CuO+4NO2↑+O2↑；2AgNO3→2Ag+2NO2↑+O2↑"
+    },
+    "tags": [
+      "特征反应",
+      "热分解",
+      "硝酸盐"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Cu(NO₃)₂"
+        },
+        {
+          "id": "n2",
+          "label": "AgNO₃"
+        },
+        {
+          "id": "n3",
+          "label": "CuO"
+        },
+        {
+          "id": "n4",
+          "label": "Ag"
+        },
+        {
+          "id": "n5",
+          "label": "NO₂↑"
+        },
+        {
+          "id": "n6",
+          "label": "O₂↑"
+        }
+      ],
+      "edges": [
+        "n1>n3>生成固体氧化物",
+        "n2>n4>生成金属",
+        "n1>n5>气体",
+        "n2>n6>气体"
+      ],
+      "equations": [
+        "2Cu(NO₃)₂ → 2CuO + 4NO₂↑ + O₂↑",
+        "2AgNO₃ → 2Ag + 2NO₂↑ + O₂↑"
+      ]
+    }
+  },
+  {
+    "id": "k05-s34",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征16：连续氧化再与水反应",
+    "summary": "A经O₂、O₂、H₂O依次转化为D（酸或碱）：NH₃→NO→NO₂→HNO₃；H₂S→SO₂→SO₃→H₂SO₄；C→CO→CO₂→H₂CO₃；Na→Na₂O→Na₂O₂→NaOH。原文排版已规范。",
+    "source": {
+      "page": 6,
+      "excerpt": "A →O2 B →O2 C →H2O D（酸或碱）：NH3→NO→NO2→HNO3；H2S→SO2→SO3→H2SO4；C→CO→CO2→H2CO3；Na→Na2O→Na2O2→NaOH"
+    },
+    "tags": [
+      "特征反应",
+      "网络",
+      "连续氧化"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "A"
+        },
+        {
+          "id": "n2",
+          "label": "B"
+        },
+        {
+          "id": "n3",
+          "label": "C"
+        },
+        {
+          "id": "n4",
+          "label": "D 酸或碱"
+        }
+      ],
+      "edges": [
+        "n1>n2>O₂氧化",
+        "n2>n3>O₂氧化",
+        "n3>n4>H₂O反应"
+      ],
+      "reactionIds": [
+        "nh3-catalytic-oxidation",
+        "no-oxidation"
+      ]
+    }
+  },
+  {
+    "id": "k05-s35",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征16：弱酸铵盐与强酸、强碱反应",
+    "summary": "弱酸的铵盐[(NH₄)₂CO₃/NH₄HCO₃、(NH₄)₂S/NH₄HS、(NH₄)₂SO₃/NH₄HSO₃]与强酸生成相应气体B，与强碱共热生成气体C（NH₃）。原文排版已规范。",
+    "source": {
+      "page": 6,
+      "excerpt": "A为弱酸的铵盐：(NH4)2CO3或NH4HCO3；(NH4)2S或NH4HS；(NH4)2SO3或NH4HSO3；A 强酸→气体B；A 强碱→气体C"
+    },
+    "tags": [
+      "特征反应",
+      "铵盐",
+      "气体"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "弱酸铵盐A"
+        },
+        {
+          "id": "n2",
+          "label": "强酸"
+        },
+        {
+          "id": "n3",
+          "label": "气体B CO₂/H₂S/SO₂"
+        },
+        {
+          "id": "n4",
+          "label": "强碱加热"
+        },
+        {
+          "id": "n5",
+          "label": "气体C NH₃"
+        }
+      ],
+      "edges": [
+        "n1>n2>酸化",
+        "n2>n3>阴离子对应气体",
+        "n1>n4>碱化加热",
+        "n4>n5>放出氨"
+      ]
+    }
+  },
+  {
+    "id": "k05-s36",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征16：框图常用催化反应",
+    "summary": "2KClO₃在MnO₂催化加热下→2KCl+3O₂↑；2H₂O₂在MnO₂催化下→2H₂O+O₂↑；2SO₂+O₂在催化剂加热下→2SO₃；4NH₃+5O₂催化氧化→4NO+6H₂O；N₂+3H₂在催化剂加热下→2NH₃。",
+    "source": {
+      "page": 6,
+      "excerpt": "无机框图中常用到催化剂的反应：2KClO3→2KCl+3O2↑；2H2O2→2H2O+O2↑；2SO2+O2→2SO3；4NH3+5O2→4NO+6H2O；N2+3H2→2NH3"
+    },
+    "tags": [
+      "特征反应",
+      "催化",
+      "框图"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "KClO₃分解"
+        },
+        {
+          "id": "n2",
+          "label": "H₂O₂分解"
+        },
+        {
+          "id": "n3",
+          "label": "SO₂氧化"
+        },
+        {
+          "id": "n4",
+          "label": "NH₃氧化"
+        },
+        {
+          "id": "n5",
+          "label": "合成氨"
+        }
+      ],
+      "edges": [
+        "n1>n2>MnO₂催化",
+        "n3>n4>气体参与氧化"
+      ],
+      "equations": [
+        "2KClO₃ → 2KCl + 3O₂↑",
+        "2H₂O₂ → 2H₂O + O₂↑",
+        "2SO₂ + O₂ ⇌ 2SO₃",
+        "4NH₃ + 5O₂ → 4NO + 6H₂O",
+        "N₂ + 3H₂ ⇌ 2NH₃"
+      ],
+      "reactionIds": [
+        "kclo3-decomposition",
+        "h2o2-decomposition",
+        "so2-oxidation",
+        "nh3-catalytic-oxidation",
+        "haber-process"
+      ]
+    }
+  },
+  {
+    "id": "k05-s37",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征17：一种物质受热分解",
+    "summary": "热分解典型特征是一种物质加热生成两种或三种物质。不溶性酸和碱受热分解为相应酸性氧化物或碱性氧化物和水，例H₄SiO₄、Mg(OH)₂、Al(OH)₃、Cu(OH)₂、Fe(OH)₃；不溶性碳酸盐如CaCO₃、MgCO₃分解为氧化物和CO₂。",
+    "source": {
+      "page": 6,
+      "excerpt": "热分解反应：典型的特征是一种物质加热（1变2或1变3）。不溶性酸和碱受热分解……H4SiO4；Mg(OH)2，Al(OH)3，Cu(OH)2，Fe(OH)3；不溶性碳酸盐……CaCO3，MgCO3"
+    },
+    "tags": [
+      "特征反应",
+      "热分解",
+      "规律"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "一种反应物"
+        },
+        {
+          "id": "n2",
+          "label": "加热"
+        },
+        {
+          "id": "n3",
+          "label": "两种或三种产物"
+        }
+      ],
+      "edges": [
+        "n1>n2>加热",
+        "n2>n3>1变2或1变3"
+      ],
+      "equations": [
+        "H₄SiO₄ → SiO₂ + 2H₂O",
+        "Mg(OH)₂ → MgO + H₂O",
+        "CaCO₃ → CaO + CO₂↑"
+      ],
+      "reactionIds": [
+        "caco3-calcination"
+      ]
+    }
+  },
+  {
+    "id": "k05-s38",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征17：盐和硝酸盐的热分解",
+    "summary": "NaNO₃、KNO₃、KClO₃受热分解可生成单质气体；盐的热稳定性例子包括NH₄HCO₃、MgCl₂·6H₂O、AlCl₃·6H₂O；硝酸盐包括Mg(NO₃)₂、Cu(NO₃)₂、AgNO₃；还有KMnO₄、FeSO₄、NH₄I、NH₄HS等。H₂O₂在低浓度时分解与催化剂关系大，高温也促使其分解。",
+    "source": {
+      "page": 6,
+      "excerpt": "NaNO3，KNO3，KClO3受热分解；NH4HCO3，MgCl2·6H2O，AlCl3·6H2O；Mg(NO3)2，Cu(NO3)2，AgNO3；KMnO4、FeSO4；NH4I，NH4HS；H2O2……"
+    },
+    "tags": [
+      "特征反应",
+      "热分解",
+      "盐"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "NaNO₃/KNO₃"
+        },
+        {
+          "id": "n2",
+          "label": "KClO₃"
+        },
+        {
+          "id": "n3",
+          "label": "结晶氯化物"
+        },
+        {
+          "id": "n4",
+          "label": "Cu/Ag硝酸盐"
+        },
+        {
+          "id": "n5",
+          "label": "KMnO₄/FeSO₄"
+        },
+        {
+          "id": "n6",
+          "label": "NH₄I/NH₄HS"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k05-s39",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征17：铵盐受热方程",
+    "summary": "铵盐受热的典型产物有NH₄Cl→NH₃↑+HCl↑、(NH₄)₂SO₄→2NH₃↑+SO₃↑+H₂O、NH₄NO₃→N₂O↑+2H₂O；PDF还列(NH₄)₃PO₄→3NH₃↑+H₃PO₄。原文排版已规范。",
+    "source": {
+      "page": 6,
+      "excerpt": "(NH4)Cl→NH3↑+HCl↑；(NH4)2SO4→2NH3↑+SO3↑+H2O；(NH4)3PO4→3NH3↑+H3PO4；NH4NO3→N2O↑+2H2O"
+    },
+    "tags": [
+      "特征反应",
+      "加热",
+      "铵盐"
+    ],
+    "visual": {
+      "type": "reaction",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "铵盐"
+        },
+        {
+          "id": "n2",
+          "label": "加热"
+        },
+        {
+          "id": "n3",
+          "label": "气体产物"
+        },
+        {
+          "id": "n4",
+          "label": "另一产物"
+        }
+      ],
+      "edges": [
+        "n1>n2>加热",
+        "n2>n3>气体",
+        "n2>n4>另一产物"
+      ],
+      "equations": [
+        "NH₄Cl → NH₃↑ + HCl↑",
+        "(NH₄)₂SO₄ → 2NH₃↑ + SO₃↑ + H₂O",
+        "NH₄NO₃ → N₂O↑ + 2H₂O"
+      ]
+    }
+  },
+  {
+    "id": "k05-s40",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征17：两种物质加热反应",
+    "summary": "强酸与强碱可发生中和；固体与固体加热的例子有Al与不活泼金属氧化物、SiO₂与C、SiO₂与CaCO₃/Na₂CO₃、C还原金属氧化物；固体与气体有C与水蒸气、Fe与水蒸气；气体与气体有CO与水蒸气；还有SiO₂与CaO、C与CO₂等。水蒸气属于气态，原文将其归入“固+液”“气+液”有误，已改为“固+气”“气+气”。此外，电解熔融Al₂O₃制备Al，电解熔融NaCl制备Na。",
+    "source": {
+      "page": 7,
+      "excerpt": "A＋B→C＋D：固体和固体反应：Al和不活泼的金属氧化物；SiO2和C；SiO2和碳酸钙以及碳酸钠；C还原金属氧化物。固体和液体反应：C和水蒸气、Fe和水蒸气。气体和液体：CO和水蒸气"
+    },
+    "tags": [
+      "特征反应",
+      "加热",
+      "反应物状态"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "固+固 铝热/SiO₂+C"
+        },
+        {
+          "id": "n2",
+          "label": "固+气 C/Fe+水蒸气"
+        },
+        {
+          "id": "n3",
+          "label": "气+气 CO+水蒸气"
+        },
+        {
+          "id": "n4",
+          "label": "固+气 C+CO₂"
+        }
+      ],
+      "edges": [
+        "n1>n2>状态组合不同"
+      ],
+      "equations": [
+        "SiO₂ + CaCO₃ → CaSiO₃ + CO₂↑",
+        "3Fe + 4H₂O(g) → Fe₃O₄ + 4H₂↑",
+        "2Al₂O₃（熔融）→ 4Al + 3O₂↑",
+        "2NaCl（熔融）→ 2Na + Cl₂↑"
+      ],
+      "reactionIds": [
+        "fe-steam"
+      ]
+    }
+  },
+  {
+    "id": "k05-s41",
+    "chapter": 5,
+    "chapterTitle": "五、无机反应中的特征反应",
+    "title": "特征17：多种物质加热反应",
+    "summary": "C+D+E类包括浓盐酸与MnO₂加热制Cl₂、浓硫酸与C/Cu/Fe反应、浓硝酸与C反应，以及实验室制氨气。原文“浓烟酸”已规范为“浓盐酸”。原文排版已规范。",
+    "source": {
+      "page": 7,
+      "excerpt": "C＋D＋E：浓盐酸和MnO2反应制备氯气；浓硫酸和C、Cu、Fe反应；浓硝酸和C反应；实验室制备氨气"
+    },
+    "tags": [
+      "特征反应",
+      "加热",
+      "气体制备"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "MnO₂+浓HCl Cl₂"
+        },
+        {
+          "id": "n2",
+          "label": "浓H₂SO₄+C/Cu/Fe"
+        },
+        {
+          "id": "n3",
+          "label": "浓HNO₃+C"
+        },
+        {
+          "id": "n4",
+          "label": "实验室制NH₃"
+        }
+      ],
+      "edges": [
+        "n1>n2>反应物数目多"
+      ],
+      "equations": [
+        "MnO₂ + 4HCl(浓) → MnCl₂ + Cl₂↑ + 2H₂O"
+      ],
+      "reactionIds": [
+        "cu-conc-h2so4"
+      ]
+    }
+  },
+  {
+    "id": "k06-s01",
+    "chapter": 6,
+    "chapterTitle": "六、常见的重要氧化剂、还原剂",
+    "title": "氧化剂：非金属单质",
+    "summary": "活泼非金属单质X₂、O₂，以及某些非金属单质S可作氧化剂；具体作用取决于反应对象和条件。",
+    "source": {
+      "page": 7,
+      "excerpt": "氧化剂：活泼非金属单质：X2、O2；某些非金属单质：S"
+    },
+    "tags": [
+      "氧化剂",
+      "还原剂"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "X₂"
+        },
+        {
+          "id": "n2",
+          "label": "O₂"
+        },
+        {
+          "id": "n3",
+          "label": "S"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k06-s02",
+    "chapter": 6,
+    "chapterTitle": "六、常见的重要氧化剂、还原剂",
+    "title": "氧化剂：金属离子",
+    "summary": "高价金属离子Fe³⁺、Sn⁴⁺可作氧化剂；较不活泼金属离子Cu²⁺、Ag⁺也可在置换等反应中作氧化剂。",
+    "source": {
+      "page": 7,
+      "excerpt": "高价金属离子：Fe3+、Sn4+；不活泼金属离子：Cu2+、Ag+"
+    },
+    "tags": [
+      "氧化剂",
+      "还原剂"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Fe³⁺/Sn⁴⁺"
+        },
+        {
+          "id": "n2",
+          "label": "Cu²⁺/Ag⁺"
+        },
+        {
+          "id": "n3",
+          "label": "被还原"
+        }
+      ],
+      "edges": [
+        "n1>n3>得电子",
+        "n2>n3>得电子"
+      ]
+    }
+  },
+  {
+    "id": "k06-s03",
+    "chapter": 6,
+    "chapterTitle": "六、常见的重要氧化剂、还原剂",
+    "title": "氧化剂：含氧化合物",
+    "summary": "常见氧化剂有NO₂、N₂O₅、MnO₂、Na₂O₂、H₂O₂、HClO、HNO₃、浓H₂SO₄、NaClO、Ca(ClO)₂、KClO₃、KMnO₄和王水。",
+    "source": {
+      "page": 7,
+      "excerpt": "含氧化合物：NO2、N2O5、MnO2、Na2O2、H2O2、HClO、HNO3、浓H2SO4、NaClO、Ca(ClO)2、KClO3、KMnO4、王水"
+    },
+    "tags": [
+      "氧化剂",
+      "还原剂"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "氮氧化物"
+        },
+        {
+          "id": "n2",
+          "label": "锰氧化物"
+        },
+        {
+          "id": "n3",
+          "label": "过氧化物"
+        },
+        {
+          "id": "n4",
+          "label": "卤素含氧酸/盐"
+        },
+        {
+          "id": "n5",
+          "label": "硝酸/浓硫酸"
+        },
+        {
+          "id": "n6",
+          "label": "高锰酸盐"
+        },
+        {
+          "id": "n7",
+          "label": "王水"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k06-s04",
+    "chapter": 6,
+    "chapterTitle": "六、常见的重要氧化剂、还原剂",
+    "title": "还原剂：金属、非金属和低价离子",
+    "summary": "活泼金属Na、Mg、Al、Zn、Fe，某些非金属C、H₂、S，以及低价金属离子Fe²⁺、Sn²⁺可作还原剂。",
+    "source": {
+      "page": 7,
+      "excerpt": "还原剂：活泼金属单质Na、Mg、Al、Zn、Fe；某些非金属单质C、H2、S；低价金属离子Fe2+、Sn2+"
+    },
+    "tags": [
+      "氧化剂",
+      "还原剂"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "活泼金属"
+        },
+        {
+          "id": "n2",
+          "label": "C/H₂/S"
+        },
+        {
+          "id": "n3",
+          "label": "Fe²⁺/Sn²⁺"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k06-s05",
+    "chapter": 6,
+    "chapterTitle": "六、常见的重要氧化剂、还原剂",
+    "title": "还原剂：阴离子和低价含氧物质",
+    "summary": "S²⁻、H₂S、I⁻、HI、NH₃、Cl⁻、HCl、Br⁻、HBr可作还原剂；低价含氧化合物CO、SO₂、H₂SO₃、Na₂SO₃、Na₂S₂O₃、NaNO₂、H₂C₂O₄及含—CHO的醛、甲酸、甲酸盐、甲酸酯、葡萄糖、麦芽糖等也可作还原剂。",
+    "source": {
+      "page": 7,
+      "excerpt": "非金属的阴离子及其化合物：S2-、H2S、I-、HI、NH3、Cl-、HCl、Br-、HBr；低价含氧化合物：CO、SO2、H2SO3、Na2SO3、Na2S2O3、NaNO2、H2C2O4、含-CHO的有机物"
+    },
+    "tags": [
+      "氧化剂",
+      "还原剂"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "硫/卤素阴离子"
+        },
+        {
+          "id": "n2",
+          "label": "NH₃"
+        },
+        {
+          "id": "n3",
+          "label": "CO/SO₂"
+        },
+        {
+          "id": "n4",
+          "label": "亚硫酸盐/硫代硫酸盐"
+        },
+        {
+          "id": "n5",
+          "label": "H₂C₂O₄"
+        },
+        {
+          "id": "n6",
+          "label": "含—CHO有机物"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k06-s06",
+    "chapter": 6,
+    "chapterTitle": "六、常见的重要氧化剂、还原剂",
+    "title": "兼具氧化还原性的物质与常见氧化剂",
+    "summary": "S、SO₃²⁻、HSO₃⁻、H₂SO₃、SO₂、NO₂⁻、Fe²⁺等在一定反应中既可作氧化剂又可作还原剂；含—CHO的醛类通常作还原剂，不应一概列为兼具氧化性。[Ag(NH₃)₂]⁺和新制Cu(OH)₂在银镜反应或醛的氧化中作氧化剂，不是还原剂。原文“8HNO”为排版残片，已不纳入；原文栏目归类错误，已按反应中的作用纠正。",
+    "source": {
+      "page": 7,
+      "excerpt": "既可作氧化剂又可作还原剂的有：S、SO32-、HSO3-、H2SO3、SO2、NO2-、Fe2+等，及含-CHO的有机物；其它：[Ag(NH3)2]+、新制Cu(OH)2"
+    },
+    "tags": [
+      "氧化剂",
+      "还原剂"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "S/SO₂/亚硫酸盐"
+        },
+        {
+          "id": "n2",
+          "label": "NO₂⁻"
+        },
+        {
+          "id": "n3",
+          "label": "Fe²⁺"
+        },
+        {
+          "id": "n4",
+          "label": "醛类：通常作还原剂"
+        },
+        {
+          "id": "n5",
+          "label": "银氨络离子：氧化剂"
+        },
+        {
+          "id": "n6",
+          "label": "新制Cu(OH)₂：氧化剂"
+        }
+      ]
+    }
+  },
+  {
+    "id": "k07-s01",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件1：硝酸浓度影响铜的产物",
+    "summary": "稀硝酸与铜生成NO，浓硝酸与铜生成NO₂。",
+    "source": {
+      "page": 7,
+      "excerpt": "8HNO3(稀)+3Cu=2NO↑+2Cu(NO3)2+4H2O；4HNO3(浓)+Cu=2NO2↑+Cu(NO3)2+2H2O"
+    },
+    "tags": [
+      "反应条件",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "稀HNO₃+Cu NO↑"
+        },
+        {
+          "id": "n2",
+          "label": "浓HNO₃+Cu NO₂↑"
+        }
+      ],
+      "edges": [
+        "n1>n2>浓度改变产物"
+      ],
+      "equations": [
+        "3Cu + 8HNO₃(稀) → 3Cu(NO₃)₂ + 2NO↑ + 4H₂O",
+        "Cu + 4HNO₃(浓) → Cu(NO₃)₂ + 2NO₂↑ + 2H₂O"
+      ],
+      "reactionIds": [
+        "cu-dilute-hno3"
+      ]
+    }
+  },
+  {
+    "id": "k07-s02",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件1：硝酸浓度影响硫的产物",
+    "summary": "S+6HNO₃(浓)→H₂SO₄+6NO₂↑+2H₂O；S+2HNO₃(稀)→H₂SO₄+2NO↑。稀硝酸还原产物为NO，但把硫氧化时产物应为H₂SO₄而非SO₂；原文稀硝酸式生成SO₂有误，已按原子守恒和电子守恒纠正。",
+    "source": {
+      "page": 7,
+      "excerpt": "S+6HNO3(浓)=H2SO4+6NO2↑+2H2O；3S+4HNO3(稀)=3SO2+4NO↑+2H2O"
+    },
+    "tags": [
+      "反应条件",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "浓HNO₃ S→H₂SO₄+NO₂"
+        },
+        {
+          "id": "n2",
+          "label": "稀HNO₃ S→H₂SO₄+NO"
+        }
+      ],
+      "edges": [
+        "n1>n2>氧化产物不同"
+      ],
+      "equations": [
+        "S + 6HNO₃(浓) → H₂SO₄ + 6NO₂↑ + 2H₂O",
+        "S + 2HNO₃(稀) → H₂SO₄ + 2NO↑"
+      ]
+    }
+  },
+  {
+    "id": "k07-s03",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件2：温度影响氯气与氢氧化钠反应",
+    "summary": "Cl₂+2NaOH→NaCl+NaClO+H₂O（冷、稀）；3Cl₂+6NaOH→5NaCl+NaClO₃+3H₂O（热、浓）。原文温度位置错乱，已规范。原文排版已规范。",
+    "source": {
+      "page": 7,
+      "excerpt": "Cl2+2NaOH=NaCl+NaClO+H2O；3Cl2+6NaOH=5NaCl+NaClO3+3H2O；冷、稀；高温"
+    },
+    "tags": [
+      "反应条件",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "冷稀NaOH 生成NaClO"
+        },
+        {
+          "id": "n2",
+          "label": "热浓NaOH 生成NaClO₃"
+        }
+      ],
+      "edges": [
+        "n1>n2>温度改变产物"
+      ],
+      "equations": [
+        "Cl₂ + 2NaOH → NaCl + NaClO + H₂O",
+        "3Cl₂ + 6NaOH → 5NaCl + NaClO₃ + 3H₂O"
+      ]
+    }
+  },
+  {
+    "id": "k07-s04",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件3：酸碱性影响归中反应",
+    "summary": "酸性条件下2S²⁻+SO₃²⁻+6H⁺→3S↓+3H₂O；5Cl⁻+ClO₃⁻+6H⁺→3Cl₂↑+3H₂O。S²⁻与SO₃²⁻、Cl⁻与ClO₃⁻在酸性条件下反应，在碱性条件下可共存。",
+    "source": {
+      "page": 8,
+      "excerpt": "2S2-＋SO32-＋6H+＝3S↓＋3H2O；5Cl-＋ClO3-＋6H+＝3Cl2↑＋3H2O；在酸性条件下均反应而在碱性条件下共存"
+    },
+    "tags": [
+      "反应条件",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "酸性 S²⁻+SO₃²⁻ 生成S"
+        },
+        {
+          "id": "n2",
+          "label": "酸性 Cl⁻+ClO₃⁻ 生成Cl₂"
+        },
+        {
+          "id": "n3",
+          "label": "碱性 可共存"
+        }
+      ],
+      "edges": [
+        "n1>n3>H⁺促进",
+        "n2>n3>H⁺促进"
+      ],
+      "equations": [
+        "2S²⁻ + SO₃²⁻ + 6H⁺ → 3S↓ + 3H₂O",
+        "5Cl⁻ + ClO₃⁻ + 6H⁺ → 3Cl₂↑ + 3H₂O"
+      ]
+    }
+  },
+  {
+    "id": "k07-s05",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件3：酸化使Fe²⁺与NO₃⁻反应",
+    "summary": "Fe²⁺与NO₃⁻在中性或碱性条件下可共存，酸化后NO₃⁻显强氧化性。",
+    "source": {
+      "page": 8,
+      "excerpt": "Fe2+与NO3-共存，但当酸化后即可反应。3Fe2+＋NO3-＋4H+＝3Fe3+＋NO↑＋2H2O"
+    },
+    "tags": [
+      "反应条件",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Fe²⁺"
+        },
+        {
+          "id": "n2",
+          "label": "NO₃⁻"
+        },
+        {
+          "id": "n3",
+          "label": "H⁺"
+        },
+        {
+          "id": "n4",
+          "label": "Fe³⁺"
+        },
+        {
+          "id": "n5",
+          "label": "NO↑"
+        }
+      ],
+      "edges": [
+        "n1>n3>酸化",
+        "n2>n4>氧化Fe²⁺"
+      ],
+      "equations": [
+        "3Fe²⁺ + NO₃⁻ + 4H⁺ → 3Fe³⁺ + NO↑ + 2H₂O"
+      ]
+    }
+  },
+  {
+    "id": "k07-s06",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件3：含氧酸盐的酸碱性差异",
+    "summary": "一般含氧酸盐作氧化剂时，酸性条件下氧化性比中性及碱性条件强，因此酸性KMnO₄溶液氧化性较强。",
+    "source": {
+      "page": 8,
+      "excerpt": "一般含氧酸盐作氧化剂时，在酸性条件下，氧化性比在中性及碱性环境中强。故酸性KMnO4溶液氧化性较强"
+    },
+    "tags": [
+      "反应条件",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "中性/碱性"
+        },
+        {
+          "id": "n2",
+          "label": "酸化"
+        },
+        {
+          "id": "n3",
+          "label": "含氧酸盐氧化性增强"
+        },
+        {
+          "id": "n4",
+          "label": "酸性KMnO₄"
+        }
+      ],
+      "edges": [
+        "n1>n2>加酸",
+        "n2>n3>电极电势改变",
+        "n3>n4>实例"
+      ]
+    }
+  },
+  {
+    "id": "k07-s07",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-1：氯气用量决定磷的产物",
+    "summary": "2P+3Cl₂→2PCl₃（Cl₂不足）；2P+5Cl₂→2PCl₅（Cl₂充足）。",
+    "source": {
+      "page": 8,
+      "excerpt": "2P＋3Cl2点燃===2PCl3（Cl2不足）；2P＋5Cl2点燃===2PCl5（Cl2充足）"
+    },
+    "tags": [
+      "反应条件",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Cl₂不足 PCl₃"
+        },
+        {
+          "id": "n2",
+          "label": "Cl₂充足 PCl₅"
+        }
+      ],
+      "edges": [
+        "n1>n2>用量改变产物"
+      ],
+      "equations": [
+        "2P + 3Cl₂ → 2PCl₃",
+        "2P + 5Cl₂ → 2PCl₅"
+      ]
+    }
+  },
+  {
+    "id": "k07-s08",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-2：氧气用量决定硫化氢产物",
+    "summary": "2H₂S+3O₂→2H₂O+2SO₂（O₂充足）；2H₂S+O₂→2H₂O+2S（O₂不足）。",
+    "source": {
+      "page": 8,
+      "excerpt": "2H2S＋3O2点燃===2H2O＋2SO2（O2充足）；2H2S＋O2点燃===2H2O＋2S（O2不充足）"
+    },
+    "tags": [
+      "反应条件",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "O₂充足 SO₂"
+        },
+        {
+          "id": "n2",
+          "label": "O₂不足 S"
+        }
+      ],
+      "edges": [
+        "n1>n2>氧化程度不同"
+      ]
+    }
+  },
+  {
+    "id": "k07-s09",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-3：钠的缓慢氧化与点燃",
+    "summary": "4Na+O₂缓慢氧化→2Na₂O；2Na+O₂点燃→Na₂O₂。",
+    "source": {
+      "page": 8,
+      "excerpt": "4Na＋O2缓慢氧化=====2Na2O；2Na＋O2点燃===Na2O2"
+    },
+    "tags": [
+      "反应条件",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "缓慢氧化 Na₂O"
+        },
+        {
+          "id": "n2",
+          "label": "点燃 Na₂O₂"
+        }
+      ],
+      "edges": [
+        "n1>n2>条件改变产物"
+      ],
+      "equations": [
+        "4Na + O₂ → 2Na₂O（缓慢氧化）",
+        "2Na + O₂ → Na₂O₂（点燃）"
+      ]
+    }
+  },
+  {
+    "id": "k07-s10",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-4：二氧化碳用量影响氢氧化钙",
+    "summary": "Ca(OH)₂+CO₂→CaCO₃↓+H₂O（CO₂适量）；Ca(OH)₂+2CO₂→Ca(HCO₃)₂（CO₂过量，沉淀溶解）。",
+    "source": {
+      "page": 8,
+      "excerpt": "Ca(OH)2＋CO2====CaCO3↓＋H2O；Ca(OH)2＋2CO2（过量）==Ca(HCO3)2"
+    },
+    "tags": [
+      "反应条件",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Ca(OH)₂"
+        },
+        {
+          "id": "n2",
+          "label": "CO₂适量 CaCO₃↓"
+        },
+        {
+          "id": "n3",
+          "label": "继续通CO₂"
+        },
+        {
+          "id": "n4",
+          "label": "Ca(HCO₃)₂"
+        }
+      ],
+      "edges": [
+        "n1>n2>生成沉淀",
+        "n2>n3>过量CO₂",
+        "n3>n4>沉淀溶解"
+      ],
+      "equations": [
+        "Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O",
+        "Ca(OH)₂ + 2CO₂ → Ca(HCO₃)₂"
+      ]
+    }
+  },
+  {
+    "id": "k07-s11",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-5：氧气用量决定碳的产物",
+    "summary": "C+O₂→CO₂（O₂充足）；2C+O₂→2CO（O₂不足）。",
+    "source": {
+      "page": 8,
+      "excerpt": "C＋O2点燃===CO2（O2充足）；2C＋O2点燃===2CO（O2不充足）"
+    },
+    "tags": [
+      "反应条件",
+      "氧化还原"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "O₂充足 CO₂"
+        },
+        {
+          "id": "n2",
+          "label": "O₂不足 CO"
+        }
+      ],
+      "edges": [
+        "n1>n2>氧化程度不同"
+      ],
+      "reactionIds": [
+        "c-o2-combustion"
+      ]
+    }
+  },
+  {
+    "id": "k07-s12",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-6：硝酸浓度影响铜",
+    "summary": "稀硝酸与铜生成NO，浓硝酸与铜生成NO₂。",
+    "source": {
+      "page": 8,
+      "excerpt": "8HNO3（稀）＋3Cu==2NO↑＋2Cu(NO3)2＋4H2O；4HNO3（浓）＋Cu==2NO2↑＋Cu(NO3)2＋2H2O"
+    },
+    "tags": [
+      "反应条件",
+      "产物"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "稀硝酸 NO"
+        },
+        {
+          "id": "n2",
+          "label": "浓硝酸 NO₂"
+        }
+      ],
+      "edges": [
+        "n1>n2>浓度改变产物"
+      ],
+      "reactionIds": [
+        "cu-dilute-hno3"
+      ]
+    }
+  },
+  {
+    "id": "k07-s13",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-7：NaOH用量影响铝盐",
+    "summary": "AlCl₃+3NaOH→Al(OH)₃↓+3NaCl；AlCl₃+4NaOH(过量)→NaAlO₂+2H₂O。",
+    "source": {
+      "page": 8,
+      "excerpt": "AlCl3＋3NaOH==Al(OH)3↓＋3NaCl；AlCl3＋4NaOH（过量）==NaAlO2＋2H2O"
+    },
+    "tags": [
+      "反应条件",
+      "产物"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "AlCl₃"
+        },
+        {
+          "id": "n2",
+          "label": "NaOH适量 Al(OH)₃↓"
+        },
+        {
+          "id": "n3",
+          "label": "NaOH过量"
+        },
+        {
+          "id": "n4",
+          "label": "NaAlO₂"
+        }
+      ],
+      "edges": [
+        "n1>n2>适量",
+        "n2>n3>过量",
+        "n3>n4>沉淀溶解"
+      ],
+      "equations": [
+        "AlCl₃ + 3NaOH → Al(OH)₃↓ + 3NaCl",
+        "AlCl₃ + 4NaOH(过量) → NaAlO₂ + 2H₂O"
+      ]
+    }
+  },
+  {
+    "id": "k07-s14",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-8：HCl用量影响偏铝酸盐",
+    "summary": "NaAlO₂+4HCl(过量)→NaCl+2H₂O+AlCl₃；NaAlO₂+HCl+H₂O→NaCl+Al(OH)₃↓（酸适量）。",
+    "source": {
+      "page": 8,
+      "excerpt": "NaAlO2＋4HCl（过量）==NaCl＋2H2O＋AlCl3；NaAlO2＋HCl＋H2O==NaCl＋Al(OH)3↓"
+    },
+    "tags": [
+      "反应条件",
+      "产物"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "NaAlO₂"
+        },
+        {
+          "id": "n2",
+          "label": "HCl适量 Al(OH)₃↓"
+        },
+        {
+          "id": "n3",
+          "label": "HCl过量"
+        },
+        {
+          "id": "n4",
+          "label": "AlCl₃"
+        }
+      ],
+      "edges": [
+        "n1>n2>适量",
+        "n2>n3>过量",
+        "n3>n4>沉淀溶解"
+      ]
+    }
+  },
+  {
+    "id": "k07-s15",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-9：铁与冷、热浓硝酸",
+    "summary": "Fe与热、浓HNO₃反应生成Fe(NO₃)₃、NO₂和H₂O；Fe遇冷、浓HNO₃钝化。",
+    "source": {
+      "page": 8,
+      "excerpt": "Fe＋6HNO3（热、浓）==Fe(NO3)3＋3NO2↑＋3H2O；Fe＋HNO3（冷、浓）→（钝化）"
+    },
+    "tags": [
+      "反应条件",
+      "产物"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "热浓HNO₃ Fe(NO₃)₃+NO₂"
+        },
+        {
+          "id": "n2",
+          "label": "冷浓HNO₃ 钝化"
+        }
+      ],
+      "edges": [
+        "n1>n2>温度改变反应行为"
+      ],
+      "equations": [
+        "Fe + 6HNO₃(热、浓) → Fe(NO₃)₃ + 3NO₂↑ + 3H₂O"
+      ]
+    }
+  },
+  {
+    "id": "k07-s16",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-10：热浓硝酸中铁的用量",
+    "summary": "热、浓硝酸足量时Fe生成Fe(NO₃)₃：Fe+6HNO₃→Fe(NO₃)₃+3NO₂↑+3H₂O；Fe过量时生成Fe(NO₃)₂：Fe+4HNO₃→Fe(NO₃)₂+2NO₂↑+2H₂O。PDF第10条产物散排，已按第9条和化学计量补全。原文排版已规范。",
+    "source": {
+      "page": 8,
+      "excerpt": "Fe＋6HNO3（热、浓）Fe不足====Fe(NO3)3＋3NO2↑＋3H2O；Fe＋4HNO3（热、浓）Fe过量====Fe(NO3)2＋2NO2↑＋2H2O"
+    },
+    "tags": [
+      "反应条件",
+      "产物"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "HNO₃相对足量 Fe³⁺"
+        },
+        {
+          "id": "n2",
+          "label": "Fe过量 Fe²⁺"
+        }
+      ],
+      "edges": [
+        "n1>n2>金属过量可还原Fe³⁺"
+      ]
+    }
+  },
+  {
+    "id": "k07-s17",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-11：稀硝酸中铁的用量",
+    "summary": "稀硝酸足量时Fe生成Fe(NO₃)₃和NO；Fe过量时生成Fe(NO₃)₂和NO。PDF将Fe过量产物Fe(NO₃)₃错排，已按电子守恒校正为Fe(NO₃)₂。原文排版已规范。",
+    "source": {
+      "page": 8,
+      "excerpt": "Fe＋4HNO3（稀）Fe不足====Fe(NO3)3＋NO↑＋2H2O；3Fe＋8HNO3（稀）Fe过量====3Fe(NO3)2＋2NO↑＋4H2O"
+    },
+    "tags": [
+      "反应条件",
+      "产物"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "HNO₃足量 Fe(NO₃)₃"
+        },
+        {
+          "id": "n2",
+          "label": "Fe过量 Fe(NO₃)₂"
+        }
+      ],
+      "edges": [
+        "n1>n2>产物中铁价态不同"
+      ],
+      "equations": [
+        "Fe + 4HNO₃(稀) → Fe(NO₃)₃ + NO↑ + 2H₂O",
+        "3Fe + 8HNO₃(稀) → 3Fe(NO₃)₂ + 2NO↑ + 4H₂O"
+      ]
+    }
+  },
+  {
+    "id": "k07-s18",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-12：乙醇脱水条件决定产物",
+    "summary": "C₂H₅OH在浓H₂SO₄、170℃下分子内脱水生成CH₂=CH₂和H₂O；2C₂H₅OH在浓H₂SO₄、140℃下分子间脱水生成C₂H₅OC₂H₅和H₂O。",
+    "source": {
+      "page": 8,
+      "excerpt": "C2H5OH 浓H2SO4/170℃→CH2=CH2↑＋H2O；C2H5－OH＋HO－C2H5 浓H2SO4/140℃→C2H5－O－C2H5＋H2O"
+    },
+    "tags": [
+      "反应条件",
+      "产物"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "170℃ 分子内脱水 乙烯"
+        },
+        {
+          "id": "n2",
+          "label": "140℃ 分子间脱水 乙醚"
+        }
+      ],
+      "edges": [
+        "n1>n2>温度决定脱水方式"
+      ],
+      "equations": [
+        "C₂H₅OH → CH₂=CH₂↑ + H₂O（浓H₂SO₄，170℃）",
+        "2C₂H₅OH → C₂H₅OC₂H₅ + H₂O（浓H₂SO₄，140℃）"
+      ]
+    }
+  },
+  {
+    "id": "k07-s19",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-13：苯的氯代与加成",
+    "summary": "苯与Cl₂在Fe催化下发生取代生成氯苯和HCl；苯与3Cl₂在光照下发生加成生成六氯环己烷。",
+    "source": {
+      "page": 8,
+      "excerpt": "苯 + Cl2 Fe→氯苯 + HCl；苯 + 3Cl2 光→六氯环己烷"
+    },
+    "tags": [
+      "反应条件",
+      "产物"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Fe催化 取代 氯苯"
+        },
+        {
+          "id": "n2",
+          "label": "光照 加成 六氯环己烷"
+        }
+      ],
+      "edges": [
+        "n1>n2>条件决定反应类型"
+      ]
+    }
+  },
+  {
+    "id": "k07-s20",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-14：氯乙烷水解与消去",
+    "summary": "C₂H₅Cl+NaOH在水溶液中加热→C₂H₅OH+NaCl；C₂H₅Cl与NaOH醇溶液共热→CH₂=CH₂↑+NaCl+H₂O。原文“H₂O→”“醇→”为条件排版，已规范。原文排版已规范。",
+    "source": {
+      "page": 8,
+      "excerpt": "C2H5Cl＋NaOH H2O→C2H5OH＋NaCl；C2H5Cl＋NaOH 醇→CH2=CH2↑＋NaCl＋H2O"
+    },
+    "tags": [
+      "反应条件",
+      "产物"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "水溶液 水解 乙醇"
+        },
+        {
+          "id": "n2",
+          "label": "醇溶液 消去 乙烯"
+        }
+      ],
+      "edges": [
+        "n1>n2>介质决定反应类型"
+      ]
+    }
+  },
+  {
+    "id": "k07-s21",
+    "chapter": 7,
+    "chapterTitle": "七、反应条件对氧化－还原反应的影响",
+    "title": "条件4-15：氯气用量影响溴化亚铁",
+    "summary": "6FeBr₂+3Cl₂(不足)→4FeBr₃+2FeCl₃；2FeBr₂+3Cl₂(过量)→2Br₂+2FeCl₃。Fe²⁺还原性强于Br⁻，少量Cl₂先氧化Fe²⁺，过量才继续氧化Br⁻。",
+    "source": {
+      "page": 8,
+      "excerpt": "6FeBr2＋3Cl2（不足）==4FeBr3＋2FeCl3；2FeBr2＋3Cl2（过量）==2Br2＋2FeCl3"
+    },
+    "tags": [
+      "反应条件",
+      "产物"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Cl₂不足 只氧化Fe²⁺"
+        },
+        {
+          "id": "n2",
+          "label": "Cl₂过量 Fe²⁺和Br⁻均氧化"
+        }
+      ],
+      "edges": [
+        "n1>n2>氧化顺序决定产物"
+      ],
+      "equations": [
+        "6FeBr₂ + 3Cl₂(不足) → 4FeBr₃ + 2FeCl₃",
+        "2FeBr₂ + 3Cl₂(过量) → 2Br₂ + 2FeCl₃"
+      ]
+    }
+  },
+  {
+    "id": "k08-s01",
+    "chapter": 8,
+    "chapterTitle": "八、离子共存问题",
+    "title": "离子大量共存的判断总则",
+    "summary": "若离子在溶液中反应，生成难溶物、难电离物、气体或发生氧化还原，使有关离子浓度显著改变，则不能大量共存。判断必须结合离子性质和溶液酸碱性。",
+    "source": {
+      "page": 8,
+      "excerpt": "离子在溶液中能否大量共存……凡能使溶液中因反应发生使有关离子浓度显著改变的均不能大量共存。如生成难溶、难电离、气体物质或能转变成其它种类的离子（包括氧化一还原反应）"
+    },
+    "tags": [
+      "离子共存",
+      "总则"
+    ],
+    "visual": {
+      "type": "flow",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "离子混合"
+        },
+        {
+          "id": "n2",
+          "label": "查沉淀/气体"
+        },
+        {
+          "id": "n3",
+          "label": "查弱电解质"
+        },
+        {
+          "id": "n4",
+          "label": "查氧化还原/络合"
+        },
+        {
+          "id": "n5",
+          "label": "能否大量共存"
+        }
+      ],
+      "edges": [
+        "n1>n2>逐项检查",
+        "n2>n3>任一显著反应即不能大量共存"
+      ]
+    }
+  },
+  {
+    "id": "k08-s02",
+    "chapter": 8,
+    "chapterTitle": "八、离子共存问题",
+    "title": "共存判断1：弱碱阳离子与OH⁻",
+    "summary": "Fe³⁺、Al³⁺、Zn²⁺、Cu²⁺、NH₄⁺、Ag⁺等弱碱阳离子与OH⁻不能大量共存，可生成氢氧化物沉淀；NH₄⁺与OH⁻共热可放出NH₃。本页该条在页尾，后续“大量共存”文字见下一页。",
+    "source": {
+      "page": 8,
+      "excerpt": "1．弱碱阳离子只存在于酸性较强的溶液中。如Fe3+、Al3+、Zn2+、Cu2+、NH4+、Ag+等均与OH-不能大"
+    },
+    "tags": [
+      "离子共存",
+      "弱碱阳离子"
+    ],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "Fe³⁺/Al³⁺/Zn²⁺/Cu²⁺"
+        },
+        {
+          "id": "n2",
+          "label": "NH₄⁺"
+        },
+        {
+          "id": "n3",
+          "label": "Ag⁺"
+        },
+        {
+          "id": "n4",
+          "label": "OH⁻"
+        }
+      ],
+      "edges": [
+        "n1>n4>生成沉淀",
+        "n2>n4>生成NH₃和H₂O",
+        "n3>n4>不能大量共存"
+      ],
+      "equations": [
+        "NH₄⁺ + OH⁻ → NH₃↑ + H₂O（加热）"
+      ]
+    }
+  },
+  {
+    "id": "k08-s03",
+    "chapter": 8,
+    "chapterTitle": "八、离子共存问题",
+    "title": "共存判断2：弱酸阴离子与H⁺",
+    "summary": "CH₃COO⁻、F⁻、CO₃²⁻、SO₃²⁻、S²⁻、PO₄³⁻、AlO₂⁻等弱酸阴离子会与H⁺结合生成弱酸分子或酸性气体，使离子浓度显著改变，因此不能在较强酸性溶液中大量共存。例如CO₃²⁻遇H⁺生成CO₂和H₂O，S²⁻遇H⁺生成H₂S。",
+    "source": {"page": 9, "excerpt": "弱酸阴离子只存在于碱性溶液中。如CH3COO-、F-、CO32-、SO32-、S2-、PO43-、AlO2-均与H+不能大量共存。"},
+    "tags": ["离子共存", "弱酸阴离子", "酸性条件"],
+    "visual": {"type": "comparison", "nodes": [{"id": "n1", "label": "弱酸阴离子"}, {"id": "n2", "label": "H⁺"}, {"id": "n3", "label": "弱酸分子或气体"}], "edges": ["n1>n2>质子化", "n2>n3>浓度显著改变"], "equations": ["CO₃²⁻ + 2H⁺ → CO₂↑ + H₂O", "S²⁻ + 2H⁺ → H₂S↑"]}
+  },
+  {
+    "id": "k08-s04",
+    "chapter": 8,
+    "chapterTitle": "八、离子共存问题",
+    "title": "共存判断3：弱酸酸式阴离子的双向限制",
+    "summary": "HSO₃⁻、HCO₃⁻、HS⁻、H₂PO₄⁻、HPO₄²⁻等弱酸的酸式阴离子，在较强酸性溶液中会与H⁺结合生成弱酸分子，在较强碱性溶液中会与OH⁻反应生成正盐和水，因此强酸性和强碱性环境中都不能大量共存。判断时要同时检查H⁺和OH⁻。",
+    "source": {"page": 9, "excerpt": "弱酸的酸式阴离子在酸性较强或碱性较强的溶液中均不能大量共存。它们遇强酸（H+）会生成弱酸分子；遇强碱（OH-）生成正盐和水。"},
+    "tags": ["离子共存", "酸式盐", "酸碱性"],
+    "visual": {"type": "concept", "nodes": [{"id": "n1", "label": "酸式阴离子"}, {"id": "n2", "label": "强酸H⁺"}, {"id": "n3", "label": "强碱OH⁻"}, {"id": "n4", "label": "弱酸分子"}, {"id": "n5", "label": "正盐和水"}], "edges": ["n1>n2>生成", "n2>n4>不能共存", "n1>n3>生成", "n3>n5>不能共存"], "equations": ["HCO₃⁻ + H⁺ → CO₂↑ + H₂O", "HCO₃⁻ + OH⁻ → CO₃²⁻ + H₂O"]}
+  },
+  {
+    "id": "k08-s05",
+    "chapter": 8,
+    "chapterTitle": "八、离子共存问题",
+    "title": "共存判断4：难溶或微溶盐的生成",
+    "summary": "阴、阳离子若能结合生成难溶或微溶盐，就不能大量共存。常见组合包括Ba²⁺、Ca²⁺与CO₃²⁻、SO₃²⁻、PO₄³⁻、SO₄²⁻，Ag⁺与Cl⁻、Br⁻、I⁻，以及Ca²⁺与F⁻、C₂O₄²⁻等。应使用溶解性表核对，不能只记少数沉淀。",
+    "source": {"page": 9, "excerpt": "若阴、阳离子能相互结合生成难溶或微溶性的盐，则不能大量共存。如：Ba2+、Ca2+与CO32-、SO32-、PO43-、SO42-等；Ag+与Cl-、Br-、I-等；Ca2+与F-，C2O42-等"},
+    "tags": ["离子共存", "沉淀", "溶解性"],
+    "visual": {"type": "comparison", "nodes": [{"id": "n1", "label": "Ba²⁺/Ca²⁺"}, {"id": "n2", "label": "Ag⁺"}, {"id": "n3", "label": "CO₃²⁻/SO₄²⁻等"}, {"id": "n4", "label": "Cl⁻/Br⁻/I⁻"}], "edges": ["n1>n3>难溶盐", "n2>n4>难溶盐"], "equations": ["Ba²⁺ + SO₄²⁻ → BaSO₄↓", "Ag⁺ + Cl⁻ → AgCl↓"]}
+  },
+  {
+    "id": "k08-s06",
+    "chapter": 8,
+    "chapterTitle": "八、离子共存问题",
+    "title": "共存判断5：双水解反应",
+    "summary": "Al³⁺与HCO₃⁻、CO₃²⁻、HS⁻、S²⁻、AlO₂⁻、ClO⁻、SiO₃²⁻等不能大量共存；Fe³⁺与HCO₃⁻、CO₃²⁻、AlO₂⁻、ClO⁻、SiO₃²⁻、C₆H₅O⁻等不能大量共存；NH₄⁺与AlO₂⁻、SiO₃²⁻、ClO⁻、CO₃²⁻等也不能大量共存。原因是阳离子水解显酸性、阴离子水解显碱性，相互促进。",
+    "source": {"page": 9, "excerpt": "若阴、阳离子发生双水解反应，则不能大量共存。如：Al3+与HCO3-、CO32-、HS-、S2-、AlO2-、ClO-、SiO32-等"},
+    "tags": ["离子共存", "双水解", "易错"],
+    "visual": {"type": "concept", "nodes": [{"id": "n1", "label": "Al³⁺/Fe³⁺"}, {"id": "n2", "label": "NH₄⁺"}, {"id": "n3", "label": "弱酸阴离子"}, {"id": "n4", "label": "相互促进水解"}, {"id": "n5", "label": "沉淀或气体"}], "edges": ["n1>n3>双水解", "n2>n3>双水解", "n3>n4>改变浓度", "n4>n5>不能共存"], "equations": ["Al³⁺ + 3HCO₃⁻ → Al(OH)₃↓ + 3CO₂↑"]}
+  },
+  {
+    "id": "k08-s07",
+    "chapter": 8,
+    "chapterTitle": "八、离子共存问题",
+    "title": "共存判断6：氧化还原反应",
+    "summary": "Fe³⁺与I⁻、S²⁻不能大量共存；酸性条件下的MnO₄⁻、NO₃⁻能与I⁻、Br⁻、Cl⁻、S²⁻、SO₃²⁻、Fe²⁺等发生氧化还原反应；S²⁻、SO₃²⁻与H⁺相遇也会反应。判断必须把离子本身的性质和溶液酸碱性结合起来。",
+    "source": {"page": 9, "excerpt": "若阴、阳离子能发生氧化一还原反应则不能大量共存。如：Fe3+与I-、S2-；MnO4-（H+）与I-、Br-、Cl-、S2-、SO32-、Fe2+等"},
+    "tags": ["离子共存", "氧化还原", "酸性条件"],
+    "visual": {"type": "concept", "nodes": [{"id": "n1", "label": "氧化性离子"}, {"id": "n2", "label": "还原性离子"}, {"id": "n3", "label": "酸性介质"}, {"id": "n4", "label": "电子转移"}, {"id": "n5", "label": "不能大量共存"}], "edges": ["n1>n2>氧化还原", "n3>n1>增强氧化性", "n2>n4>失电子", "n1>n4>得电子", "n4>n5>浓度改变"], "equations": ["2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂"]}
+  },
+  {
+    "id": "k08-s08",
+    "chapter": 8,
+    "chapterTitle": "八、离子共存问题",
+    "title": "共存判断7：络合反应与离子转化",
+    "summary": "Fe³⁺可与F⁻、CN⁻、SCN⁻等发生络合反应，H₂PO₄⁻与PO₄³⁻可反应生成HPO₄²⁻，这些体系中的有关离子不能按原种类大量共存。络合可能使溶液颜色改变，也可能使某些沉淀溶解，因此不能只查沉淀和气体。",
+    "source": {"page": 9, "excerpt": "因络合反应或其它反应而不能大量共存。如：Fe3+与F-、CN-、SCN-等；H2PO4-与PO43-会生成HPO42-，故两者不共存。"},
+    "tags": ["离子共存", "络合", "离子转化"],
+    "visual": {"type": "concept", "nodes": [{"id": "n1", "label": "Fe³⁺"}, {"id": "n2", "label": "F⁻/CN⁻/SCN⁻"}, {"id": "n3", "label": "络合离子"}, {"id": "n4", "label": "H₂PO₄⁻ + PO₄³⁻"}, {"id": "n5", "label": "HPO₄²⁻"}], "edges": ["n1>n2>络合", "n2>n3>原离子减少", "n4>n5>质子转移"], "equations": ["Fe³⁺ + SCN⁻ ⇌ [Fe(SCN)]²⁺", "H₂PO₄⁻ + PO₄³⁻ → 2HPO₄²⁻"]}
+  }
+]

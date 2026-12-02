@@ -1,0 +1,825 @@
+[
+  {
+    "id": "k16-s01",
+    "chapter": 16,
+    "chapterTitle": "十六、“10电子”、“18电子”的微粒小结",
+    "title": "10电子微粒：一核",
+    "summary": "一核10电子微粒包括 Ne、N³⁻、O²⁻、F⁻、Na⁺、Mg²⁺、Al³⁺。微粒电子总数等于各原子核电荷数之和减去正电荷数、加上负电荷数；这一组微粒都具有与 Ne 相同的电子层结构。",
+    "source": { "page": 11, "excerpt": "一核10电子的 Ne N3−、O2−、F−、Na+、Mg2+、Al3+" },
+    "tags": ["微粒", "10电子", "电子层结构"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        { "id": "n1", "label": "Ne：10e⁻" },
+        { "id": "n2", "label": "N³⁻：7+3=10e⁻" },
+        { "id": "n3", "label": "O²⁻：8+2=10e⁻" },
+        { "id": "n4", "label": "F⁻：9+1=10e⁻" },
+        { "id": "n5", "label": "Na⁺：11−1=10e⁻" },
+        { "id": "n6", "label": "Mg²⁺：12−2=10e⁻" },
+        { "id": "n7", "label": "Al³⁺：13−3=10e⁻" }
+      ],
+      "edges": ["n1>n2>均为10电子微粒", "n5>n6>均为10电子微粒"],
+      "series": [
+        { "label": "Ne", "value": 10 },
+        { "label": "N³⁻", "value": 10 },
+        { "label": "O²⁻", "value": 10 },
+        { "label": "F⁻", "value": 10 },
+        { "label": "Na⁺", "value": 10 },
+        { "label": "Mg²⁺", "value": 10 },
+        { "label": "Al³⁺", "value": 10 }
+      ]
+    }
+  },
+  {
+    "id": "k16-s02",
+    "chapter": 16,
+    "chapterTitle": "十六、“10电子”、“18电子”的微粒小结",
+    "title": "10电子微粒：二核",
+    "summary": "二核10电子微粒为 HF 和 OH⁻。HF 有 1+9=10 个电子；OH⁻ 有 8+1+1=10 个电子，计算阴离子电子数时不能漏掉所带负电荷。",
+    "source": { "page": 11, "excerpt": "二核10电子的 HF OH−" },
+    "tags": ["微粒", "10电子", "核数"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [
+        { "id": "n1", "label": "HF：H 1e⁻ + F 9e⁻" },
+        { "id": "n2", "label": "OH⁻：O 8e⁻ + H 1e⁻ + 负电荷 1e⁻" }
+      ],
+      "series": [{ "label": "HF", "value": 10 }, { "label": "OH⁻", "value": 10 }]
+    }
+  },
+  {
+    "id": "k16-s03",
+    "chapter": 16,
+    "chapterTitle": "十六、“10电子”、“18电子”的微粒小结",
+    "title": "10电子微粒：三核",
+    "summary": "三核10电子微粒为 H₂O 和 NH₂⁻。H₂O 的电子数为 2×1+8=10；NH₂⁻ 的电子数为 7+2×1+1=10。核数指微粒所含原子核数，对这两个微粒也就是原子数。",
+    "source": { "page": 11, "excerpt": "三核10电子的 H2O NH2−" },
+    "tags": ["微粒", "10电子", "核数"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{ "id": "n1", "label": "H₂O：2×1+8=10e⁻" }, { "id": "n2", "label": "NH₂⁻：7+2×1+1=10e⁻" }],
+      "series": [{ "label": "H₂O", "value": 10 }, { "label": "NH₂⁻", "value": 10 }]
+    }
+  },
+  {
+    "id": "k16-s04",
+    "chapter": 16,
+    "chapterTitle": "十六、“10电子”、“18电子”的微粒小结",
+    "title": "10电子微粒：四核",
+    "summary": "四核10电子微粒为 NH₃ 和 H₃O⁺。NH₃ 的电子数为 7+3=10；H₃O⁺ 的电子数为 3×1+8−1=10。两者原子数相同，但一个是电中性分子，一个是带正电的离子。",
+    "source": { "page": 11, "excerpt": "四核10电子的 NH3 H3O+" },
+    "tags": ["微粒", "10电子", "核数"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [{ "id": "n1", "label": "NH₃：7+3×1=10e⁻" }, { "id": "n2", "label": "H₃O⁺：3×1+8−1=10e⁻" }],
+      "edges": ["n1>n2>均为四核，但电性不同"],
+      "series": [{ "label": "NH₃", "value": 10 }, { "label": "H₃O⁺", "value": 10 }]
+    }
+  },
+  {
+    "id": "k16-s05",
+    "chapter": 16,
+    "chapterTitle": "十六、“10电子”、“18电子”的微粒小结",
+    "title": "10电子微粒：五核",
+    "summary": "五核10电子微粒为 CH₄ 和 NH₄⁺。CH₄ 的电子数为 6+4=10；NH₄⁺ 的电子数为 7+4−1=10。可用“原子电子数之和±电荷数”快速核算。",
+    "source": { "page": 11, "excerpt": "五核10电子的 CH4 NH4+" },
+    "tags": ["微粒", "10电子", "核数"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{ "id": "n1", "label": "CH₄：6+4×1=10e⁻" }, { "id": "n2", "label": "NH₄⁺：7+4×1−1=10e⁻" }],
+      "series": [{ "label": "CH₄", "value": 10 }, { "label": "NH₄⁺", "value": 10 }]
+    }
+  },
+  {
+    "id": "k16-s06",
+    "chapter": 16,
+    "chapterTitle": "十六、“10电子”、“18电子”的微粒小结",
+    "title": "18电子微粒：一核",
+    "summary": "一核18电子微粒包括 Ar、K⁺、Ca²⁺、Cl⁻、S²⁻。它们分别是原子序数18的单原子微粒，或通过得失电子使电子总数达到18的离子，均与 Ar 具有相同的电子层结构。",
+    "source": { "page": 11, "excerpt": "一核18电子的 Ar K+、Ca2+、Cl‾、S2−" },
+    "tags": ["微粒", "18电子", "电子层结构"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        { "id": "n1", "label": "Ar：18e⁻" },
+        { "id": "n2", "label": "K⁺：19−1=18e⁻" },
+        { "id": "n3", "label": "Ca²⁺：20−2=18e⁻" },
+        { "id": "n4", "label": "Cl⁻：17+1=18e⁻" },
+        { "id": "n5", "label": "S²⁻：16+2=18e⁻" }
+      ],
+      "series": [
+        { "label": "Ar", "value": 18 }, { "label": "K⁺", "value": 18 }, { "label": "Ca²⁺", "value": 18 },
+        { "label": "Cl⁻", "value": 18 }, { "label": "S²⁻", "value": 18 }
+      ]
+    }
+  },
+  {
+    "id": "k16-s07",
+    "chapter": 16,
+    "chapterTitle": "十六、“10电子”、“18电子”的微粒小结",
+    "title": "18电子微粒：二核",
+    "summary": "二核18电子微粒为 F₂、HCl、HS⁻。F₂ 有 2×9=18 个电子；HCl 有 1+17=18 个电子；HS⁻ 有 16+1+1=18 个电子。",
+    "source": { "page": 11, "excerpt": "二核18电子的 F2、HCl HS−" },
+    "tags": ["微粒", "18电子", "核数"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [
+        { "id": "n1", "label": "F₂：2×9=18e⁻" },
+        { "id": "n2", "label": "HCl：1+17=18e⁻" },
+        { "id": "n3", "label": "HS⁻：16+1+1=18e⁻" }
+      ],
+      "series": [{ "label": "F₂", "value": 18 }, { "label": "HCl", "value": 18 }, { "label": "HS⁻", "value": 18 }]
+    }
+  },
+  {
+    "id": "k16-s08",
+    "chapter": 16,
+    "chapterTitle": "十六、“10电子”、“18电子”的微粒小结",
+    "title": "18电子微粒：三核",
+    "summary": "三核18电子微粒为 H₂S。其电子总数为 2×1+16=18，核数为3，是由1个硫原子与2个氢原子构成的电中性分子。",
+    "source": { "page": 11, "excerpt": "三核18电子的 H2S" },
+    "tags": ["微粒", "18电子", "核数"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [{ "id": "n1", "label": "H₂S：2×1+16=18e⁻；三核" }],
+      "series": [{ "label": "H₂S", "value": 18 }]
+    }
+  },
+  {
+    "id": "k16-s09",
+    "chapter": 16,
+    "chapterTitle": "十六、“10电子”、“18电子”的微粒小结",
+    "title": "18电子微粒：四核",
+    "summary": "四核18电子微粒为 PH₃ 和 H₂O₂。PH₃ 的电子数为 15+3=18；H₂O₂ 的电子数为 2×1+2×8=18。二者原子数相同，但元素组成不同。",
+    "source": { "page": 11, "excerpt": "四核18电子的 PH3、H2O2" },
+    "tags": ["微粒", "18电子", "核数"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{ "id": "n1", "label": "PH₃：15+3×1=18e⁻" }, { "id": "n2", "label": "H₂O₂：2×1+2×8=18e⁻" }],
+      "series": [{ "label": "PH₃", "value": 18 }, { "label": "H₂O₂", "value": 18 }]
+    }
+  },
+  {
+    "id": "k16-s10",
+    "chapter": 16,
+    "chapterTitle": "十六、“10电子”、“18电子”的微粒小结",
+    "title": "18电子微粒：五核",
+    "summary": "五核18电子微粒为 SiH₄ 和 CH₃F。SiH₄ 的电子数为 14+4=18；CH₃F 的电子数为 6+3+9=18。两者可分别看作 CH₄ 中 C 换成 Si、H 换成 F，电子数均增加8。",
+    "source": { "page": 11, "excerpt": "五核18电子的 SiH4、CH3F" },
+    "tags": ["微粒", "18电子", "核数"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{ "id": "n1", "label": "SiH₄：14+4×1=18e⁻" }, { "id": "n2", "label": "CH₃F：6+3×1+9=18e⁻" }],
+      "series": [{ "label": "SiH₄", "value": 18 }, { "label": "CH₃F", "value": 18 }]
+    }
+  },
+  {
+    "id": "k16-s11",
+    "chapter": 16,
+    "chapterTitle": "十六、“10电子”、“18电子”的微粒小结",
+    "title": "18电子微粒：六核",
+    "summary": "六核18电子微粒为 N₂H₄ 和 CH₃OH。N₂H₄ 的电子数为 2×14+4=18；CH₃OH 的电子数为 6+4+8=18。核数均为6，但成键方式与元素组成不同。",
+    "source": { "page": 11, "excerpt": "六核18电子的 N2H4、CH3OH" },
+    "tags": ["微粒", "18电子", "核数"],
+    "visual": {
+      "type": "molecule",
+      "nodes": [{ "id": "n1", "label": "N₂H₄：2×14+4×1=18e⁻" }, { "id": "n2", "label": "CH₃OH：6+4×1+8=18e⁻" }],
+      "series": [{ "label": "N₂H₄", "value": 18 }, { "label": "CH₃OH", "value": 18 }]
+    }
+  },
+  {
+    "id": "k16-s12",
+    "chapter": 16,
+    "chapterTitle": "十六、“10电子”、“18电子”的微粒小结",
+    "title": "18电子微粒补充：C₂H₆及含氮离子",
+    "summary": "原文特别补充 C₂H₆、N₂H₅⁺、N₂H₆²⁺也是18电子微粒。它们的电子数分别为 2×6+6=18、2×7+5−1=18、2×7+6−2=18；原子核数分别为8、7、8。原文未说明核数，本处按原子组成补全，避免把18电子误当成18核。",
+    "source": { "page": 11, "excerpt": "其它诸如C2H6、N2H5+、N2H62+等亦为18电子的微粒" },
+    "tags": ["微粒", "18电子", "补充"],
+    "visual": {
+      "type": "formula",
+      "nodes": [
+        { "id": "n1", "label": "C₂H₆：12+6=18e⁻" },
+        { "id": "n2", "label": "N₂H₅⁺：14+5−1=18e⁻" },
+        { "id": "n3", "label": "N₂H₆²⁺：14+6−2=18e⁻" }
+      ],
+      "equations": ["e(C₂H₆)=2×6+6=18", "e(N₂H₅⁺)=2×7+5−1=18", "e(N₂H₆²⁺)=2×7+6−2=18"],
+      "series": [{ "label": "C₂H₆", "value": 18 }, { "label": "N₂H₅⁺", "value": 18 }, { "label": "N₂H₆²⁺", "value": 18 }]
+    }
+  },
+  {
+    "id": "k17-s01",
+    "chapter": 17,
+    "chapterTitle": "十七、微粒半径的比较",
+    "title": "半径判断依据：电子层数",
+    "summary": "在相同条件下比较，微粒电子层数越多，电子云分布范围通常越大，半径越大。这是半径比较的首个判断依据，但跨周期、跨族的复杂微粒还需结合核电荷等因素。",
+    "source": { "page": 11, "excerpt": "电子层数：相同条件下，电子层越多，半径越大。" },
+    "tags": ["微粒半径", "电子层数", "规律"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{ "id": "n1", "label": "电子层较少" }, { "id": "n2", "label": "电子层较多" }],
+      "edges": ["n1>n2>相同条件下，层数越多半径越大"]
+    }
+  },
+  {
+    "id": "k17-s02",
+    "chapter": 17,
+    "chapterTitle": "十七、微粒半径的比较",
+    "title": "半径判断依据：核电荷数",
+    "summary": "在电子层结构等条件相同的情况下，核电荷数越多，原子核对核外电子的吸引越强，半径越小。该依据尤其适用于电子层结构相同的一系列离子。",
+    "source": { "page": 11, "excerpt": "核电荷数：相同条件下，核电荷数越多，半径越小。" },
+    "tags": ["微粒半径", "核电荷数", "规律"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{ "id": "n1", "label": "核电荷数较小" }, { "id": "n2", "label": "核电荷数较大" }],
+      "edges": ["n1>n2>电子层结构相同时，核电荷数越大半径越小"]
+    }
+  },
+  {
+    "id": "k17-s03",
+    "chapter": 17,
+    "chapterTitle": "十七、微粒半径的比较",
+    "title": "半径判断依据：最外层电子数",
+    "summary": "原文给出“相同条件下，最外层电子数越多，半径越大”的判断线索。运用时必须结合电子层数和核电荷数，不能脱离适用对象机械套用；同周期主族原子的比较仍以有效核电荷变化为主。",
+    "source": { "page": 11, "excerpt": "最外层电子数 相同条件下，最外层电子数越多，半径越大。" },
+    "tags": ["微粒半径", "最外层电子数", "易错"],
+    "visual": {
+      "type": "concept",
+      "nodes": [
+        { "id": "n1", "label": "最外层电子数" },
+        { "id": "n2", "label": "核电荷数" },
+        { "id": "n3", "label": "电子层数" }
+      ],
+      "edges": ["n1>n3>综合判断，不可孤立套用", "n2>n3>核吸引影响电子云范围"]
+    }
+  },
+  {
+    "id": "k17-s04",
+    "chapter": 17,
+    "chapterTitle": "十七、微粒半径的比较",
+    "title": "具体规律一：同周期原子半径",
+    "summary": "同周期主族元素从左到右，核电荷数增大而电子层数不变，原子半径通常减小，稀有气体除外。完整顺序为 Na＞Mg＞Al＞Si＞P＞S＞Cl。",
+    "source": { "page": 11, "excerpt": "同周期元素的原子半径随核电荷数的增大而减小（稀有气体除外）如：Na>Mg>Al>Si>P>S>Cl." },
+    "tags": ["微粒半径", "同周期", "规律"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [
+        { "id": "n1", "label": "Na" }, { "id": "n2", "label": "Mg" }, { "id": "n3", "label": "Al" },
+        { "id": "n4", "label": "Si" }, { "id": "n5", "label": "P" }, { "id": "n6", "label": "S" }, { "id": "n7", "label": "Cl" }
+      ],
+      "edges": ["n1>n2>Na半径大于Mg", "n2>n3>Mg半径大于Al", "n3>n4>Al半径大于Si", "n4>n5>Si半径大于P", "n5>n6>P半径大于S", "n6>n7>S半径大于Cl"]
+    }
+  },
+  {
+    "id": "k17-s05",
+    "chapter": 17,
+    "chapterTitle": "十七、微粒半径的比较",
+    "title": "具体规律二：同主族原子半径",
+    "summary": "同主族元素从上到下，电子层数逐层增加，原子半径增大。碱金属顺序为 Li＜Na＜K＜Rb＜Cs；同主族离子半径也呈类似变化。",
+    "source": { "page": 11, "excerpt": "同主族元素的原子半径随核电荷数的增大而增大。如：Li<Na<K<Rb<Cs" },
+    "tags": ["微粒半径", "同主族", "规律"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{ "id": "n1", "label": "Li" }, { "id": "n2", "label": "Na" }, { "id": "n3", "label": "K" }, { "id": "n4", "label": "Rb" }, { "id": "n5", "label": "Cs" }],
+      "edges": ["n1>n2>Li半径小于Na", "n2>n3>Na半径小于K", "n3>n4>K半径小于Rb", "n4>n5>Rb半径小于Cs"]
+    }
+  },
+  {
+    "id": "k17-s06",
+    "chapter": 17,
+    "chapterTitle": "十七、微粒半径的比较",
+    "title": "具体规律三：同主族离子半径",
+    "summary": "同主族元素形成的电子层结构相似的阴离子，从上到下电子层数增加，离子半径增大。顺序为 F⁻＜Cl⁻＜Br⁻＜I⁻。",
+    "source": { "page": 11, "excerpt": "同主族元素的离子半径随核电荷数的增大而增大。如：F--<Cl--<Br--<I--" },
+    "tags": ["微粒半径", "同主族", "离子"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{ "id": "n1", "label": "F⁻" }, { "id": "n2", "label": "Cl⁻" }, { "id": "n3", "label": "Br⁻" }, { "id": "n4", "label": "I⁻" }],
+      "edges": ["n1>n2>F⁻半径小于Cl⁻", "n2>n3>Cl⁻半径小于Br⁻", "n3>n4>Br⁻半径小于I⁻"]
+    }
+  },
+  {
+    "id": "k17-s07",
+    "chapter": 17,
+    "chapterTitle": "十七、微粒半径的比较",
+    "title": "具体规律四：电子层结构相同的离子",
+    "summary": "电子层结构相同的离子，核电荷数越大，对核外电子吸引越强，半径越小。F⁻、Na⁺、Mg²⁺、Al³⁺的核电荷数依次为9、11、12、13，因此半径顺序为 F⁻＞Na⁺＞Mg²⁺＞Al³⁺。",
+    "source": { "page": 11, "excerpt": "电子层结构相同的离子半径随核电荷数的增大而减小。如：F->Na+>Mg2+>Al3+" },
+    "tags": ["微粒半径", "电子层结构", "离子"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{ "id": "n1", "label": "F⁻：核电荷9" }, { "id": "n2", "label": "Na⁺：核电荷11" }, { "id": "n3", "label": "Mg²⁺：核电荷12" }, { "id": "n4", "label": "Al³⁺：核电荷13" }],
+      "edges": ["n1>n2>F⁻半径大于Na⁺", "n2>n3>Na⁺半径大于Mg²⁺", "n3>n4>Mg²⁺半径大于Al³⁺"],
+      "series": [{ "label": "F⁻核电荷", "value": 9 }, { "label": "Na⁺核电荷", "value": 11 }, { "label": "Mg²⁺核电荷", "value": 12 }, { "label": "Al³⁺核电荷", "value": 13 }]
+    }
+  },
+  {
+    "id": "k17-s08",
+    "chapter": 17,
+    "chapterTitle": "十七、微粒半径的比较",
+    "title": "具体规律五：同一元素不同价态",
+    "summary": "同一元素形成不同价态的微粒时，价态越高，通常失去电子越多、离子半径越小。铁微粒的半径关系为 Fe＞Fe²⁺＞Fe³⁺。",
+    "source": { "page": 11, "excerpt": "同一元素不同价态的微粒半径，价态越高离子半径越小。如Fe>Fe2+>Fe3+" },
+    "tags": ["微粒半径", "价态", "铁"],
+    "visual": {
+      "type": "comparison",
+      "nodes": [{ "id": "n1", "label": "Fe" }, { "id": "n2", "label": "Fe²⁺" }, { "id": "n3", "label": "Fe³⁺" }],
+      "edges": ["n1>n2>Fe半径大于Fe²⁺", "n2>n3>Fe²⁺半径大于Fe³⁺"]
+    }
+  },
+  {
+    "id": "k18-s01",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "纯净物之水：重水D₂O",
+    "summary": "重水 D₂O 是氢原子全部由氘（D，²H）取代的水，属于纯净物。D₂O 的相对分子质量为20，不能把重水写成普通水 H₂O。",
+    "source": { "page": 11, "excerpt": "纯净物：重水 D2O" },
+    "tags": ["水", "纯净物", "重水"],
+    "visual": { "type": "molecule", "nodes": [{ "id": "n1", "label": "D₂O：2个氘原子+1个氧原子" }], "equations": ["M(D₂O)=2×2+16=20"] }
+  },
+  {
+    "id": "k18-s02",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "纯净物之水：超重水T₂O",
+    "summary": "超重水 T₂O 是氢原子全部由氚（T，³H）取代的水，属于纯净物。T₂O 的相对分子质量为22，与 D₂O 的20、H₂O 的18不同。",
+    "source": { "page": 11, "excerpt": "超重水 T2O" },
+    "tags": ["水", "纯净物", "超重水"],
+    "visual": { "type": "molecule", "nodes": [{ "id": "n1", "label": "T₂O：2个氚原子+1个氧原子" }], "equations": ["M(T₂O)=2×3+16=22"] }
+  },
+  {
+    "id": "k18-s03",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "纯净物之水：蒸馏水H₂O",
+    "summary": "蒸馏水的化学式是 H₂O，经蒸馏除去可溶或不溶杂质，属于纯净物。H₂O 的相对分子质量为18；判断“水”是否为纯净物应看其组成，而不能只看名称。",
+    "source": { "page": 11, "excerpt": "蒸馏水 H2O" },
+    "tags": ["水", "纯净物", "蒸馏水"],
+    "visual": { "type": "molecule", "nodes": [{ "id": "n1", "label": "H₂O" }], "equations": ["M(H₂O)=2×1+16=18"] }
+  },
+  {
+    "id": "k18-s04",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "纯净物之水：双氧水H₂O₂",
+    "summary": "双氧水对应过氧化氢 H₂O₂，PDF 将其列入纯净物一栏；实验室常见商品双氧水则是 H₂O₂ 的水溶液。H₂O₂ 的相对分子质量为34，分子中氧为−1价。",
+    "source": { "page": 11, "excerpt": "双氧水 H2O2" },
+    "tags": ["水", "纯净物", "过氧化氢"],
+    "visual": { "type": "molecule", "nodes": [{ "id": "n1", "label": "H₂O₂：H—O—O—H" }, { "id": "n2", "label": "常见双氧水：H₂O₂水溶液" }], "equations": ["M(H₂O₂)=2×1+2×16=34"] }
+  },
+  {
+    "id": "k18-s05",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "纯净物之水：水银Hg",
+    "summary": "水银即金属汞，化学式 Hg，是常温常压下呈液态的金属单质，属于纯净物。名称中有“水”并不表示它是水溶液。",
+    "source": { "page": 11, "excerpt": "水银 Hg" },
+    "tags": ["水", "纯净物", "汞"],
+    "visual": { "type": "periodic", "nodes": [{ "id": "n1", "label": "Hg：金属汞" }, { "id": "n2", "label": "常温常压下为液态" }], "edges": ["n1>n2>水银不是水溶液"] }
+  },
+  {
+    "id": "k18-s06",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "纯净物之水：水晶SiO₂",
+    "summary": "水晶的主要成分是 SiO₂，PDF 在“各种水”中将其列为纯净物。SiO₂ 是由 Si、O 两种元素组成的原子晶体，名称中的“水”不是溶剂或溶液的含义。",
+    "source": { "page": 11, "excerpt": "水晶 SiO2" },
+    "tags": ["水", "纯净物", "二氧化硅"],
+    "visual": { "type": "concept", "nodes": [{ "id": "n1", "label": "水晶：SiO₂" }, { "id": "n2", "label": "原子晶体，不是水溶液" }], "edges": ["n1>n2>“水”仅为名称用字"] }
+  },
+  {
+    "id": "k18-s07",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "混合物之水：氨水",
+    "summary": "氨水是 NH₃ 溶于水形成的混合物。PDF 列出的微粒组成为：分子 NH₃、H₂O、NH₃·H₂O；离子 NH₄⁺、OH⁻、H⁺。NH₃·H₂O 是教材简化表示，氨水呈碱性的实质可用 NH₃+H₂O⇌NH₄⁺+OH⁻ 表示。",
+    "source": { "page": 11, "excerpt": "氨水(分子：NH3、H2O、NH3·H2O；离子：NH4+、OH‾、H+)" },
+    "tags": ["水", "混合物", "氨水"],
+    "visual": {
+      "type": "formula",
+      "nodes": [{ "id": "n1", "label": "分子：NH₃、H₂O、NH₃·H₂O" }, { "id": "n2", "label": "离子：NH₄⁺、OH⁻、H⁺" }],
+      "equations": ["NH₃+H₂O⇌NH₄⁺+OH⁻"],
+      "edges": ["n1>n2>氨水中同时存在分子和离子"]
+    }
+  },
+  {
+    "id": "k18-s08",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "混合物之水：氯水",
+    "summary": "氯水是 Cl₂ 溶于水形成的混合物。PDF 列出分子 Cl₂、H₂O、HClO，离子 H⁺、Cl⁻、ClO⁻、OH⁻。新制氯水中的 HClO 具有强氧化性，可漂白、杀菌；其平衡关系为 Cl₂+H₂O⇌H⁺+Cl⁻+HClO，HClO⇌H⁺+ClO⁻。",
+    "source": { "page": 11, "excerpt": "氯水(分子：Cl2、H2O、HClO；离子：H+、Cl‾、ClO‾、OH‾)" },
+    "tags": ["水", "混合物", "氯水"],
+    "visual": {
+      "type": "formula",
+      "nodes": [{ "id": "n1", "label": "分子：Cl₂、H₂O、HClO" }, { "id": "n2", "label": "离子：H⁺、Cl⁻、ClO⁻、OH⁻" }, { "id": "n3", "label": "HClO：氧化、漂白、杀菌" }],
+      "equations": ["Cl₂+H₂O⇌H⁺+Cl⁻+HClO", "HClO⇌H⁺+ClO⁻"],
+      "edges": ["n1>n3>HClO发挥氧化作用"]
+    }
+  },
+  {
+    "id": "k18-s09",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "混合物之水：苏打水",
+    "summary": "苏打水是 Na₂CO₃ 的水溶液，因溶有碳酸钠而属于混合物。它不是纯水，也不是只含 CO₂ 气体的碳酸水。",
+    "source": { "page": 11, "excerpt": "苏打水(Na2CO3的溶液)" },
+    "tags": ["水", "混合物", "苏打水"],
+    "visual": { "type": "formula", "nodes": [{ "id": "n1", "label": "Na₂CO₃" }, { "id": "n2", "label": "H₂O" }], "equations": ["Na₂CO₃(aq)：溶质Na₂CO₃+溶剂H₂O"], "edges": ["n1>n2>组成苏打水混合物"] }
+  },
+  {
+    "id": "k18-s10",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "混合物之水：生理盐水",
+    "summary": "生理盐水是质量分数为0.9%的 NaCl 溶液，属于混合物。这里的0.9%表示每100份溶液中约含0.9份 NaCl，不能理解为纯 NaCl。",
+    "source": { "page": 11, "excerpt": "生理盐水(0.9%的NaCl溶液)" },
+    "tags": ["水", "混合物", "生理盐水"],
+    "visual": { "type": "formula", "nodes": [{ "id": "n1", "label": "NaCl溶液" }, { "id": "n2", "label": "NaCl质量分数：0.9%" }], "series": [{ "label": "NaCl质量分数/%", "value": 0.9 }] }
+  },
+  {
+    "id": "k18-s11",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "混合物之水：水玻璃",
+    "summary": "水玻璃是 Na₂SiO₃ 的水溶液，又称泡花碱，属于混合物。其溶质是硅酸钠，不能把水玻璃的化学式直接写成纯净物 SiO₂ 或 Na₂SiO₃ 固体。",
+    "source": { "page": 11, "excerpt": "水玻璃(Na2SiO3水溶液)" },
+    "tags": ["水", "混合物", "水玻璃"],
+    "visual": { "type": "formula", "nodes": [{ "id": "n1", "label": "溶质：Na₂SiO₃" }, { "id": "n2", "label": "溶剂：H₂O" }], "edges": ["n1>n2>水玻璃是硅酸钠水溶液"] }
+  },
+  {
+    "id": "k18-s12",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "混合物之水：卤水",
+    "summary": "卤水是以 MgCl₂、NaCl 为主并含少量 MgSO₄ 的混合溶液，属于混合物。它是提取镁等化工原料的重要来源，组成与食盐水不同。",
+    "source": { "page": 11, "excerpt": "卤水(MgCl2、NaCl及少量MgSO4)" },
+    "tags": ["水", "混合物", "卤水"],
+    "visual": { "type": "comparison", "nodes": [{ "id": "n1", "label": "主要成分：MgCl₂、NaCl" }, { "id": "n2", "label": "少量成分：MgSO₄" }, { "id": "n3", "label": "溶剂：H₂O" }], "edges": ["n1>n3>组成卤水", "n2>n3>组成卤水"] }
+  },
+  {
+    "id": "k18-s13",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "混合物之水：水泥",
+    "summary": "水泥是多种硅酸盐、铝酸盐等组成的混合物，PDF 列出其主要组成 2CaO·SiO₂、3CaO·SiO₂、3CaO·Al₂O₃。不能把其中一种组成或某一个化学式当作全部水泥。",
+    "source": { "page": 11, "excerpt": "水泥(2CaO·SiO2、3CaO·SiO2、3CaO·Al2O3)" },
+    "tags": ["水", "混合物", "水泥"],
+    "visual": { "type": "comparison", "nodes": [{ "id": "n1", "label": "2CaO·SiO₂" }, { "id": "n2", "label": "3CaO·SiO₂" }, { "id": "n3", "label": "3CaO·Al₂O₃" }], "edges": ["n1>n2>多种组分共同组成水泥", "n2>n3>水泥是混合物"] }
+  },
+  {
+    "id": "k18-s14",
+    "chapter": 18,
+    "chapterTitle": "十八、各种“水”汇集",
+    "title": "混合物之水：王水",
+    "summary": "王水是浓 HNO₃ 与浓盐酸按体积比1∶3 配成的混合物，具有强氧化性和强配位作用，可溶解金、铂等。配制比例指浓硝酸∶浓盐酸，不能颠倒。",
+    "source": { "page": 11, "excerpt": "王水（由浓HNO3和浓盐酸以1∶3的体积比配制成的混合物）" },
+    "tags": ["水", "混合物", "王水"],
+    "visual": { "type": "chart", "nodes": [{ "id": "n1", "label": "浓HNO₃：1体积" }, { "id": "n2", "label": "浓HCl：3体积" }, { "id": "n3", "label": "王水" }], "edges": ["n1>n3>按1份混合", "n2>n3>按3份混合"], "series": [{ "label": "浓HNO₃体积", "value": 1 }, { "label": "浓HCl体积", "value": 3 }] }
+  },
+  {
+    "id": "k19-s01",
+    "chapter": 19,
+    "chapterTitle": "十九、具有漂白作用的物质",
+    "title": "氧化漂白：Cl₂、O₃、Na₂O₂、浓HNO₃",
+    "summary": "Cl₂（实际起漂白作用的主要是 HClO）、O₃、Na₂O₂、浓HNO₃ 通过氧化有色物质实现漂白，属于不可逆的化学变化。其中 Cl₂（HClO）、浓HNO₃、Na₂O₂ 能氧化某些指示剂而使其褪色；检验漂白后溶液酸碱性时要考虑指示剂可能已被破坏。",
+    "source": { "page": 11, "excerpt": "Cl2、O3、Na2O2、浓HNO3……其中能氧化指示剂而使指示剂褪色的主要有Cl2(HClO)和浓HNO3及Na2O2" },
+    "tags": ["漂白", "氧化作用", "化学变化"],
+    "visual": {
+      "type": "flow",
+      "nodes": [{ "id": "n1", "label": "有色物质" }, { "id": "n2", "label": "氧化剂" }, { "id": "n3", "label": "无色或浅色氧化产物" }, { "id": "n4", "label": "加热通常不能恢复原色" }],
+      "edges": ["n1>n2>被氧化", "n2>n3>颜色被破坏", "n3>n4>不可逆"],
+      "equations": ["Cl₂+H₂O⇌HCl+HClO", "有色物质+[O]→无色或浅色产物"]
+    }
+  },
+  {
+    "id": "k19-s02",
+    "chapter": 19,
+    "chapterTitle": "十九、具有漂白作用的物质",
+    "title": "化合漂白：SO₂",
+    "summary": "SO₂ 与某些有色物质化合，生成不稳定的无色加成物，属于可逆的化学漂白。典型例是 SO₂ 使品红溶液褪色，加热后无色物质分解、恢复红色；SO₂ 的漂白不具有氯水那样的普遍强氧化性。",
+    "source": { "page": 11, "excerpt": "化合作用……SO2……化学变化……可逆" },
+    "tags": ["漂白", "化合作用", "二氧化硫"],
+    "visual": {
+      "type": "reaction",
+      "nodes": [{ "id": "n1", "label": "品红（红色）" }, { "id": "n2", "label": "SO₂" }, { "id": "n3", "label": "无色不稳定加成物" }, { "id": "n4", "label": "加热：品红红色恢复" }],
+      "edges": ["n1>n2>化合褪色", "n2>n3>生成无色物", "n3>n4>受热分解，可逆"],
+      "equations": ["品红+SO₂⇌无色加成物（加热）"]
+    }
+  },
+  {
+    "id": "k19-s03",
+    "chapter": 19,
+    "chapterTitle": "十九、具有漂白作用的物质",
+    "title": "吸附漂白：活性炭",
+    "summary": "活性炭具有很大的比表面积和发达孔隙，通过吸附色素、异味分子实现脱色，属于物理变化。教材将其与化学漂白区分；吸附过程在适宜条件下可逆，但实际颜色恢复还受孔隙、温度和物种影响。",
+    "source": { "page": 11, "excerpt": "吸附作用……活性炭……物理变化……可逆" },
+    "tags": ["漂白", "吸附作用", "物理变化"],
+    "visual": { "type": "flow", "nodes": [{ "id": "n1", "label": "有色物质" }, { "id": "n2", "label": "活性炭表面及孔隙" }, { "id": "n3", "label": "色素被吸附" }, { "id": "n4", "label": "溶液颜色变浅或消失" }], "edges": ["n1>n2>接触", "n2>n3>物理吸附", "n3>n4>脱色"], "series": [{ "label": "漂白机制类别：物理", "value": 1 }] }
+  },
+  {
+    "id": "k20-s01",
+    "chapter": 20,
+    "chapterTitle": "二十、各种“气”汇集",
+    "title": "无机气体：爆鸣气",
+    "summary": "爆鸣气是 H₂ 与 O₂ 按一定比例混合形成的可燃性混合气体，点燃时反应剧烈并可能爆炸。检验氢气纯度就是为了防止混入空气形成这种危险混合气。",
+    "source": { "page": 11, "excerpt": "无机的：爆鸣气(H2与O2)" },
+    "tags": ["气", "无机", "爆鸣气"],
+    "visual": { "type": "reaction", "nodes": [{ "id": "n1", "label": "H₂" }, { "id": "n2", "label": "O₂" }, { "id": "n3", "label": "H₂O" }], "edges": ["n1>n2>形成爆鸣气", "n1>n3>点燃生成水"], "equations": ["2H₂+O₂→2H₂O（点燃）"], "reactionIds": ["h2-o2-combustion"] }
+  },
+  {
+    "id": "k20-s02",
+    "chapter": 20,
+    "chapterTitle": "二十、各种“气”汇集",
+    "title": "无机气体：水煤气或煤气",
+    "summary": "水煤气以 CO 和 H₂ 为主要成分，是由水蒸气与炽热碳反应得到的混合气体，具有可燃性和毒性。PDF 将“煤气”也列在这一名称下，实际不同工艺所得煤气的组成需结合来源判断。",
+    "source": { "page": 11, "excerpt": "水煤气或煤气(CO与H2)" },
+    "tags": ["气", "无机", "水煤气"],
+    "visual": { "type": "formula", "nodes": [{ "id": "n1", "label": "CO：可燃、有毒" }, { "id": "n2", "label": "H₂：可燃" }, { "id": "n3", "label": "水煤气：CO+H₂" }], "edges": ["n1>n3>主要成分", "n2>n3>主要成分"], "equations": ["C+H₂O→CO+H₂（高温）"] }
+  },
+  {
+    "id": "k20-s03",
+    "chapter": 20,
+    "chapterTitle": "二十、各种“气”汇集",
+    "title": "无机气体：碳酸气",
+    "summary": "碳酸气即二氧化碳 CO₂，是碳充分燃烧或碳酸盐与酸反应的常见产物。它本身不燃烧，一般也不支持燃烧，能使澄清石灰水变浑浊。",
+    "source": { "page": 11, "excerpt": "碳酸气(CO2)" },
+    "tags": ["气", "无机", "二氧化碳"],
+    "visual": { "type": "molecule", "nodes": [{ "id": "n1", "label": "碳酸气=CO₂" }, { "id": "n2", "label": "无色气体" }], "equations": ["Ca(OH)₂+CO₂→CaCO₃↓+H₂O"], "edges": ["n1>n2>使澄清石灰水变浑浊"] }
+  },
+  {
+    "id": "k20-s04",
+    "chapter": 20,
+    "chapterTitle": "二十、各种“气”汇集",
+    "title": "有机气体：天然气、沼气、坑气",
+    "summary": "天然气又称沼气、坑气，主要成分是甲烷 CH₄，属于混合气体。甲烷易燃，与空气混合后点燃可能爆炸，使用前应验纯；完全燃烧生成 CO₂ 和 H₂O。",
+    "source": { "page": 11, "excerpt": "天然气(又叫沼气、坑气，主要成分为CH4)" },
+    "tags": ["气", "有机", "天然气"],
+    "visual": { "type": "formula", "nodes": [{ "id": "n1", "label": "主要成分：CH₄" }, { "id": "n2", "label": "名称：天然气、沼气、坑气" }], "equations": ["CH₄+2O₂→CO₂+2H₂O"], "reactionIds": ["ch4-o2-combustion"] }
+  },
+  {
+    "id": "k20-s05",
+    "chapter": 20,
+    "chapterTitle": "二十、各种“气”汇集",
+    "title": "有机气体：液化石油气",
+    "summary": "液化石油气以丙烷、丁烷等低碳烷烃为主要成分，经加压易液化，便于储存和运输。它是混合物，不是某一种纯净烷烃。",
+    "source": { "page": 12, "excerpt": "液化石油气(以丙烷、丁烷为主)" },
+    "tags": ["气", "有机", "液化石油气"],
+    "visual": { "type": "comparison", "nodes": [{ "id": "n1", "label": "丙烷 C₃H₈" }, { "id": "n2", "label": "丁烷 C₄H₁₀" }, { "id": "n3", "label": "液化石油气" }], "edges": ["n1>n3>主要成分", "n2>n3>主要成分"] }
+  },
+  {
+    "id": "k20-s06",
+    "chapter": 20,
+    "chapterTitle": "二十、各种“气”汇集",
+    "title": "有机气体：裂解气",
+    "summary": "裂解气是石油裂解得到的混合气体，PDF 指出以乙烯 CH₂=CH₂ 为主。乙烯含碳碳双键，可发生加成、氧化和加聚反应，可使溴水、酸性KMnO₄溶液褪色。",
+    "source": { "page": 12, "excerpt": "裂解气(以CH2=CH2为主)" },
+    "tags": ["气", "有机", "裂解气"],
+    "visual": { "type": "molecule", "nodes": [{ "id": "n1", "label": "主要成分：CH₂=CH₂" }, { "id": "n2", "label": "含C=C双键" }, { "id": "n3", "label": "加成、氧化、加聚" }], "edges": ["n1>n2>结构特征", "n2>n3>主要化学性质"] }
+  },
+  {
+    "id": "k20-s07",
+    "chapter": 20,
+    "chapterTitle": "二十、各种“气”汇集",
+    "title": "有机气体：焦炉气",
+    "summary": "焦炉气是煤干馏产生的混合气体，PDF 列出 H₂、CH₄ 等成分。它兼具可燃性，不能把焦炉气当作只含甲烷的纯净天然气。",
+    "source": { "page": 12, "excerpt": "焦炉气(H2、CH4等)" },
+    "tags": ["气", "有机", "焦炉气"],
+    "visual": { "type": "comparison", "nodes": [{ "id": "n1", "label": "H₂" }, { "id": "n2", "label": "CH₄" }, { "id": "n3", "label": "焦炉气" }], "edges": ["n1>n3>组成成分", "n2>n3>组成成分"] }
+  },
+  {
+    "id": "k20-s08",
+    "chapter": 20,
+    "chapterTitle": "二十、各种“气”汇集",
+    "title": "有机气体：电石气",
+    "summary": "电石气是乙炔 C₂H₂，常含 H₂S、PH₃ 等杂质；其刺激性臭味主要来自这些杂质。乙炔含 C≡C 三键，可发生加成等反应，实验室由碳化钙与水反应制得。",
+    "source": { "page": 12, "excerpt": "电石气(CH≡CH，常含有H2S、PH3等)" },
+    "tags": ["气", "有机", "电石气"],
+    "visual": { "type": "formula", "nodes": [{ "id": "n1", "label": "电石气=乙炔 C₂H₂" }, { "id": "n2", "label": "杂质：H₂S、PH₃" }, { "id": "n3", "label": "结构：H—C≡C—H" }], "edges": ["n1>n2>工业制得气体常含杂质", "n1>n3>含碳碳三键"], "equations": ["CaC₂+2H₂O→C₂H₂↑+Ca(OH)₂"] }
+  },
+  {
+    "id": "k21-s01",
+    "chapter": 21,
+    "chapterTitle": "二十一、滴加顺序不同，现象不同",
+    "title": "AgNO₃滴入NH₃·H₂O",
+    "summary": "把 AgNO₃ 溶液逐滴加入过量氨水，开始因 Ag⁺ 与过量 NH₃ 形成可溶的银氨络离子而无白色沉淀；继续滴加、氨被消耗后，才出现白色沉淀。教材现象框架中可写 AgOH，实际 AgOH 不稳定，可能继续转化为氧化物。",
+    "source": { "page": 12, "excerpt": "AgNO3向NH3·H2O中滴加——开始无白色沉淀，后产生白色沉淀" },
+    "tags": ["滴加顺序", "银氨溶液", "现象"],
+    "visual": { "type": "flow", "nodes": [{ "id": "n1", "label": "过量NH₃·H₂O" }, { "id": "n2", "label": "逐滴加入AgNO₃" }, { "id": "n3", "label": "开始无沉淀：形成银氨络离子" }, { "id": "n4", "label": "氨消耗后出现白色沉淀" }], "edges": ["n1>n2>AgNO₃向氨水滴加", "n2>n3>氨过量", "n3>n4>继续滴加"], "equations": ["Ag⁺+2NH₃⇌[Ag(NH₃)₂]⁺", "Ag⁺+NH₃·H₂O→AgOH↓+NH₄⁺"] }
+  },
+  {
+    "id": "k21-s02",
+    "chapter": 21,
+    "chapterTitle": "二十一、滴加顺序不同，现象不同",
+    "title": "NH₃·H₂O滴入AgNO₃",
+    "summary": "把氨水逐滴加入 AgNO₃ 溶液，开始氨量不足，Ag⁺ 生成白色 AgOH 沉淀；继续滴加至氨过量，沉淀溶解并形成无色的 [Ag(NH₃)₂]⁺。PDF 所述“沉淀消失”的关键是后加入的氨水过量。",
+    "source": { "page": 12, "excerpt": "NH3·H2O向AgNO3中滴加——开始有白色沉淀，后白色沉淀消失" },
+    "tags": ["滴加顺序", "银氨溶液", "现象"],
+    "visual": { "type": "flow", "nodes": [{ "id": "n1", "label": "AgNO₃溶液" }, { "id": "n2", "label": "逐滴加入NH₃·H₂O" }, { "id": "n3", "label": "开始出现白色AgOH沉淀" }, { "id": "n4", "label": "氨过量：沉淀溶解" }], "edges": ["n1>n2>氨水向硝酸银滴加", "n2>n3>氨不足", "n3>n4>生成银氨络离子"], "equations": ["Ag⁺+NH₃·H₂O→AgOH↓+NH₄⁺", "AgOH+2NH₃·H₂O→[Ag(NH₃)₂]⁺+OH⁻+2H₂O"] }
+  },
+  {
+    "id": "k21-s03",
+    "chapter": 21,
+    "chapterTitle": "二十一、滴加顺序不同，现象不同",
+    "title": "NaOH滴入AlCl₃",
+    "summary": "把 NaOH 溶液逐滴加入 AlCl₃ 溶液，开始 OH⁻ 与 Al³⁺ 生成白色 Al(OH)₃ 沉淀；继续滴加至 NaOH 过量，两性氢氧化物沉淀溶解为可溶的偏铝酸盐。教材中常写作 AlO₂⁻，现代结构表示可用 [Al(OH)₄]⁻。",
+    "source": { "page": 12, "excerpt": "NaOH向AlCl3中滴加——开始有白色沉淀，后白色沉淀消失" },
+    "tags": ["滴加顺序", "氢氧化铝", "两性"],
+    "visual": { "type": "flow", "nodes": [{ "id": "n1", "label": "AlCl₃溶液" }, { "id": "n2", "label": "滴入NaOH" }, { "id": "n3", "label": "白色Al(OH)₃沉淀" }, { "id": "n4", "label": "过量NaOH：沉淀溶解" }], "edges": ["n1>n2>NaOH向AlCl₃滴加", "n2>n3>开始生成沉淀", "n3>n4>OH⁻过量"], "equations": ["Al³⁺+3OH⁻→Al(OH)₃↓", "Al(OH)₃+OH⁻→AlO₂⁻+2H₂O"], "reactionIds": [] }
+  },
+  {
+    "id": "k21-s04",
+    "chapter": 21,
+    "chapterTitle": "二十一、滴加顺序不同，现象不同",
+    "title": "AlCl₃滴入NaOH",
+    "summary": "把 AlCl₃ 溶液逐滴加入过量 NaOH 溶液，开始 Al³⁺ 在强碱中直接转化为可溶的 AlO₂⁻，无白色沉淀；继续滴加使碱被消耗、Al³⁺ 与 AlO₂⁻ 相遇后，才生成白色 Al(OH)₃ 沉淀。",
+    "source": { "page": 12, "excerpt": "AlCl3向NaOH中滴加——开始无白色沉淀，后产生白色沉淀" },
+    "tags": ["滴加顺序", "氢氧化铝", "两性"],
+    "visual": { "type": "flow", "nodes": [{ "id": "n1", "label": "过量NaOH溶液" }, { "id": "n2", "label": "滴入AlCl₃" }, { "id": "n3", "label": "开始无沉淀：生成AlO₂⁻" }, { "id": "n4", "label": "继续滴加：生成Al(OH)₃↓" }], "edges": ["n1>n2>AlCl₃向NaOH滴加", "n2>n3>碱过量", "n3>n4>碱逐渐被消耗"], "equations": ["Al³⁺+4OH⁻→AlO₂⁻+2H₂O", "Al³⁺+3AlO₂⁻+6H₂O→4Al(OH)₃↓"], "reactionIds": [] }
+  },
+  {
+    "id": "k21-s05",
+    "chapter": 21,
+    "chapterTitle": "二十一、滴加顺序不同，现象不同",
+    "title": "HCl滴入NaAlO₂",
+    "summary": "把盐酸逐滴加入 NaAlO₂ 溶液，开始 H⁺ 适量，AlO₂⁻ 水解并与 H⁺ 生成白色 Al(OH)₃ 沉淀；继续滴加至盐酸过量，沉淀又溶于酸生成 Al³⁺，因此表现为先沉淀、后消失。",
+    "source": { "page": 12, "excerpt": "HCl向NaAlO2中滴加——开始有白色沉淀，后白色沉淀消失" },
+    "tags": ["滴加顺序", "偏铝酸钠", "两性"],
+    "visual": { "type": "flow", "nodes": [{ "id": "n1", "label": "NaAlO₂溶液" }, { "id": "n2", "label": "滴入HCl" }, { "id": "n3", "label": "白色Al(OH)₃沉淀" }, { "id": "n4", "label": "过量HCl：沉淀溶解" }], "edges": ["n1>n2>盐酸向偏铝酸钠滴加", "n2>n3>酸适量", "n3>n4>酸过量"], "equations": ["AlO₂⁻+H⁺+H₂O→Al(OH)₃↓", "Al(OH)₃+3H⁺→Al³⁺+3H₂O"], "reactionIds": [] }
+  },
+  {
+    "id": "k21-s06",
+    "chapter": 21,
+    "chapterTitle": "二十一、滴加顺序不同，现象不同",
+    "title": "NaAlO₂滴入HCl",
+    "summary": "把 NaAlO₂ 溶液逐滴加入过量盐酸，开始酸过量，AlO₂⁻ 直接转化为可溶的 Al³⁺，无白色沉淀；继续滴加使酸被消耗后，Al³⁺ 与 AlO₂⁻ 发生反应生成白色 Al(OH)₃ 沉淀。",
+    "source": { "page": 12, "excerpt": "NaAlO2向HCl中滴加——开始无白色沉淀，后产生白色沉淀" },
+    "tags": ["滴加顺序", "偏铝酸钠", "两性"],
+    "visual": { "type": "flow", "nodes": [{ "id": "n1", "label": "过量HCl" }, { "id": "n2", "label": "滴入NaAlO₂" }, { "id": "n3", "label": "开始无沉淀：生成Al³⁺" }, { "id": "n4", "label": "继续滴加：生成Al(OH)₃↓" }], "edges": ["n1>n2>偏铝酸钠向盐酸滴加", "n2>n3>酸过量", "n3>n4>酸逐渐被消耗"], "equations": ["AlO₂⁻+4H⁺→Al³⁺+2H₂O", "Al³⁺+3AlO₂⁻+6H₂O→4Al(OH)₃↓"], "reactionIds": [] }
+  },
+  {
+    "id": "k21-s07",
+    "chapter": 21,
+    "chapterTitle": "二十一、滴加顺序不同，现象不同",
+    "title": "Na₂CO₃滴入盐酸",
+    "summary": "把 Na₂CO₃ 溶液逐滴加入盐酸，开始盐酸过量，CO₃²⁻ 与足量 H⁺ 直接生成 CO₂ 气体，立即有气泡；随着碳酸钠加入、盐酸被耗尽，后加入的碳酸钠不再产生气泡。",
+    "source": { "page": 12, "excerpt": "Na2CO3向盐酸中滴加——开始有气泡，后不产生气泡" },
+    "tags": ["滴加顺序", "碳酸钠", "气泡"],
+    "visual": { "type": "flow", "nodes": [{ "id": "n1", "label": "过量盐酸" }, { "id": "n2", "label": "滴入Na₂CO₃" }, { "id": "n3", "label": "开始立即产生CO₂气泡" }, { "id": "n4", "label": "盐酸耗尽后不再冒气泡" }], "edges": ["n1>n2>碳酸钠向盐酸滴加", "n2>n3>酸过量", "n3>n4>酸逐渐被消耗"], "equations": ["CO₃²⁻+2H⁺→CO₂↑+H₂O"], "reactionIds": ["na2co3-hcl"] }
+  },
+  {
+    "id": "k21-s08",
+    "chapter": 21,
+    "chapterTitle": "二十一、滴加顺序不同，现象不同",
+    "title": "盐酸滴入Na₂CO₃",
+    "summary": "把盐酸逐滴加入 Na₂CO₃ 溶液，开始碳酸钠过量，H⁺ 先把 CO₃²⁻ 转化为 HCO₃⁻，没有气泡；继续滴加至 H⁺ 与 HCO₃⁻ 反应，才产生 CO₂ 气泡。",
+    "source": { "page": 12, "excerpt": "盐酸向Na2CO3中滴加——开始无气泡，后产生气泡" },
+    "tags": ["滴加顺序", "碳酸钠", "气泡"],
+    "visual": { "type": "flow", "nodes": [{ "id": "n1", "label": "Na₂CO₃溶液" }, { "id": "n2", "label": "滴入HCl" }, { "id": "n3", "label": "开始生成HCO₃⁻，无气泡" }, { "id": "n4", "label": "继续滴加：生成CO₂↑" }], "edges": ["n1>n2>盐酸向碳酸钠滴加", "n2>n3>碳酸根过量", "n3>n4>继续加入H⁺"], "equations": ["CO₃²⁻+H⁺→HCO₃⁻", "HCO₃⁻+H⁺→CO₂↑+H₂O"], "reactionIds": ["na2co3-hcl"] }
+  },
+  {
+    "id": "k22-s01",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "相等式量20：Ne、HF",
+    "summary": "按PDF给出的常用取整值，Ne 与 HF 的相对式量均为20：Ne 为20，HF 为1+19=20。后续各分组均沿用这种教材常用原子量取整，而非保留精确相对原子质量。",
+    "source": { "page": 12, "excerpt": "Ne……HF" },
+    "tags": ["式量", "相对分子质量", "取整"],
+    "visual": { "type": "chart", "nodes": [{ "id": "n1", "label": "Ne=20" }, { "id": "n2", "label": "HF=20" }], "edges": ["n1>n2>式量相等"], "series": [{ "label": "Ne", "value": 20 }, { "label": "HF", "value": 20 }] }
+  },
+  {
+    "id": "k22-s02",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "相等式量40：Ar、Ca、MgO、NaOH",
+    "summary": "按PDF常用取整，Ar、Ca、MgO、NaOH 的相对式量均为40：Ar=40，Ca=40，MgO=24+16=40，NaOH=23+16+1=40。单质用相对原子质量，化合物用相对分子质量或相对式量。",
+    "source": { "page": 12, "excerpt": "Ar……Ca……MgO……NaOH" },
+    "tags": ["式量", "相对分子质量", "取整"],
+    "visual": { "type": "chart", "nodes": [{ "id": "n1", "label": "Ar=40" }, { "id": "n2", "label": "Ca=40" }, { "id": "n3", "label": "MgO=40" }, { "id": "n4", "label": "NaOH=40" }], "series": [{ "label": "Ar", "value": 40 }, { "label": "Ca", "value": 40 }, { "label": "MgO", "value": 40 }, { "label": "NaOH", "value": 40 }] }
+  },
+  {
+    "id": "k22-s03",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "相等式量44：C₃H₈、CO₂、N₂O",
+    "summary": "按PDF常用取整，C₃H₈、CO₂、N₂O 的相对分子质量均为44：3×12+8=44，12+2×16=44，2×14+16=44。相同式量不代表组成、结构或性质相同。",
+    "source": { "page": 12, "excerpt": "C3H8……CO2……N2O" },
+    "tags": ["式量", "相对分子质量", "取整"],
+    "visual": { "type": "chart", "nodes": [{ "id": "n1", "label": "C₃H₈=44" }, { "id": "n2", "label": "CO₂=44" }, { "id": "n3", "label": "N₂O=44" }], "edges": ["n1>n2>式量相同", "n2>n3>式量相同"], "series": [{ "label": "C₃H₈", "value": 44 }, { "label": "CO₂", "value": 44 }, { "label": "N₂O", "value": 44 }] }
+  },
+  {
+    "id": "k22-s04",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "相等式量56：Fe、KOH、CaO",
+    "summary": "按PDF常用取整，Fe、KOH、CaO 的相对式量均为56：Fe=56，KOH=39+16+1=56，CaO=40+16=56。注意 CaO 为56，不要与式量80的 CuO 混淆。",
+    "source": { "page": 12, "excerpt": "Fe……KOH……CaO" },
+    "tags": ["式量", "相对分子质量", "易错"],
+    "visual": { "type": "chart", "nodes": [{ "id": "n1", "label": "Fe=56" }, { "id": "n2", "label": "KOH=56" }, { "id": "n3", "label": "CaO=56" }], "series": [{ "label": "Fe", "value": 56 }, { "label": "KOH", "value": 56 }, { "label": "CaO", "value": 56 }] }
+  },
+  {
+    "id": "k22-s05",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "相等式量64：Cu、SO₂",
+    "summary": "按PDF常用取整，Cu 与 SO₂ 的相对式量均为64：Cu=64，SO₂=32+2×16=64。前者是相对原子质量，后者是相对分子质量，但数值相同。",
+    "source": { "page": 12, "excerpt": "SO2……Cu" },
+    "tags": ["式量", "相对分子质量", "取整"],
+    "visual": { "type": "chart", "nodes": [{ "id": "n1", "label": "Cu=64" }, { "id": "n2", "label": "SO₂=64" }], "series": [{ "label": "Cu", "value": 64 }, { "label": "SO₂", "value": 64 }] }
+  },
+  {
+    "id": "k22-s06",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "相等式量80：CuO、SO₃、NH₄NO₃",
+    "summary": "按PDF常用取整，CuO、SO₃、NH₄NO₃ 的相对式量均为80：CuO=64+16=80，SO₃=32+3×16=80，NH₄NO₃=14+4+14+3×16=80。",
+    "source": { "page": 12, "excerpt": "CuO……SO3……NH4NO3" },
+    "tags": ["式量", "相对分子质量", "取整"],
+    "visual": { "type": "chart", "nodes": [{ "id": "n1", "label": "CuO=80" }, { "id": "n2", "label": "SO₃=80" }, { "id": "n3", "label": "NH₄NO₃=80" }], "series": [{ "label": "CuO", "value": 80 }, { "label": "SO₃", "value": 80 }, { "label": "NH₄NO₃", "value": 80 }] }
+  },
+  {
+    "id": "k22-s07",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "相等式量100：CaCO₃、KHCO₃、Mg₃N₂",
+    "summary": "按PDF常用取整，CaCO₃、KHCO₃、Mg₃N₂ 的相对式量均为100：CaCO₃=40+12+48=100，KHCO₃=39+1+12+48=100，Mg₃N₂=3×24+2×14=100。",
+    "source": { "page": 12, "excerpt": "CaCO3……KHCO3……Mg3N2" },
+    "tags": ["式量", "相对分子质量", "取整"],
+    "visual": { "type": "chart", "nodes": [{ "id": "n1", "label": "CaCO₃=100" }, { "id": "n2", "label": "KHCO₃=100" }, { "id": "n3", "label": "Mg₃N₂=100" }], "series": [{ "label": "CaCO₃", "value": 100 }, { "label": "KHCO₃", "value": 100 }, { "label": "Mg₃N₂", "value": 100 }] }
+  },
+  {
+    "id": "k22-s08",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "相等式量98：H₂SO₄、H₃PO₄",
+    "summary": "按PDF常用取整，H₂SO₄ 与 H₃PO₄ 的相对分子质量均为98：2×1+32+4×16=98，3×1+31+4×16=98。两者式量相同，但酸的性质和结构不同。",
+    "source": { "page": 12, "excerpt": "H2SO4……H3PO4" },
+    "tags": ["式量", "相对分子质量", "取整"],
+    "visual": { "type": "chart", "nodes": [{ "id": "n1", "label": "H₂SO₄=98" }, { "id": "n2", "label": "H₃PO₄=98" }], "series": [{ "label": "H₂SO₄", "value": 98 }, { "label": "H₃PO₄", "value": 98 }] }
+  },
+  {
+    "id": "k22-s09",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "相等式量28：N₂、C₂H₄、CO",
+    "summary": "按PDF常用取整，N₂、C₂H₄、CO 的相对分子质量均为28：2×14=28，2×12+4=28，12+16=28。其中只有 N₂ 和 CO 是双原子分子，C₂H₄ 为六个原子构成的分子。",
+    "source": { "page": 12, "excerpt": "N2……C2H4……CO" },
+    "tags": ["式量", "相对分子质量", "取整"],
+    "visual": { "type": "chart", "nodes": [{ "id": "n1", "label": "N₂=28" }, { "id": "n2", "label": "C₂H₄=28" }, { "id": "n3", "label": "CO=28" }], "series": [{ "label": "N₂", "value": 28 }, { "label": "C₂H₄", "value": 28 }, { "label": "CO", "value": 28 }] }
+  },
+  {
+    "id": "k22-s10",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "相等式量60：CH₃COOH、HCOOCH₃、CH₃CH₂CH₂OH",
+    "summary": "按PDF常用取整，CH₃COOH、HCOOCH₃、CH₃CH₂CH₂OH 的相对分子质量均为60：乙酸和甲酸甲酯的分子式均为C₃H₆O₂，2×12+6×1+2×16=60；正丙醇的分子式为C₃H₈O，3×12+8×1+16=60。式量相同不代表结构相同。",
+    "source": { "page": 12, "excerpt": "CH3COOH……CH3CH2CH2OH……HCOOCH3" },
+    "tags": ["式量", "相对分子质量", "取整"],
+    "visual": { "type": "chart", "nodes": [{ "id": "n1", "label": "CH₃COOH=60" }, { "id": "n2", "label": "HCOOCH₃=60" }, { "id": "n3", "label": "CH₃CH₂CH₂OH=60" }], "edges": ["n1>n2>式量相等但结构不同", "n2>n3>式量相等但分子式不同"], "series": [{ "label": "CH₃COOH", "value": 60 }, { "label": "HCOOCH₃", "value": 60 }, { "label": "CH₃CH₂CH₂OH", "value": 60 }] }
+  },
+  {
+    "id": "k22-s11",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "相等式量160：Br₂、CuSO₄、Fe₂O₃",
+    "summary": "按PDF常用取整，Br₂、CuSO₄、Fe₂O₃ 的相对式量均为160：2×80=160，64+32+4×16=160，2×56+3×16=160。PDF中 Br₂ 重复出现，此处合并保留一次，不影响数值覆盖。",
+    "source": { "page": 12, "excerpt": "Br……CuSO4……Fe2O3……Br2" },
+    "tags": ["式量", "相对分子质量", "取整"],
+    "visual": { "type": "chart", "nodes": [{ "id": "n1", "label": "Br₂=160" }, { "id": "n2", "label": "CuSO₄=160" }, { "id": "n3", "label": "Fe₂O₃=160" }], "series": [{ "label": "Br₂", "value": 160 }, { "label": "CuSO₄", "value": 160 }, { "label": "Fe₂O₃", "value": 160 }] }
+  },
+  {
+    "id": "k22-s12",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "常用相对分子质量七项",
+    "summary": "PDF给出的常用数值为：Na₂O₂=78，Na₂CO₃=106，NaHCO₃=84，Na₂SO₄=142，BaSO₄=233，Al(OH)₃=78，C₆H₁₂O₆=180。这些数值按H=1、C=12、N=14、O=16、Na=23、S=32、Al=27、Ba=137等常用取整计算；离子化合物严格说应称相对式量。",
+    "source": { "page": 12, "excerpt": "Na2O2：78 Na2CO3：106 NaHCO3：84 Na2SO4：142 BaSO4：233 Al(OH)3：78 C6H12O6：180" },
+    "tags": ["式量", "相对分子质量", "常用数据"],
+    "visual": {
+      "type": "chart",
+      "nodes": [
+        { "id": "n1", "label": "Na₂O₂=78" }, { "id": "n2", "label": "Na₂CO₃=106" }, { "id": "n3", "label": "NaHCO₃=84" },
+        { "id": "n4", "label": "Na₂SO₄=142" }, { "id": "n5", "label": "BaSO₄=233" }, { "id": "n6", "label": "Al(OH)₃=78" }, { "id": "n7", "label": "C₆H₁₂O₆=180" }
+      ],
+      "edges": ["n1>n6>Na₂O₂与Al(OH)₃式量均为78"],
+      "series": [
+        { "label": "Na₂O₂", "value": 78 }, { "label": "Na₂CO₃", "value": 106 }, { "label": "NaHCO₃", "value": 84 },
+        { "label": "Na₂SO₄", "value": 142 }, { "label": "BaSO₄", "value": 233 }, { "label": "Al(OH)₃", "value": 78 }, { "label": "C₆H₁₂O₆", "value": 180 }
+      ]
+    }
+  },
+  {
+    "id": "k22-s13",
+    "chapter": 22,
+    "chapterTitle": "二十二、几个很有必要熟记的相等式量",
+    "title": "标准状况下气体体积与物质的量换算",
+    "summary": "PDF给出的常用换算为：5.6 L=0.25 mol，2.8 L=0.125 mol，15.68 L=0.7 mol，20.16 L=0.9 mol，16.8 L=0.75 mol。它们均按标准状况下气体摩尔体积22.4 L/mol、n=V/22.4计算，非标准状况不能直接套用。",
+    "source": { "page": 12, "excerpt": "5.6L—0.25mol；2.8L—0.125mol；15.68L—0.7mol；20.16L—0.9mol；16.8L—0.75mol" },
+    "tags": ["式量", "气体摩尔体积", "常用换算"],
+    "visual": {
+      "type": "formula",
+      "nodes": [{ "id": "n1", "label": "标准状况：22.4 L/mol" }, { "id": "n2", "label": "n=V÷22.4" }],
+      "equations": ["5.6/22.4=0.25", "2.8/22.4=0.125", "15.68/22.4=0.7", "20.16/22.4=0.9", "16.8/22.4=0.75"],
+      "series": [{ "label": "5.6 L", "value": 0.25 }, { "label": "2.8 L", "value": 0.125 }, { "label": "15.68 L", "value": 0.7 }, { "label": "20.16 L", "value": 0.9 }, { "label": "16.8 L", "value": 0.75 }]
+    }
+  }
+]

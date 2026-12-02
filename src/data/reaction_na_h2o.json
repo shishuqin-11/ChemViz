@@ -1,0 +1,739 @@
+{
+  "schemaVersion": 2,
+  "id": "na-h2o",
+  "name": "钠与水反应",
+  "equation": "2Na + 2H₂O → 2NaOH + H₂↑",
+  "wordEquation": "钠 + 水 → 氢氧化钠 + 氢气",
+  "ionicEquation": "2Na + 2H₂O → 2Na⁺ + 2OH⁻ + H₂↑",
+  "thermochemicalEquation": "2Na(s) + 2H₂O(l) = 2NaOH(aq) + H₂(g)  ΔH = −367.6 kJ/mol",
+  "description": "钠投入水中后浮在水面，熔成闪亮小球，四处游动并发出嘶嘶声，随后逐渐消失，溶液变红（事先滴有酚酞）。水中的 H 由 +1 价降为 0 价，生成 H₂；Na 由 0 价升为 +1 价，2Na 失 2e⁻，2H 得 2e⁻。NaOH 是强电解质，在溶液中拆为 Na⁺ 与 OH⁻。该反应剧烈放热，放出的热使钠熔化并点燃生成的氢气。",
+  "macroscopic": {
+    "reactants": "银白色钠块投入水中，水面覆盖一层无色液体",
+    "products": "钠熔成小球并四处游动，发出嘶嘶声，产生无色气泡；滴有酚酞的溶液变红"
+  },
+  "categories": [
+    "displacement",
+    "redox"
+  ],
+  "grade": "both",
+  "tags": [
+    "钠",
+    "水",
+    "氢气",
+    "氢氧化钠",
+    "氧化还原",
+    "实验安全"
+  ],
+  "conditions": {
+    "labels": [
+      "常温"
+    ],
+    "temperatureText": "常温即可剧烈反应",
+    "solvent": "水",
+    "note": "钠比水轻、比水密度小且熔点低；反应放热使钠熔化。严禁用手直接取钠，实验取用须用镊子并用滤纸吸干煤油。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "na",
+      "coefficient": 2,
+      "state": "s",
+      "lattice": {
+        "preset": "na-bcc",
+        "cells": [
+          2,
+          2,
+          2
+        ],
+        "span": 1
+      },
+      "color": "银白色",
+      "phenomena": "钠熔成小球，四处游动并逐渐消失。",
+      "scenePosition": [
+        -5,
+        1.4,
+        0
+      ],
+      "instances": [
+        {
+          "id": "na-1",
+          "position": [
+            -5,
+            1.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "na-2",
+          "position": [
+            -5,
+            -1.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-metal",
+        "name": "钠",
+        "formula": "Na",
+        "description": "金属钠实际为体心立方金属晶体，无独立分子，原子间通过金属键结合；Na 0 价、电荷 0。3D 聚合视图用简化原子排布与金属相互作用连线展示，不对应具体晶型。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "A1",
+            "element": "Na",
+            "label": "钠",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "h2o-r",
+      "coefficient": 2,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "水提供被还原的氢和生成 OH⁻ 的氧。",
+      "scenePosition": [
+        -2,
+        1.5,
+        0
+      ],
+      "instances": [
+        {
+          "id": "h2o-r-1",
+          "position": [
+            -2,
+            1.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "h2o-r-2",
+          "position": [
+            -2,
+            -1.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水",
+        "formula": "H2O",
+        "description": "V 形水分子，O—H 0.957 埃，H—O—H 104.5°；H +1 价、O −2 价，形式电荷均 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.7567,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.7567,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.957,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.957,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "na-plus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "钠离子留在溶液中。",
+      "scenePosition": [
+        2,
+        2,
+        -1
+      ],
+      "instances": [
+        {
+          "id": "na-plus-1",
+          "position": [
+            2,
+            2,
+            -1
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "na-plus-2",
+          "position": [
+            2,
+            -2,
+            -1
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子",
+        "formula": "Na+1",
+        "description": "Na 失 1e⁻ 形成 Na⁺，水中以水合离子存在；+1 价、电荷 +1。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "A1",
+            "element": "Na",
+            "label": "钠离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.4,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "oh-minus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "OH⁻ 使溶液呈碱性，酚酞变红。",
+      "scenePosition": [
+        4.5,
+        1.7,
+        1
+      ],
+      "instances": [
+        {
+          "id": "oh-minus-1",
+          "position": [
+            4.5,
+            1.7,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "oh-minus-2",
+          "position": [
+            4.5,
+            -1.7,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            17,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydroxide-ion",
+        "name": "氢氧根",
+        "formula": "OH-1",
+        "description": "OH⁻ 取 O—H 0.96 埃；O −2 价、H +1 价，电荷取 O −1、H 0，总和 −1。水中为水合离子。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.7567,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.96,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "产生无色可燃气体，点燃前必须验纯。",
+      "testMethod": "收集气体验纯后点燃，呈淡蓝色火焰。",
+      "scenePosition": [
+        7,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "h2-1",
+          "position": [
+            7,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen",
+        "name": "氢气",
+        "formula": "H2",
+        "description": "H—H 单键 0.741 埃，键能 436 kJ/mol；两个 H 均为 0 价、电荷 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.3705,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.3705,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "H1-H2",
+            "atoms": [
+              "H1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.741,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "六阶段表示钠与水的总过程：Na 失去电子，水中 +1 价 H 得电子形成 H₂，剩余 OH 与 Na⁺ 组成 NaOH 溶液。左右 Na2、H4、O2；净离子式两侧电荷均为 0。2Na 失 2e⁻、2H 得 2e⁻，标准态放热 367.6 kJ/mol。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "靠近：钠接触水面",
+        "description": "钠密度比水小，停留在水面；水分子与钠表面接触。此时尚未发生明显化学变化，放热使钠熔点以上的温度可以随后达到。",
+        "atomRefs": [
+          "na:A1",
+          "h2o-r:O1"
+        ],
+        "durationMs": 700
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "拉伸：O—H 键与钠的金属键",
+        "description": "水分子靠近钠表面，O—H 键被极化、拉伸；钠表面金属键约束减弱。断键需要吸热，但整个反应最终明显放热。",
+        "bondRefs": [
+          "h2o-r:O1-H1"
+        ],
+        "atomRefs": [
+          "na:A1",
+          "h2o-r:H1"
+        ],
+        "durationMs": 800
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "断裂与电子转移：Na 失电子，H 得电子",
+        "description": "每个 Na 失去 1e⁻ 成为 Na⁺，每个 +1 价 H 得到 1e⁻ 成为 H 原子。2Na 失 2e⁻，2H 得 2e⁻，电子在界面直接转移。",
+        "bondRefs": [
+          "h2o-r:O1-H1"
+        ],
+        "atomRefs": [
+          "na:A1",
+          "na-plus:A1",
+          "h2o-r:H1",
+          "h2:H1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "重组：生成 Na⁺、OH⁻ 与氢原子",
+        "description": "失去 H⁺ 的水剩余部分形成 OH⁻，Na⁺ 进入溶液并水合；得到的两个氢原子在钠表面靠近。NaOH 是强电解质，故建模为 Na⁺ 与 OH⁻。",
+        "atomRefs": [
+          "na-plus:A1",
+          "oh-minus:O1",
+          "h2:H1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "成键：两个氢原子形成 H—H",
+        "description": "两个氢原子形成 H—H 单键（0.741 埃），生成 H₂。形成 1 mol H—H 释放约 436 kJ，但这不是整个反应的净热，金属键、电离与水合也计入总能量。",
+        "bondRefs": [
+          "h2:H1-H2"
+        ],
+        "atomRefs": [
+          "h2:H1",
+          "h2:H2"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "分离：氢气逸出，溶液呈碱性",
+        "description": "H₂ 聚成气泡逸出，Na⁺ 与 OH⁻ 留在溶液中使酚酞变红。按方程式计量，298 K 标准态净放热 367.6 kJ/mol，足以使钠熔化。",
+        "atomRefs": [
+          "h2:H1",
+          "oh-minus:O1"
+        ],
+        "durationMs": 900,
+        "energyDelta": -367.6
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-redox",
+      "title": "电子守恒：Na 失电子，水中的 H 得电子",
+      "body": "Na 0→+1，2Na 失 2e⁻，钠是还原剂；H +1→0，2H 得 2e⁻，水是氧化剂，H₂ 是还原产物。不能把氧化剂写成 NaOH，也不能说钠与水反应生成 O₂。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-ionic",
+        "k-safety"
+      ]
+    },
+    {
+      "id": "k-ionic",
+      "title": "离子方程式：NaOH 必须拆开",
+      "body": "2Na + 2H₂O → 2Na⁺ + 2OH⁻ + H₂↑。NaOH 是强电解质，在溶液中拆成离子；Na 单质、水与 H₂ 保留化学式。左侧 Na2、H4、O2、电荷 0，右侧完全相同。",
+      "category": "concept",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "oh-minus"
+      },
+      "relatedIds": [
+        "k-redox"
+      ]
+    },
+    {
+      "id": "k-phenomenon",
+      "title": "现象解释：浮、熔、游、响、红",
+      "body": "浮：钠密度比水小；熔：反应放热且钠熔点低；游：氢气推动小球；响：反应剧烈并伴随气体生成；红：生成 NaOH 使酚酞变红。现象不能只写「有气泡」，要按观察顺序描述。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "speciesId": "h2"
+      },
+      "relatedIds": [
+        "k-safety"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "安全：不能用手拿钠，不能大量投入",
+      "body": "用镊子取钠，用滤纸吸干煤油，在水面用绿豆大小的一块进行实验。严禁直接用手接触钠或靠近观察火焰。钠与水反应剧烈，生成的 H₂ 可燃，不能把大块钠一次投入水中。",
+      "category": "safety",
+      "level": "core",
+      "anchor": {
+        "speciesId": "na"
+      },
+      "relatedIds": [
+        "k-phenomenon"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "能量账：净放热不是一根 H—H 键的键能",
+      "body": "ΔrH° = 2ΔfH°(NaOH,aq) + ΔfH°(H₂,g) − 2ΔfH°(Na,s) − 2ΔfH°(H₂O,l) = 2×(−469.6) + 0 − 0 − 2×(−285.8) = −367.6 kJ/mol。曲线终点比起点低 367.6 kJ；Ea 正取 45 kJ/mol 教学示意值，Ea 逆 = 45 − (−367.6) = 412.6 kJ/mol。H—H 键能 436 kJ/mol 只是成键账的一项，不能等同于反应热。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-redox"
+      ],
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "钠浮在水面，水分子与新鲜钠表面接触"
+        },
+        {
+          "phase": "stretch",
+          "text": "O—H 键被极化拉伸，钠的金属键约束减弱；断键需吸热"
+        },
+        {
+          "phase": "break",
+          "text": "2Na 失 2e⁻，2 个 +1 价 H 得 2e⁻，得失电子守恒"
+        },
+        {
+          "phase": "rearrange",
+          "text": "Na⁺ 水合，水剩余部分形成 OH⁻，氢原子彼此靠近"
+        },
+        {
+          "phase": "form",
+          "text": "形成 H—H 释放约 436 kJ/mol，但这不是净反应热"
+        },
+        {
+          "phase": "separate",
+          "text": "标准态净放 367.6 kJ/mol，放热使钠熔化并推动小球游动"
+        }
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -367.6,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（2 mol Na 与 2 mol 水完全反应，298 K 标准态）",
+      "note": "由标准生成焓核算：2×(−469.6) + 0 − 0 − 2×(−285.8) = −367.6 kJ/mol。取 ΔfH°(NaOH,aq)=−469.6、H₂O(l)=−285.8 kJ/mol，Na(s)、H₂(g) 按单质参考态为 0。该值为无限稀释标准态近似，实际溶液浓度与热损失会影响测得温升。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 45,
+        "unit": "kJ/mol",
+        "basis": "正反应 2Na + 2H₂O → 2NaOH + H₂",
+        "note": "教学示意值，不参与定量计算；实际表观能垒随钠表面状态与水温变化。"
+      },
+      "reverse": {
+        "value": 412.6,
+        "unit": "kJ/mol",
+        "basis": "逆反应 2NaOH + H₂ → 2Na + 2H₂O（实际不发生，仅作能量账）",
+        "note": "按 ΔH = Ea(正) − Ea(逆)，Ea(逆)=45−(−367.6)=412.6 kJ/mol，与反应热自洽。"
+      }
+    },
+    "curves": [
+      {
+        "id": "na-h2o",
+        "label": "钠与水（298 K 标准态）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "2 mol Na(s) + 2 mol H₂O(l)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 45,
+            "label": "过渡态（示意）：界面电子转移",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -367.6,
+            "label": "2 mol NaOH(aq) + 1 mol H₂(g)",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [
+      {
+        "bondRef": "h2:H1-H2",
+        "label": "H—H",
+        "role": "form",
+        "count": 1,
+        "bondEnergy": 436
+      }
+    ],
+    "observation": "钠熔成小球、四处游动、发出嘶嘶声并产生气泡，溶液使酚酞变红。",
+    "source": "标准生成焓采用常用表值：NaOH(aq) −469.6、H₂O(l) −285.8 kJ/mol，Na(s)、H₂(g) 为 0，得 ΔH=−367.6 kJ/mol。H—H 键长 0.741 埃、键能 436 kJ/mol；水 O—H 0.957 埃；OH⁻ 取 0.96 埃。Ea=45 与 Ea逆=412.6 为教学示意/由能量差推出，非实验测量。bondLedger 只列 H—H，净热仍以生成焓为准。"
+  }
+}

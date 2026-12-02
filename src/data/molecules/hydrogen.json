@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": "hydrogen",
+  "name": "氢气",
+  "formula": "H2",
+  "description": "氢气分子由两个氢原子通过一根 H—H 共价单键结合，通常条件下为无色气体。",
+  "units": "angstrom",
+  "netCharge": 0,
+  "atomDefaults": {"radius": 0.31},
+  "bondDefaults": {"radius": 0.08},
+  "atoms": [
+    {"id":"H1","element":"H","label":"氢","position":[-0.37,0,0],"oxidationState":0,"charge":0},
+    {"id":"H2","element":"H","label":"氢","position":[0.37,0,0],"oxidationState":0,"charge":0}
+  ],
+  "bonds": [
+    {"id":"H1-H2","atoms":["H1","H2"],"order":1,"type":"covalent","style":"solid","length":0.74}
+  ]
+}

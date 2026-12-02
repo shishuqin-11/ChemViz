@@ -1,0 +1,886 @@
+{
+  "schemaVersion": 2,
+  "id": "ch4-o2-combustion",
+  "name": "甲烷燃烧生成二氧化碳和水",
+  "equation": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+  "wordEquation": "甲烷 + 氧气 →（点燃）二氧化碳 + 水",
+  "thermochemicalEquation": "CH₄(g) + 2O₂(g) = CO₂(g) + 2H₂O(l)  ΔH = −890.3 kJ/mol",
+  "description": "纯净的甲烷在空气中安静燃烧，发出明亮的淡蓝色火焰并放出大量热（天然气、沼气、可燃冰的主要成分都是甲烷）。微观上：1 个正四面体的 CH₄ 分子中断开 4 个 C—H 键，2 个 O₂ 分子中断开 2 个 O=O 双键，得到 1 个碳原子、4 个氢原子和 4 个氧原子；随后碳与 2 个氧结合成直线形的 CO₂（2 个 C=O 双键），每 2 个氢与 1 个氧结合成 1 个 V 形 H₂O（2 个 O—H 键），共生成 2 个水分子。断键吸收 2644 kJ、成键释放 3450 kJ，净放热约 806 kJ（生成气态水），水蒸气再液化放出 88 kJ，合计约 894 kJ，与实测燃烧热 890.3 kJ/mol 吻合。反应前后 C、H、O 原子数目都不变，符合质量守恒定律。",
+  "macroscopic": {
+    "reactants": "无色气体甲烷与无色氧气（或空气）混合，点燃前必须验纯，甲烷爆炸极限约 5%~15%",
+    "products": "安静燃烧、发出明亮的淡蓝色火焰，干冷烧杯内壁出现无色液滴，倒入澄清石灰水变浑浊（生成 CO₂），放出大量热"
+  },
+  "categories": [
+    "redox",
+    "other"
+  ],
+  "grade": "both",
+  "tags": [
+    "甲烷燃烧",
+    "天然气",
+    "氧化还原",
+    "放热反应",
+    "燃烧热",
+    "键能收支",
+    "有机物组成测定",
+    "微观示意图"
+  ],
+  "conditions": {
+    "labels": [
+      "点燃",
+      "氧气充足"
+    ],
+    "temperatureText": "常温下甲烷与氧气混合不反应，点燃（或加热到着火点）后剧烈燃烧",
+    "energyInput": "点燃：提供活化能使分子活化，不是催化剂，不改变 ΔH",
+    "note": "氧气不足时生成炭黑（浓烟）或 CO；O₂ 充足才得到 CO₂ 与 H₂O。点燃任何可燃性气体前都必须验纯。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "ch4",
+      "coefficient": 1,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色无味气体（天然气加过四氢噻唑加臭剂），密度小于空气，极难溶于水",
+      "testMethod": "点燃，火焰呈淡蓝色；在火焰上方罩干冷烧杯，内壁出现水珠；迅速倒转烧杯倒入少量澄清石灰水，石灰水变浑浊",
+      "scenePosition": [
+        -4.8,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "ch4-a",
+          "position": [
+            -4.8,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            8,
+            15,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "methane",
+        "name": "甲烷分子",
+        "formula": "CH4",
+        "description": "正四面体结构，碳位于中心，4 个氢位于四个顶点；4 个 C—H 键完全等同，键长 0.109 nm（1.087 埃），键角 109°28′（109.47°）。结构高度对称，正负电荷中心重合，是非极性分子；碳为 −4 价、氢为 +1 价，所以甲烷是含碳元素中化合价最低的烃，还原性强、易燃。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": -4,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.62766,
+              0.62766,
+              0.62766
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.62766,
+              -0.62766,
+              -0.62766
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H3",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.62766,
+              0.62766,
+              -0.62766
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H4",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.62766,
+              -0.62766,
+              0.62766
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-H1",
+            "atoms": [
+              "C1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 1.087,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H2",
+            "atoms": [
+              "C1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 1.087,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H3",
+            "atoms": [
+              "C1",
+              "H3"
+            ],
+            "order": 1,
+            "length": 1.087,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-H4",
+            "atoms": [
+              "C1",
+              "H4"
+            ],
+            "order": 1,
+            "length": 1.087,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "o2",
+      "coefficient": 2,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色无味气体，支持燃烧，本身不可燃",
+      "testMethod": "伸入带火星的木条，木条复燃",
+      "scenePosition": [
+        -1.8,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "o2-a",
+          "position": [
+            -1.8,
+            1.9,
+            -0.4
+          ],
+          "rotationDeg": [
+            10,
+            0,
+            24
+          ]
+        },
+        {
+          "id": "o2-b",
+          "position": [
+            -1.8,
+            -1.9,
+            0.4
+          ],
+          "rotationDeg": [
+            -10,
+            0,
+            -24
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "oxygen",
+        "name": "氧气分子",
+        "formula": "O2",
+        "description": "2 个氧原子以 O=O 双键结合，键长 0.121 nm（1.208 埃），键能 496 kJ/mol；氧元素为 0 价，反应中降为 −2 价，作氧化剂。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.208,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "co2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色气体，能使澄清石灰水变浑浊，不燃烧也不支持燃烧",
+      "testMethod": "通入澄清石灰水变浑浊（Ca(OH)₂ + CO₂ = CaCO₃↓ + H₂O）；继续通入过量 CO₂，浑浊又变澄清（生成可溶的 Ca(HCO₃)₂）",
+      "scenePosition": [
+        2.4,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "co2-a",
+          "position": [
+            2.4,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            6
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "carbon-dioxide",
+        "name": "二氧化碳分子",
+        "formula": "CO2",
+        "description": "直线形分子 O=C=O，键角 180°，每个 C=O 双键键长 0.116 nm（1.161 埃）、键能 799 kJ/mol；碳 +4 价、氧 −2 价，分子对称、为非极性分子。甲烷中的碳由 −4 价升到 +4 价，1 个碳原子失去 8 个电子。",
+        "units": "angstrom",
+        "bondAngleDegrees": 180,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -1.161,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              1.161,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-O1",
+            "atoms": [
+              "C1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.161,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O2",
+            "atoms": [
+              "C1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.161,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h2o",
+      "coefficient": 2,
+      "state": "l",
+      "aggregation": "liquid",
+      "color": "无色",
+      "phenomena": "燃烧时生成的是水蒸气，遇到干冷烧杯液化成水雾；水蒸气液化还额外放出 88 kJ 热量",
+      "testMethod": "火焰上方罩干冷烧杯，内壁出现水珠（或无水硫酸铜粉末变蓝）证明有水生成",
+      "scenePosition": [
+        5.6,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "h2o-a",
+          "position": [
+            5.6,
+            1.6,
+            0.3
+          ],
+          "rotationDeg": [
+            0,
+            14,
+            0
+          ]
+        },
+        {
+          "id": "h2o-b",
+          "position": [
+            5.6,
+            -1.6,
+            -0.3
+          ],
+          "rotationDeg": [
+            0,
+            -14,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水分子",
+        "formula": "H2O",
+        "description": "V 形分子，2 个 O—H 极性共价键，键角 104.5°，键长 0.096 nm（0.958 埃），键能 463 kJ/mol；分子不对称、是极性分子。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "点燃先断所有旧键：1 个 CH₄ 中断开 4 个 C—H 键（4 × 413 = 1652 kJ），2 个 O₂ 中断开 2 个 O=O 双键（2 × 496 = 992 kJ），共吸收 2644 kJ，得到 1 个碳原子、4 个氢原子、4 个氧原子。再成所有新键：碳与 2 个氧形成 2 个 C=O 双键（2 × 799 = 1598 kJ），4 个氢与余下 2 个氧形成 4 个 O—H 键（4 × 463 = 1852 kJ），共释放 3450 kJ。成键比断键多放出 806 kJ，所以生成气态水时 ΔH ≈ −806 kJ/mol；水蒸气液化再放 2 × 44 = 88 kJ，总计约 894 kJ，与实测燃烧热 −890.3 kJ/mol 一致。全过程原子种类、数目、质量均不变。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "break",
+        "title": "CH₄ 中断开 4 个 C—H 键",
+        "description": "正四面体的甲烷分子失去全部 4 个氢原子，碳原子成为可自由组合的原子。断键要吸收能量：4 × 413 = 1652 kJ。",
+        "bondRefs": [
+          "ch4:C1-H1",
+          "ch4:C1-H2",
+          "ch4:C1-H3",
+          "ch4:C1-H4"
+        ],
+        "atomRefs": [
+          "ch4:C1",
+          "ch4:H1",
+          "ch4:H2",
+          "ch4:H3",
+          "ch4:H4"
+        ],
+        "durationMs": 1400,
+        "energyDelta": 1652
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "2 个 O₂ 中断开 O=O 双键",
+        "description": "2 个氧分子各断开 1 个 O=O 双键，得到 4 个氧原子。此时全部反应物都变成原子状态，断键累计吸收 1652 + 992 = 2644 kJ。",
+        "bondRefs": [
+          "o2:O1-O2"
+        ],
+        "atomRefs": [
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1200,
+        "energyDelta": 992
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "form",
+        "title": "形成 CO₂：2 个 C=O 双键",
+        "description": "碳原子与 2 个氧原子各共用两对电子，形成 2 个 C=O 双键，得到 1 个直线形（180°）的 CO₂ 分子，成键释放 2 × 799 = 1598 kJ。",
+        "bondRefs": [
+          "co2:C1-O1",
+          "co2:C1-O2"
+        ],
+        "atomRefs": [
+          "ch4:C1",
+          "co2:C1",
+          "co2:O1",
+          "co2:O2"
+        ],
+        "durationMs": 1300,
+        "energyDelta": -1598
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "形成 2 个 H₂O：4 个 O—H 键",
+        "description": "每 2 个氢原子与 1 个氧原子各形成 2 个 O—H 键，构成 2 个 V 形水分子（键角 104.5°），成键释放 4 × 463 = 1852 kJ。到这一步成键共释放 3450 kJ，多于断键吸收的 2644 kJ，反应整体放热。",
+        "bondRefs": [
+          "h2o:O1-H1",
+          "h2o:O1-H2"
+        ],
+        "atomRefs": [
+          "ch4:H1",
+          "ch4:H2",
+          "h2o:O1",
+          "h2o:H1",
+          "h2o:H2"
+        ],
+        "durationMs": 1300,
+        "energyDelta": -1852
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "水蒸气液化，气体扩散",
+        "description": "高温下产物是水蒸气与 CO₂ 的混合气体；遇到干冷烧杯时水蒸气液化成水雾，2 mol 水额外放出 2 × 44 = 88 kJ。这就是同一反应写 ΔH = −802 kJ/mol（气态水）与 −890.3 kJ/mol（液态水）两个数值相差 88 kJ 的原因。",
+        "durationMs": 1000,
+        "energyDelta": -88
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-phenomenon",
+      "title": "实验：甲烷燃烧与产物检验",
+      "body": "纯净的甲烷在空气中安静燃烧，发出淡蓝色火焰（火焰不明显时可用白色背景观察），放出大量热，把烧杯壁烤得很烫。\n产物检验两步：① 火焰上方罩一个干冷的小烧杯，内壁出现水珠 → 证明产物有水，说明甲烷含氢元素；② 迅速倒转烧杯，注入少量澄清石灰水并振荡，石灰水变浑浊 → 证明产物有 CO₂，说明甲烷含碳元素。\n注意：现象只能说明一定含 C、H，不能直接断定不含 O，是否含氧要靠定量计算（见 k-composition）。描述现象时不能说「生成了水和二氧化碳」，那是结论。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-composition",
+        "k-safety"
+      ]
+    },
+    {
+      "id": "k-composition",
+      "title": "考点一：由燃烧产物推有机物的组成",
+      "body": "16 g 甲烷（1 mol，M = 16 g/mol）完全燃烧生成 1 mol CO₂ 和 2 mol H₂O：\nm(C) = 1 × 12 = 12 g，m(H) = 4 × 1 = 4 g，两者合计 16 g，恰好等于甲烷的质量 → 甲烷只含 C、H、不含 O，且原子个数比 C : H = 1 : 4，化学式为 CH₄。\n通用方法：产物 CO₂ 中的碳全部来自样品，H₂O 中的氢全部来自样品；若 m(C) + m(H) < 样品质量，差值就是氧的质量（如乙醇、葡萄糖等含氧有机物）。",
+      "category": "exam",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "ch4"
+      },
+      "relatedIds": [
+        "k-phenomenon",
+        "k-micro"
+      ]
+    },
+    {
+      "id": "k-micro",
+      "title": "考点二：微观示意图与质量守恒",
+      "body": "粒子个数比 = 化学计量数之比：CH₄ : O₂ : CO₂ : H₂O = 1 : 2 : 1 : 2。\n数原子：反应前 C 1 个、H 4 个、O 4 个；反应后 C 1 个（在 CO₂ 中）、H 4 个（2 个水 ×2）、O 4 个（2 + 2）→ 原子种类、数目、质量都不变，这就是质量守恒的微观解释；一定改变的是分子种类与物质种类。\n质量比 = 16 : 64 : 44 : 36 = 4 : 16 : 11 : 9，即 16 g 甲烷需 64 g（2 mol）氧气，生成 44 g CO₂ 和 36 g 水。",
+      "category": "exam",
+      "level": "core",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-composition",
+        "k-calc"
+      ]
+    },
+    {
+      "id": "k-classification",
+      "title": "考点三：它不属于四种基本反应类型",
+      "body": "反应物 2 种、生成物 2 种，且生成物是两种化合物：既不是「多变一」的化合反应，也不是「一变多」的分解反应；反应物中没有单质与化合物的置换组合，也没有互相交换成分的复分解（复分解要求反应物都是化合物）。\n但碳从 −4 升到 +4、氧从 0 降到 −2，有化合价升降，所以它是氧化还原反应（更具体说是氧化反应/燃烧）。\n结论：四大基本反应类型不能涵盖所有反应，判断氧化还原反应要看化合价变化，而不是看反应类型。",
+      "category": "classification",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-trap-1"
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "考点四：电子转移数目",
+      "body": "1 个 CH₄ 中 C 为 −4 价，产物 CO₂ 中 C 为 +4 价，1 个碳原子失去 8 个电子；H 保持 +1 价不变。氧化剂 O₂ 中氧由 0 价降到 −2 价，2 个 O₂（4 个氧原子）共得 8 个电子，得失电子守恒。\n因此 1 mol CH₄ 完全燃烧转移 8 mol 电子；若氧气不足生成 CO（+2 价），1 mol CH₄ 只转移 6 mol 电子；生成炭黑（0 价）时转移 4 mol 电子。计算电子转移数要看碳的终态化合价。",
+      "category": "concept",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-calc",
+        "k-trap-1"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点五：键能收支与三种 ΔH 口径",
+      "body": "① 键能法（反应物、生成物均按气态）：断键吸收 4 × 413 + 2 × 496 = 2644 kJ，成键释放 2 × 799 + 4 × 463 = 3450 kJ，ΔH = 2644 − 3450 = −806 kJ/mol（生成气态水）。\n② 生成焓法：ΔH = −393.5 + 2 × (−241.8) − (−74.8) = −802.3 kJ/mol（气态水），与键能法相差仅 4 kJ，说明两种算法互相印证。\n③ 燃烧热口径：产物改为液态水，再加 2 mol × 44 kJ/mol 的液化热，ΔH = −890.3 kJ/mol（即 CH₄ 的燃烧热，也是题图中最常见的数值）。\n规律：反应热 = 断键吸收总能量 − 成键释放总能量；成键释放得多则放热，曲线终点低于起点。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-trap-2",
+        "k-calc"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "断键吸热：4 根 C—H 与 2 根 O=O 共吸收 2644 kJ"
+        },
+        {
+          "phase": "form",
+          "text": "成键放热：2 根 C=O 与 4 根 O—H 释放 3450 kJ，净放 806 kJ"
+        }
+      ]
+    },
+    {
+      "id": "k-trap-1",
+      "title": "易错点一：状态、条件与「点燃」",
+      "body": "写方程式时「点燃」必须标在箭头上方，它是反应条件（提供活化能），不是催化剂，不能降低活化能也不改变 ΔH。\n写热化学方程式必须逐一标注 (g)(l)(s)：CH₄(g) + 2O₂(g) = CO₂(g) + 2H₂O(l) ΔH = −890.3 kJ/mol 与生成 H₂O(g) 的 −802.3 kJ/mol 是两个不同的式子，差别就是 88 kJ 的液化热。\n现象描述：产物水在燃烧高温下是水蒸气，只有在干冷烧杯壁上才液化成水雾；不要写「火焰上方出现液态水」。甲烷燃烧没有黑烟，氧气不足时才出现明亮火焰伴黑烟（炭黑）。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-trap-2"
+      ]
+    },
+    {
+      "id": "k-trap-2",
+      "title": "易错点二：放热比较与含氢量",
+      "body": "甲烷是含氢质量分数最高的烃（4/16 = 25%），按单位质量计放热也最高（约 55.6 kJ/g），远高于汽油（约 46 kJ/g）；比较燃料优劣时看单位质量还是单位物质的量，结论会不同：1 mol 甲烷放热 890.3 kJ，1 mol 乙烷放热约 1560 kJ，但 1 g 乙烷只放约 52 kJ。\n另注意：燃烧放出的热量并不等于「成键释放的总能量」，要减去断键吸收的 2644 kJ；升高温度、加大氧气浓度能加快燃烧、使燃烧更完全，但不改变 ΔH。",
+      "category": "pitfall",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s2"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-calc"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "实验安全：点燃前必须验纯",
+      "body": "甲烷与空气（或氧气）混合的爆炸极限约为体积分数 5%~15%，点燃范围内的混合气体会发生爆炸，因此点燃前必须检验纯度：用排水法收集一小试管，管口向下移近火焰，听到尖锐爆鸣说明不纯，需再收集再验，听到轻微的「噗」声才说明已纯。\n应用：天然气使用前要检漏（嗅到加臭剂气味立即开窗、不开电器、不点火）；煤矿瓦斯（主要成分 CH₄）爆炸就是通风不良使浓度进入爆炸范围，故矿井要严禁烟火、监测瓦斯浓度；沼气池检修前须先通风并做动物试验。",
+      "category": "safety",
+      "level": "core",
+      "anchor": {
+        "speciesId": "ch4"
+      },
+      "relatedIds": [
+        "k-phenomenon",
+        "k-life"
+      ]
+    },
+    {
+      "id": "k-calc",
+      "title": "考法：气体体积与热量计算",
+      "body": "标准状况下 11.2 L CH₄（0.5 mol）完全燃烧：\n需 O₂ = 0.5 × 2 = 1 mol，即 22.4 L；需空气（O₂ 约占 1/5）约 112 L；\n生成 CO₂ 0.5 mol = 11.2 L，生成 H₂O 1 mol = 18 g；\n转移电子 0.5 × 8 = 4 mol；\n放出热量 = 0.5 × 890.3 ≈ 445 kJ，这些热量可把约 2 660 g 水从 20 ℃ 加热到 60 ℃（Q = cmΔt，c = 4.18 J/(g·℃)）。",
+      "category": "exam",
+      "level": "important",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-micro",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-life",
+      "title": "拓展：清洁能源与温室气体",
+      "body": "甲烷是天然气、沼气、油田气和可燃冰（CH₄ 与水形成的笼状化合物，1 m³ 可燃冰可释放约 160 m³ 天然气）的主要成分；「西气东输」把天然气送到千家万户，作为燃料它不产生 SO₂ 和粉尘，含氢量高、单位质量放热大，被视为较清洁的化石能源。\n另一方面，未燃烧而直接排空的甲烷本身是很强的温室气体，其增温能力约为 CO₂ 的 20~30 倍，因此煤矿瓦斯、垃圾填埋场与养殖场的甲烷回收既节能又减排。本反应的逆过程（CO₂ + 2H₂O → CH₄ + 2O₂）在自然界由光合作用完成，人工实现则需要吸收能量。",
+      "category": "life",
+      "level": "extension",
+      "anchor": {
+        "speciesId": "co2"
+      },
+      "relatedIds": [
+        "k-safety",
+        "k-trap-2"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -890.3,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol CH₄ 完全燃烧生成 CO₂ 气体与液态水）",
+      "note": "该值即甲烷的标准燃烧热（25 ℃、101 kPa，1 mol 可燃物完全燃烧生成稳定氧化物：C → CO₂(g)、H → H₂O(l)）。若产物写成气态水，ΔH = −802.3 kJ/mol（由生成焓算）或 −806 kJ/mol（由键能算），两者与 −890.3 kJ/mol 的差就是 2 mol 水蒸气的液化热 2 × 44 = 88 kJ。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 265,
+        "unit": "kJ/mol",
+        "basis": "正反应，CH₄ + 2O₂ → CO₂ + 2H₂O",
+        "note": "教学示意值，只用于说明常温下甲烷与氧气可以长期共存、必须点燃（达到着火点）才能持续燃烧。甲烷氧化的实测表观活化能随燃烧条件（火焰、催化氧化、单分子反应）差别极大，不参与任何定量计算。"
+      }
+    },
+    "curves": [
+      {
+        "id": "ch4-combustion",
+        "label": "甲烷完全燃烧（点燃引发，产物为液态水）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "1 mol CH₄(g) + 2 mol O₂(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 265,
+            "label": "过渡态：C—H 与 O=O 被拉伸，需点燃提供活化能",
+            "kind": "transition"
+          },
+          {
+            "progress": 0.62,
+            "energy": 155,
+            "label": "中间态：全部原子化（断键吸热累计 2644 kJ 后的原子集合）",
+            "kind": "intermediate"
+          },
+          {
+            "progress": 0.85,
+            "energy": -802.3,
+            "label": "生成 CO₂(g) + 2H₂O(g)，已放热 802.3 kJ",
+            "kind": "intermediate"
+          },
+          {
+            "progress": 1,
+            "energy": -890.3,
+            "label": "CO₂(g) + 2H₂O(l)，水蒸气液化再放 88 kJ",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [
+      {
+        "bondRef": "ch4:C1-H1",
+        "label": "C—H（甲烷，每分子 4 根）",
+        "role": "break",
+        "count": 4,
+        "bondEnergy": 413
+      },
+      {
+        "bondRef": "o2:O1-O2",
+        "label": "O=O（氧气，2 mol）",
+        "role": "break",
+        "count": 2,
+        "bondEnergy": 496
+      },
+      {
+        "bondRef": "co2:C1-O1",
+        "label": "C=O（二氧化碳，每分子 2 根）",
+        "role": "form",
+        "count": 2,
+        "bondEnergy": 799
+      },
+      {
+        "bondRef": "h2o:O1-H1",
+        "label": "O—H（水，2 mol × 2 根）",
+        "role": "form",
+        "count": 2,
+        "bondEnergy": 463
+      },
+      {
+        "bondRef": "h2o:O1-H2",
+        "label": "O—H（水，2 mol × 2 根）",
+        "role": "form",
+        "count": 2,
+        "bondEnergy": 463
+      }
+    ],
+    "observation": "安静燃烧、火焰呈淡蓝色并放出大量热；干冷烧杯内壁出现水雾，倒入澄清石灰水后变浑浊；氧气不足时火焰明亮并伴有黑烟（炭黑）。",
+    "source": "键能取人教版选择性必修 1 常用值：C—H 413、O=O 496、O—H 463、CO₂ 中 C=O 799 kJ/mol；ΔfH°(CH₄,g) = −74.8、ΔfH°(CO₂,g) = −393.5、ΔfH°(H₂O,g) = −241.8 kJ/mol，水的汽化焓 +44 kJ/mol，甲烷燃烧热 −890.3 kJ/mol 为教材与习题通用数值。几何参数：CH₄ 正四面体 C—H 0.109 nm、键角 109°28′；CO₂ 直线形 C=O 0.116 nm；H₂O 键角 104.5°、O—H 0.096 nm；O₂ 的 O=O 0.121 nm。bondLedger 按方程式计量数（生成 2 mol H₂O(g)）统计，收支差 −806 kJ 对应气态水口径，与 −890.3 kJ/mol 的液态水口径相差 88 kJ 液化热。"
+  }
+}

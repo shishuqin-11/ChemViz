@@ -1,0 +1,856 @@
+{
+  "schemaVersion": 2,
+  "id": "fe-cuso4",
+  "name": "铁与硫酸铜溶液（湿法炼铜）",
+  "equation": "Fe + CuSO₄ → FeSO₄ + Cu",
+  "wordEquation": "铁 + 硫酸铜 → 硫酸亚铁 + 铜",
+  "ionicEquation": "Fe + Cu²⁺ → Fe²⁺ + Cu",
+  "thermochemicalEquation": "Fe(s) + CuSO₄(aq) = FeSO₄(aq) + Cu(s)  ΔH = −153.9 kJ/mol",
+  "description": "打磨过的铁钉浸入硫酸铜溶液，铁钉表面逐渐覆上一层紫红色固体，溶液的蓝色变浅并转为浅绿色。微观（离子）层面看，硫酸铜是强电解质，在水中完全电离为 Cu²⁺ 与 SO₄²⁻；铁原子失去最外层 2 个电子变成 Fe²⁺ 进入溶液，Cu²⁺ 在界面上得到这 2 个电子变成铜原子并聚成金属铜析出，SO₄²⁻ 反应前后种类与数目都不变，是旁观离子。该反应既是置换反应又是氧化还原反应，常温即可进行且明显放热；铁只被氧化到 +2 价（生成 Fe²⁺，不是 Fe³⁺）。它也是我国古代「湿法炼铜」的原理。",
+  "macroscopic": {
+    "reactants": "银白色铁钉（或用砂纸打磨过的铁丝）浸入蓝色的硫酸铜溶液",
+    "products": "铁钉表面覆盖一层紫红色固体，溶液由蓝色逐渐变成浅绿色，反应放热使溶液微温；取出洗净烘干，铁钉质量增加"
+  },
+  "categories": [
+    "displacement",
+    "redox"
+  ],
+  "grade": "junior",
+  "tags": [
+    "置换反应",
+    "湿法炼铜",
+    "金属活动性顺序",
+    "离子反应",
+    "氧化还原",
+    "溶液质量变化",
+    "放热反应"
+  ],
+  "conditions": {
+    "labels": [
+      "常温",
+      "CuSO₄ 溶液"
+    ],
+    "temperatureText": "常温（约 25 ℃）即可自发进行，反应放热使溶液温度略有升高",
+    "solvent": "水",
+    "concentration": "约 0.5~1 mol/L 的硫酸铜溶液（用胆矾 CuSO₄·5H₂O 配制，呈蓝色）",
+    "note": "铁钉须先用砂纸打磨除去氧化膜与油污，否则现象出现很慢。铁只能被 Cu²⁺ 氧化到 +2 价生成 Fe²⁺，不会生成 Fe³⁺——Cu²⁺ 的氧化性弱于 Cl₂、稀硝酸等；反过来把铜片放入硫酸亚铁溶液则不反应，因为铜的活动性比铁弱。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "fe",
+      "coefficient": 1,
+      "state": "s",
+      "lattice": {
+        "preset": "fe-bcc",
+        "cells": [2, 2, 2],
+        "span": 1
+      },
+      "color": "银白色",
+      "phenomena": "银白色铁钉（铁片）表面逐渐覆上紫红色固体，铁本身变细、部分溶解",
+      "scenePosition": [
+        -4.8,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "fe-a",
+          "position": [
+            -4.8,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            18,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "iron-metal",
+        "name": "铁（金属单质）",
+        "formula": "Fe",
+        "description": "固态金属单质。场景用常温 α-Fe 体心立方晶格表示金属键：没有一根独立的共价键可拆，反应时从晶格中提离一颗铁原子，失去最外层 2 个电子变成 +2 价的 Fe²⁺。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Fe1",
+            "element": "Fe",
+            "label": "铁",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.56,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cu2-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "蓝色",
+      "phenomena": "溶液呈蓝色，蓝色来自水合铜离子；它是本反应的氧化剂，被消耗后蓝色褪去",
+      "scenePosition": [
+        -2.2,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "cu2-plus-a",
+          "position": [
+            -2.2,
+            0.4,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-ion",
+        "name": "铜离子 Cu²⁺",
+        "formula": "Cu+2",
+        "description": "硫酸铜在水中完全电离出的阳离子。严格说溶液里的蓝色来自水合铜离子 [Cu(H₂O)₄]²⁺，中学阶段简写为 Cu²⁺。Cu 为 +2 价，得到 2 个电子后降为 0 价，析出金属铜。",
+        "units": "angstrom",
+        "netCharge": 2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cu1",
+            "element": "Cu",
+            "label": "铜离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 2,
+            "charge": 2
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "so4",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色阴离子，反应前后种类与数目都不变，实际不参加反应",
+      "spectator": true,
+      "scenePosition": [
+        -0.2,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "so4-a",
+          "position": [
+            -0.2,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            6,
+            14,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfate-ion",
+        "name": "硫酸根离子 SO₄²⁻",
+        "formula": "SO4-2",
+        "description": "正四面体结构，硫位于中心，4 个氧位于四个顶点，S 为 +6 价。4 个 S—O 键完全等同，键长 149 pm（1.49 埃），O—S—O 键角 109°28′；整个离子带 2 个单位负电荷。键级实际介于单键与双键之间（存在离域），此处按等价的 4 个共价键画为单键，并把 2 个单位负电荷按对称性平均分摊到 4 个氧上（每个 −0.5），S 的形式电荷记为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": -2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "硫",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 6,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              -0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              -0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O3",
+            "atoms": [
+              "S1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O4",
+            "atoms": [
+              "S1",
+              "O4"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "fe2-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "浅绿色",
+      "phenomena": "进入溶液的 Fe²⁺ 使溶液由蓝色逐渐变为浅绿色；注意是 +2 价的亚铁离子，不是黄色的 Fe³⁺",
+      "scenePosition": [
+        2.6,
+        1.5,
+        0
+      ],
+      "instances": [
+        {
+          "id": "fe2-plus-a",
+          "position": [
+            2.6,
+            1.5,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "iron(II)-ion",
+        "name": "亚铁离子 Fe²⁺",
+        "formula": "Fe+2",
+        "description": "铁失去最外层 2 个电子后形成的阳离子，稀溶液中呈浅绿色。铁与 CuSO₄、稀盐酸、稀硫酸反应都只得到 +2 价的亚铁离子；+3 价的 Fe³⁺ 呈黄色，需要 Cl₂ 等更强的氧化剂才能生成。",
+        "units": "angstrom",
+        "netCharge": 2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Fe1",
+            "element": "Fe",
+            "label": "亚铁离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 2,
+            "charge": 2
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cu",
+      "coefficient": 1,
+      "state": "s",
+      "lattice": {
+        "preset": "cu-fcc",
+        "cells": [2, 2, 2],
+        "span": 1
+      },
+      "color": "紫红色",
+      "phenomena": "在铁表面析出一层紫红色金属铜；铁钉取出洗涤、干燥后质量比原来增加",
+      "scenePosition": [
+        2.6,
+        -1.5,
+        0.5
+      ],
+      "instances": [
+        {
+          "id": "cu-a",
+          "position": [
+            2.6,
+            -1.5,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            35
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-metal",
+        "name": "铜（金属单质）",
+        "formula": "Cu",
+        "description": "固体金属单质，场景用铜的面心立方晶格表示金属键而不是共价键。Cu 由 +2 价降到 0 价被还原，析出的铜在生成物一侧长成金属晶格；因为反应物中铁本身就是固体，教材口径下析出的铜不标 ↓。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cu1",
+            "element": "Cu",
+            "label": "铜",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.56,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "so4-aq",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "仍以原来的离子形式留在溶液中，与 Fe²⁺ 共同构成浅绿色的硫酸亚铁溶液",
+      "spectator": true,
+      "scenePosition": [
+        5.6,
+        0,
+        -0.2
+      ],
+      "instances": [
+        {
+          "id": "so4-aq-a",
+          "position": [
+            5.6,
+            0,
+            -0.2
+          ],
+          "rotationDeg": [
+            -6,
+            -14,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfate-ion",
+        "name": "硫酸根离子 SO₄²⁻",
+        "formula": "SO4-2",
+        "description": "与反应物一侧完全相同的离子：正四面体，4 个 S—O 键等同，键长 149 pm，O—S—O 109°28′，带 2 个单位负电荷。反应前后结构与电荷都没有改变，是写离子方程式时删去的旁观离子。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": -2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "硫",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 6,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.8606,
+              -0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              0.8606,
+              -0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          },
+          {
+            "id": "O4",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.8606,
+              -0.8606,
+              0.8606
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -0.5
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O3",
+            "atoms": [
+              "S1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O4",
+            "atoms": [
+              "S1",
+              "O4"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "硫酸铜在稀溶液中已完全电离为 Cu²⁺ 与 SO₄²⁻。铁原子失去最外层 2 个电子变成 Fe²⁺ 进入溶液，这 2 个电子在铁与溶液的界面上直接交给 Cu²⁺，使其降为 0 价的铜原子并在铁表面聚成金属铜析出；SO₄²⁻ 全程不变，与 Fe²⁺ 一起构成浅绿色的硫酸亚铁溶液。守恒核对：反应前后原子种类与数目不变（质量守恒）；离子方程式两侧电荷均为 +2（电荷守恒）；Fe 失 2 e⁻、Cu²⁺ 得 2 e⁻（得失电子守恒）。每 1 mol 铁反应转移 2 mol 电子，放热约 153.9 kJ。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "ionize",
+        "title": "硫酸铜电离出 Cu²⁺ 与 SO₄²⁻",
+        "description": "CuSO₄ 是强电解质，溶于水时完全电离成 1 个 Cu²⁺ 和 1 个 SO₄²⁻，溶液呈蓝色（来自水合铜离子）。S—O 键没有断，硫酸根整体存在，反应前后种类与数目都不变，是旁观离子。电离吸收的能量属于水合过程的能量账，不在键能表中体现。",
+        "bondRefs": [],
+        "atomRefs": [
+          "cu2-plus:Cu1",
+          "so4:S1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "铁原子失去 2 个电子",
+        "description": "铁表面的 Fe 原子破坏金属键离开晶格，失去最外层 2 个电子变成 Fe²⁺ 进入溶液：Fe − 2e⁻ → Fe²⁺，化合价由 0 升到 +2，被氧化，铁是还原剂。",
+        "bondRefs": [],
+        "atomRefs": [
+          "fe:Fe1",
+          "fe2-plus:Fe1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "Cu²⁺ 得到 2 个电子",
+        "description": "铁失去的 2 个电子不是「游离」在溶液里的，而是在界面上直接交给 Cu²⁺：Cu²⁺ + 2e⁻ → Cu，铜的化合价由 +2 降到 0，被还原，CuSO₄ 是氧化剂。失 2 e⁻ 与得 2 e⁻ 数目相等，这正是方程式系数 1:1 的内在依据。",
+        "bondRefs": [],
+        "atomRefs": [
+          "cu2-plus:Cu1",
+          "cu:Cu1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "铜原子聚成金属铜附着在铁表面",
+        "description": "得到电子的铜原子在铁表面聚集，按金属晶体的方式堆积成一层紫红色固体。这里形成的是金属键而不是共价键，没有一根具体的键可以拆或成，所以键能收支表里不列项；因反应物中铁本身就是固体，析出的铜也不标 ↓。",
+        "bondRefs": [],
+        "atomRefs": [
+          "cu:Cu1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "溶液转为浅绿色的硫酸亚铁",
+        "description": "Fe²⁺ 与 SO₄²⁻ 留在溶液中构成浅绿色的 FeSO₄ 溶液，蓝色随 Cu²⁺ 被消耗而褪去；铁过量时蓝色最终褪尽。溶液中离子总电荷守恒：反应前 (+2) + (−2) = 0，反应后 (+2) + (−2) = 0。按方程式每溶解 1 mol Fe（56 g）析出 1 mol Cu（64 g），固体增重 8 g、溶液质量减少 8 g。",
+        "bondRefs": [],
+        "atomRefs": [
+          "fe2-plus:Fe1",
+          "so4-aq:S1"
+        ],
+        "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-activity",
+      "title": "考点一：金属活动性顺序与置换",
+      "body": "金属活动性顺序：K Ca Na Mg Al Zn Fe Sn Pb (H) Cu Hg Ag Pt Au。铁排在铜之前，所以能把铜从硫酸铜溶液中置换出来；反过来把铜片放入硫酸亚铁溶液不反应。「排在前面的金属把排在后面的金属从其盐溶液中置换出来」是判断这类反应能否发生的唯一依据。\n易错：K、Ca、Na 太活泼，投入盐溶液时先与水反应生成碱和氢气，并不会把金属置换出来，所以不能用钠去置换硫酸铜溶液里的铜。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s2"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-ionic"
+      ]
+    },
+    {
+      "id": "k-ionic",
+      "title": "离子反应的实质与检查三件事",
+      "body": "删去反应前后都不变的旁观离子 SO₄²⁻，真正参与的就是 Fe + Cu²⁺ → Fe²⁺ + Cu。把硫酸铜换成氯化铜或硝酸铜，离子方程式完全相同——这正是离子方程式比化学方程式更本质的原因。\n写完检查三件事：①原子种类与数目守恒；②电荷守恒（左侧 +2，右侧 +2，不是两边都等于 0）；③得失电子数目相等（各 2 个）。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "speciesId": "so4"
+      },
+      "relatedIds": [
+        "k-activity",
+        "k-trap-valence"
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "氧化剂、还原剂与电子转移数目",
+      "body": "Fe 由 0 价升到 +2 价，失去 2 个电子、被氧化，铁是还原剂；Cu 由 +2 价降到 0 价，得到 2 个电子、被还原，CuSO₄ 是氧化剂。每 1 mol Fe 参加反应转移 2 mol 电子。\n反应物与生成物都是「一种单质 + 一种化合物」，符合置换反应定义；同时又有化合价升降，所以它既是置换反应又是氧化还原反应，两套分类是不同维度，不冲突。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-activity",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-phenomenon",
+      "title": "实验现象与「铁钉增重」的定量账",
+      "body": "现象分三层：①铁钉表面覆上一层紫红色固体；②溶液由蓝色逐渐变浅并转为浅绿色；③取出洗涤、干燥后铁钉质量增加。\n定量：每溶解 1 mol Fe（56 g）析出 1 mol Cu（64 g），固体 +8 g、溶液 −8 g（教材取整值；按 Fe 55.845、Cu 63.546 精确算是 7.70 g）。溶质由 CuSO₄ 变为 FeSO₄，溶液质量减小、密度下降，这两个量常一起出现在计算题里。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "speciesId": "cu"
+      },
+      "relatedIds": [
+        "k-exam",
+        "k-trap-arrow"
+      ]
+    },
+    {
+      "id": "k-trap-valence",
+      "title": "易错：生成的是 Fe²⁺，不是 Fe³⁺",
+      "body": "铁与 CuSO₄、稀盐酸、稀硫酸反应都只生成 +2 价的亚铁离子（溶液浅绿色），Cu²⁺、H⁺ 的氧化性不足以把铁氧化到 +3 价；只有 Cl₂ 等强氧化剂才写 2Fe + 3Cl₂ 点燃生成 FeCl₃（Fe³⁺ 溶液呈黄色）。\n把产物写成 Fe³⁺ 会连带三处错：电子数变成 3 个、得失电子不守恒、离子方程式电荷也不守恒（左 +2、右 +3），是历年扣分最多的写法。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "speciesId": "fe2-plus"
+      },
+      "relatedIds": [
+        "k-ionic",
+        "k-redox"
+      ]
+    },
+    {
+      "id": "k-trap-arrow",
+      "title": "易错：铜后面到底要不要标 ↓",
+      "body": "不标。↑、↓ 的使用规则是「反应物里没有、生成物里才出现」：反应物中没有气体而生成气体才标 ↑，在溶液中反应且反应物没有固体、生成不溶固体才标 ↓。本反应反应物中铁本身就是固体，析出的铜附着在铁钉表面，所以既不标 ↓ 也不能说成「生成红色沉淀」，规范说法是「铁钉表面覆盖一层红色（紫红色）固体」，溶液颜色变化单独描述。",
+      "category": "pitfall",
+      "level": "important",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-phenomenon"
+      ]
+    },
+    {
+      "id": "k-life",
+      "title": "文化与生活：湿法炼铜、波尔多液",
+      "body": "西汉《淮南万毕术》中「曾青得铁则化为铜」记载的就是本反应（曾青指可溶性铜盐），宋代以后用于湿法炼铜，是我国早期化学工艺的重要成就。\n农业上配制农药波尔多液（硫酸铜 + 石灰乳）时不能用铁桶：铁会置换掉溶液中的 Cu²⁺，既腐蚀铁桶又使药效失效。同样，把废旧铁屑加入含 Cu²⁺ 的废水中可回收铜，这也是工业上处理含铜废水的常用方法。",
+      "category": "life",
+      "level": "important",
+      "anchor": {
+        "speciesId": "cu2-plus"
+      },
+      "relatedIds": [
+        "k-activity"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "能量账：放热从哪里来，为什么不能只数键能",
+      "body": "ΔH = ΔfH°(Fe²⁺, aq) + ΔfH°(Cu, s) − ΔfH°(Fe, s) − ΔfH°(Cu²⁺, aq) = −89.1 − 64.8 = −153.9 kJ/mol，单质参考态生成焓记 0，SO₄²⁻ 前后相减抵消。\n本反应没有共价键断裂与生成，破坏金属键、电离与水合的能量都并在这笔生成焓账里，所以键能收支表为空，不能用「断键吸热、成键放热」直接推算 ΔH。放热温和，试管壁只是略热，与铝热反应「一旦引发就自行进行到底、把铁熔化」的剧烈放热形成鲜明对比。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "界面上 Fe 把 2 个电子交给 Cu²⁺：这一步没有共价键要拆，吸热花在破坏铁的金属键上"
+        },
+        {
+          "phase": "form",
+          "text": "净放热 153.9 kJ/mol 由生成焓算出（−89.1 − 64.8），铜的金属键不在键能表里"
+        }
+      ],
+      "relatedIds": [
+        "k-redox"
+      ]
+    },
+    {
+      "id": "k-exam",
+      "title": "考法：反应后溶液与固体的成分判断",
+      "body": "关键看谁过量。铁过量：溶液中只有 FeSO₄，蓝色褪尽，固体是 Cu 与剩余 Fe——再加稀盐酸有气泡放出、溶液变浅绿色，可证明铁有剩余。CuSO₄ 过量：溶液仍含 CuSO₄，蓝色未褪尽，固体只有 Cu。\n常见计算套路：用「固体增重 8 g 对应 1 mol 铁反应」或「溶液减重 8 g 对应 1 mol 铜析出」做差量法，先写方程式再找差量与系数的关系，比列两个未知数快。",
+      "category": "exam",
+      "level": "important",
+      "anchor": {
+        "speciesId": "fe2-plus"
+      },
+      "relatedIds": [
+        "k-phenomenon",
+        "k-trap-valence"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -153.9,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol Fe 与 1 mol CuSO₄ 在稀溶液中完全反应，即离子方程式 Fe + Cu²⁺ → Fe²⁺ + Cu）",
+      "note": "由标准生成焓核算：ΔH = ΔfH°(Fe²⁺, aq) + ΔfH°(Cu, s) − ΔfH°(Fe, s) − ΔfH°(Cu²⁺, aq) = (−89.1) + 0 − 0 − (+64.8) = −153.9 kJ/mol。SO₄²⁻ 反应前后完全相同，其生成焓相减抵消。Fe²⁺(aq) 的另一常用表值为 −87.9 kJ/mol，取它则 ΔH ≈ −152.7 kJ/mol，两者相差约 1 kJ，中学阶段只要求知道它明显放热、约 −150 kJ/mol 量级。另需提醒：这个数值与锌和稀硫酸反应的 ΔH（−153.9 kJ/mol）相同纯属巧合，两条核算链相互独立——那里来自 ΔfH°(Zn²⁺, aq) = −153.9，这里来自 −89.1 − 64.8，可在教材附录中各自交叉核对。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 40,
+        "unit": "kJ/mol",
+        "basis": "正反应 Fe + Cu²⁺ → Fe²⁺ + Cu",
+        "note": "教学示意值，只用于说明常温下把铁钉放入溶液就能自发进行、能垒不高，不参与任何定量计算。实际表观能垒随铁表面状态（氧化膜、是否打磨）、溶液浓度与温度变化明显。"
+      },
+      "reverse": {
+        "value": 193.9,
+        "unit": "kJ/mol",
+        "basis": "逆反应 Cu + Fe²⁺ → Fe + Cu²⁺（实际不发生，仅作能量账对照）",
+        "note": "按 ΔH = Ea(正) − Ea(逆) = 40 − 193.9 = −153.9 kJ/mol 给出，与反应热口径一致。逆反应能垒比正反应高 153.9 kJ/mol，说明把铜片放入硫酸亚铁溶液几乎不反应，即置换方向只能由活动性强的金属指向弱的金属。"
+      }
+    },
+    "curves": [
+      {
+        "id": "fe-cuso4",
+        "label": "铁与硫酸铜溶液（溶液中电子转移）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "1 mol Fe + 1 mol Cu²⁺（稀溶液）",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 40,
+            "label": "过渡态：铁表面电子向 Cu²⁺ 转移",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -153.9,
+            "label": "1 mol Fe²⁺(aq) + 1 mol Cu(s)",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "打磨过的铁钉浸入硫酸铜溶液后，铁钉表面很快出现一层紫红色固体，溶液的蓝色逐渐变浅并转为浅绿色；静置足够久（铁过量）蓝色几乎褪尽。取出铁钉洗涤干燥后质量增加，触摸试管壁略感发热，但放热远不及铝热反应剧烈，溶液温度只升高几摄氏度。",
+    "source": "ΔfH°(Fe²⁺, aq) = −89.1 kJ/mol、ΔfH°(Cu²⁺, aq) = +64.8 kJ/mol 取 NBS / 普通化学通用表值（Fe²⁺ 另一常用表值 −87.9 kJ/mol，已在 reactionHeat.note 中交代影响）；Fe(s)、Cu(s) 为单质参考态，生成焓记 0。相对原子质量按教材取整 Fe 56、Cu 64（精确值 55.845、63.546），差量法里的 8 g 由此而来。硫酸根 S—O 键长 149 pm、正四面体 O—S—O 109°28′ 取自结构化学数据。本文件没有共价键断裂与生成，故键能收支表为空，该账目不能用于推算 ΔH，反应热以生成焓数据为准。"
+  }
+}

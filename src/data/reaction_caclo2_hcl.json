@@ -1,0 +1,844 @@
+{
+  "schemaVersion": 2,
+  "id": "caclo2-hcl",
+  "name": "次氯酸钙与稀盐酸（强酸制弱酸）",
+  "equation": "Ca(ClO)₂ + 2HCl → CaCl₂ + 2HClO",
+  "wordEquation": "次氯酸钙 + 稀盐酸 → 氯化钙 + 次氯酸",
+  "ionicEquation": "H⁺ + ClO⁻ → HClO",
+  "thermochemicalEquation": "2H⁺(aq) + 2ClO⁻(aq) = 2HClO(aq)  ΔH = −27.6 kJ/mol",
+  "description": "把稀盐酸滴入次氯酸钙溶液，两种无色溶液混合后仍无色透明，没有沉淀或气泡，温度略有升高。次氯酸钙是可溶性盐，在稀溶液中以 Ca²⁺ 和 ClO⁻ 存在；盐酸完全电离为 H⁺ 和 Cl⁻。真正发生变化的是 H⁺ 与 ClO⁻ 结合成弱酸次氯酸 HClO，Ca²⁺ 与 Cl⁻ 前后不变。微观上 H⁺ 接近 ClO⁻ 的氧并形成 O—H 键，原有 Cl—O 键保留，不涉及电子转移。Ca 始终为 +2 价，Cl⁻ 中 Cl 为 −1 价，ClO⁻ 与 HClO 中 Cl 均为 +1 价，H 为 +1 价、O 为 −2 价，因此属于强酸制弱酸的复分解反应，也是酸碱反应，但不是氧化还原反应。按方程式每 1 mol Ca(ClO)₂ 消耗 2 mol HCl，生成 1 mol CaCl₂ 和 2 mol HClO。",
+  "macroscopic": {
+    "reactants": "无色的次氯酸钙溶液与无色稀盐酸，在常温下混合，反应物均无沉淀和气泡",
+    "products": "混合后仍为无色透明溶液，无明显沉淀或气泡，温度略升；可取少量生成液使湿润蓝色石蕊试纸先变红后褪色"
+  },
+  "categories": [
+    "metathesis",
+    "acid-base"
+  ],
+  "grade": "senior",
+  "tags": [
+    "强酸制弱酸",
+    "次氯酸钙",
+    "次氯酸",
+    "离子反应",
+    "复分解反应",
+    "非氧化还原",
+    "弱电解质"
+  ],
+  "conditions": {
+    "labels": [
+      "稀溶液",
+      "常温"
+    ],
+    "temperatureText": "常温即可迅速进行，无需加热或催化剂",
+    "solvent": "水",
+    "concentration": "使用稀次氯酸钙溶液和稀盐酸；盐酸宜约 0.1~1 mol/L，避免浓酸、加热和密闭反应",
+    "note": "「强酸制弱酸」表示平衡更偏向生成弱酸 HClO，并不表示 HClO 完全不电离。教材演示只强调理想稀溶液中的质子转移；实际漂白剂成分复杂，严禁把漂白剂与洁厕剂等酸性清洁剂混合，以免产生有毒氯气。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "h-plus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "稀盐酸完全电离出的水合氢离子，中学简写为 H⁺，是真正参加反应的微粒",
+      "testMethod": "稀盐酸能使蓝色石蕊试纸变红；与次氯酸钙反应后生成具有漂白性的 HClO",
+      "scenePosition": [
+        -1.25,
+        -0.05,
+        0.35
+      ],
+      "instances": [
+        {
+          "id": "h-plus-a",
+          "position": [
+            -1.3,
+            1.1,
+            0.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "h-plus-b",
+          "position": [
+            -1.2,
+            -1.2,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen-ion",
+        "name": "氢离子 H⁺",
+        "formula": "H+",
+        "description": "盐酸在水中的强电解质电离产物。H 为 +1 价并带 1 个单位正电荷；水中实际以 H₃O⁺ 等水合质子形式存在，中学阶段简写为 H⁺。它与 ClO⁻ 的氧结合形成 HClO。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢离子（+1 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.22,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "clo-minus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "次氯酸钙电离出的次氯酸根离子，与 H⁺ 结合生成弱酸 HClO",
+      "testMethod": "酸化含 ClO⁻ 的溶液可生成 HClO；其漂白性可使湿润有色布条褪色，但演示应注意安全",
+      "scenePosition": [
+        -2.55,
+        0,
+        -0.1
+      ],
+      "instances": [
+        {
+          "id": "clo-minus-a",
+          "position": [
+            -3.3,
+            0.5,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "clo-minus-b",
+          "position": [
+            -2.4,
+            -0.9,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            35,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hypochlorite-ion",
+        "name": "次氯酸根离子 ClO⁻",
+        "formula": "ClO-1",
+        "description": "Cl—O 双原子离子，教学几何取 Cl—O 键长 1.60 埃（与坐标严格一致；理论计算常见值约 1.57 埃）。Cl 的氧化数为 +1，O 为 −2，代数和为 −1；形式电荷画在氧上（Cl 0、O −1），所以净电荷为 −1。不要把 ClO⁻ 中 +1 价的氯与 Cl⁻ 中 −1 价的氯混淆。",
+        "units": "angstrom",
+        "bondAngleDegrees": 180,
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cl1",
+            "element": "Cl",
+            "label": "氯（+1 价，形式电荷 0）",
+            "position": [
+              -0.8,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价，形式电荷 −1）",
+            "position": [
+              0.8,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Cl1-O1",
+            "atoms": [
+              "Cl1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.6,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca2-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "次氯酸钙电离出的钙离子，反应前后不变，是旁观离子",
+      "spectator": true,
+      "scenePosition": [
+        -3.6,
+        -1.6,
+        -0.5
+      ],
+      "instances": [
+        {
+          "id": "ca2-plus-a",
+          "position": [
+            -3.6,
+            -1.6,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "calcium-ion",
+        "name": "钙离子 Ca²⁺",
+        "formula": "Ca+2",
+        "description": "可溶性次氯酸钙在水中电离出的阳离子。Ca 为 +2 价并带 2 个单位正电荷，全程不参加质子转移，反应后仍与 Cl⁻ 共同留在溶液中。",
+        "units": "angstrom",
+        "netCharge": 2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Ca1",
+            "element": "Ca",
+            "label": "钙离子（+2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 2,
+            "charge": 2
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cl-minus",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "盐酸电离出的氯离子，反应前后种类和数目不变，是旁观离子",
+      "spectator": true,
+      "scenePosition": [
+        -3.65,
+        0.75,
+        -0.3
+      ],
+      "instances": [
+        {
+          "id": "cl-minus-a",
+          "position": [
+            -3.8,
+            1.6,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "cl-minus-b",
+          "position": [
+            -3.5,
+            -0.1,
+            -0.8
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "chloride-ion",
+        "name": "氯离子 Cl⁻",
+        "formula": "Cl-1",
+        "description": "盐酸完全电离产生的阴离子。Cl 为 −1 价并带 1 个单位负电荷；它既不是氧化剂也不是还原剂，反应前后不变，写离子方程式时删去。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cl1",
+            "element": "Cl",
+            "label": "氯离子（−1 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -1,
+            "charge": -1
+          }
+        ],
+        "bonds": []
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "hclo",
+      "coefficient": 2,
+      "state": "l",
+      "color": "无色",
+      "phenomena": "生成的次氯酸以弱酸分子形式分散在反应混合液的液相中，具有漂白性",
+      "testMethod": "次氯酸能使湿润蓝色石蕊试纸先变红后褪色；该检验只能定性，不能据此判断是否发生氯气副反应",
+      "scenePosition": [
+        1.9,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "hclo-a",
+          "position": [
+            1.7,
+            1.7,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "hclo-b",
+          "position": [
+            2.1,
+            -1.7,
+            -0.2
+          ],
+          "rotationDeg": [
+            0,
+            -25,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hypochlorous-acid",
+        "name": "次氯酸分子（HClO，结构式 HOCl）",
+        "formula": "HOCl",
+        "description": "HClO 与 HOCl 只是书写顺序不同，均为 H—O—Cl。O—H 键长约 0.97 埃，教学几何取 O—Cl 键长 1.60 埃，H—O—Cl 键角约 102.5°；坐标与声明键长严格一致，实测 O—Cl 约 1.70 埃，课堂模型为适配 v2 共价键显示上限作适度压缩。H 为 +1 价、Cl 为 +1 价、O 为 −2 价，各原子形式电荷均为 0，净电荷为 0。次氯酸是弱酸，在水中以分子形式存在，不能拆成 H⁺ 和 ClO⁻。纯无水次氯酸不能稳定存在；本物种 state=l 表示分子处于反应混合液的液相，热化学标准态按 HClO(aq) 计算，并非指可分离的纯液体。",
+        "units": "angstrom",
+        "bondAngleDegrees": 102.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢（+1 价，新形成 O—H 键）",
+            "position": [
+              0.97,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "Cl1",
+            "element": "Cl",
+            "label": "氯（+1 价，保留原 Cl—O 键）",
+            "position": [
+              -0.35,
+              1.561,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-Cl1",
+            "atoms": [
+              "O1",
+              "Cl1"
+            ],
+            "order": 1,
+            "length": 1.6,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca2-plus-aq",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "仍以钙离子形式留在溶液中，是旁观离子",
+      "spectator": true,
+      "scenePosition": [
+        3.4,
+        -1.7,
+        0.3
+      ],
+      "instances": [
+        {
+          "id": "ca2-plus-aq-a",
+          "position": [
+            3.4,
+            -1.7,
+            0.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "calcium-ion",
+        "name": "钙离子 Ca²⁺",
+        "formula": "Ca+2",
+        "description": "与反应物一侧相同的 Ca²⁺，仍为 +2 价、带 2 个单位正电荷。它与 Cl⁻ 共存构成氯化钙溶液，但没有发生离子键断裂或形成。",
+        "units": "angstrom",
+        "netCharge": 2,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Ca1",
+            "element": "Ca",
+            "label": "钙离子（+2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 2,
+            "charge": 2
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cl-minus-aq",
+      "coefficient": 2,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "盐酸带来的氯离子仍游离在溶液中，是旁观离子",
+      "spectator": true,
+      "scenePosition": [
+        3.55,
+        0.65,
+        -0.6
+      ],
+      "instances": [
+        {
+          "id": "cl-minus-aq-a",
+          "position": [
+            3.8,
+            1.4,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "cl-minus-aq-b",
+          "position": [
+            3.3,
+            -0.1,
+            -0.8
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "chloride-ion",
+        "name": "氯离子 Cl⁻",
+        "formula": "Cl-1",
+        "description": "与反应物一侧完全相同的 Cl⁻，Cl 为 −1 价并带 1 个单位负电荷。它不参与强酸制弱酸反应，在离子方程式中删去。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cl1",
+            "element": "Cl",
+            "label": "氯离子（−1 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -1,
+            "charge": -1
+          }
+        ],
+        "bonds": []
+      }
+    }
+  ],
+  "process": {
+    "summary": "混合前，稀盐酸中已有 H⁺ 和 Cl⁻，次氯酸钙稀溶液中已有 Ca²⁺ 和 ClO⁻。H⁺ 接近 ClO⁻ 的氧，电子云重新排布并形成 O—H 键，得到弱酸分子 HClO；ClO⁻ 原有的 Cl—O 键始终保留。Ca²⁺ 与 Cl⁻ 是旁观离子，不发生化学变化。守恒核对：按方程式前后 Ca 1、Cl 4、O 2、H 2；实例乘计量数给出同一组数。净离子方程式两侧电荷均为 0。Cl 在 ClO⁻ 和 HClO 中始终 +1，在 Cl⁻ 中始终 −1，没有电子转移，因此不是氧化还原反应。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "approach｜H⁺ 接近 ClO⁻ 的氧端",
+        "description": "盐酸和次氯酸钙在混合前已电离。两个 H⁺ 分别靠近两个 ClO⁻，目标是与氧结合；Ca²⁺ 和 Cl⁻ 继续自由移动，不参与反应。",
+        "atomRefs": [
+          "h-plus:H1",
+          "clo-minus:O1",
+          "clo-minus:Cl1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "rearrange",
+        "title": "stretch｜质子转移前的电子云重排",
+        "description": "H⁺ 与 ClO⁻ 的氧接近，氧的电子云向质子偏移，为形成 O—H 键做准备。此过程没有 Cl—O 键断裂，也没有氯元素化合价改变。",
+        "atomRefs": [
+          "h-plus:H1",
+          "clo-minus:O1",
+          "clo-minus:Cl1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "break｜发生质子转移，不拆断 Cl—O 键",
+        "description": "动画的 break 阶段表示反应物离子组合被打破，并非真有旧共价键断裂：H⁺ 与 ClO⁻ 结合，Cl—O 键保留。不得在此画成 Cl—O 均裂并放出氯气。",
+        "atomRefs": [
+          "h-plus:H1",
+          "clo-minus:O1",
+          "clo-minus:Cl1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "rearrange｜形成 H—O—Cl 骨架",
+        "description": "质子连接到氧上，三个原子排成 H—O—Cl，键角约 102.5°。每个 HClO 中 H +1、Cl +1、O −2，整体不带电；Ca²⁺ 与 Cl⁻ 仍为旁观离子。",
+        "atomRefs": [
+          "h-plus:H1",
+          "clo-minus:O1",
+          "clo-minus:Cl1",
+          "hclo:O1",
+          "hclo:H1",
+          "hclo:Cl1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "form｜生成 2 个 HClO 弱酸分子",
+        "description": "形成 2 根 O—H 共价键，得到 2 个 HClO 分子。HClO 是弱电解质，在离子方程式中保留分子式，不拆成 H⁺ 和 ClO⁻；原有 2 根 Cl—O 键继续存在。",
+        "bondRefs": [
+          "hclo:O1-H1",
+          "hclo:O1-Cl1"
+        ],
+        "atomRefs": [
+          "hclo:O1",
+          "hclo:H1",
+          "hclo:Cl1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "separate｜HClO 留在液相，旁观离子不变",
+        "description": "生成的 HClO 分子分散在液相中，溶液仍无色透明，没有气体或沉淀。Ca²⁺ 与 2 个 Cl⁻ 留在溶液中，对应化学方程式中的 CaCl₂；总反应轻微放热。",
+        "atomRefs": [
+          "hclo:O1",
+          "ca2-plus-aq:Ca1",
+          "cl-minus-aq:Cl1"
+        ],
+        "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-essence",
+      "title": "反应实质：强酸制弱酸",
+      "body": "盐酸是强酸，在稀水中完全电离；次氯酸是弱酸，只部分电离。H⁺ 与 ClO⁻ 结合成 HClO，使平衡偏向生成弱电解质的一侧，这就是「强酸制弱酸」。\n微观变化只是质子转移：H⁺ + ClO⁻ → HClO。新形成 O—H 键，Cl—O 键不断裂；Ca²⁺ 和 Cl⁻ 是旁观离子。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "H⁺ 接近 ClO⁻ 的氧端；Ca²⁺、Cl⁻ 只是旁观离子"
+        },
+        {
+          "phase": "stretch",
+          "text": "氧的电子云向质子偏移，Cl—O 键保持完整"
+        },
+        {
+          "phase": "break",
+          "text": "发生质子转移，没有旧共价键断裂"
+        },
+        {
+          "phase": "rearrange",
+          "text": "原子排成 H—O—Cl，各元素化合价均不变"
+        },
+        {
+          "phase": "form",
+          "text": "形成 O—H 键，生成弱酸分子 HClO"
+        },
+        {
+          "phase": "separate",
+          "text": "HClO 留在液相，无沉淀、无气泡"
+        }
+      ],
+      "relatedIds": [
+        "k-ionic",
+        "k-type"
+      ]
+    },
+    {
+      "id": "k-ionic",
+      "title": "离子方程式：删去 Ca²⁺ 与 Cl⁻",
+      "body": "可溶性强电解质 Ca(ClO)₂、HCl、CaCl₂ 在稀溶液中拆成离子，删去前后相同的 Ca²⁺ 与 Cl⁻，得到 H⁺ + ClO⁻ → HClO。\n检查：两侧 H 1、Cl 1、O 1；两侧电荷均为 0。HClO 是弱酸，必须保留分子式，不能拆写。",
+      "category": "exam",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "clo-minus"
+      },
+      "relatedIds": [
+        "k-essence",
+        "k-type"
+      ]
+    },
+    {
+      "id": "k-type",
+      "title": "不是氧化还原：分清两种氯的价态",
+      "body": "反应前后 H 始终 +1、O 始终 −2、Ca 始终 +2；ClO⁻ 与 HClO 中的 Cl 始终 +1，Cl⁻ 中的 Cl 始终 −1。没有化合价升降，也没有电子转移，所以不是氧化还原反应。\n它属于酸与盐生成新酸和新盐的复分解反应，也属于酸碱反应。「强酸制弱酸」与「氧化还原」是两个不同维度。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-essence",
+        "k-ionic"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "能量账：轻微放热，能垒仅作示意",
+      "body": "298 K 水溶液标准态下，用生成焓核算：ΔrH° = 2 × (−120.9) − [2 × 0 + 2 × (−107.1)] = −27.6 kJ/mol。其中 H⁺(aq) 的生成焓规定为 0；Ca²⁺ 与 Cl⁻ 前后抵消。\n反应只轻微放热，不能把曲线中的活化能当成实测反应热。正逆能垒之差必须等于 ΔH。",
+      "category": "law",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "bubbles": [
+        {
+          "phase": "form",
+          "text": "生成焓核算为 −27.6 kJ/mol，仅轻微放热"
+        }
+      ],
+      "relatedIds": [
+        "k-type"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "安全：严禁漂白剂与酸性清洁剂混用",
+      "body": "本数据描述理想稀溶液中的强酸制弱酸反应。实际含杂质的漂白剂与浓酸作用可能发生副反应并放出有毒氯气，因此不能把本反应当作家庭混用漂白剂和洁厕剂的依据。\n实验仅用少量稀溶液，在通风橱中佩戴护目镜和手套；废液按实验室含氯废液规范处理。",
+      "category": "safety",
+      "level": "important",
+      "anchor": {
+        "speciesId": "hclo"
+      },
+      "relatedIds": [
+        "k-essence"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -27.6,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol Ca(ClO)₂ 与 2 mol HCl 在稀水溶液中反应，生成 2 mol HClO(aq)，298 K 标准态）",
+      "note": "由标准生成焓核算净离子反应：ΔrH° = 2 × (−120.9) − (2 × 0 + 2 × (−107.1)) = −27.6 kJ/mol。ΔfH°(HClO,aq) = −120.9、ΔfH°(ClO⁻,aq) = −107.1、ΔfH°(H⁺,aq) = 0 kJ/mol；Ca²⁺ 与 Cl⁻ 在完整方程式前后相减抵消。数值小，表示轻微放热；不同数据表可取 −120.8 或 −107.0，结果在 −27.4~−27.6 kJ/mol 附近，量级与符号不变。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 12,
+        "unit": "kJ/mol",
+        "basis": "正反应 H⁺ + ClO⁻ → HClO",
+        "note": "教学示意值，不是实测活化能，不参与反应热计算。选用较低的有限能垒，只表示溶液中质子转移较快、常温即可发生。"
+      },
+      "reverse": {
+        "value": 39.6,
+        "unit": "kJ/mol",
+        "basis": "逆反应 HClO → H⁺ + ClO⁻",
+        "note": "按 ΔH = Ea(正) − Ea(逆) = 12 − 39.6 = −27.6 kJ/mol 给出，严格与反应热闭合。逆反应对应弱酸电离，能垒数值同样仅为教学示意。"
+      }
+    },
+    "curves": [
+      {
+        "id": "caclo2-hcl",
+        "label": "强酸制弱酸的教学能量曲线（按生成 2 mol HClO 计）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：2 mol H⁺(aq) + 2 mol ClO⁻(aq)；Ca²⁺、Cl⁻ 能量前后抵消",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 12,
+            "label": "过渡态（示意）：质子靠近氧并发生电子云重排；Ea(正) = 12 kJ/mol",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -27.6,
+            "label": "生成物：2 mol HClO(aq)，比反应物低 27.6 kJ/mol；Ea(逆) = 39.6 kJ/mol",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "两种无色溶液混合后仍无色透明，没有沉淀或气泡，温度仅略有升高；总反应按生成 2 mol HClO 计放热约 27.6 kJ，不能与强酸强碱中和热混为一谈。",
+    "source": "热化学数据采用 298 K 水溶液标准态：ΔfH°(H⁺,aq) = 0、ΔfH°(ClO⁻,aq) = −107.1、ΔfH°(HClO,aq) = −120.9 kJ/mol，由此得 ΔrH° = −27.6 kJ/mol。结构数据：ClO⁻ 的 Cl—O 理论值约 1.57 埃，模型取 1.60 埃；HClO 的 O—H 约 0.97 埃、O—Cl 实测约 1.70 埃、H—O—Cl 约 102.5°，课堂模型将 O—Cl 压缩为 1.60 埃以适配 v2 显示上限，所有声明键长均与坐标严格一致。HClO 无稳定纯液体，热化学式按 aq；场景 state=l 仅表示弱酸分子分散在反应混合液的液相。正逆活化能和能量曲线均为教学示意，不是实测值；bondLedger 为空，因为水合、电离与质子转移的能量不能只用气相键能收支替代生成焓核算。"
+  }
+}

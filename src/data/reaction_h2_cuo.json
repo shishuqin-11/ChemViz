@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 2,
+  "id": "h2-cuo-reduction",
+  "name": "氢气还原氧化铜",
+  "equation": "H₂ + CuO → Cu + H₂O",
+  "wordEquation": "氢气 + 氧化铜 →（加热）铜 + 水",
+  "thermochemicalEquation": "H₂(g) + CuO(s) = Cu(s) + H₂O(l)  ΔH = −128.5 kJ/mol",
+  "description": "黑色氧化铜粉末通入氢气并加热后，逐渐出现紫红色金属铜，管口附近有无色液滴生成。微观上，氢分子分裂成氢原子，每个氢原子失去电子；CuO 中的 Cu²⁺ 得到电子变为 Cu 原子，O²⁻ 则与氢结合成水分子。氢由 0 价升到 +1 价，铜由 +2 价降到 0 价，因此既是置换反应，也是氧化还原反应。按方程式每 1 mol 氢气还原 1 mol 氧化铜，生成 1 mol 铜和 1 mol 液态水，标准状态下放热约 128.5 kJ；虽然放热，实验仍需先加热以克服动力学能垒。",
+  "macroscopic": {
+    "reactants": "黑色氧化铜粉末装入试管，通入无色氢气后加热，反应前氢气中不得混入空气或氧气",
+    "products": "黑色粉末逐渐变为紫红色，生成的无色水蒸气在试管较冷部位冷凝成液滴；反应放热，但需加热引发"
+  },
+  "categories": [
+    "displacement",
+    "redox"
+  ],
+  "grade": "junior",
+  "tags": [
+    "氢气还原氧化铜",
+    "置换反应",
+    "氧化还原",
+    "金属铜",
+    "实验操作",
+    "放热反应"
+  ],
+  "conditions": {
+    "labels": [
+      "加热"
+    ],
+    "temperatureText": "加热氧化铜与氢气的混合物；具体温度随装置和原料状态变化",
+    "energyInput": "加热提供反应所需的活化能量，不改变生成焓决定的 ΔH",
+    "note": "实验前先通一会儿氢气排尽装置中的空气，验纯后再加热；结束时先停止加热，继续通氢气至试管冷却，防止生成的铜在高温下被空气中的氧气重新氧化。氢气易燃易爆，必须远离明火并检验纯度。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "h2",
+      "coefficient": 1,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色气体，作为还原剂与黑色氧化铜在加热条件下反应",
+      "testMethod": "点燃前验纯：收集一小试管气体，管口向下移近火焰，尖锐爆鸣说明不纯，轻微噗声说明已纯",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydrogen",
+        "name": "氢分子",
+        "formula": "H2",
+        "description": "两个氢原子以 H—H 单键结合，键长 0.741 埃。氢在单质中为 0 价，净电荷为 0；反应后每个氢原子与氧结合，在水中为 +1 价。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢（0 价）",
+            "position": [
+              -0.3705,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢（0 价）",
+            "position": [
+              0.3705,
+              0,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "H1-H2",
+            "atoms": [
+              "H1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.741,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        -5,
+        1.5,
+        -0.5
+      ],
+      "instances": [
+        {
+          "id": "h2-a",
+          "position": [
+            -5,
+            1.5,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            10,
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cuo",
+      "coefficient": 1,
+      "state": "s",
+      "color": "黑色",
+      "phenomena": "黑色氧化铜被氢气还原，逐渐生成紫红色铜",
+      "testMethod": "黑色 CuO 可被氢气或一氧化碳在加热条件下还原为紫红色铜；本实验用氢气并检验生成的水",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-oxide",
+        "name": "氧化铜（离子晶体化学式单元）",
+        "formula": "CuO",
+        "description": "CuO 是黑色离子晶体，固态由 Cu²⁺ 与 O²⁻ 构成，不存在独立 CuO 分子。本团簇取一对最近邻离子，以 ionic/dashed 虚线表示静电作用，Cu—O 间距取 1.95 埃；Cu 为 +2 价、O 为 −2 价，净电荷为 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cu1",
+            "element": "Cu",
+            "label": "铜离子 Cu²⁺",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 2,
+            "charge": 2
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              1.95,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Cu1-O1",
+            "atoms": [
+              "Cu1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.95,
+            "type": "ionic",
+            "style": "dashed"
+          }
+        ]
+      },
+      "scenePosition": [
+        -1.5,
+        -1.7,
+        0.4
+      ],
+      "instances": [
+        {
+          "id": "cuo-a",
+          "position": [
+            -1.5,
+            -1.7,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            25
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "cu",
+      "coefficient": 1,
+      "state": "s",
+      "color": "紫红色",
+      "phenomena": "黑色氧化铜被还原为紫红色金属铜，铜由 +2 价变为 0 价",
+      "lattice": {
+        "preset": "cu-fcc",
+        "cells": [
+          1,
+          1,
+          1
+        ],
+        "span": 1
+      },
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-metal",
+        "name": "铜（金属单质）",
+        "formula": "Cu",
+        "description": "金属铜由 Cu 原子通过金属键结合，常温下为面心立方最密堆积，没有独立 Cu 分子或共价键。用已存在的 cu-fcc 晶格预设表示；铜为 0 价、净电荷为 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cu1",
+            "element": "Cu",
+            "label": "铜（0 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.56,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      },
+      "scenePosition": [
+        3,
+        1.8,
+        0.4
+      ],
+      "instances": [
+        {
+          "id": "cu-a",
+          "position": [
+            3,
+            1.8,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h2o",
+      "coefficient": 1,
+      "state": "l",
+      "aggregation": "liquid",
+      "color": "无色",
+      "phenomena": "反应生成水，先在气相中形成水蒸气，遇冷在试管内壁冷凝为无色液滴",
+      "testMethod": "无水硫酸铜遇水变蓝；也可用干冷烧杯检验水雾",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "water",
+        "name": "水分子",
+        "formula": "H2O",
+        "description": "V 形水分子，两根 O—H 极性共价键长 0.958 埃，键角约 104.5°。H 为 +1 价、O 为 −2 价，净电荷为 0。热化学式按 298 K 标准态写为液态水；实验中的水也可先在高温下以蒸气存在，再在冷处冷凝。",
+        "units": "angstrom",
+        "bondAngleDegrees": 104.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢（+1 价）",
+            "position": [
+              -0.757,
+              0.587,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O1-H2",
+            "atoms": [
+              "O1",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.958,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        4,
+        -3,
+        0.8
+      ],
+      "instances": [
+        {
+          "id": "h2o-a",
+          "position": [
+            4,
+            -3,
+            0.8
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "process": {
+    "summary": "加热使氢分子中的 H—H 键和 CuO 晶格中的 Cu—O 离子作用被破坏。每个氢原子失去 1 个电子，Cu²⁺ 得到 2 个电子成为 Cu 原子并按面心立方堆积；O²⁻ 与两个氢原子结合，形成两根 O—H 键和一个 V 形水分子。氢由 0 价升到 +1 价，铜由 +2 价降到 0 价；1 mol H₂ 提供 2 mol 电子，恰好还原 1 mol Cu²⁺。两侧 H 2、Cu 1、O 1 守恒，水在冷处冷凝为液滴。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "氢气与氧化铜接触并加热",
+        "description": "先通氢气排尽装置中的空气并验纯，再加热。氢气与黑色 CuO 粉末接触，反应界面附近的粒子获得能量；此阶段尚未完成断键和电子转移。",
+        "bondRefs": [],
+        "atomRefs": [
+          "h2:H1",
+          "h2:H2",
+          "cuo:Cu1",
+          "cuo:O1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "H—H 键与 Cu—O 离子作用断裂",
+        "description": "氢分子中的 H—H 键断裂，同时 CuO 晶格中的 Cu—O 离子作用被削弱和破坏。破坏化学键与晶格需要吸热，所以即使总反应放热，也必须先加热提供活化能量。",
+        "bondRefs": [
+          "h2:H1-H2",
+          "cuo:Cu1-O1"
+        ],
+        "atomRefs": [
+          "h2:H1",
+          "h2:H2",
+          "cuo:Cu1",
+          "cuo:O1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "电子转移：铜被还原，氢被氧化",
+        "description": "Cu²⁺ 得到 2 个电子变为 Cu(0)；两个氢原子各失去 1 个电子，在水中的氧化数为 +1。电子由氢转移给 Cu²⁺，H₂ 是还原剂，CuO 是氧化剂；得失电子总数均为 2 mol（按 1 mol 反应进度）。",
+        "bondRefs": [],
+        "atomRefs": [
+          "h2:H1",
+          "h2:H2",
+          "cuo:Cu1",
+          "cu:Cu1",
+          "h2o:H1",
+          "h2o:H2"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "形成 O—H 键和金属铜晶格",
+        "description": "氧与两个氢原子形成 V 形水分子，两根 O—H 键长约 0.958 埃；铜原子聚成面心立方金属晶格，用 cu-fcc 预设表示。新水分子在高温下可为蒸气，随后在试管较冷部位冷凝。",
+        "bondRefs": [
+          "h2o:O1-H1",
+          "h2o:O1-H2"
+        ],
+        "atomRefs": [
+          "h2o:O1",
+          "h2o:H1",
+          "h2o:H2",
+          "cu:Cu1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "铜留下，水冷凝为液滴",
+        "description": "紫红色铜留在固体中，不写 aggregation；生成的水按 298 K 标准态为液态，写 aggregation=liquid，在冷处形成液滴。两侧 H 2、Cu 1、O 1 相等；先停止加热并继续通氢气至冷却，可防止热铜被空气中的氧气重新氧化。",
+        "bondRefs": [],
+        "atomRefs": [
+          "cu:Cu1",
+          "h2o:O1",
+          "h2o:H1",
+          "h2o:H2"
+        ],
+        "durationMs": 1000
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-classification",
+      "title": "考点一：置换反应与氧化还原",
+      "body": "H₂ + CuO → Cu + H₂O 中，反应物是一种单质和一种化合物，生成物是另一种单质和另一种化合物，符合置换反应的定义。\n同时氢由 0 价升到 +1 价，铜由 +2 价降到 0 价，存在电子转移，因此也是氧化还原反应。判断置换看物质种类，判断氧化还原看元素化合价是否改变。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-experiment"
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "考点二：氢气是还原剂，CuO 是氧化剂",
+      "body": "每个氢原子由 0 价升到 +1 价，失去 1 个电子，1 mol H₂ 共失去 2 mol 电子，因此 H₂ 被氧化，是还原剂。\nCu²⁺ 由 +2 价降到 0 价，每个 Cu²⁺ 得到 2 个电子，因此 CuO 被还原，是氧化剂。氧在 CuO 和 H₂O 中均为 −2 价，没有变价。双线桥上得失电子总数必须相等。",
+      "category": "classification",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "cuo",
+        "atomRefs": [
+          "cuo:Cu1"
+        ]
+      },
+      "relatedIds": [
+        "k-classification",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-experiment",
+      "title": "考点三：先通气、后加热；先停热、后停气",
+      "body": "实验开始：先检查装置气密性，装入黑色 CuO，通入氢气并验纯，排尽装置中的空气后再加热，防止氢氧混合气受热爆炸。\n实验结束：先停止加热，继续通氢气至试管冷却，再停止通气，防止高温铜被空气中的 O₂ 重新氧化。现象是黑色粉末变紫红色，试管较冷部位出现无色液滴，不能只说「生成铜和水」而漏掉可见现象。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-safety",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点四：放热反应仍需加热",
+      "body": "按本文件统一的标准生成焓表值，H₂(g) + CuO(s) = Cu(s) + H₂O(l)，ΔH = −128.5 kJ/mol，生成物总能量低于反应物。\n反应放热只说明能量收支，不说明没有能垒。加热提供活化能量、加快反应，不改变 ΔH；停止加热后反应速率下降，不能据此把放热反应说成吸热反应。能垒曲线为教学示意。",
+      "category": "law",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s2"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-experiment",
+        "k-source"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "断开H—H并破坏CuO晶格要吸热，所以放热反应也需先加热"
+        },
+        {
+          "phase": "form",
+          "text": "形成水并生成铜晶格，按统一生成焓口径净放热128.5 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "k-source",
+      "title": "数据口径：CuO 生成焓不同表值会影响 ΔH",
+      "body": "本文件按任务给定的 −128.5 kJ/mol，统一采用 ΔfH°(CuO,s) = −157.3 kJ/mol，并以 ΔfH°(H₂O,l) = −285.8 kJ/mol 核算：−285.8 − (−157.3) = −128.5 kJ/mol。\n部分热力学表把 CuO(s) 取为 −155.2 kJ/mol，会算得约 −130.6 kJ/mol。差异来自数据源取值而非方程式未配平；引用数值时必须同时说明所采用的生成焓表值，不能混用两套口径。",
+      "category": "pitfall",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "cuo"
+      },
+      "relatedIds": [
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-structure",
+      "title": "拓展：离子晶体与金属晶格不要混画",
+      "body": "CuO 是离子晶体，本数据用 Cu²⁺、O²⁻ 和一根 1.95 埃的 ionic/dashed 虚线表示化学式单元，不虚构独立 CuO 分子。\n产物 Cu 是金属单质，没有共价键，因此 bonds 为空并使用 cu-fcc 晶格预设。虚线表示静电作用，晶格球表示金属键形成的周期性堆积；两者的微观作用不同，不能把 CuO 也套用金属晶格。",
+      "category": "concept",
+      "level": "extension",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "cu"
+      },
+      "relatedIds": [
+        "k-redox"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "安全：氢气验纯与防爆",
+      "body": "氢气与空气或氧气混合后，点燃或受热可能爆炸。加热前必须通氢气排尽装置中的空气并验纯；听到尖锐爆鸣说明气体不纯，不能继续加热。\n实验装置不能漏气，氢气出口不能朝向人员或明火，应按规范处理尾气。反应后先停热、继续通气至冷却，既防止空气进入，也避免热铜被重新氧化。",
+      "category": "safety",
+      "level": "important",
+      "anchor": {
+        "speciesId": "h2"
+      },
+      "relatedIds": [
+        "k-experiment"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -128.5,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol H₂(g) 还原 1 mol CuO(s)，生成 1 mol Cu(s) 与 1 mol H₂O(l)，298 K 标准态）",
+      "note": "由标准生成焓核算：ΔrH° = [ΔfH°(Cu,s) + ΔfH°(H₂O,l)] − [ΔfH°(H₂,g) + ΔfH°(CuO,s)] = (−285.8 + 0) − (0 + (−157.3)) = −128.5 kJ/mol。本文件为与任务给定值保持一致，全套统一取 ΔfH°(CuO,s) = −157.3 kJ/mol；若采用 −155.2 kJ/mol 的 CuO 表值，则同一方程式约放热 130.6 kJ/mol，属数据源差异。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 150,
+        "unit": "kJ/mol",
+        "basis": "正反应 H₂(g) + CuO(s) → Cu(s) + H₂O(l)，按 1 mol 反应进度计",
+        "note": "教学示意值，用于解释「总反应放热但仍需加热引发」，不是实测值，不参与速率计算。实际表观能垒受 CuO 粒径、氢气流量、温度及界面接触情况影响。"
+      },
+      "reverse": {
+        "value": 278.5,
+        "unit": "kJ/mol",
+        "basis": "逆反应 Cu(s) + H₂O(l) → H₂(g) + CuO(s)，按同一反应进度计",
+        "note": "按 ΔH = Ea(正) − Ea(逆) = 150.0 − 278.5 = −128.5 kJ/mol 给出，与反应热同口径。逆反应能垒为教学示意值。"
+      }
+    },
+    "curves": [
+      {
+        "id": "h2-cuo-as-written",
+        "label": "1 mol H₂(g) + 1 mol CuO(s) → 1 mol Cu(s) + 1 mol H₂O(l)",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：1 mol H₂(g) + 1 mol CuO(s)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 150,
+            "label": "过渡态（示意）：H—H 断裂、CuO 晶格破坏与界面电子转移",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -128.5,
+            "label": "生成物：1 mol Cu(s) + 1 mol H₂O(l)，总能量降低 128.5 kJ/mol",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "黑色氧化铜逐渐变为紫红色铜，生成的水在试管较冷部位冷凝成无色液滴；反应放热，但需加热引发。",
+    "source": "生成焓采用本文件统一表值：ΔfH°(H₂O,l) = −285.8、ΔfH°(CuO,s) = −157.3 kJ/mol，H₂(g) 与 Cu(s) 作为单质参考态取 0，故 ΔrH° = −128.5 kJ/mol；知识卡片另行说明 CuO 取 −155.2 kJ/mol 的表会得到约 −130.6 kJ/mol。结构数据：H—H 0.741 埃，CuO 的 Cu—O 最近邻约 1.95 埃，H₂O 的 O—H 0.958 埃、键角 104.5°。bondLedger 留空，因为涉及 CuO 晶格、铜金属晶格和水的相态，不能用孤立气相键能完整核算；反应热统一采用生成焓。活化能与曲线为教学示意。"
+  }
+}

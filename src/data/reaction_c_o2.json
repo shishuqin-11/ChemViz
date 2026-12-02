@@ -1,0 +1,571 @@
+{
+  "schemaVersion": 2,
+  "id": "c-o2-combustion",
+  "name": "碳在氧气中燃烧生成二氧化碳",
+  "equation": "C + O₂ → CO₂",
+  "wordEquation": "碳 + 氧气 →（点燃）二氧化碳",
+  "thermochemicalEquation": "C(s, 石墨) + O₂(g) = CO₂(g)  ΔH = −393.5 kJ/mol",
+  "description": "木炭在氧气中剧烈燃烧、发出白光并放出大量热，生成能使澄清石灰水变浑浊的气体。微观上 1 个碳原子与 1 个氧分子反应，氧分子中的 O=O 双键先断裂成 2 个氧原子，碳原子分别与它们共用两对电子，形成 2 个 C=O 双键，得到 1 个直线形的 CO₂ 分子。反应前后碳、氧原子种类与数目都不变，是化合反应、氧化还原反应，也是典型的放热反应；氧气不足时则生成 CO。",
+  "macroscopic": {
+    "reactants": "黑色固体木炭，先在空气中加热至红热，再伸入盛满无色氧气的集气瓶",
+    "products": "在氧气中剧烈燃烧、发出白光、放出热量，生成能使澄清石灰水变浑浊的无色气体；燃烧不充分时会有炭黑（浓烟）和一氧化碳"
+  },
+  "categories": [
+    "combination",
+    "redox"
+  ],
+  "grade": "both",
+  "tags": [
+    "碳燃烧",
+    "二氧化碳检验",
+    "化合反应",
+    "放热反应",
+    "燃烧热",
+    "微观示意图"
+  ],
+  "conditions": {
+    "labels": [
+      "点燃",
+      "纯氧中剧烈燃烧"
+    ],
+    "temperatureText": "常温下碳很稳定（古代字画能长久保存），达到着火点后与氧气剧烈反应",
+    "energyInput": "点燃：使反应物温度达到碳的着火点并提供活化能，不是催化剂，不改变 ΔH",
+    "note": "在空气中只能烧至红热，在纯氧中发出白光；氧气不足时发生不完全燃烧生成 CO。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "c",
+      "coefficient": 1,
+      "state": "s",
+      "color": "黑色（木炭）/ 银黑色（石墨）",
+      "phenomena": "黑色固体逐渐变小，在纯氧中燃烧发出白光",
+      "scenePosition": [
+        -3.6,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "c-a",
+          "position": [
+            -3.6,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            20,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "carbon",
+        "name": "碳（石墨）",
+        "formula": "C",
+        "description": "石墨是层状共价晶体，层内每个碳原子与周围 3 个碳原子以 C—C 键相连（键长 0.142 nm），层间靠微弱的范德华力结合。按本项目的渲染约定，固态单质只画单个原子球体、不画晶格，因此 bonds 为空；燃烧时真正被破坏的是晶体里全部 C—C 键。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "o2",
+      "coefficient": 1,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色无味气体，支持燃烧，本身不可燃",
+      "testMethod": "伸入带火星的木条，木条复燃说明是氧气",
+      "scenePosition": [
+        -0.4,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "o2-a",
+          "position": [
+            -0.4,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            12,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "oxygen",
+        "name": "氧气分子",
+        "formula": "O2",
+        "description": "2 个氧原子以 O=O 双键结合，键长 0.121 nm（1.208 埃），键能 496 kJ/mol；分子中氧元素为 0 价。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.208,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "co2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色气体，能使澄清石灰水变浑浊，本身不燃烧也不支持燃烧",
+      "testMethod": "通入澄清石灰水，石灰水变浑浊（Ca(OH)₂ + CO₂ = CaCO₃↓ + H₂O），证明生成的气体是二氧化碳",
+      "scenePosition": [
+        3.4,
+        0,
+        0
+      ],
+      "instances": [
+        {
+          "id": "co2-a",
+          "position": [
+            3.4,
+            0,
+            0
+          ],
+          "rotationDeg": [
+            0,
+            10,
+            6
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "carbon-dioxide",
+        "name": "二氧化碳分子",
+        "formula": "CO2",
+        "description": "直线形分子 O=C=O，键角 180°，每个 C=O 双键键长 0.116 nm（1.161 埃）、键能 799 kJ/mol。碳位于中心为 +4 价，两个氧各为 −2 价；分子结构对称、正负电荷中心重合，所以 CO₂ 是非极性分子。",
+        "units": "angstrom",
+        "bondAngleDegrees": 180,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "C1",
+            "element": "C",
+            "label": "碳",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              -1.161,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              1.161,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "C1-O1",
+            "atoms": [
+              "C1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.161,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "C1-O2",
+            "atoms": [
+              "C1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.161,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "点燃先破坏两处化学键：氧气分子的 O=O 双键断裂成 2 个氧原子（吸收 496 kJ/mol），石墨晶体中被烧的那个碳原子要断开与相邻碳原子的全部 C—C 键、成为可自由反应的碳原子（原子化吸收 716.7 kJ/mol）。随后碳原子与 2 个氧原子各共用两对电子，形成 2 个 C=O 双键，成键共释放 2 × 799 = 1598 kJ。吸收 1212.7 kJ、释放 1598 kJ，净放出约 385 kJ，与实测的燃烧热 393.5 kJ/mol 相差不到 9 kJ，说明该反应是放热反应。整个过程中碳、氧原子的种类与数目都不变。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "break",
+        "title": "O=O 双键断裂",
+        "description": "高温下 1 个氧分子中的 O=O 双键被拉断，得到 2 个活泼的氧原子。断 1 mol O=O 键吸收 496 kJ。",
+        "bondRefs": [
+          "o2:O1-O2"
+        ],
+        "atomRefs": [
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1000,
+        "energyDelta": 496
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "石墨中的 C—C 键被破坏",
+        "description": "碳以层状晶体存在，参与反应的碳原子要先断开与相邻碳原子的 C—C 键（层内键长 0.142 nm）而成为自由的碳原子。把 1 mol 石墨碳气化成 C(g) 共需吸收 716.7 kJ，这就是固态碳也要计入的断键账。",
+        "bondRefs": [],
+        "atomRefs": [
+          "c:C1"
+        ],
+        "durationMs": 1000,
+        "energyDelta": 716.7
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "form",
+        "title": "形成第 1 个 C=O 双键",
+        "description": "碳原子与 1 个氧原子共用两对电子，形成 C=O 双键（键长 1.161 埃），成键释放 799 kJ。",
+        "bondRefs": [
+          "co2:C1-O1"
+        ],
+        "atomRefs": [
+          "c:C1",
+          "o2:O1"
+        ],
+        "durationMs": 1200,
+        "energyDelta": -799
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "形成第 2 个 C=O 双键",
+        "description": "碳原子再与另一个氧原子共用两对电子形成第 2 个 C=O 双键，得到 CO₂。两个双键方向相反，分子呈 180° 直线形。",
+        "bondRefs": [
+          "co2:C1-O2"
+        ],
+        "atomRefs": [
+          "o2:O2"
+        ],
+        "durationMs": 1200,
+        "energyDelta": -799
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "二氧化碳逸出",
+        "description": "CO₂ 分子脱离灼热的固体表面扩散出去，使澄清石灰水变浑浊。反应中碳从 0 价升到 +4 价被氧化（作还原剂），氧从 0 价降到 −2 价被还原（O₂ 作氧化剂），1 个碳原子共转移 4 个电子。",
+        "durationMs": 800
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-phenomenon",
+      "title": "实验：碳在空气与氧气中燃烧的区别",
+      "body": "在空气中：木炭只能烧至红热，无火焰或火焰很不明显，放出热量；在纯氧中：剧烈燃烧、发出白光，放热更剧烈。\n检验产物：向集气瓶中倒入少量澄清石灰水并振荡，石灰水变浑浊，说明生成了 CO₂。\n注意描述现象时说「发出白光、生成使澄清石灰水变浑浊的气体」，不能直接说「生成了二氧化碳」，那是结论而不是现象。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "speciesId": "co2"
+      },
+      "relatedIds": [
+        "k-classification",
+        "k-trap-1"
+      ]
+    },
+    {
+      "id": "k-classification",
+      "title": "考点一：化合反应与氧化还原反应并存",
+      "body": "「多变一」：C + O₂ → CO₂，两种物质生成一种物质，属于化合反应；碳元素 0 → +4 价被氧化、氧元素 0 → −2 价被还原，有化合价升降，所以同时是氧化还原反应。\n化合/分解/置换/复分解是按物质种类与类别的交叉分类法，与「是否氧化还原」是两个不同维度：有单质参加的化合反应一定是氧化还原反应，但有单质参加却不是判断化合反应的条件。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-micro"
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "考点二：电子转移与氧化剂、还原剂",
+      "body": "1 个碳原子失去 4 个电子（0 → +4），是还原剂，对应氧化产物 CO₂ 中的碳；1 个氧分子得到 4 个电子（0 → −2），是氧化剂，对应还原产物 CO₂ 中的氧。\n得失电子总数必须相等：C 失 4e⁻，O₂ 得 4e⁻，所以化学计量数之比为 1 : 1，正好配平。同一个产物 CO₂ 既含氧化产物部分又含还原产物部分，这是化合反应的特点。",
+      "category": "concept",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-exam"
+      ]
+    },
+    {
+      "id": "k-micro",
+      "title": "考点三：微观示意图与质量守恒",
+      "body": "微观粒子个数比等于化学计量数之比：碳原子 : 氧分子 : 二氧化碳分子 = 1 : 1 : 1。\n化学变化中分子可分（O₂ 分成 O 原子）、原子不可分，所以「一定改变」的是分子种类与物质种类，「一定不变」的是原子种类、原子数目、原子质量与元素种类和质量。质量比 = 12 : 32 : 44 = 3 : 8 : 11，故 3 g 碳完全燃烧需 8 g 氧气，生成 11 g 二氧化碳。",
+      "category": "exam",
+      "level": "core",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-exam",
+        "k-classification"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点四：反应热的两种算法与键能法的适用条件",
+      "body": "① 查生成焓：ΔH = ΔfH°(CO₂,g) − ΔfH°(C,石墨) − ΔfH°(O₂,g) = −393.5 − 0 − 0 = −393.5 kJ/mol。\n② 键能法（只能用于气相）：先把 1 mol 石墨碳原子化成 C(g) 吸热 716.7 kJ，再断 1 mol O=O 吸热 496 kJ，成 2 mol C=O 放热 1598 kJ，合计 716.7 + 496 − 1598 = −385.3 kJ/mol，与实测值相差约 8 kJ。\n若漏掉固态碳的原子化焓，直接用 496 − 1598 = −1102 kJ/mol，结果明显偏大——这就是「键能法要求所有反应物、生成物均为气体」的原因。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s2"
+      },
+      "relatedIds": [
+        "k-trap-1",
+        "k-burn-heat"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "断键吸热：拆开 1 根 O=O 用 496 kJ，把碳拉出石墨层还要 716.7 kJ"
+        },
+        {
+          "phase": "form",
+          "text": "成键放热：形成 2 根 C=O 释放 1598 kJ，多于吸收的 1212.7 kJ"
+        }
+      ]
+    },
+    {
+      "id": "k-trap-1",
+      "title": "易错点一：氧气不足生成 CO，且不是催化剂问题",
+      "body": "氧气充足：C + O₂ →(点燃) CO₂；氧气不足：2C + O₂ →(点燃) 2CO，CO 与血红蛋白结合力强，会造成煤气中毒。碳还能在高温下把 CO₂ 还原：C + CO₂ →(高温) 2CO，这是吸热反应。\n「点燃」是反应条件，必须标在箭头上方，它提供活化能使分子活化，不是催化剂，既不能降低活化能也不能改变 ΔH；燃料充足时提高氧气浓度（或把煤粉碎、鼓入过量空气）才能使碳完全燃烧，减少 CO 与炭黑损失。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-exam",
+        "k-safety"
+      ]
+    },
+    {
+      "id": "k-burn-heat",
+      "title": "易错点二：燃烧热的定义",
+      "body": "燃烧热指 25 ℃、101 kPa 时 1 mol 纯物质完全燃烧生成指定的稳定产物所放出的热量。碳的指定产物是 CO₂(g)，因此「C 的燃烧热 ΔH = −393.5 kJ/mol」表示 1 mol 碳完全燃烧生成 CO₂ 气体放出 393.5 kJ。\n判断是否为燃烧热看三点：可燃物必须是 1 mol、必须完全燃烧、产物必须是稳定氧化物（C→CO₂ 而非 CO；H→H₂O(l) 而非水蒸气）。表示燃烧热的热化学方程式里，可燃物系数固定为 1，允许出现分数。",
+      "category": "pitfall",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "c"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-exam"
+      ]
+    },
+    {
+      "id": "k-exam",
+      "title": "考法：热化学方程式书写规范",
+      "body": "必须标注各物质的聚集状态 (s)(l)(g)(aq)，石墨要写成 C(s, 石墨) 以区别于金刚石；ΔH 与化学计量数成正比，系数加倍则 ΔH 加倍。\nC(s) + O₂(g) = CO₂(g)  ΔH = −393.5 kJ/mol 与 2C(s) + 2O₂(g) = 2CO₂(g)  ΔH = −787.0 kJ/mol 都正确，但后者不再表示燃烧热。\n比较放热量时看化学键：等质量的碳完全燃烧放热远多于不完全燃烧，因为 CO 还能继续燃烧放热：CO 的燃烧热 ΔH = −283.0 kJ/mol。",
+      "category": "exam",
+      "level": "important",
+      "grade": "senior",
+      "relatedIds": [
+        "k-burn-heat",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "拓展：碳循环、温室效应与安全",
+      "body": "碳燃烧是化石燃料供能的主要方式，也是大气 CO₂ 增加的人为来源；CO₂ 过多增强温室效应，而 CO 有毒、泄漏会引起中毒。室内煤炉取暖要通风，防范煤气中毒。\n「碳中和」指通过植树造林（光合作用把 CO₂ 与水合成有机物）、节能与碳捕集，使人为排放与吸收相抵消。自然界中碳循环的另一半正是本反应的逆过程：光合作用吸收 CO₂ 放出 O₂。",
+      "category": "life",
+      "level": "extension",
+      "anchor": {
+        "speciesId": "co2"
+      },
+      "relatedIds": [
+        "k-trap-1"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -393.5,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol 石墨碳完全燃烧生成 CO₂ 气体）",
+      "note": "该值即碳的标准燃烧热，也等于 CO₂(g) 的标准生成焓 ΔfH° = −393.5 kJ/mol（单质规定为 0）。若产物是 CO（氧气不足），1 mol C 只放热约 110.5 kJ，剩余能量随 CO 排出。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 200,
+        "unit": "kJ/mol",
+        "basis": "正反应，C(s) + O₂(g) → CO₂(g)",
+        "note": "教学示意值，只用于说明常温下碳很稳定、必须点燃（升温到着火点）才能持续反应。多相固体燃烧活化能文献值跨度极大，不参与任何定量计算。"
+      }
+    },
+    "curves": [
+      {
+        "id": "c-combustion",
+        "label": "碳在氧气中完全燃烧（点燃引发）",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "1 mol C(石墨) + 1 mol O₂",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.35,
+            "energy": 716.7,
+            "label": "中间态：C 原子化 + O=O 断裂（吸热 716.7 + 496 kJ）",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -393.5,
+            "label": "1 mol CO₂(g)，放热故终点低于起点",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [
+      {
+        "bondRef": "o2:O1-O2",
+        "label": "O=O（氧气）",
+        "role": "break",
+        "count": 1,
+        "bondEnergy": 496
+      },
+      {
+        "bondRef": "c:C1",
+        "label": "石墨中 C—C 键（固态碳的原子化焓）",
+        "role": "break",
+        "count": 1,
+        "bondEnergy": 716.7
+      },
+      {
+        "bondRef": "co2:C1-O1",
+        "label": "C=O（二氧化碳，每个分子 2 根）",
+        "role": "form",
+        "count": 2,
+        "bondEnergy": 799
+      }
+    ],
+    "observation": "纯氧中剧烈燃烧、发出白光，集气瓶壁发烫，生成能使澄清石灰水变浑浊的气体；在空气中只烧至红热。",
+    "source": "O=O 496、C=O（CO₂ 中）799 kJ/mol 取人教版选择性必修 1 常用键能表；石墨碳的原子化焓 716.7 kJ/mol、ΔfH°(CO₂,g) = −393.5 kJ/mol、CO 的燃烧热 −283.0 kJ/mol 为普通化学通用数据。CO₂ 中 C=O 键长 0.116 nm、直线形 180°，石墨层内 C—C 键长 0.142 nm。键能法因含固态碳只是近似核算（−385.3 kJ/mol），反应热以生成焓/燃烧热数据为准。"
+  }
+}

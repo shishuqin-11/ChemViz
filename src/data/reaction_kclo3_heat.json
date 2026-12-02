@@ -1,0 +1,741 @@
+{
+  "schemaVersion": 2,
+  "id": "kclo3-decomposition",
+  "name": "二氧化锰催化氯酸钾分解制氧气",
+  "equation": "2KClO₃(s) → 2KCl(s) + 3O₂(g)↑",
+  "wordEquation": "氯酸钾 →（二氧化锰催化、加热）氯化钾 + 氧气",
+  "thermochemicalEquation": "2KClO₃(s) = 2KCl(s) + 3O₂(g)  ΔH = −78.0 kJ/mol",
+  "description": "氯酸钾与二氧化锰混合后加热，生成白色氯化钾固体和无色氧气。二氧化锰是催化剂，反应前后质量和化学性质不变，不写入方程式两侧。氧气可用带火星的木条检验，木条复燃。按 2 mol KClO₃ 计，2 个 Cl 由 +5 价降为 −1 价，共得到 12 mol 电子；6 个 O 由 −2 价升为 0 价并结合成 3 mol O₂，共失去 12 mol 电子。K 始终为 +1 价。该反应既是分解反应，也是氧化还原反应；总体放热，但需要先加热引发。MnO₂ 通过提供活化能更低的反应路径加快分解，不改变 ΔH，也不改变理论氧气产量。",
+  "macroscopic": {
+    "reactants": "白色氯酸钾固体与黑色二氧化锰粉末混合，加热前没有气泡；二氧化锰是催化剂",
+    "products": "加热后固体中生成白色氯化钾，导管口或集气瓶中出现无色气泡，带火星木条复燃；反应总体放热"
+  },
+  "categories": [
+    "decomposition",
+    "redox"
+  ],
+  "grade": "junior",
+  "tags": [
+    "氯酸钾",
+    "制取氧气",
+    "二氧化锰",
+    "催化剂",
+    "分解反应",
+    "氧化还原",
+    "带火星木条"
+  ],
+  "conditions": {
+    "labels": [
+      "MnO₂ 催化",
+      "加热"
+    ],
+    "catalyst": "MnO₂",
+    "temperatureText": "加热至明显分解；先预热混合物，再集中加热，MnO₂ 催化使反应在较低温度下更快进行",
+    "energyInput": "加热提供活化能；MnO₂ 提供活化能更低的路径，二者都不是反应物，不改变 ΔH",
+    "note": "MnO₂ 只作催化剂，不能列为反应物或生成物。实验后固体为 KCl 与 MnO₂ 的混合物，可利用 KCl 易溶于水而 MnO₂ 难溶于水分离回收 MnO₂。氯酸钾具有强氧化性，不得与可燃物、有机物或还原性粉末随意混合。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "kclo3",
+      "coefficient": 2,
+      "state": "s",
+      "color": "白色",
+      "phenomena": "白色氯酸钾固体，与 MnO₂ 混合加热后迅速放出氧气",
+      "testMethod": "其水溶液可与 AgNO₃ 溶液生成白色 AgCl 沉淀，但中学制氧实验通常直接检验生成的氧气",
+      "instances": [
+        {
+          "id": "kclo3-a",
+          "position": [
+            -4.4,
+            0.9,
+            0.2
+          ],
+          "rotationDeg": [
+            8,
+            -12,
+            18
+          ]
+        },
+        {
+          "id": "kclo3-b",
+          "position": [
+            -0.7,
+            -1.7,
+            -0.3
+          ],
+          "rotationDeg": [
+            -10,
+            65,
+            -18
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "potassium-chlorate",
+        "name": "氯酸钾（离子晶体化学式单元）",
+        "formula": "KClO3",
+        "description": "KClO₃ 固体由 K⁺ 与 ClO₃⁻ 构成，不存在独立 KClO₃ 分子。氯酸根取三角锥形骨架，Cl 位于锥顶、三个 O 位于底面，Cl—O 键长取 1.49 埃，O—Cl—O 键角约 106°；三根 Cl—O 用共价实线表示。K⁺ 位于锥底下方，与三个 O 的距离均为约 2.328 埃，用三根虚线表示最近邻离子作用。形式电荷采用一种贡献式：K⁺ 为 +1、一个 O 为 −1，其余原子为 0，总电荷为 0。Cl 为 +5 价、K 为 +1 价、O 为 −2 价，代数和为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 106,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cl1",
+            "element": "Cl",
+            "label": "氯（+5 价）",
+            "position": [
+              0,
+              0,
+              0.8967
+            ],
+            "radius": 0.55,
+            "oxidationState": 5,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（形式电荷 −1）",
+            "position": [
+              1.1915,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.5958,
+              1.0324,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.5958,
+              -1.0324,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "K1",
+            "element": "K",
+            "label": "钾离子 K⁺",
+            "position": [
+              0,
+              0,
+              -2
+            ],
+            "radius": 0.55,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "K1-O1",
+            "atoms": [
+              "K1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.328,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "K1-O2",
+            "atoms": [
+              "K1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 2.328,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "K1-O3",
+            "atoms": [
+              "K1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 2.328,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Cl1-O1",
+            "atoms": [
+              "Cl1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "Cl1-O2",
+            "atoms": [
+              "Cl1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "Cl1-O3",
+            "atoms": [
+              "Cl1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 1.49,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "kcl",
+      "coefficient": 2,
+      "state": "s",
+      "color": "白色",
+      "phenomena": "白色氯化钾固体生成，与未变化的黑色 MnO₂ 催化剂混合",
+      "testMethod": "氯化钾易溶于水，其溶液可用硝酸银溶液检验氯离子，生成白色 AgCl 沉淀",
+      "instances": [
+        {
+          "id": "kcl-a",
+          "position": [
+            5,
+            1.9,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "id": "kcl-b",
+          "position": [
+            5,
+            -1.9,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            90,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "potassium-chloride",
+        "name": "氯化钾（离子晶体化学式单元）",
+        "formula": "KCl",
+        "description": "KCl 是离子晶体，不存在独立 KCl 分子。本团簇取一对最近邻 K⁺ 与 Cl⁻，K—Cl 距离取 3.14 埃，与岩盐型 KCl 晶体最近邻距离一致，用一根虚线表示离子作用。K 为 +1 价、Cl 为 −1 价，形式电荷与氧化数代数和均为 0。不写 lattice，因为 lattice 只用于单原子无键金属单质；这里用离子键虚线展示离子化合物结构。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "K1",
+            "element": "K",
+            "label": "钾离子 K⁺",
+            "position": [
+              -1.57,
+              0,
+              0
+            ],
+            "radius": 0.55,
+            "oxidationState": 1,
+            "charge": 1
+          },
+          {
+            "id": "Cl1",
+            "element": "Cl",
+            "label": "氯离子 Cl⁻",
+            "position": [
+              1.57,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -1,
+            "charge": -1
+          }
+        ],
+        "bonds": [
+          {
+            "id": "K1-Cl1",
+            "atoms": [
+              "K1",
+              "Cl1"
+            ],
+            "order": 1,
+            "length": 3.14,
+            "type": "ionic",
+            "style": "dashed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "o2",
+      "coefficient": 3,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "无色氧气泡从固体表面逸出，能使带火星木条复燃",
+      "testMethod": "将带火星的木条伸入集气瓶，木条复燃，证明是氧气",
+      "instances": [
+        {
+          "id": "o2-a",
+          "position": [
+            2.4,
+            2.9,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            20
+          ]
+        },
+        {
+          "id": "o2-b",
+          "position": [
+            2.2,
+            0,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "id": "o2-c",
+          "position": [
+            2.4,
+            -2.9,
+            -0.4
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            -20
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "oxygen",
+        "name": "氧气",
+        "formula": "O2",
+        "description": "双原子氧分子，O=O 双键键长 1.208 埃。每个 O 的氧化数为 0、净电荷为 0。按方程式，2 mol KClO₃ 中的 6 mol 氧原子被氧化并结合成 3 mol O₂；K 与 Cl 则保留在氯化钾中。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              -0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.208,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "加热使氯酸钾晶格受扰，K⁺ 与氯酸根的离子作用以及 Cl—O 键排布被打破；随后 K、Cl、O 原子重新分配，形成氯化钾和氧气。MnO₂ 催化剂提供活化能更低的路径，但本身不出现在反应物和生成物中。按 2 mol KClO₃ 计，两侧均为 K 2、Cl 2、O 6；2 mol Cl 的 +5→−1 共得 12 mol 电子，6 mol O 的 −2→0 共失 12 mol 电子。六阶段是固态分解的教学示意，不声称对应六个实测基元步骤。总反应放热约 78.0 kJ/mol。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "加热，氯酸钾晶格振动加剧",
+        "description": "两个氯酸钾化学式单元受热，K⁺、ClO₃⁻ 在平衡位置附近振动加剧。MnO₂ 与氯酸钾接触，为活化能更低的反应路径提供界面；此阶段尚未生成新物质。",
+        "atomRefs": [
+          "kclo3:K1",
+          "kclo3:Cl1",
+          "kclo3:O1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "K⁺ 与氯酸根的离子作用被破坏",
+        "description": "原有离子晶格的最近邻作用被扰乱，示意为 K—O 虚线断开。真实固体中离子键无方向性，动画只选取一个化学式单元说明静电束缚被打破。",
+        "bondRefs": [
+          "kclo3:K1-O1",
+          "kclo3:K1-O2",
+          "kclo3:K1-O3"
+        ],
+        "atomRefs": [
+          "kclo3:K1",
+          "kclo3:O1",
+          "kclo3:O2",
+          "kclo3:O3"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "break",
+        "title": "氯酸根内部 Cl—O 键排布断裂",
+        "description": "三角锥形氯酸根的 Cl—O 键排布被进一步破坏，氧原子获得重新组合的机会。此处为教学示意，实际催化分解涉及氯酸钾熔融、界面反应与多个中间过程，不能理解为三根键在同一瞬间均匀断裂。",
+        "bondRefs": [
+          "kclo3:Cl1-O1",
+          "kclo3:Cl1-O2",
+          "kclo3:Cl1-O3"
+        ],
+        "atomRefs": [
+          "kclo3:Cl1",
+          "kclo3:O1",
+          "kclo3:O2",
+          "kclo3:O3"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "rearrange",
+        "title": "氯、氧原子重组并发生电子转移",
+        "description": "每个 Cl 由 +5 价降为 KCl 中的 −1 价，得到 6 个电子，2 个 Cl 共得到 12 个电子；每个 O 由 −2 价升为 0 价，失去 2 个电子，6 个 O 共失去 12 个电子。3 对氧原子分别组成 3 个 O₂ 分子，K 的 +1 价不变。",
+        "atomRefs": [
+          "kcl:Cl1",
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "form",
+        "title": "形成氯化钾和氧气",
+        "description": "K⁺ 与 Cl⁻ 通过离子作用形成 KCl 晶格，用虚线表示最近邻；每两个氧原子形成 1 根 O=O 双键，共形成 3 根。成键与形成新晶格放出的能量大于破坏旧结构吸收的能量，因此总反应放热；MnO₂ 降低能垒但不改变这笔总能量账。",
+        "bondRefs": [
+          "kcl:K1-Cl1",
+          "o2:O1-O2"
+        ],
+        "atomRefs": [
+          "kcl:K1",
+          "kcl:Cl1",
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1300
+      },
+      {
+        "id": "s6",
+        "index": 6,
+        "type": "rearrange",
+        "title": "氧气逸出，催化剂保持",
+        "description": "白色 KCl 与黑色 MnO₂ 留在固体中，3 mol O₂ 形成气泡逸出，带火星木条复燃。MnO₂ 在总方程式中不出现，反应前后质量和化学性质不变。按标准生成焓，2 mol KClO₃(s) 完全分解放热约 78.0 kJ/mol。",
+        "atomRefs": [
+          "kcl:Cl1",
+          "o2:O1"
+        ],
+        "durationMs": 1000
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-decomposition",
+      "title": "考点一：一种氯酸钾生成两种物质",
+      "body": "氯酸钾在 MnO₂ 催化和加热条件下分解：2KClO₃ → 2KCl + 3O₂↑。反应物一种、生成物两种，属于分解反应。\nMnO₂ 是催化剂，不写在方程式两边，也不计入反应物或生成物的计量数。生成物中的 O₂ 标 ↑，KCl 是固体，不标 ↓；热化学方程式还需标出 (s)、(g) 相态。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "speciesId": "o2"
+      },
+      "relatedIds": [
+        "k-catalyst",
+        "k-experiment"
+      ]
+    },
+    {
+      "id": "k-catalyst",
+      "title": "考点二：MnO₂ 为什么是催化剂",
+      "body": "MnO₂ 能加快氯酸钾分解，反应前后自身的质量和化学性质不变，因此是催化剂。它提供活化能更低的反应路径，但不出现在总方程式中，不是反应物，也不是生成物。\n催化剂不改变反应的 ΔH，也不改变理论氧气产量；它改变的是反应速率。实验后固体为 KCl 与 MnO₂ 的混合物，可利用 KCl 易溶于水、MnO₂ 难溶于水分离回收 MnO₂，但不能把「黑色粉末仍在」单独当作催化剂的全部证据。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-decomposition"
+      ],
+      "bubbles": [
+        {
+          "phase": "approach",
+          "text": "MnO₂只作催化剂：降低能垒、加快反应，自身不进入总方程式"
+        }
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "考点三：氯降价、氧升价，电子得失守恒",
+      "body": "按 2 mol KClO₃ 计算：Cl 为 +5 价，KCl 中 Cl 为 −1 价，每个 Cl 得到 6 个电子，2 mol Cl 共得到 12 mol 电子。O 为 −2 价，O₂ 中 O 为 0 价，每个 O 失去 2 个电子，6 mol O 共失去 12 mol 电子。\nK 始终为 +1 价。氯酸根中的氯被还原，氧被氧化；KClO₃ 同时提供氧化剂和还原剂。得失电子相等，符合氧化还原反应规律。",
+      "category": "classification",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-conservation",
+        "k-decomposition"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点四：放热、加热与催化能垒是三件事",
+      "body": "298.15 K 标准态下，ΔfH°[KClO₃(s)] = −397.7、ΔfH°[KCl(s)] = −436.7、ΔfH°[O₂(g)] = 0 kJ/mol。ΔrH° = [2×(−436.7) + 3×0] − [2×(−397.7)] = −78.0 kJ/mol。\nΔH 为负，说明总反应放热；加热用于克服开始反应的能垒；MnO₂ 通过降低正反应活化能加快反应。三条曲线中，有催化剂路径的过渡态更低，但反应物和生成物能量不变，所以终点仍是 −78.0 kJ/mol。",
+      "category": "law",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-catalyst",
+        "k-condition"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "破坏氯酸钾晶格与旧键排布要吸热，MnO₂帮助降低越过能垒的门槛"
+        },
+        {
+          "phase": "form",
+          "text": "形成KCl与3个O₂会放热，净放热约78.0 kJ/mol，催化剂不改变ΔH"
+        }
+      ]
+    },
+    {
+      "id": "k-experiment",
+      "title": "实验：氯酸钾与二氧化锰混合加热制氧",
+      "body": "将氯酸钾与少量二氧化锰混合均匀，装入干燥试管，试管口略向下倾斜，先预热再集中加热。用排水法收集时，应等导管口气泡连续、均匀冒出后再收集，避免混入装置内空气。\n用带火星木条检验，木条复燃。实验结束先撤出导管再熄灭酒精灯，防止水倒流。MnO₂ 只是催化剂，不能把装置中的棉花、导管或空气写入反应方程式。",
+      "category": "experiment",
+      "level": "important",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-safety",
+        "k-catalyst"
+      ]
+    },
+    {
+      "id": "k-condition",
+      "title": "易错点：催化剂不参与总反应，但条件必须写",
+      "body": "MnO₂ 写在反应条件中，方程式两侧不能出现。加热也是条件，不能把「加热」当成催化剂。催化剂只改变反应速率，不改变反应物和生成物的种类、理论产量或 ΔH。\n本反应的反应物是固体，KCl 仍是固体，不标 ↓，也不设置 precipitation；只有 O₂(g) 标 ↑ 并设置 aggregation=gas。KCl 是离子固体，不写 lattice。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "stepId": "s6"
+      },
+      "relatedIds": [
+        "k-catalyst",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "安全：氯酸钾是强氧化剂",
+      "body": "氯酸钾具有强氧化性，受热或与有机物、可燃物、还原性粉末接触时可能剧烈反应甚至燃烧爆炸。不得为了提高反应速率而随意加入可燃物，也不能用氯酸钾与可燃物混合进行课堂燃烧演示。\n实验只取少量药品，使用规范加热装置，远离明火和油脂。反应后固体仍含氯酸钾时，应按实验室规定处理，不能随意研磨、敲击或与废物混合。",
+      "category": "safety",
+      "level": "important",
+      "anchor": {
+        "speciesId": "kclo3"
+      },
+      "relatedIds": [
+        "k-experiment",
+        "k-catalyst"
+      ]
+    },
+    {
+      "id": "k-conservation",
+      "title": "考点五：原子守恒与电子守恒同时核对",
+      "body": "从方程式逐项统计：左侧 K 2、Cl 2、O 6；右侧 2KCl 提供 K 2、Cl 2，3O₂ 提供 O 6，完全相等。\n电子账为：2 个 Cl 各得 6 e⁻，共得 12 e⁻；6 个 O 各失 2 e⁻，共失 12 e⁻。MnO₂ 不进入总方程式的原子账，因为它在总反应中未被净消耗。原子守恒和电子守恒必须同时满足。",
+      "category": "law",
+      "level": "important",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-decomposition"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -78,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（2 mol KClO₃(s) 完全分解为 2 mol KCl(s) 与 3 mol O₂(g)，298.15 K 标准态）",
+      "note": "由标准生成焓核算：ΔrH° = (2×(−436.7) + 3×0) − (2×(−397.7)) = −78.0 kJ/mol。O₂(g) 是单质参考态，标准生成焓取 0。MnO₂ 是催化剂，在总反应两侧抵消，不进入 ΔH 计算。实际加热温度下 ΔH 会略有变化，中学计算不作修正。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 220,
+        "unit": "kJ/mol",
+        "basis": "无 MnO₂ 时正反应 2KClO₃(s) → 2KCl(s) + 3O₂(g)，与 reactionHeat 同口径",
+        "note": "教学示意值，不是实验测定的单一基元反应活化能。用于画出无催化剂时较高的正向能垒，实际数值受粒径、杂质和升温速率影响。"
+      },
+      "catalyzed": {
+        "value": 140,
+        "unit": "kJ/mol",
+        "basis": "MnO₂ 催化时正反应 2KClO₃(s) → 2KCl(s) + 3O₂(g)，与 reactionHeat 同口径",
+        "note": "教学示意值，表示催化剂降低正反应能垒。若按同一曲线反推，逆反应能垒为 218.0 kJ/mol，因为 140.0 − 218.0 = −78.0 kJ/mol；两条路径的 ΔH 完全相同。"
+      },
+      "reverse": {
+        "value": 298,
+        "unit": "kJ/mol",
+        "basis": "无催化剂逆反应 2KCl(s) + 3O₂(g) → 2KClO₃(s)，与 uncatalyzed 曲线同口径",
+        "note": "由 ΔH = Ea(正) − Ea(逆) 得 298.0 = 220.0 − (−78.0) kJ/mol，仅用于保持无催化剂示意曲线自洽，不代表逆反应实测能垒。"
+      }
+    },
+    "curves": [
+      {
+        "id": "kclo3-mno2-catalyzed",
+        "label": "MnO₂ 催化路径（默认）：同一反应进度下过渡态更低，ΔH 不变",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：2 mol KClO₃(s)，MnO₂ 作为催化剂存在",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.34,
+            "energy": 140,
+            "label": "催化路径过渡态（示意）：Ea(正) ≈ 140 kJ/mol，低于无催化剂路径",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -78,
+            "label": "生成物：2 mol KCl(s) + 3 mol O₂(g)，净放热 78.0 kJ/mol",
+            "kind": "product"
+          }
+        ]
+      },
+      {
+        "id": "kclo3-uncatalyzed",
+        "label": "无 MnO₂ 路径：能垒较高，但反应物、生成物与 ΔH 完全相同",
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：2 mol KClO₃(s)，无 MnO₂",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.38,
+            "energy": 220,
+            "label": "无催化过渡态（示意）：Ea(正) ≈ 220 kJ/mol",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -78,
+            "label": "生成物：2 mol KCl(s) + 3 mol O₂(g)，ΔH 仍为 −78.0 kJ/mol",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "加热后生成白色氯化钾并放出无色氧气，带火星木条复燃；MnO₂ 作为黑色催化剂留在混合物中，总反应放热。",
+    "source": "标准生成焓采用通用表值：KClO₃(s) −397.7、KCl(s) −436.7、O₂(g) 0 kJ/mol，故 ΔrH° = −78.0 kJ/mol。结构参数：ClO₃⁻ 的 Cl—O 约 1.49 埃、KCl 的 K—Cl 最近邻约 3.14 埃、O=O 1.208 埃；K—O 2.328 埃为化学式单元最近邻示意值。bondLedger 留空，因为离子晶体、氯酸根与晶格能不能用孤立气相键能完整分账，反应热统一用标准生成焓核算。活化能与两条曲线均为教学示意值，只用于表达催化剂降低能垒而保持 ΔH 不变。"
+  }
+}

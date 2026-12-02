@@ -1,0 +1,1030 @@
+{
+  "schemaVersion": 2,
+  "id": "fecl3-naoh-precipitation",
+  "name": "氯化铁溶液与氢氧化钠溶液反应（氢氧化铁沉淀）",
+  "equation": "FeCl₃ + 3NaOH → Fe(OH)₃↓ + 3NaCl",
+  "wordEquation": "氯化铁 + 氢氧化钠 → 氢氧化铁↓ + 氯化钠",
+  "ionicEquation": "Fe³⁺ + 3OH⁻ → Fe(OH)₃↓",
+  "thermochemicalEquation": "Fe³⁺(aq) + 3OH⁻(aq) = Fe(OH)₃(s)  ΔH ≈ −85 kJ/mol（估算）",
+  "description": "向黄色的 FeCl₃ 溶液中滴入无色 NaOH 溶液，立刻出现红褐色絮状沉淀，上层溶液逐渐变浅。在溶液里 FeCl₃ 已完全电离成 Fe³⁺ 与 3 个 Cl⁻，NaOH 已完全电离成 Na⁺ 与 OH⁻，真正发生变化的是 1 个 Fe³⁺ 与 3 个 OH⁻：它们靠静电作用结合成极难溶的 Fe(OH)₃，从溶液里以沉淀形式析出；Na⁺ 与 Cl⁻ 反应前后完全相同，是旁观离子。所以离子方程式是 Fe³⁺ + 3OH⁻ → Fe(OH)₃↓。它属于复分解反应（两种化合物交换成分、生成物有沉淀），Fe 前后都是 +3 价，没有化合价升降，因此不是氧化还原反应。OH⁻ 内部的 O—H 共价键自始至终没有断，反应能够发生的判据是「生成难溶物使离子浓度骤降（Q > Ksp）」，而不是放热。",
+  "macroscopic": {
+    "reactants": "黄色的氯化铁溶液与无色的氢氧化钠溶液，两者都是澄清溶液",
+    "products": "混合后立即生成红褐色絮状沉淀，静置后沉淀聚团下沉，上层溶液黄色变浅至接近无色，试管壁微热"
+  },
+  "categories": [
+    "metathesis",
+    "precipitation"
+  ],
+  "grade": "both",
+  "tags": [
+    "离子反应",
+    "离子方程式",
+    "复分解反应",
+    "沉淀溶解平衡",
+    "Ksp",
+    "铁离子检验",
+    "红褐色沉淀"
+  ],
+  "conditions": {
+    "labels": [
+      "常温",
+      "稀溶液"
+    ],
+    "temperatureText": "常温下混合即瞬间完成（离子之间的反应，几乎不需要活化能），无需加热",
+    "concentration": "两者均用稀溶液（约 0.1~1 mol/L）。FeCl₃ 溶液因 Fe³⁺ 水解而显酸性、久置会变浑浊，配制时通常加少量盐酸抑制水解",
+    "solvent": "水",
+    "note": "改用氨水（弱碱）也得到同样的红褐色 Fe(OH)₃ 沉淀，且氨水过量沉淀不溶解——Fe(OH)₃ 不溶于弱碱，这一点与 Al(OH)₃ 溶于强碱不同，是区分 Fe³⁺ 与 Al³⁺ 的常用现象。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "fe3-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "黄色",
+      "phenomena": "Fe³⁺ 在水溶液中呈黄色（浓度较大时偏棕黄），使溶液显酸性；它是本反应唯一被消耗的阳离子",
+      "testMethod": "滴入 KSCN 溶液变血红色（生成 Fe(SCN)₃ 类配合物），或滴入 NaOH 溶液立即出现红褐色沉淀",
+      "scenePosition": [
+        -0.2,
+        -1.2,
+        0.2
+      ],
+      "instances": [
+        {
+          "id": "fe3-plus-a",
+          "position": [
+            -0.2,
+            -1.2,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "iron-iii-ion",
+        "name": "铁离子 Fe³⁺",
+        "formula": "Fe+3",
+        "description": "铁原子失去 3 个电子（先 4s 上 2 个、再 3d 上 1 个）成为 Fe³⁺，化合价 +3、带 3 个单位正电荷，3d 为半充满结构，所以 +3 价铁比 +2 价更稳定。真实存在形式是水合离子 [Fe(H₂O)₆]³⁺，中学阶段用 Fe³⁺ 表示；它是本反应中真正参加反应的微粒，沉淀里 Fe—O 之间是离子作用而非方向性共价键。",
+        "units": "angstrom",
+        "netCharge": 3,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Fe1",
+            "element": "Fe",
+            "label": "铁离子 Fe³⁺",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 3,
+            "charge": 3
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "oh-minus",
+      "coefficient": 3,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "OH⁻ 使溶液显碱性（pH > 7），无色酚酞变红、石蕊变蓝；本反应中 3 个 OH⁻ 全部进入沉淀",
+      "testMethod": "用 pH 试纸测得 NaOH 溶液 pH 约 13~14；逐滴加入 FeCl₃ 时红褐色沉淀立即出现且振荡不消失",
+      "scenePosition": [
+        -4.8,
+        1.4,
+        0.9
+      ],
+      "instances": [
+        {
+          "id": "oh-minus-a",
+          "position": [
+            -4.8,
+            1.4,
+            0.9
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            45
+          ]
+        },
+        {
+          "id": "oh-minus-b",
+          "position": [
+            -2.2,
+            -2,
+            -1.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "oh-minus-c",
+          "position": [
+            -1.8,
+            0.5,
+            -0.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            135
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "hydroxide-ion",
+        "name": "氢氧根离子 OH⁻",
+        "formula": "OH-1",
+        "description": "由 1 个氧与 1 个氢以 O—H 共价键结合、整体带 1 个单位负电荷的阴离子，O—H 键长 0.097 nm（0.97 埃）。这根共价键在本反应中不断裂：沉淀里每个 OH 仍保持原样，只是从自由离子变成与 Fe³⁺ 静电相邻。画面把它画在生成物一侧重新显影，是引擎对所有「键」的统一表现手法，不代表 O—H 键断过。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              0,
+              0.97,
+              0
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "na-plus",
+      "coefficient": 3,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色阳离子，反应前后完全相同，是旁观离子；焰色试验呈黄色",
+      "spectator": true,
+      "scenePosition": [
+        -5.2,
+        -1.5,
+        1.1
+      ],
+      "instances": [
+        {
+          "id": "na-plus-a",
+          "position": [
+            -5.2,
+            -1.5,
+            1.1
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "na-plus-b",
+          "position": [
+            -3.7,
+            2.2,
+            0.9
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "na-plus-c",
+          "position": [
+            -2.3,
+            -0.8,
+            1
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子 Na⁺",
+        "formula": "Na+",
+        "description": "NaOH 电离产生的阳离子，Na 失去最外层 1 个电子后与 Ne 同结构，化合价 +1、带 1 个单位正电荷。它全程不参加反应，与 Cl⁻ 一起留在溶液中——所谓「生成 NaCl」在溶液里指的只是两种离子共存，蒸干水分后才以离子键结晶。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Na1",
+            "element": "Na",
+            "label": "钠离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cl-minus",
+      "coefficient": 3,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "无色阴离子，反应前后完全相同，是旁观离子；与 Ag⁺ 生成不溶于稀硝酸的白色沉淀",
+      "spectator": true,
+      "scenePosition": [
+        -4.2,
+        -1.4,
+        -0.3
+      ],
+      "instances": [
+        {
+          "id": "cl-minus-a",
+          "position": [
+            -4.2,
+            -1.4,
+            -0.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "cl-minus-b",
+          "position": [
+            -0.6,
+            2.2,
+            -1.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "cl-minus-c",
+          "position": [
+            -3.2,
+            2.2,
+            -0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "chloride-ion",
+        "name": "氯离子 Cl⁻",
+        "formula": "Cl-1",
+        "description": "FeCl₃ 电离产生的阴离子，Cl 得到 1 个电子后与 Ar 同结构，化合价 −1、带 1 个单位负电荷，半径约 1.81 埃。1 个 FeCl₃ 电离出 3 个 Cl⁻，所以写离子方程式时两边要同时删去 3 个 Na⁺ 与 3 个 Cl⁻，而不是 1 个。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cl1",
+            "element": "Cl",
+            "label": "氯离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -1,
+            "charge": -1
+          }
+        ],
+        "bonds": []
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "fe-oh3",
+      "coefficient": 1,
+      "state": "s",
+      "aggregation": "precipitate",
+      "color": "红褐色",
+      "phenomena": "红褐色絮状沉淀，静置后颗粒聚团下沉（聚沉）；加热失水变成红棕色的 Fe₂O₃",
+      "testMethod": "过滤、洗涤后取沉淀加稀盐酸，沉淀溶解得黄色溶液，再滴入 KSCN 变血红色，证明是 Fe³⁺ 的化合物",
+      "scenePosition": [
+        2.8,
+        -0.1,
+        0.2
+      ],
+      "instances": [
+        {
+          "id": "fe-oh3-a",
+          "position": [
+            2.8,
+            -0.1,
+            0.2
+          ],
+          "rotationDeg": [
+            0,
+            18,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "iron-iii-hydroxide",
+        "name": "氢氧化铁（沉淀的化学式单元）",
+        "formula": "Fe(OH)3",
+        "description": "取 1 个 Fe³⁺ 与 3 个 OH⁻ 组成的化学式单元示意：3 个氧分布在距铁 2.02 埃的同一平面内、互成 120°，每个氧再连 1 个氢（O—H 仍为 0.97 埃、键长不变，氢沿切向排布以便团簇收拢）。真实沉淀是无定形的水合氧化铁（FeO(OH)·nH₂O 一类），Fe—O 实测约 2.0 埃，本团簇按 2.02 埃取值、与 Fe(OH)₃ 晶体同量级；Fe³⁺ 与 OH⁻ 之间的 3 根离子键按 A 段 v2 口径画成虚线段（与 Cu(OH)₂ 的 Cu—O、Fe₂O₃ 的 Fe—O 同一画法），不再是悬空的两颗球。Fe³⁺ 与 O²⁻/OH⁻ 之间是离子作用、无方向性，因此不画 Fe—O 棍；正负化合价代数和为 (+3) + 3×(−1) = 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Fe1",
+            "element": "Fe",
+            "label": "铁离子 Fe³⁺",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 3,
+            "charge": 3
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（来自 OH⁻ a）",
+            "position": [
+              0,
+              0,
+              2.02
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "H1",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -0.97,
+              0,
+              2.02
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（来自 OH⁻ b）",
+            "position": [
+              -1.7494,
+              0,
+              -1.01
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "H2",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              -1.2644,
+              0,
+              -1.85
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          },
+          {
+            "id": "O3",
+            "element": "O",
+            "label": "氧（来自 OH⁻ c）",
+            "position": [
+              1.7494,
+              0,
+              -1.01
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": -1
+          },
+          {
+            "id": "H3",
+            "element": "H",
+            "label": "氢",
+            "position": [
+              2.2344,
+              0,
+              -0.17
+            ],
+            "radius": 0.28,
+            "oxidationState": 1,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Fe1-O1",
+            "atoms": [
+              "Fe1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.02,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe1-O2",
+            "atoms": [
+              "Fe1",
+              "O2"
+            ],
+            "order": 1,
+            "length": 2.02,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "Fe1-O3",
+            "atoms": [
+              "Fe1",
+              "O3"
+            ],
+            "order": 1,
+            "length": 2.02,
+            "type": "ionic",
+            "style": "dashed"
+          },
+          {
+            "id": "O1-H1",
+            "atoms": [
+              "O1",
+              "H1"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O2-H2",
+            "atoms": [
+              "O2",
+              "H2"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "O3-H3",
+            "atoms": [
+              "O3",
+              "H3"
+            ],
+            "order": 1,
+            "length": 0.97,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "na-plus-aq",
+      "coefficient": 3,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "仍以 Na⁺ 形式留在溶液中，上层清液接近无色（NaCl 溶液）；蒸发结晶得到 NaCl 晶体",
+      "spectator": true,
+      "scenePosition": [
+        1.4,
+        1.6,
+        0.7
+      ],
+      "instances": [
+        {
+          "id": "na-plus-aq-a",
+          "position": [
+            1.4,
+            1.6,
+            0.7
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "na-plus-aq-b",
+          "position": [
+            2.8,
+            2.2,
+            -1.3
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "na-plus-aq-c",
+          "position": [
+            5.4,
+            1.4,
+            0.7
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sodium-ion",
+        "name": "钠离子 Na⁺",
+        "formula": "Na+",
+        "description": "与反应物一侧完全相同的游离离子，电荷、结构、数目都没变化。3 个 Na⁺ 与 3 个 Cl⁻ 按 1 : 1 共存，使溶液保持电中性；把它们写进生成物是为了让「原子守恒 + 电荷守恒」在画面上逐项对得上。",
+        "units": "angstrom",
+        "netCharge": 1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Na1",
+            "element": "Na",
+            "label": "钠离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.42,
+            "oxidationState": 1,
+            "charge": 1
+          }
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cl-minus-aq",
+      "coefficient": 3,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "仍以 Cl⁻ 形式留在溶液中；取上层清液滴入 AgNO₃ 与稀硝酸，出现白色沉淀证明 Cl⁻ 未被消耗",
+      "spectator": true,
+      "scenePosition": [
+        0.6,
+        -2.1,
+        -0.6
+      ],
+      "instances": [
+        {
+          "id": "cl-minus-aq-a",
+          "position": [
+            0.6,
+            -2.1,
+            -0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "cl-minus-aq-b",
+          "position": [
+            3.4,
+            -1.7,
+            0.9
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "cl-minus-aq-c",
+          "position": [
+            6.2,
+            -0.9,
+            -1.2
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "chloride-ion",
+        "name": "氯离子 Cl⁻",
+        "formula": "Cl-1",
+        "description": "与反应物一侧完全相同的游离阴离子，带 1 个单位负电荷。它是「拆成离子、删去旁观者」时被删掉的那一项：化学方程式里有 FeCl₃ 与 NaCl，离子方程式里两者都还原成 Cl⁻ 并左右抵消。",
+        "units": "angstrom",
+        "netCharge": -1,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Cl1",
+            "element": "Cl",
+            "label": "氯离子",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -1,
+            "charge": -1
+          }
+        ],
+        "bonds": []
+      }
+    }
+  ],
+  "process": {
+    "summary": "混合前，溶液里有 1 个 Fe³⁺、3 个 Cl⁻、3 个 Na⁺、3 个 OH⁻ 共 10 个自由移动的离子（OH⁻ 内部还各带 1 根 O—H 共价键）。混合后唯一的变化是 Fe³⁺ 与 3 个 OH⁻ 靠静电作用聚成一团、脱去水合层成为固相，从溶液里以红褐色沉淀析出；3 个 Na⁺ 与 3 个 Cl⁻ 一个也没少，继续在溶液中游离。反应前后 Fe 1、O 3、H 3、Na 3、Cl 3 全部守恒，电荷由 (+3) + 3×(−1) + 3×(+1) + 3×(−1) = 0 变为 0，既没有电子转移也没有共价键断裂——这正是复分解反应与离子反应的标志。判断反应能否发生看的是离子积 Q = c(Fe³⁺)·c³(OH⁻) 超过 Ksp，而不是看放热。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "ionize",
+        "title": "FeCl₃ 电离出 Fe³⁺ 与 3 个 Cl⁻",
+        "description": "氯化铁是强电解质，溶于水时完全电离，溶液里并不存在 FeCl₃ 分子。Fe³⁺ 实际被 6 个水分子包围成 [Fe(H₂O)₆]³⁺（溶液因此显黄色），中学阶段统一写成 Fe³⁺。这一步是电离，不是本反应的化学变化。",
+        "bondRefs": [],
+        "atomRefs": [
+          "fe3-plus:Fe1",
+          "cl-minus:Cl1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "ionize",
+        "title": "NaOH 电离出 Na⁺ 与 OH⁻",
+        "description": "氢氧化钠是离子化合物，溶于水时 Na⁺ 与 OH⁻ 之间的离子键被破坏，两种离子水合后各自自由移动。注意 OH⁻ 内部的 O—H 共价键并没有断——这也是后面「没有共价键断裂」结论的由来。",
+        "bondRefs": [],
+        "atomRefs": [
+          "na-plus:Na1",
+          "oh-minus:O1"
+        ],
+        "durationMs": 900
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "四种离子共存、频繁碰撞",
+        "description": "溶液里 Fe³⁺、OH⁻、Na⁺、Cl⁻ 同时自由运动。Fe³⁺ 与 OH⁻ 一旦靠近，离子积超过 Ksp 就立刻结合；Na⁺ 与 Cl⁻ 无论怎么碰撞都不会结合（NaCl 易溶、易电离），只是旁观者。",
+        "atomRefs": [
+          "na-plus:Na1",
+          "cl-minus:Cl1"
+        ],
+        "durationMs": 800
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "Fe³⁺ 与 3 个 OH⁻ 聚成 Fe(OH)₃ 沉淀",
+        "description": "3 个 OH⁻ 的氧从三个方向转向 Fe³⁺，脱去外层水分子后靠静电作用把它包住，形成带 3 个羟基的化学式单元并进入固相。真正「新生」的是 Fe³⁺ 与 O 之间的 3 根离子键，画成虚线段——离子键无方向性，所以不画实心棍，只用虚线交代静电吸引。3 根 O—H 共价键在 OH⁻ 里本来就在，从头到尾一根没断，画面里它们随羟基一起平移过来。Fe—O 取 2.02 埃，与 Fe(OH)₃ 晶体里 Fe³⁺—O 的实测距离同量级。",
+        "bondRefs": [
+          "fe-oh3:Fe1-O1",
+          "fe-oh3:Fe1-O2",
+          "fe-oh3:Fe1-O3"
+        ],
+        "atomRefs": [
+          "fe3-plus:Fe1",
+          "oh-minus:O1",
+          "fe-oh3:Fe1"
+        ],
+        "durationMs": 1400
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "沉淀聚沉下沉，上层是 NaCl 溶液",
+        "description": "许多 Fe(OH)₃ 单元相互吸附聚集成絮状颗粒，重力下沉；溶液中可自由移动的离子数目从 10 个减少到 6 个（只剩 3 个 Na⁺ 与 3 个 Cl⁻），导电能力下降。过滤、洗涤、干燥后加热即可得红棕色 Fe₂O₃：2Fe(OH)₃ =(△)= Fe₂O₃ + 3H₂O。",
+        "durationMs": 1000
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-essence",
+      "title": "考点一：离子反应的实质与「盐」的生成",
+      "body": "复分解反应发生的条件是生成沉淀、气体或弱电解质（水）。本反应生成极难溶的 Fe(OH)₃，属于「碱 + 盐 → 新碱 + 新盐」这一类复分解（反应物都必须可溶，FeCl₃ 与 NaOH 都易溶，条件满足）。\n实质只有 Fe³⁺ 与 OH⁻ 结合，Na⁺、Cl⁻ 前后不变。同理，用 Fe₂(SO₄)₃ 与 KOH、Fe(NO₃)₃ 与 NaOH，离子方程式都写成同一个 Fe³⁺ + 3OH⁻ → Fe(OH)₃↓——一个离子方程式代表的是一类反应，而不只是一个反应。",
+      "category": "concept",
+      "level": "core",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-ionic-writing",
+        "k-trap-1"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "这一步没有断键：Fe³⁺ 与 OH⁻ 本来就是自由离子，靠近不需要拆键"
+        }
+      ]
+    },
+    {
+      "id": "k-ionic-writing",
+      "title": "考点二：离子方程式的书写与三守恒检查",
+      "body": "四步法：① 写（化学方程式）② 拆（易溶且易电离的强酸、强碱、可溶性盐拆成离子，单质、气体、沉淀、氧化物、弱酸弱碱、水不拆）③ 删（删去两边相同的旁观离子）④ 查。\n本例：Fe³⁺ + 3Cl⁻ + 3Na⁺ + 3OH⁻ → Fe(OH)₃↓ + 3Na⁺ + 3Cl⁻，删去 3Na⁺ 与 3Cl⁻ 得 Fe³⁺ + 3OH⁻ → Fe(OH)₃↓。\n三守恒检查：原子 Fe 1→1、O 3→3、H 3→3 ✓；电荷 (+3) + 3×(−1) = 0 → 右边 0 ✓；化合价无升降，故不写电子。\n易错：Fe(OH)₃ 是沉淀，必须写化学式并标 ↓，绝不能拆成 Fe³⁺ 与 OH⁻；计量数不能约分成 Fe³⁺ + 3OH⁻ 里的「1、3、1」以外的比例，也不能把 3 个 Cl⁻ 只删 1 个。",
+      "category": "exam",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "na-plus"
+      },
+      "relatedIds": [
+        "k-essence",
+        "k-trap-1"
+      ]
+    },
+    {
+      "id": "k-ksp",
+      "title": "考点三：为什么能沉淀完全——Ksp 与除杂",
+      "body": "沉淀生成的判据是离子积 Q > Ksp。Ksp[Fe(OH)₃] 数量级约 10⁻³⁹（教材附录常见 2.6×10⁻³⁹，不同水合度取值差别较大，只用于估算）。\n「沉淀完全」的工程口径是 c(Fe³⁺) ≤ 1×10⁻⁵ mol/L，此时 c(OH⁻) = ∛(Ksp ÷ 10⁻⁵) = ∛(2.6×10⁻³⁴) ≈ 6×10⁻¹² mol/L，对应 pH ≈ 3。\n结论：Fe³⁺ 只要把 pH 调到 3 左右就已经沉淀干净，而 Cu²⁺、Fe²⁺ 要到 pH 4~7 才开始沉淀。所以「除去 CuSO₄ 溶液里的少量 Fe³⁺，加 CuO 或 Cu(OH)₂ 或 Cu₂(OH)₂CO₃ 调节 pH 到 3~4」是高考必考的标准操作——加的是能与 H⁺ 反应而不引入新杂质的物质，不是 NaOH。",
+      "category": "law",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-trap-2",
+        "k-color"
+      ]
+    },
+    {
+      "id": "k-trap-1",
+      "title": "易错点一：颜色与「红褐色」的表述",
+      "body": "颜色是铁系列的高频失分点：FeCl₃ 溶液黄色（不是浅绿色，浅绿色是 FeSO₄/Fe²⁺）；Fe(OH)₃ 红褐色沉淀；Fe(OH)₂ 白色絮状沉淀，在空气中迅速变灰绿、最终变成红褐色（4Fe(OH)₂ + O₂ + 2H₂O = 4Fe(OH)₃）；Fe₂O₃ 红棕色粉末（铁红）；Fe₃O₄ 黑色晶体。\n描述现象时只能说「生成红褐色沉淀」，不能说「生成了氢氧化铁」（那是结论）；检验 Fe³⁺ 用 KSCN 变血红色，这是溶液显色反应，与沉淀无关，两者不要混写。",
+      "category": "pitfall",
+      "level": "core",
+      "anchor": {
+        "speciesId": "fe-oh3"
+      },
+      "relatedIds": [
+        "k-experiment",
+        "k-color"
+      ]
+    },
+    {
+      "id": "k-trap-2",
+      "title": "易错点二：不是氧化还原，也不是靠放热驱动",
+      "body": "本反应中 Fe 始终 +3、O 始终 −2、H 始终 +1、Na +1、Cl −1，没有任何化合价升降，所以复分解反应（含沉淀反应、中和反应）一定不是氧化还原反应——判断依据只看化合价是否变化。\n另外：反应热不是「反应能否发生」的判据。沉淀在这里之所以能生成，是因为 Ksp 极小、溶液中自由离子数目骤降；即使某个过程吸热（如 NH₄NO₃ 溶于水、Ba(OH)₂·8H₂O 与 NH₄Cl 反应）也能自发进行。高中用 ΔG = ΔH − TΔS 统一解释：本反应 ΔH 约 −85 kJ/mol（放热）、ΔS 为负（离子变固相，混乱度下降），在常温下 ΔH 占主导，因此正向自发。",
+      "category": "pitfall",
+      "level": "core",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-ksp",
+        "k-energy-note"
+      ]
+    },
+    {
+      "id": "k-experiment",
+      "title": "实验：沉淀与胶体的一线之差",
+      "body": "制 Fe(OH)₃ 沉淀：向 FeCl₃ 稀溶液滴入 NaOH 溶液，立即出现红褐色絮状沉淀，过滤、洗涤可得沉淀（洗涤干净的标志：最后一次洗涤液加 AgNO₃ 不产生白色沉淀，说明 Cl⁻ 已洗净）。\n制 Fe(OH)₃ 胶体：把 5~6 滴饱和 FeCl₃ 溶液滴入 25 mL 沸水，继续煮沸至液体呈红褐色即停火，反应为 FeCl₃ + 3H₂O =(△)= Fe(OH)₃(胶体) + 3HCl。\n关键区别：加 NaOH（大量 OH⁻）得到的是沉淀，只靠水的少量 OH⁻ 并加热才得到胶体；胶体可用丁达尔效应变证，且能透过滤纸、不能透过半透膜。Fe(OH)₃ 胶体吸附悬浮杂质，与明矾净水同理。",
+      "category": "experiment",
+      "level": "important",
+      "anchor": {
+        "stepId": "s5"
+      },
+      "relatedIds": [
+        "k-trap-1",
+        "k-color"
+      ]
+    },
+    {
+      "id": "k-color",
+      "title": "考点四：铁三角与氢氧化物性质对比",
+      "body": "Fe³⁺ 是本反应的主角，它在「铁三角」里的位置：Fe →(弱氧化剂) Fe²⁺ →(强氧化剂) Fe³⁺，Fe³⁺ →(强还原剂 Fe/Cu/HI) 回到 Fe²⁺。把 Fe³⁺ 变成沉淀是「固定」它、便于分离的常用手段。\n两种氢氧化物对比：Fe(OH)₂、Fe(OH)₃ 都是难溶弱碱，都能溶于酸（Fe(OH)₃ + 3HCl = FeCl₃ + 3H₂O）；Al(OH)₃ 是两性氢氧化物，既溶于酸又溶于 NaOH 生成 NaAlO₂，Fe(OH)₃ 不溶于 NaOH——这也是用过量氨水或 NaOH 区分 Fe³⁺ 与 Al³⁺ 的理由。",
+      "category": "concept",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "fe3-plus"
+      },
+      "relatedIds": [
+        "k-ksp",
+        "k-transformation"
+      ]
+    },
+    {
+      "id": "k-transformation",
+      "title": "拓展：不溶于水的碱怎么来、怎么走",
+      "body": "规律：可溶性碱由对应氧化物与水反应得到（CaO + H₂O = Ca(OH)₂、Na₂O + H₂O = 2NaOH）；不溶性碱（Fe(OH)₃、Cu(OH)₂、Mg(OH)₂）不能用这种方法，只能由可溶性盐与碱通过复分解反应制取——这正是本反应在教学设计上的价值。\n去处：不溶性碱受热易分解，2Fe(OH)₃ =(△)= Fe₂O₃ + 3H₂O、Cu(OH)₂ =(△)= CuO + H₂O，于是 FeCl₃ → Fe(OH)₃ → Fe₂O₃ → FeCl₃ 可以绕回起点，元素种类不变（铁的守恒）。\n生活：Fe(OH)₃ 胶体用于净水；氧化铁红用作颜料与抛光剂；胃镜前的钡餐不能用碳酸钡而必须用硫酸钡，也是「沉淀溶不溶」的同一套道理。",
+      "category": "life",
+      "level": "extension",
+      "anchor": {
+        "stepId": "s1"
+      },
+      "relatedIds": [
+        "k-essence",
+        "k-experiment"
+      ]
+    },
+    {
+      "id": "k-energy-note",
+      "title": "关于反应热：为什么说 −85 kJ/mol 只是估算",
+      "body": "算法本身是标准套路：ΔrH° = ΔfH°[Fe(OH)₃,s] − ΔfH°(Fe³⁺,aq) − 3ΔfH°(OH⁻,aq) = (−823) − (−48.5) − 3×(−230.0) = −84.5 kJ/mol。\n但要注意三点：①严格无水的 Fe(OH)₃ 至今未确证存在，碱液沉淀得到的是含水氧化铁，手册生成焓取值在 −806 ~ −824 kJ/mol 之间，对应 ΔrH° 约 −67 ~ −85 kJ/mol；②Na⁺、Cl⁻ 两侧完全相同，水合生成焓在相减中抵消，所以换成 Fe₂(SO₄)₃ 与 KOH，按每 mol Fe(OH)₃ 计数值接近；③教材不要求记忆此值，本项目的能量曲线只用来表达「沉淀过程略放热、能垒极低、混合瞬间完成」这三个定性结论。",
+      "category": "law",
+      "level": "extension",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-trap-2",
+        "k-ksp"
+      ],
+      "bubbles": [
+        {
+          "phase": "form",
+          "text": "Fe³⁺ 与 3 个 OH⁻ 结合成沉淀，离子结合放热约 85 kJ/mol（估算）"
+        }
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -85,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（稀溶液中生成 1 mol Fe(OH)₃ 沉淀，按 Fe³⁺ + 3OH⁻ → Fe(OH)₃↓ 计）",
+      "note": "估算值：ΔrH° = ΔfH°[Fe(OH)₃,s] − ΔfH°(Fe³⁺,aq) − 3ΔfH°(OH⁻,aq) = (−823) + 48.5 + 690.0 = −84.5 ≈ −85 kJ/mol。因严格无水的 Fe(OH)₃ 未确证、实际沉淀为水合氧化铁，手册 ΔfH° 取值 −806 ~ −824 kJ/mol 对应 ΔrH° 约 −67 ~ −85 kJ/mol，故此数值只用于说明放热方向与量级，教材不要求记忆，也不参与任何计算题。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 15,
+        "unit": "kJ/mol",
+        "basis": "正反应 Fe³⁺ + 3OH⁻ → Fe(OH)₃↓",
+        "note": "教学示意值。离子之间的结合接近扩散控制（与 H⁺ + OH⁻ 的 1.4 × 10¹¹ L/(mol·s) 同一量级），混合瞬间就出现沉淀，能垒很低；真实过程还包含 Fe³⁺ 水合层 [Fe(H₂O)₆]³⁺ 被逐步置换，分几步进行，不参与定量计算。"
+      },
+      "reverse": {
+        "value": 100,
+        "unit": "kJ/mol",
+        "basis": "逆反应 Fe(OH)₃(s) → Fe³⁺ + 3OH⁻（沉淀溶解）",
+        "note": "由 ΔH = Ea(正) − Ea(逆) 得 Ea(逆) ≈ 15 − (−85) = 100 kJ/mol：把 3 个 OH⁻ 从 Fe³⁺ 的静电束缚里拉出来需要额外能量，这就是「红褐色沉淀一旦生成就很难靠加水溶回原溶液」的能垒来源。实际操作中用加酸消耗 OH⁻（Fe(OH)₃ + 3HCl = FeCl₃ + 3H₂O）而不是加热来溶解。"
+      }
+    },
+    "curves": [
+      {
+        "id": "as-written",
+        "label": "稀溶液中按离子方程式：1 mol Fe³⁺ 与 3 mol OH⁻ 生成 1 mol Fe(OH)₃ 沉淀",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：1 mol Fe³⁺(aq) + 3 mol OH⁻(aq)（3 mol Na⁺、3 mol Cl⁻ 旁观，能量不变）",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.28,
+            "energy": 15,
+            "label": "过渡态（示意）：Fe³⁺ 脱去部分水合分子、3 个 OH⁻ 同时靠近",
+            "kind": "transition"
+          },
+          {
+            "progress": 0.6,
+            "energy": -35,
+            "label": "示意：分步生成 [Fe(OH)]²⁺、[Fe(OH)₂]⁺ 等羟基配合中间体并开始成核（数值为教学示意）",
+            "kind": "intermediate"
+          },
+          {
+            "progress": 1,
+            "energy": -85,
+            "label": "生成物：1 mol Fe(OH)₃(s) 沉淀 + 游离的 Na⁺、Cl⁻，ΔH ≈ −85 kJ/mol（放热）",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "黄色溶液中立即出现红褐色絮状沉淀，振荡后沉淀聚团下沉，上层清液接近无色；触摸试管壁略感发热（放热幅度不如中和反应明显）。沉淀不溶于过量 NaOH，也不溶于氨水，而 Al(OH)₃ 会溶于过量 NaOH——现象差异即结论。",
+    "source": "离子水合生成焓取普通化学附录通用值：ΔfH°(Fe³⁺,aq) = −48.5、ΔfH°(OH⁻,aq) = −230.0、ΔfH°(Na⁺,aq) = −240.1、ΔfH°(Cl⁻,aq) = −167.2 kJ/mol；ΔfH°[Fe(OH)₃,s] 因产物实为水合氧化铁而取值不一（−806 ~ −824 kJ/mol），故反应热只能给到 −67 ~ −85 kJ/mol 的区间，本数据取 −85 作示意。Ksp[Fe(OH)₃] 取教材附录口径约 2.6×10⁻³⁹（不同晶型与水合度差异很大，仅用于数量级判断与 pH 估算）。结构数据：OH⁻ 的 O—H 键长 0.97 埃（反应前后不变），水合铁离子 Fe—O 约 2.0 埃（本团簇收紧为 1.5 埃仅为示意）。bondLedger 故意留空：本反应在稀溶液中进行，没有共价键断裂或生成，参加账目的只有离子水合与晶格静电作用，无法用键能收支推算 ΔH。"
+  }
+}

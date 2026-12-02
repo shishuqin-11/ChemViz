@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 2,
+  "id": "mg-o2-combustion",
+  "name": "镁在氧气中燃烧",
+  "equation": "2Mg + O₂ → 2MgO",
+  "wordEquation": "镁 + 氧气 →（点燃）氧化镁",
+  "thermochemicalEquation": "2Mg(s) + O₂(g) = 2MgO(s)  ΔH = −1203.6 kJ/mol",
+  "description": "镁条在氧气中点燃后剧烈燃烧，发出耀眼的白光，放出大量热，生成白色氧化镁粉末。微观上，镁原子离开金属晶格并失去电子成为 Mg²⁺，氧分子的 O=O 键断裂，氧原子得到电子成为 O²⁻；正负离子通过离子作用形成氧化镁。镁由 0 价升到 +2 价，氧由 0 价降到 −2 价，因此既是化合反应，也是氧化还原反应。按方程式每 2 mol 镁与 1 mol 氧气完全反应，生成 2 mol 氧化镁，标准状态下放热约 1203.6 kJ。",
+  "macroscopic": {
+    "reactants": "有金属光泽的镁条或镁粉与无色氧气接触，点燃后镁在氧气中剧烈燃烧",
+    "products": "发出耀眼的白光并放出大量热，生成白色氧化镁粉末；燃烧时不能直视强光，也不能用手直接接触高温生成物"
+  },
+  "categories": [
+    "combination",
+    "redox"
+  ],
+  "grade": "junior",
+  "tags": [
+    "镁燃烧",
+    "化合反应",
+    "氧化还原",
+    "氧化镁",
+    "耀眼白光",
+    "放热反应"
+  ],
+  "conditions": {
+    "labels": [
+      "点燃"
+    ],
+    "temperatureText": "点燃引发反应；镁在纯氧中燃烧剧烈",
+    "energyInput": "点燃提供活化所需的能量，不是催化剂，不改变反应热",
+    "note": "镁燃烧发出极强白光，不能直视；生成物和燃烧匙温度很高，应防止烫伤和火灾。坩埚钳夹持镁条，实验结束后待生成物冷却再处理。镁粉与空气混合后点燃可能发生危险，不应随意增加用量。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "mg",
+      "coefficient": 2,
+      "state": "s",
+      "color": "银白色",
+      "phenomena": "银白色镁条燃烧时发出耀眼白光，镁被氧化为氧化镁",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "magnesium-metal",
+        "name": "镁（金属单质）",
+        "formula": "Mg",
+        "description": "金属镁由 Mg 原子通过金属键紧密堆积而成，常温下为六方最密堆积，但没有分立的 Mg 分子或共价键。引擎预设表没有 mg-hcp，因此本物种不写 lattice，按 state=s、单原子、bonds=[] 的单原子金属分支表示。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Mg1",
+            "element": "Mg",
+            "label": "镁（0 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.56,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      },
+      "scenePosition": [
+        -5,
+        2,
+        0.5
+      ],
+      "instances": [
+        {
+          "id": "mg-a",
+          "position": [
+            -5,
+            2,
+            0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "mg-b",
+          "position": [
+            -3,
+            -2,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            18,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "coefficient": 1,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色无味气体，支持镁条剧烈燃烧，本身不燃烧",
+      "testMethod": "伸入带火星的木条，木条复燃",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "oxygen",
+        "name": "氧分子",
+        "formula": "O2",
+        "description": "两个氧原子以 O=O 双键结合，键长 1.208 埃，氧为 0 价，净电荷为 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              -0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.208,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        -0.7,
+        2.2,
+        0.3
+      ],
+      "instances": [
+        {
+          "id": "o2-a",
+          "position": [
+            -0.7,
+            2.2,
+            0.3
+          ],
+          "rotationDeg": [
+            15,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "mgo",
+      "coefficient": 2,
+      "state": "s",
+      "color": "白色",
+      "phenomena": "生成白色氧化镁粉末，是镁燃烧后的主要固体产物",
+      "testMethod": "氧化镁难溶于水；其水悬浊液能使酚酞变红，因为少量 MgO 与水反应生成碱性 Mg(OH)₂",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "magnesium-oxide",
+        "name": "氧化镁（离子晶体化学式单元）",
+        "formula": "MgO",
+        "description": "MgO 是岩盐型离子晶体，固态由 Mg²⁺ 与 O²⁻ 交替堆积，不存在独立 MgO 分子，也不能画成一套独立金属晶格。本团簇只取一对最近邻离子，用一根 ionic/dashed 虚线段表示静电作用；间距取教材量级约 2.1 埃。Mg 为 +2 价、O 为 −2 价，净电荷为 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "Mg1",
+            "element": "Mg",
+            "label": "镁离子 Mg²⁺",
+            "position": [
+              -1.05,
+              0,
+              0
+            ],
+            "radius": 0.57,
+            "oxidationState": 2,
+            "charge": 2
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧离子 O²⁻",
+            "position": [
+              1.05,
+              0,
+              0
+            ],
+            "radius": 0.62,
+            "oxidationState": -2,
+            "charge": -2
+          }
+        ],
+        "bonds": [
+          {
+            "id": "Mg1-O1",
+            "atoms": [
+              "Mg1",
+              "O1"
+            ],
+            "order": 1,
+            "length": 2.1,
+            "type": "ionic",
+            "style": "dashed"
+          }
+        ]
+      },
+      "scenePosition": [
+        3,
+        2,
+        0.6
+      ],
+      "instances": [
+        {
+          "id": "mgo-a",
+          "position": [
+            3,
+            2,
+            0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            20
+          ]
+        },
+        {
+          "id": "mgo-b",
+          "position": [
+            6,
+            -2,
+            -0.6
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            -20
+          ]
+        }
+      ]
+    }
+  ],
+  "process": {
+    "summary": "点燃后镁原子克服金属键离开金属镁，每个 Mg 原子失去 2 个电子成为 Mg²⁺；氧分子中的 O=O 键断裂，每个氧原子得到 2 个电子成为 O²⁻。2 个 Mg²⁺ 与 2 个 O²⁻ 通过离子作用形成 2 个 MgO 化学式单元，并继续构成离子晶体。Mg 2、O 2 在两侧守恒，电子得失总数相等；按 2 mol Mg 完全反应计，净放热约 1203.6 kJ。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "镁与氧气接触并被点燃",
+        "description": "镁条表面与氧气接触，点燃使反应物活化，镁的金属晶格开始振动。此阶段主要是靠近与活化，尚未完成电子转移。",
+        "bondRefs": [],
+        "atomRefs": [
+          "mg:Mg1",
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "金属键与 O=O 键被破坏",
+        "description": "部分镁原子离开金属晶格，需要克服金属键；同时氧分子的 O=O 双键断裂。镁的金属键没有一根根独立的共价键可供计数，因此本步只引用可显示的 O=O 键，不把总反应热简化成一根键的键能账。",
+        "bondRefs": [
+          "o2:O1-O2"
+        ],
+        "atomRefs": [
+          "mg:Mg1",
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "电子转移形成镁离子和氧离子",
+        "description": "每个 Mg 原子失去 2 个电子，由 0 价升到 +2 价；每个 O 原子得到 2 个电子，由 0 价降到 −2 价。按方程式 2 个 Mg 共失去 4 个电子，2 个 O 共得到 4 个电子。",
+        "bondRefs": [],
+        "atomRefs": [
+          "mg:Mg1",
+          "o2:O1",
+          "o2:O2",
+          "mgo:Mg1",
+          "mgo:O1"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "形成 Mg²⁺ 与 O²⁻ 的离子作用",
+        "description": "每个 Mg²⁺ 与一个 O²⁻ 通过静电作用形成 MgO 化学式单元，画面以约 2.1 埃的一根 ionic/dashed 虚线表示；真实 MgO 中每个离子与多个异号离子相邻，并按岩盐型结构堆积，不是两个孤立分子。",
+        "bondRefs": [
+          "mgo:Mg1-O1"
+        ],
+        "atomRefs": [
+          "mgo:Mg1",
+          "mgo:O1"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "生成白色氧化镁固体",
+        "description": "生成的 MgO 化学式单元继续组成白色离子晶体，宏观上表现为白色粉末，不写 aggregation，也不标沉淀符号。两侧 Mg 2、O 2 相等；每个 MgO 中 +2 + (−2) = 0，符合质量守恒与电荷守恒。",
+        "bondRefs": [],
+        "atomRefs": [
+          "mgo:Mg1",
+          "mgo:O1"
+        ],
+        "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-classification",
+      "title": "考点一：化合反应与氧化还原",
+      "body": "2Mg + O₂ → 2MgO 是两种物质生成一种物质，属于化合反应；不能因为生成了氧化物就反过来认为所有含氧化物的反应都是化合反应。\n镁由 0 价升到 +2 价，氧由 0 价降到 −2 价，存在电子转移，因此也是氧化还原反应。反应类型与氧化还原属于不同分类维度。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "考点二：镁失电子，氧得电子",
+      "body": "每个 Mg 原子失去 2 个电子：Mg − 2e⁻ → Mg²⁺，镁被氧化，是还原剂；每个 O 原子得到 2 个电子：O + 2e⁻ → O²⁻，氧被还原，O₂ 是氧化剂。\n按 as-written 方程式计，2 mol Mg 共失去 4 mol 电子，1 mol O₂ 中的 2 mol O 共得到 4 mol 电子。镁的产物是 +2 价 Mg²⁺，不能写成 +1 价。",
+      "category": "classification",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "mg",
+        "atomRefs": [
+          "mg:Mg1"
+        ]
+      },
+      "relatedIds": [
+        "k-classification",
+        "k-structure"
+      ]
+    },
+    {
+      "id": "k-structure",
+      "title": "考点三：金属单质与离子固体的画法",
+      "body": "Mg 是金属单质，原子间以金属键结合，没有独立 Mg 分子，所以分子模板只画一个 Mg 原子且 bonds 为空；没有 mg-hcp 预设时不能虚构晶格键。\nMgO 是离子晶体，也不存在独立 MgO 分子。本数据用一对 Mg²⁺、O²⁻ 和一根约 2.1 埃的 ionic/dashed 虚线表示化学式单元与静电作用，不把它套成金属晶格。虚线不是一根普通共价单键。",
+      "category": "concept",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "mgo",
+        "bondRefs": [
+          "mgo:Mg1-O1"
+        ]
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点四：反应热按方程式计量数计算",
+      "body": "按任务给定近似值，298 K 标准态下 2Mg(s) + O₂(g) = 2MgO(s)，ΔH ≈ −1203.6 kJ/mol，表示每 2 mol Mg 完全反应约放热 1203.6 kJ。\n通用生成焓表值 ΔfH°(MgO,s) = −601.6 kJ/mol，Mg(s) 与 O₂(g) 取 0，核算得 −1203.2 kJ/mol，与题给近似值相差 0.4 kJ/mol。以生成 1 mol MgO 计，通用表值为 −601.6 kJ/mol，题给近似值折半为 −601.8 kJ/mol；必须说明采用哪套数据，不能把两个口径混用。",
+      "category": "law",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s2"
+      },
+      "relatedIds": [
+        "k-stoichiometry",
+        "k-classification"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "破坏镁的金属键并断开O=O需要吸热，点燃提供活化能量"
+        },
+        {
+          "phase": "form",
+          "text": "形成MgO离子晶体，按2 mol反应进度净放热1203.6 kJ"
+        }
+      ]
+    },
+    {
+      "id": "k-experiment",
+      "title": "实验：镁条燃烧的现象与操作",
+      "body": "用坩埚钳夹持镁条，在酒精灯上点燃后伸入氧气中。镁剧烈燃烧，发出耀眼白光，放出大量热，生成白色固体；反应结束后不要立即用手触碰燃烧匙或生成物。\n现象中的「耀眼白光」是可见光，「放热」可由温度变化判断，「白色固体」是生成物的颜色和状态。不能把白光描述成黄色火焰，也不能说生成了镁离子这一宏观现象。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "speciesId": "mgo"
+      },
+      "relatedIds": [
+        "k-safety",
+        "k-stoichiometry"
+      ]
+    },
+    {
+      "id": "k-stoichiometry",
+      "title": "考法：少量镁完全燃烧放热多少",
+      "body": "0.100 mol Mg 完全燃烧，按 2Mg + O₂ → 2MgO，需要 0.0500 mol O₂，生成 0.100 mol MgO。\n放热量按 0.100 mol Mg × 601.6 kJ/mol = 60.2 kJ；也可按生成 0.100 mol MgO 计算。若氧气不足，镁不能完全转化，实际放热量由不足量的反应物决定。",
+      "category": "exam",
+      "level": "important",
+      "anchor": {
+        "stepId": "s4"
+      },
+      "relatedIds": [
+        "k-energy",
+        "k-redox"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "安全：强光、高温与镁粉",
+      "body": "镁燃烧发出极强白光，不可直视；燃烧匙和生成物温度很高，应防止烫伤。实验附近不要放易燃物，镁条用量要少。\n镁粉比镁条更容易快速燃烧，粉尘与空气混合后点燃存在危险，不应为了「现象更明显」而自行增加镁粉用量。生成的 MgO 粉尘也应避免吸入。",
+      "category": "safety",
+      "level": "important",
+      "anchor": {
+        "speciesId": "mg"
+      },
+      "relatedIds": [
+        "k-experiment"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -1203.6,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（2 mol Mg(s) 与 1 mol O₂(g) 完全反应，生成 2 mol MgO(s)，298 K 标准态）",
+      "note": "由标准生成焓核算：ΔrH° = 2ΔfH°(MgO,s) − [2ΔfH°(Mg,s) + ΔfH°(O₂,g)] = 2×(−601.6) − (0 + 0) = −1203.2 kJ/mol。ΔfH°(MgO,s) = −601.6 kJ/mol；Mg 与 O₂ 为单质参考态，生成焓取 0。任务给定的近似值 −1203.6 kJ/mol 与该通用表值核算结果相差 0.4 kJ/mol，属不同数据源的取值精度差异；页面、曲线和正逆能垒差统一采用题给近似值 −1203.6。按通用表值生成 1 mol MgO 为 −601.6 kJ/mol，题给近似值折半为 −601.8 kJ/mol，两种口径不能混用。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 250,
+        "unit": "kJ/mol",
+        "basis": "正反应 2Mg(s) + O₂(g) → 2MgO(s)，按 1 mol 反应进度计",
+        "note": "教学示意值，仅用于表达点燃提供活化能量和放热反应仍有能垒，不是实测值，不参与速率计算。实际表观能垒受镁的表面氧化膜、粒径、氧气浓度和传热条件影响。"
+      },
+      "reverse": {
+        "value": 1453.6,
+        "unit": "kJ/mol",
+        "basis": "逆反应 2MgO(s) → 2Mg(s) + O₂(g)，按同一反应进度计",
+        "note": "按 ΔH = Ea(正) − Ea(逆) = 250.0 − 1453.6 = −1203.6 kJ/mol 给出，与反应热同口径。逆反应能垒为教学示意值。"
+      }
+    },
+    "curves": [
+      {
+        "id": "mg-o2-as-written",
+        "label": "2 mol Mg(s) + 1 mol O₂(g) → 2 mol MgO(s)，按方程式计量数",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：2 mol Mg(s) + 1 mol O₂(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 250,
+            "label": "过渡态（示意）：镁的金属晶格与 O=O 被破坏，需点燃活化",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -1203.6,
+            "label": "生成物：2 mol MgO(s)，总能量降低 1203.6 kJ/mol",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "镁在氧气中剧烈燃烧，发出耀眼白光并放出大量热，生成白色氧化镁固体。",
+    "source": "标准生成焓采用通用表值：ΔfH°(MgO,s) = −601.6 kJ/mol，Mg(s) 与 O₂(g) 作为单质参考态取 0，按 2 mol 反应进度核算为 −1203.2 kJ/mol；页面 reactionHeat、能量曲线和正逆能垒差按任务要求采用近似值 −1203.6 kJ/mol，0.4 kJ/mol 的数据源差异已在 note 与知识卡片说明。结构数据：O=O 1.208 埃；MgO 为岩盐型离子晶体，本文件按教材量级取 Mg—O 最近邻距离约 2.1 埃。bondLedger 留空，因为金属键、晶格能与离子晶体形成能不能用孤立气相键能完整核算；反应热采用生成焓并明确表值口径。活化能与曲线为教学示意。"
+  }
+}

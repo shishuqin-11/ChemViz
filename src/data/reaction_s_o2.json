@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 2,
+  "id": "s-o2-combustion",
+  "name": "硫在氧气中燃烧",
+  "equation": "S + O₂ → SO₂",
+  "wordEquation": "硫 + 氧气 →（点燃）二氧化硫",
+  "thermochemicalEquation": "S(s) + O₂(g) = SO₂(g)  ΔH = −296.8 kJ/mol",
+  "description": "硫粉在氧气中点燃后剧烈燃烧，发出明亮的蓝紫色火焰，生成无色、有刺激性气味的二氧化硫气体并放出热量；纯氧中燃烧比在空气中更旺。微观上，氧分子的 O=O 键断裂，硫原子与氧原子重新组合，每个硫原子与两个氧原子形成 V 形 SO₂ 分子。硫由 0 价升到 +4 价，氧由 0 价降到 −2 价，因此该反应既是化合反应，也是氧化还原反应。按方程式每 1 mol 硫与 1 mol 氧气完全反应，生成 1 mol 二氧化硫；标准状态下放热约 296.8 kJ。",
+  "macroscopic": {
+    "reactants": "淡黄色硫粉与无色氧气接触，点燃后硫在氧气中剧烈燃烧；纯氧中的反应比在空气中更剧烈",
+    "products": "发出明亮的蓝紫色火焰，生成无色、有刺激性气味的二氧化硫气体，并放出热量；二氧化硫有毒，不能直接闻气味"
+  },
+  "categories": [
+    "combination",
+    "redox"
+  ],
+  "grade": "junior",
+  "tags": [
+    "硫燃烧",
+    "化合反应",
+    "氧化还原",
+    "二氧化硫",
+    "蓝紫色火焰",
+    "放热反应"
+  ],
+  "conditions": {
+    "labels": [
+      "点燃"
+    ],
+    "temperatureText": "点燃引发反应；在纯氧中燃烧比在空气中更旺",
+    "energyInput": "点燃提供活化所需的能量，不是催化剂，不改变反应热",
+    "note": "实验应使用少量硫粉并保持通风，必要时在通风橱中进行；生成物 SO₂ 有毒且有刺激性，不能直接闻。SO₂ 能溶于水并与水反应，不能把燃烧匙中的水仅解释为吸收 SO₂ 而不改变其水溶液组成。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "s",
+      "coefficient": 1,
+      "state": "s",
+      "color": "淡黄色",
+      "phenomena": "淡黄色硫粉在氧气中点燃后剧烈燃烧，本身被氧化为二氧化硫",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfur-element",
+        "name": "单质硫 S",
+        "formula": "S",
+        "description": "用 S 的化学式单元表示参加反应的单质硫，氧化数为 0、净电荷为 0。常温下常见的正交硫由 S₈ 环状分子构成，场景中的单球是计量示意，不表示宏观硫由孤立硫原子组成。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "单质硫（0 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": []
+      },
+      "scenePosition": [
+        -5,
+        1.8,
+        -0.5
+      ],
+      "instances": [
+        {
+          "id": "s-a",
+          "position": [
+            -5,
+            1.8,
+            -0.5
+          ],
+          "rotationDeg": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "coefficient": 1,
+      "state": "g",
+      "color": "无色",
+      "phenomena": "无色无味气体，支持燃烧，本身不燃烧",
+      "testMethod": "伸入带火星的木条，木条复燃",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "oxygen",
+        "name": "氧分子",
+        "formula": "O2",
+        "description": "两个氧原子以 O=O 双键结合，键长 1.208 埃，氧元素的氧化数为 0，净电荷为 0。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              -0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（0 价）",
+            "position": [
+              0.604,
+              0,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": 0,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "O1-O2",
+            "atoms": [
+              "O1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.208,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        -2,
+        2.3,
+        0.4
+      ],
+      "instances": [
+        {
+          "id": "o2-a",
+          "position": [
+            -2,
+            2.3,
+            0.4
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            35
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "so2",
+      "coefficient": 1,
+      "state": "g",
+      "aggregation": "gas",
+      "color": "无色",
+      "phenomena": "生成无色、有刺激性气味的有毒气体二氧化硫，燃烧时呈蓝紫色火焰",
+      "testMethod": "可使品红溶液褪色，加热褪色后的溶液可复红；检验须在通风条件下进行",
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfur-dioxide",
+        "name": "二氧化硫 SO₂",
+        "formula": "SO2",
+        "description": "V 形分子，中心 S 为 +4 价，两个 O 均为 −2 价。两根 S—O 键因共振而等价，教材常写为 O=S=O；键长约 1.43 埃，O—S—O 键角约 119.5°，净电荷为 0。",
+        "units": "angstrom",
+        "bondAngleDegrees": 119.5,
+        "netCharge": 0,
+        "atomDefaults": {
+          "radius": 0.35
+        },
+        "bondDefaults": {
+          "radius": 0.09
+        },
+        "atoms": [
+          {
+            "id": "S1",
+            "element": "S",
+            "label": "二氧化硫中的硫（+4 价）",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "radius": 0.5,
+            "oxidationState": 4,
+            "charge": 0
+          },
+          {
+            "id": "O1",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.7042,
+              1.2446,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          },
+          {
+            "id": "O2",
+            "element": "O",
+            "label": "氧（−2 价）",
+            "position": [
+              -0.7042,
+              -1.2446,
+              0
+            ],
+            "radius": 0.45,
+            "oxidationState": -2,
+            "charge": 0
+          }
+        ],
+        "bonds": [
+          {
+            "id": "S1-O1",
+            "atoms": [
+              "S1",
+              "O1"
+            ],
+            "order": 2,
+            "length": 1.43,
+            "type": "covalent",
+            "style": "solid"
+          },
+          {
+            "id": "S1-O2",
+            "atoms": [
+              "S1",
+              "O2"
+            ],
+            "order": 2,
+            "length": 1.43,
+            "type": "covalent",
+            "style": "solid"
+          }
+        ]
+      },
+      "scenePosition": [
+        3,
+        1.5,
+        -0.3
+      ],
+      "instances": [
+        {
+          "id": "so2-a",
+          "position": [
+            3,
+            1.5,
+            -0.3
+          ],
+          "rotationDeg": [
+            0,
+            12,
+            35
+          ]
+        }
+      ]
+    }
+  ],
+  "process": {
+    "summary": "点燃使反应物活化，氧分子中的 O=O 键断裂；硫原子与氧原子重新排布，每个硫原子与两个氧原子形成两根等价的 S—O 键，得到 V 形 SO₂ 分子。硫由 0 价升到 +4 价，氧由 0 价降到 −2 价；1 mol 硫与 1 mol 氧气生成 1 mol 二氧化硫，原子种类与数目守恒，净放热约 296.8 kJ。过程是教学示意，不把实际燃烧的复杂链式基元步骤简化为唯一机理。",
+    "steps": [
+      {
+        "id": "s1",
+        "index": 1,
+        "type": "rearrange",
+        "title": "硫与氧气接触并被点燃",
+        "description": "硫粉表面与氧气接触，点燃使部分反应物获得足够能量成为活化粒子。纯氧中氧分子浓度更高，因此燃烧比在空气中更旺；此阶段还没有完成成键。",
+        "bondRefs": [],
+        "atomRefs": [
+          "s:S1",
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s2",
+        "index": 2,
+        "type": "break",
+        "title": "氧分子的 O=O 键断裂",
+        "description": "氧分子被活化，O=O 双键断裂，氧原子得以参与后续重组。断键需要吸收能量；实际燃烧还包括硫的相变与复杂表面反应，不能只用这一根键的键能计算总反应热。",
+        "bondRefs": [
+          "o2:O1-O2"
+        ],
+        "atomRefs": [
+          "o2:O1",
+          "o2:O2"
+        ],
+        "durationMs": 1100
+      },
+      {
+        "id": "s3",
+        "index": 3,
+        "type": "rearrange",
+        "title": "原子重排并发生电子转移",
+        "description": "每个硫原子与两个氧原子靠近，形成 V 形排布的骨架。硫的氧化数由 0 升到 +4，失去电子；每个氧由 0 降到 −2，得到电子，得失电子总数相等。",
+        "bondRefs": [],
+        "atomRefs": [
+          "s:S1",
+          "o2:O1",
+          "o2:O2",
+          "so2:S1"
+        ],
+        "durationMs": 1000
+      },
+      {
+        "id": "s4",
+        "index": 4,
+        "type": "form",
+        "title": "形成两根 S—O 键",
+        "description": "每个硫原子与两个氧原子形成等价的 S—O 键，得到键角约 119.5° 的 V 形 SO₂ 分子。成键与体系其他能量变化合在一起，使按标准生成焓计算的净反应放热 296.8 kJ/mol。",
+        "bondRefs": [
+          "so2:S1-O1",
+          "so2:S1-O2"
+        ],
+        "atomRefs": [
+          "so2:S1",
+          "so2:O1",
+          "so2:O2"
+        ],
+        "durationMs": 1200
+      },
+      {
+        "id": "s5",
+        "index": 5,
+        "type": "rearrange",
+        "title": "二氧化硫气体扩散逸出",
+        "description": "生成的 SO₂ 在常温下为气体，以气泡形式离开反应区域。两侧均为 S 1、O 2；SO₂ 中 +4 + 2×(−2) = 0，净电荷守恒。",
+        "bondRefs": [],
+        "atomRefs": [
+          "so2:S1",
+          "so2:O1",
+          "so2:O2"
+        ],
+        "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-classification",
+      "title": "考点一：化合反应与氧化还原",
+      "body": "硫与氧气两种物质生成二氧化硫一种物质，符合「多变一」，属于化合反应。分类只看反应物与生成物的物质种数，不是因为「有氧气参加」就自动成为化合反应。\n同时硫由 0 价升到 +4 价、氧由 0 价降到 −2 价，存在电子转移，所以也是氧化还原反应。基本反应类型与氧化还原是两个不同维度，可以并存。",
+      "category": "classification",
+      "level": "core",
+      "anchor": {
+        "stepId": "s3"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-redox",
+      "title": "考点二：硫被氧化，氧气被还原",
+      "body": "反应前后氧均为 −2 价的元素，不能把反应物氧气中的氧也标成 −2：O₂ 单质中氧为 0 价。\nS(0) → S(+4)，每个硫原子失去 4 个电子，硫是还原剂、发生氧化反应；O(0) → O(−2)，每个氧原子得到 2 个电子，两个氧原子共得到 4 个电子，O₂ 是氧化剂、发生还原反应。得失电子总数相等。",
+      "category": "classification",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "speciesId": "s",
+        "atomRefs": [
+          "s:S1"
+        ]
+      },
+      "relatedIds": [
+        "k-classification",
+        "k-stoichiometry"
+      ]
+    },
+    {
+      "id": "k-energy",
+      "title": "考点三：放热反应与能量曲线",
+      "body": "298 K 标准态下，S(s) + O₂(g) = SO₂(g)，ΔH = −296.8 kJ/mol，生成物总能量低于反应物，所以是放热反应。\n「点燃」只是提供活化所需的能量，既不是催化剂，也不改变 ΔH。纯氧中燃烧更旺说明反应速率更快，不表示单位反应进度的反应热变大。曲线中的能垒为教学示意值，不用于速率计算。",
+      "category": "law",
+      "level": "important",
+      "grade": "senior",
+      "anchor": {
+        "stepId": "s2"
+      },
+      "relatedIds": [
+        "k-classification",
+        "k-safety"
+      ],
+      "bubbles": [
+        {
+          "phase": "break",
+          "text": "氧分子的O=O断裂要吸热，点燃提供活化能量"
+        },
+        {
+          "phase": "form",
+          "text": "形成SO₂并完成原子重组，按生成焓净放热296.8 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "k-experiment",
+      "title": "实验：在氧气中燃烧硫",
+      "body": "取少量硫粉放在燃烧匙中，在酒精灯上点燃后伸入盛有氧气的集气瓶。硫在空气中燃烧发出微弱的淡蓝色火焰，在纯氧中燃烧更旺，发出明亮的蓝紫色火焰，生成有刺激性气味的 SO₂。\n集气瓶底部可放少量水以吸收部分 SO₂，但 SO₂ 溶于水后并非完全不变；瓶内水和 SO₂ 的反应不能写成「水把硫燃烧变成水」。",
+      "category": "experiment",
+      "level": "core",
+      "anchor": {
+        "speciesId": "s"
+      },
+      "relatedIds": [
+        "k-safety",
+        "k-stoichiometry"
+      ]
+    },
+    {
+      "id": "k-stoichiometry",
+      "title": "考法：计量数与质量守恒",
+      "body": "方程式 S + O₂ → SO₂ 中三种物质的计量数之比为 1∶1∶1。每 1 mol S 与 1 mol O₂ 完全反应生成 1 mol SO₂；若氧气不足，硫不能按该比例全部转化。\n0.100 mol 硫完全反应生成 0.100 mol SO₂，质量约为 0.100×64 = 6.4 g，放热约 29.7 kJ。反应前后 S 1 个、O 2 个，符合质量守恒。",
+      "category": "exam",
+      "level": "important",
+      "anchor": {
+        "speciesId": "so2"
+      },
+      "relatedIds": [
+        "k-redox",
+        "k-energy"
+      ]
+    },
+    {
+      "id": "k-safety",
+      "title": "安全：二氧化硫有毒，不能直接闻",
+      "body": "SO₂ 对眼、鼻和呼吸道有刺激作用，并且有毒。实验只能少量进行，保持通风，必要时在通风橱中操作；不能把鼻子凑近集气瓶直接闻气味。\n硫燃烧还会产生高温和火焰，注意烫伤与防火。含硫燃料燃烧产生的 SO₂ 是形成酸雨的重要物质之一，不能将其当作无害气体排放。",
+      "category": "safety",
+      "level": "important",
+      "anchor": {
+        "speciesId": "so2"
+      },
+      "relatedIds": [
+        "k-experiment",
+        "k-energy"
+      ]
+    }
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -296.8,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol 斜方硫 S(s) 与 1 mol O₂(g) 完全反应，生成 1 mol SO₂(g)，298 K 标准态）",
+      "note": "由标准生成焓核算：ΔrH° = ΔfH°(SO₂,g) − [ΔfH°(S,s，斜方硫) + ΔfH°(O₂,g)] = (−296.8) − (0 + 0) = −296.8 kJ/mol。单质参考态 S 与 O₂ 的标准生成焓按规定取 0；这是生成气态 SO₂ 的 1 mol 反应进度口径，不是每摩尔氧原子的口径。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {
+        "value": 180,
+        "unit": "kJ/mol",
+        "basis": "正反应 S(s) + O₂(g) → SO₂(g)，按 1 mol 反应进度计",
+        "note": "教学示意值，仅用于表达点燃提供活化能量和放热反应仍有能垒，不是实测值，不用于速率计算。实际表观能垒受硫的相态、粒径、氧气浓度和传热条件影响。"
+      },
+      "reverse": {
+        "value": 476.8,
+        "unit": "kJ/mol",
+        "basis": "逆反应 SO₂(g) → S(s) + O₂(g)，按同一反应进度计",
+        "note": "按 ΔH = Ea(正) − Ea(逆) = 180.0 − 476.8 = −296.8 kJ/mol 给出，与反应热同口径。逆反应能垒为教学示意值。"
+      }
+    },
+    "curves": [
+      {
+        "id": "s-o2-as-written",
+        "label": "1 mol S(s) + 1 mol O₂(g) → 1 mol SO₂(g)，按方程式计量数",
+        "isDefault": true,
+        "points": [
+          {
+            "progress": 0,
+            "energy": 0,
+            "label": "反应物：1 mol S(s) + 1 mol O₂(g)",
+            "kind": "reactant"
+          },
+          {
+            "progress": 0.4,
+            "energy": 180,
+            "label": "过渡态（示意）：反应物被点燃活化，正反应能垒约 180 kJ/mol",
+            "kind": "transition"
+          },
+          {
+            "progress": 1,
+            "energy": -296.8,
+            "label": "生成物：1 mol SO₂(g)，总能量降低 296.8 kJ/mol",
+            "kind": "product"
+          }
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "硫在纯氧中燃烧更旺，发出明亮的蓝紫色火焰，放出热量，并生成无色、有刺激性气味的有毒 SO₂ 气体。",
+    "source": "标准生成焓采用通用表值：ΔfH°(SO₂,g) = −296.8 kJ/mol，S(s，斜方硫) 与 O₂(g) 作为单质参考态取 0；故 as-written 反应 ΔrH° = −296.8 kJ/mol。结构数据：O=O 1.208 埃，SO₂ 的等价 S—O 约 1.43 埃、O—S—O 约 119.5°。bondLedger 留空，因为反应涉及固态硫的相态与结构变化、共振 S—O 键和复杂燃烧过程，不能用孤立气相平均键能完整核算；反应热统一采用生成焓。活化能与曲线为教学示意。"
+  }
+}

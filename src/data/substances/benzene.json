@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "id": "benzene",
+  "name": "苯",
+  "formula": "C6H6",
+  "description": "苯分子为平面六边形结构，六个碳原子构成苯环，C—C—H 键角约 120°。模型采用芳香键的平均表示，不把苯误画成交替单双键。",
+  "units": "angstrom",
+  "bondAngleDegrees": 120,
+  "netCharge": 0,
+  "atomDefaults": {"radius": 0.32},
+  "bondDefaults": {"radius": 0.08},
+  "atoms": [
+    {"id":"C1","element":"C","label":"碳","position":[1.4,0,0],"oxidationState":0},
+    {"id":"C2","element":"C","label":"碳","position":[0.7,1.2124,0],"oxidationState":0},
+    {"id":"C3","element":"C","label":"碳","position":[-0.7,1.2124,0],"oxidationState":0},
+    {"id":"C4","element":"C","label":"碳","position":[-1.4,0,0],"oxidationState":0},
+    {"id":"C5","element":"C","label":"碳","position":[-0.7,-1.2124,0],"oxidationState":0},
+    {"id":"C6","element":"C","label":"碳","position":[0.7,-1.2124,0],"oxidationState":0},
+    {"id":"H1","element":"H","label":"氢","position":[2.48,0,0],"oxidationState":0},
+    {"id":"H2","element":"H","label":"氢","position":[1.24,2.1481,0],"oxidationState":0},
+    {"id":"H3","element":"H","label":"氢","position":[-1.24,2.1481,0],"oxidationState":0},
+    {"id":"H4","element":"H","label":"氢","position":[-2.48,0,0],"oxidationState":0},
+    {"id":"H5","element":"H","label":"氢","position":[-1.24,-2.1481,0],"oxidationState":0},
+    {"id":"H6","element":"H","label":"氢","position":[1.24,-2.1481,0],"oxidationState":0}
+  ],
+  "bonds": [
+    {"id":"C1-C2","atoms":["C1","C2"],"order":1,"type":"covalent","style":"solid","length":1.4},
+    {"id":"C2-C3","atoms":["C2","C3"],"order":1,"type":"covalent","style":"solid","length":1.4},
+    {"id":"C3-C4","atoms":["C3","C4"],"order":1,"type":"covalent","style":"solid","length":1.4},
+    {"id":"C4-C5","atoms":["C4","C5"],"order":1,"type":"covalent","style":"solid","length":1.4},
+    {"id":"C5-C6","atoms":["C5","C6"],"order":1,"type":"covalent","style":"solid","length":1.4},
+    {"id":"C6-C1","atoms":["C6","C1"],"order":1,"type":"covalent","style":"solid","length":1.4},
+    {"id":"C1-H1","atoms":["C1","H1"],"order":1,"type":"covalent","style":"solid","length":1.08},
+    {"id":"C2-H2","atoms":["C2","H2"],"order":1,"type":"covalent","style":"solid","length":1.08},
+    {"id":"C3-H3","atoms":["C3","H3"],"order":1,"type":"covalent","style":"solid","length":1.08},
+    {"id":"C4-H4","atoms":["C4","H4"],"order":1,"type":"covalent","style":"solid","length":1.08},
+    {"id":"C5-H5","atoms":["C5","H5"],"order":1,"type":"covalent","style":"solid","length":1.08},
+    {"id":"C6-H6","atoms":["C6","H6"],"order":1,"type":"covalent","style":"solid","length":1.08}
+  ]
+}

@@ -1,0 +1,94 @@
+/* 先声明层顺序：base 必须排在 utilities 之前，否则下面的基础重置会盖掉所有原子类 */
+@layer theme, base, utilities;
+@import 'tailwindcss/theme' layer(theme);
+@import 'tailwindcss/utilities' layer(utilities);
+
+@source '../**/*.{ts,tsx}';
+
+/* Tailwind v4 的 preflight 不引入，避免影响 App.css 里已有的页面样式 */
+@layer base {
+  /* 缺了 preflight，浏览器默认样式会漏进原型（列表圆点、标题外边距、按钮外观），
+     所以只给原型根节点补一份作用域受限的基础重置 */
+  .chem-proto,
+  .chem-proto :where(*) {
+    margin: 0;
+    padding: 0;
+  }
+  .chem-proto :is(ul, ol) {
+    list-style: none;
+  }
+  .chem-proto :is(h1, h2, h3, h4, h5, h6) {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  .chem-proto :is(button, input, select) {
+    font: inherit;
+    color: inherit;
+    background: none;
+    text-align: inherit;
+    appearance: none;
+  }
+  .chem-proto button {
+    cursor: pointer;
+  }
+
+  /* 移动端触控基础：
+     - 100vh 兜底给不支持 dvh 的老浏览器（不认识 dvh 时那条 utility 会被解析器丢掉，这里就生效）
+     - manipulation 只关掉双击缩放与 300ms 点击延迟，捏合缩放仍可用，不牺牲可访问性
+     - 去掉点按时的灰色高亮块，手指点筛选按钮时不会一闪一闪 */
+  .chem-proto {
+    height: 100vh;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer utilities {
+  /* 列表滚到边界不带动整页（移动端抽屉里滚动尤其重要） */
+  .chem-scroll {
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  .chem-scroll::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .chem-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .chem-scroll::-webkit-scrollbar-thumb {
+    background: rgb(51 65 85);
+    border-radius: 9999px;
+  }
+  .chem-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgb(71 85 105);
+  }
+  .chem-grid {
+    background-image:
+      linear-gradient(to right, rgb(148 163 184 / 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(148 163 184 / 0.07) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  /* 纸面舞台（浅底）上的同一张网格：浅灰线在浅底上等于没画，换成 12% 的深灰 */
+  .chem-grid-light {
+    background-image:
+      linear-gradient(to right, rgb(100 116 139 / 0.12) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(100 116 139 / 0.12) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  /* 知识点气泡开口：从尾巴那一侧弹一下，只播一次，循环动画会把注意力从分子上抢走 */
+  .chem-bubble {
+    transform-origin: left bottom;
+    animation: chem-bubble-in 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @keyframes chem-bubble-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px) scale(0.96);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}

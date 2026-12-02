@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 2,
+  "id": "zn-cuso4",
+  "name": "锌置换硫酸铜",
+  "equation": "Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)",
+  "wordEquation": "锌 + 硫酸铜溶液 → 硫酸锌溶液 + 铜",
+  "ionicEquation": "Zn + Cu²⁺ → Zn²⁺ + Cu",
+  "thermochemicalEquation": "Zn(s) + CuSO₄(aq) = ZnSO₄(aq) + Cu(s)  ΔH ≈ −218.7 kJ/mol",
+  "description": "锌片或锌粒放入蓝色硫酸铜溶液后，表面逐渐析出紫红色铜，溶液蓝色变浅；锌溶解形成无色硫酸锌溶液。硫酸铜溶于水完全电离为 Cu²⁺ 与 SO₄²⁻，真正参加反应的是锌原子与 Cu²⁺：锌失去 2 个电子变成 Zn²⁺，Cu²⁺ 得到 2 个电子变成铜原子并在锌表面堆积。SO₄²⁻ 前后种类、数目和结构均不变，是旁观离子。该反应既是置换反应又是氧化还原反应，常温即可进行，按净离子反应每 1 mol 锌反应放热约 218.7 kJ。",
+  "macroscopic": {
+    "reactants": "银白色锌片或锌粒浸入蓝色硫酸铜溶液，锌表面可见金属光泽",
+    "products": "锌表面逐渐覆盖紫红色固体铜，溶液蓝色变浅；充分反应且锌足量时蓝色可褪尽，反应放热使溶液微温"
+  },
+  "categories": ["displacement", "redox"],
+  "grade": "junior",
+  "tags": ["置换反应", "氧化还原", "金属活动性", "湿法炼铜", "离子方程式", "放热反应"],
+  "conditions": {
+    "labels": ["常温"],
+    "temperatureText": "常温（约 25 ℃）即可自发进行，无需加热",
+    "solvent": "水",
+    "concentration": "硫酸铜稀溶液，约 0.2~1 mol/L",
+    "note": "锌表面的氧化膜与油污会减慢反应，可先用砂纸打磨。铜附着在锌表面，局部可形成原电池而加快反应；该加速作用不改变反应热和最终产物。"
+  },
+  "reversible": false,
+  "reactants": [
+    {
+      "id": "zn",
+      "coefficient": 1,
+      "state": "s",
+      "color": "银白色",
+      "phenomena": "锌表面析出紫红色铜，锌片逐渐变薄或锌粒逐渐减小",
+      "scenePosition": [-5.2, 0, 0],
+      "instances": [
+        {"id": "zn-a", "position": [-5.2, 0, 0], "rotationDeg": [0, 18, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "zinc-metal",
+        "name": "锌（金属单质）",
+        "formula": "Zn",
+        "description": "固态锌由金属键结合，没有独立分子。本反应按要求只画单颗 Zn 原子、不套金属晶格，bonds 为空；反应时示意一颗锌原子离开金属表面并失去 2 个电子。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Zn1", "element": "Zn", "label": "锌", "position": [0, 0, 0], "radius": 0.52, "oxidationState": 0, "charge": 0}
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cu2-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "蓝色",
+      "phenomena": "水合铜离子使溶液呈蓝色，反应中被锌还原为铜",
+      "scenePosition": [-2.6, 1.8, 0.2],
+      "instances": [
+        {"id": "cu2-plus-a", "position": [-2.6, 1.8, 0.2], "rotationDeg": [0, 0, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-ion",
+        "name": "铜离子 Cu²⁺",
+        "formula": "Cu+2",
+        "description": "硫酸铜完全电离出的阳离子，严格说在稀溶液中以水合铜离子形式存在。Cu 为 +2 价、带 2 个单位正电荷，是氧化剂。",
+        "units": "angstrom",
+        "netCharge": 2,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Cu1", "element": "Cu", "label": "铜离子", "position": [0, 0, 0], "radius": 0.5, "oxidationState": 2, "charge": 2}
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "so4",
+      "coefficient": 1,
+      "state": "aq",
+      "spectator": true,
+      "color": "无色",
+      "phenomena": "反应前后不变的无色硫酸根离子，是旁观离子",
+      "scenePosition": [-0.2, 0, -0.2],
+      "instances": [
+        {"id": "so4-a", "position": [-0.2, 0, -0.2], "rotationDeg": [6, 14, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfate-ion",
+        "name": "硫酸根离子 SO₄²⁻",
+        "formula": "SO4-2",
+        "description": "正四面体离子，S 位于中心，4 个 O 位于顶点。S—O 实测约 149 pm（1.49 埃），O—S—O 约 109.5°；实际 S—O 键因离域而等同，此处用 4 根等长共价单键示意。2 个单位负电荷对称分摊到 4 个氧上。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": -2,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "S1", "element": "S", "label": "硫", "position": [0, 0, 0], "radius": 0.5, "oxidationState": 6, "charge": 0},
+          {"id": "O1", "element": "O", "label": "氧", "position": [0.8606, 0.8606, 0.8606], "radius": 0.45, "oxidationState": -2, "charge": -0.5},
+          {"id": "O2", "element": "O", "label": "氧", "position": [0.8606, -0.8606, -0.8606], "radius": 0.45, "oxidationState": -2, "charge": -0.5},
+          {"id": "O3", "element": "O", "label": "氧", "position": [-0.8606, 0.8606, -0.8606], "radius": 0.45, "oxidationState": -2, "charge": -0.5},
+          {"id": "O4", "element": "O", "label": "氧", "position": [-0.8606, -0.8606, 0.8606], "radius": 0.45, "oxidationState": -2, "charge": -0.5}
+        ],
+        "bonds": [
+          {"id": "S1-O1", "atoms": ["S1", "O1"], "order": 1, "length": 1.49, "type": "covalent", "style": "solid"},
+          {"id": "S1-O2", "atoms": ["S1", "O2"], "order": 1, "length": 1.49, "type": "covalent", "style": "solid"},
+          {"id": "S1-O3", "atoms": ["S1", "O3"], "order": 1, "length": 1.49, "type": "covalent", "style": "solid"},
+          {"id": "S1-O4", "atoms": ["S1", "O4"], "order": 1, "length": 1.49, "type": "covalent", "style": "solid"}
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "zn2-plus",
+      "coefficient": 1,
+      "state": "aq",
+      "color": "无色",
+      "phenomena": "锌失去电子后进入溶液，形成无色水合锌离子",
+      "scenePosition": [2.6, 1.8, 0.2],
+      "instances": [
+        {"id": "zn2-plus-a", "position": [2.6, 1.8, 0.2], "rotationDeg": [0, 0, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "zinc-ion",
+        "name": "锌离子 Zn²⁺",
+        "formula": "Zn+2",
+        "description": "Zn 失去最外层 2 个电子形成的阳离子，在水溶液中以水合离子存在；+2 价、带 2 个单位正电荷。",
+        "units": "angstrom",
+        "netCharge": 2,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Zn1", "element": "Zn", "label": "锌离子", "position": [0, 0, 0], "radius": 0.42, "oxidationState": 2, "charge": 2}
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "cu",
+      "coefficient": 1,
+      "state": "s",
+      "lattice": {"preset": "cu-fcc", "cells": [2, 2, 2], "span": 1},
+      "color": "紫红色",
+      "phenomena": "在锌表面析出紫红色金属铜，属于附着固体而不是沉淀",
+      "scenePosition": [2.6, -1.8, 0.5],
+      "instances": [
+        {"id": "cu-a", "position": [2.6, -1.8, 0.5], "rotationDeg": [0, 12, 35]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "copper-metal",
+        "name": "铜（金属单质）",
+        "formula": "Cu",
+        "description": "析出的铜用已存在的铜面心立方晶格表示。Cu 由 +2 价降为 0 价，铜原子通过金属键堆积；反应物中本来就有固体锌，因此铜后不标沉淀符号，也不设 precipitation aggregation。",
+        "units": "angstrom",
+        "netCharge": 0,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "Cu1", "element": "Cu", "label": "铜", "position": [0, 0, 0], "radius": 0.56, "oxidationState": 0, "charge": 0}
+        ],
+        "bonds": []
+      }
+    },
+    {
+      "id": "so4-aq",
+      "coefficient": 1,
+      "state": "aq",
+      "spectator": true,
+      "color": "无色",
+      "phenomena": "与 Zn²⁺ 共同留在无色硫酸锌溶液中，反应前后不变",
+      "scenePosition": [5.8, 0, -2.5],
+      "instances": [
+        {"id": "so4-aq-a", "position": [5.8, 0, -2.5], "rotationDeg": [-6, -14, 0]}
+      ],
+      "molecule": {
+        "schemaVersion": 2,
+        "id": "sulfate-ion",
+        "name": "硫酸根离子 SO₄²⁻",
+        "formula": "SO4-2",
+        "description": "与反应物一侧完全相同的正四面体硫酸根，S—O 1.49 埃、O—S—O 109.47°，结构和电荷都未改变。",
+        "units": "angstrom",
+        "bondAngleDegrees": 109.47,
+        "netCharge": -2,
+        "atomDefaults": {"radius": 0.35},
+        "bondDefaults": {"radius": 0.09},
+        "atoms": [
+          {"id": "S1", "element": "S", "label": "硫", "position": [0, 0, 0], "radius": 0.5, "oxidationState": 6, "charge": 0},
+          {"id": "O1", "element": "O", "label": "氧", "position": [0.8606, 0.8606, 0.8606], "radius": 0.45, "oxidationState": -2, "charge": -0.5},
+          {"id": "O2", "element": "O", "label": "氧", "position": [0.8606, -0.8606, -0.8606], "radius": 0.45, "oxidationState": -2, "charge": -0.5},
+          {"id": "O3", "element": "O", "label": "氧", "position": [-0.8606, 0.8606, -0.8606], "radius": 0.45, "oxidationState": -2, "charge": -0.5},
+          {"id": "O4", "element": "O", "label": "氧", "position": [-0.8606, -0.8606, 0.8606], "radius": 0.45, "oxidationState": -2, "charge": -0.5}
+        ],
+        "bonds": [
+          {"id": "S1-O1", "atoms": ["S1", "O1"], "order": 1, "length": 1.49, "type": "covalent", "style": "solid"},
+          {"id": "S1-O2", "atoms": ["S1", "O2"], "order": 1, "length": 1.49, "type": "covalent", "style": "solid"},
+          {"id": "S1-O3", "atoms": ["S1", "O3"], "order": 1, "length": 1.49, "type": "covalent", "style": "solid"},
+          {"id": "S1-O4", "atoms": ["S1", "O4"], "order": 1, "length": 1.49, "type": "covalent", "style": "solid"}
+        ]
+      }
+    }
+  ],
+  "process": {
+    "summary": "CuSO₄ 在水中已电离为 Cu²⁺ 与 SO₄²⁻。锌表面的 Zn 原子失去 2 个电子成为 Zn²⁺ 进入溶液，电子在界面直接交给 Cu²⁺；Cu²⁺ 被还原为 Cu 原子并按面心立方方式堆积。SO₄²⁻ 全程不变。反应前后 Zn、Cu 各 1 个，SO₄ 基团 1 个；净离子方程式两侧电荷均为 +2；Zn 失 2e⁻ 与 Cu²⁺ 得 2e⁻ 相等，放热约 218.7 kJ/mol。",
+    "steps": [
+      {
+        "id": "s1", "index": 1, "type": "ionize", "title": "硫酸铜完全电离",
+        "description": "CuSO₄ 是强电解质，溶于水完全电离为 Cu²⁺ 与 SO₄²⁻。硫酸根内部 S—O 键没有断，反应前后仍是同一个硫酸根；画面展示的是已电离后的离子。",
+        "bondRefs": [], "atomRefs": ["cu2-plus:Cu1", "so4:S1"], "durationMs": 900
+      },
+      {
+        "id": "s2", "index": 2, "type": "rearrange", "title": "锌靠近水合铜离子",
+        "description": "锌表面的原子与溶液中的 Cu²⁺ 接近，电子转移将在固液界面发生。SO₄²⁻ 只是旁观离子，不参与电子转移。",
+        "atomRefs": ["zn:Zn1", "cu2-plus:Cu1"], "durationMs": 900
+      },
+      {
+        "id": "s3", "index": 3, "type": "break", "title": "锌失去 2 个电子并进入溶液",
+        "description": "锌原子离开金属表面、失去最外层 2 个电子，变成水合 Zn²⁺：Zn − 2e⁻ → Zn²⁺。锌的化合价由 0 升到 +2，被氧化，锌是还原剂。此步涉及金属键与离子水合，不能换算成一根共价键的断裂。",
+        "bondRefs": [], "atomRefs": ["zn:Zn1", "zn2-plus:Zn1"], "durationMs": 1200
+      },
+      {
+        "id": "s4", "index": 4, "type": "rearrange", "title": "铜离子得到电子被还原",
+        "description": "锌失去的 2 个电子在界面直接交给 Cu²⁺：Cu²⁺ + 2e⁻ → Cu。铜由 +2 价降为 0 价，被还原，Cu²⁺ 是氧化剂；电子不会作为自由微粒在溶液中游动。",
+        "atomRefs": ["cu2-plus:Cu1", "cu:Cu1"], "durationMs": 1000
+      },
+      {
+        "id": "s5", "index": 5, "type": "form", "title": "铜原子堆积成金属晶体",
+        "description": "铜原子在锌表面聚集，以金属键形成面心立方晶格。这里形成的是金属键而不是可逐根计数的共价键，因此 bondRefs 与键能账均留空；铜是附着固体，不按沉淀处理。",
+        "bondRefs": [], "atomRefs": ["cu:Cu1"], "durationMs": 1200
+      },
+      {
+        "id": "s6", "index": 6, "type": "rearrange", "title": "形成无色硫酸锌溶液",
+        "description": "Zn²⁺ 与 SO₄²⁻ 留在溶液中，Cu²⁺ 被消耗使蓝色变浅。完整离子账反应前 (+2) + (−2) = 0，反应后 (+2) + (−2) = 0；删去两侧相同硫酸根即得 Zn + Cu²⁺ → Zn²⁺ + Cu。",
+        "bondRefs": [], "atomRefs": ["zn2-plus:Zn1", "so4-aq:S1"], "durationMs": 900
+      }
+    ]
+  },
+  "knowledge": [
+    {
+      "id": "k-activity", "title": "金属活动性与置换反应", "body": "金属活动性顺序中 Zn 排在 Cu 前面，所以锌能把铜从硫酸铜溶液中置换出来：Zn + CuSO₄ → ZnSO₄ + Cu。反应物和生成物都是一种单质与一种化合物，属于置换反应；判断方向不能写反，铜不能置换硫酸锌中的锌。", "category": "classification", "level": "core", "grade": "junior", "anchor": {"speciesId": "zn"}, "relatedIds": ["k-redox", "k-ionic"]
+    },
+    {
+      "id": "k-redox", "title": "电子转移与化合价", "body": "Zn 从 0 价升到 +2 价，失去 2e⁻，被氧化，是还原剂；Cu²⁺ 从 +2 价降到 0 价，得到 2e⁻，被还原，是氧化剂。每 1 mol Zn 反应转移 2 mol 电子，因此它同时是氧化还原反应。", "category": "concept", "level": "core", "anchor": {"stepId": "s3"}, "relatedIds": ["k-activity", "k-energy"], "bubbles": [{"phase": "break", "text": "Zn 离开金属表面并失去 2e⁻：这里断的是金属键作用，不是共价键"}]
+    },
+    {
+      "id": "k-ionic", "title": "离子方程式与旁观离子", "body": "CuSO₄ 与 ZnSO₄ 在稀溶液中均完全电离。写完整离子式后删去两侧同种等量的 SO₄²⁻，得 Zn + Cu²⁺ → Zn²⁺ + Cu。检查：原子守恒；左、右电荷均为 +2；得失电子均为 2e⁻。硫酸根没有参与反应，却负责与 Zn²⁺ 共同构成电中性的溶液。", "category": "exam", "level": "important", "anchor": {"speciesId": "so4"}, "relatedIds": ["k-redox"]
+    },
+    {
+      "id": "k-phenomenon", "title": "现象与固体质量变化", "body": "现象是锌表面出现紫红色铜，溶液蓝色变浅。按教材近似相对原子质量，每溶解 1 mol Zn（65 g）析出 1 mol Cu（64 g），固体质量约减少 1 g，溶液质量约增加 1 g；若锌足量且硫酸铜有限，蓝色最终褪尽。", "category": "experiment", "level": "important", "anchor": {"speciesId": "cu"}, "relatedIds": ["k-activity"]
+    },
+    {
+      "id": "k-energy", "title": "反应热与能量曲线", "body": "按 Zn + Cu²⁺ → Zn²⁺ + Cu，ΔH ≈ ΔfH°(Zn²⁺,aq) − ΔfH°(Cu²⁺,aq) = −153.9 − 64.8 = −218.7 kJ/mol。生成物总能量更低，是放热反应；破坏锌的金属键、电离与水合等能量已包含在生成焓中，不能只用断键成键估算。", "category": "law", "level": "important", "anchor": {"stepId": "s5"}, "relatedIds": ["k-redox"], "bubbles": [{"phase": "form", "text": "铜形成金属晶格；连同离子水合一起结算，净放热约 218.7 kJ/mol"}]}
+  ],
+  "energy": {
+    "flow": "exothermic",
+    "reactionHeat": {
+      "value": -218.7,
+      "unit": "kJ/mol",
+      "basis": "1 mol 反应进度（1 mol Zn 与 1 mol Cu²⁺ 在稀溶液中完全反应）",
+      "note": "由标准生成焓核算：ΔH = ΔfH°(Zn²⁺,aq) + ΔfH°(Cu,s) − ΔfH°(Zn,s) − ΔfH°(Cu²⁺,aq) = (−153.9) + 0 − 0 − (+64.8) = −218.7 kJ/mol。SO₄²⁻ 前后相同，其生成焓相减抵消；取常见表值 −153.89 与 +64.77 得 −218.66，四舍五入即 −218.7。"
+    },
+    "activationEnergy": {
+      "uncatalyzed": {"value": 45, "unit": "kJ/mol", "basis": "正反应 Zn + Cu²⁺ → Zn²⁺ + Cu", "note": "教学示意值，用于说明常温能垒不高；实际表观能垒受锌表面氧化膜、杂质、搅拌与浓度影响，不参与定量计算。"},
+      "reverse": {"value": 263.7, "unit": "kJ/mol", "basis": "逆反应 Cu + Zn²⁺ → Zn + Cu²⁺（仅作能量账对照）", "note": "由 ΔH = Ea(正) − Ea(逆) 得 45 − 263.7 = −218.7 kJ/mol，与反应热一致。"}
+    },
+    "curves": [
+      {
+        "id": "zn-cuso4", "label": "锌置换硫酸铜（净离子反应）", "isDefault": true,
+        "points": [
+          {"progress": 0, "energy": 0, "label": "1 mol Zn(s) + 1 mol Cu²⁺(aq)", "kind": "reactant"},
+          {"progress": 0.4, "energy": 45, "label": "过渡态（示意）：锌表面电子向 Cu²⁺ 转移", "kind": "transition"},
+          {"progress": 1, "energy": -218.7, "label": "1 mol Zn²⁺(aq) + 1 mol Cu(s)", "kind": "product"}
+        ]
+      }
+    ],
+    "bondLedger": [],
+    "observation": "锌表面析出紫红色铜，溶液蓝色变浅，放热使溶液微温；锌足量时蓝色可褪尽。",
+    "source": "反应热取标准生成焓常用值 ΔfH°(Zn²⁺,aq) = −153.9 kJ/mol、ΔfH°(Cu²⁺,aq) = +64.8 kJ/mol；更精确的 −153.89 与 +64.77 给出 −218.66 kJ/mol。硫酸根 S—O 149 pm、正四面体 109.47° 为结构化学常用数据；铜晶格复用引擎 cu-fcc 预设（a = 361.5 pm）。活化能是教学示意值。bondLedger 为空：本反应只有金属键与溶液水合过程，没有可完整核算的共价键断裂与生成。"
+  }
+}

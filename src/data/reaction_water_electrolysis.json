@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 2,
+  "id": "water-electrolysis",
+  "name": "水的通电分解",
+  "equation": "2H₂O(l) → 2H₂↑ + O₂↑",
+  "wordEquation": "水 →（通电）氢气 + 氧气",
+  "thermochemicalEquation": "2H₂O(l) = 2H₂(g) + O₂(g)  ΔH = +571.6 kJ/mol",
+  "description": "水中加入少量稀硫酸或氢氧化钠增强导电性，通电后两个电极都有气泡产生。与电源负极相连的阴极产生氢气，与正极相连的阳极产生氧气，同温同压下体积比为 2∶1。微观上，水分子在阴极得到电子还原为氢气，在阳极失去电子氧化为氧气；酸、碱提供的离子主要起导电作用，水才是被分解的物质。H 由 +1 价变为 0 价，O 由 −2 价变为 0 价，属于分解反应和氧化还原反应。该过程需要持续输入电能，不是催化剂促发的普通热反应；298 K 按液态水计，分解 2 mol 水至少需吸收约 571.6 kJ 化学能。",
+  "macroscopic": {
+    "reactants": "水中加入少量稀硫酸或氢氧化钠，得到无色透明、能增强导电性的电解质溶液，两只电极浸没在液体中",
+    "products": "通电后两极均有无色气泡，阴极产气体积约为阳极的 2 倍；分别检验为氢气和氧气，反应需持续通电"
+  },
+  "categories": [
+      "decomposition",
+      "redox"
+    ],
+    "grade": "both",
+    "tags": [
+      "电解水",
+      "水的组成",
+      "氢氧体积比",
+      "氧化还原",
+      "电能",
+      "分解反应"
+    ],
+    "conditions": {
+      "labels": [
+        "通电",
+        "少量电解质"
+      ],
+      "energyInput": "直流电持续输入；电能驱动非自发的分解反应",
+      "solvent": "水",
+      "concentration": "加入少量稀硫酸或氢氧化钠增强导电性；不能用食盐水代替，否则阳极可能产生氯气",
+      "note": "阴极接电源负极产生 H₂，阳极接正极产生 O₂。纯水导电性很弱，加入的电解质仅帮助导电。检验：氢气点燃有爆鸣声，氧气使带火星木条复燃。"
+    },
+    "reversible": false,
+    "reactants": [
+      {
+        "id": "h2o-electrolyte",
+        "coefficient": 2,
+        "state": "l",
+        "color": "无色",
+        "phenomena": "液态水是真正被分解的反应物；加入少量电解质后导电性明显增强",
+        "scenePosition": [
+          -2.4,
+          0,
+          0
+        ],
+        "instances": [
+          {
+            "id": "h2o-electrolyte-a",
+            "position": [
+              -1.1,
+              0.5,
+              0.2
+            ],
+            "rotationDeg": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "h2o-electrolyte-b",
+            "position": [
+              -0.985,
+              -0.619,
+              -0.245
+            ],
+            "rotationDeg": [
+              0,
+              0,
+              180
+            ]
+          }
+        ],
+        "molecule": {
+          "schemaVersion": 2,
+          "id": "water-electrolysis",
+          "name": "水分子",
+          "formula": "H2O",
+          "description": "V 形分子，O—H 键长 0.958 埃，键角 104.5°。水中 H 为 +1 价、O 为 −2 价。电解时在阴极还原放出 H₂，在阳极氧化放出 O₂；这里用两个水分子模板表达按方程式的计量。",
+          "units": "angstrom",
+          "bondAngleDegrees": 104.5,
+          "netCharge": 0,
+          "atomDefaults": {
+            "radius": 0.35
+          },
+          "bondDefaults": {
+            "radius": 0.09
+          },
+          "atoms": [
+            {
+              "id": "O1",
+              "element": "O",
+              "label": "氧（−2 价）",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "radius": 0.45,
+              "oxidationState": -2,
+              "charge": 0
+            },
+            {
+              "id": "H1",
+              "element": "H",
+              "label": "氢（+1 价）",
+              "position": [
+                0.757,
+                0.587,
+                0
+              ],
+              "radius": 0.28,
+              "oxidationState": 1,
+              "charge": 0
+            },
+            {
+              "id": "H2",
+              "element": "H",
+              "label": "氢（+1 价）",
+              "position": [
+                -0.757,
+                0.587,
+                0
+              ],
+              "radius": 0.28,
+              "oxidationState": 1,
+              "charge": 0
+            }
+          ],
+          "bonds": [
+            {
+              "id": "O1-H1",
+              "atoms": [
+                "O1",
+                "H1"
+              ],
+              "order": 1,
+              "length": 0.958,
+              "type": "covalent",
+              "style": "solid"
+            },
+            {
+              "id": "O1-H2",
+              "atoms": [
+                "O1",
+                "H2"
+              ],
+              "order": 1,
+              "length": 0.958,
+              "type": "covalent",
+              "style": "solid"
+            }
+          ]
+        }
+      }
+    ],
+    "products": [
+      {
+        "id": "h2",
+        "coefficient": 2,
+        "state": "g",
+        "aggregation": "gas",
+        "color": "无色",
+        "phenomena": "阴极产生无色氢气，体积约为氧气的 2 倍，点燃有轻微爆鸣声",
+        "testMethod": "收集气体后点燃，发出淡蓝色火焰并可有爆鸣声，证明是氢气",
+        "scenePosition": [
+          -0.225,
+          -0.6,
+          0.05
+        ],
+        "instances": [
+          {
+            "id": "h2-a",
+            "position": [
+              -1.85,
+              -0.6,
+              0.35
+            ],
+            "rotationDeg": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "id": "h2-b",
+            "position": [
+              1.4,
+              -0.6,
+              -0.25
+            ],
+            "rotationDeg": [
+              0,
+              0,
+              90
+            ]
+          }
+        ],
+        "molecule": {
+          "schemaVersion": 2,
+          "id": "hydrogen",
+          "name": "氢气",
+          "formula": "H2",
+          "description": "双原子分子，H—H 键长 0.74 埃。每个氢由水中的 +1 价得到 1 个电子变为 0 价，2 个氢原子结合成 1 个氢气分子；2 mol 水在阴极共生成 2 mol H₂。",
+          "units": "angstrom",
+          "netCharge": 0,
+          "atomDefaults": {
+            "radius": 0.35
+          },
+          "bondDefaults": {
+            "radius": 0.09
+          },
+          "atoms": [
+            {
+              "id": "H1",
+              "element": "H",
+              "label": "氢（0 价）",
+              "position": [
+                -0.37,
+                0,
+                0
+              ],
+              "radius": 0.28,
+              "oxidationState": 0,
+              "charge": 0
+            },
+            {
+              "id": "H2",
+              "element": "H",
+              "label": "氢（0 价）",
+              "position": [
+                0.37,
+                0,
+                0
+              ],
+              "radius": 0.28,
+              "oxidationState": 0,
+              "charge": 0
+            }
+          ],
+          "bonds": [
+            {
+              "id": "H1-H2",
+              "atoms": [
+                "H1",
+                "H2"
+              ],
+              "order": 1,
+              "length": 0.74,
+              "type": "covalent",
+              "style": "solid"
+            }
+          ]
+        }
+      },
+      {
+        "id": "o2",
+        "coefficient": 1,
+        "state": "g",
+        "aggregation": "gas",
+        "color": "无色",
+        "phenomena": "阳极产生无色氧气，体积约为氢气的一半，能使带火星木条复燃",
+        "testMethod": "用带火星的木条检验，木条复燃，证明是氧气",
+        "scenePosition": [
+          0.0,
+          1.4,
+          -0.15
+        ],
+        "instances": [
+          {
+            "id": "o2-a",
+            "position": [
+              0.0,
+              1.4,
+              -0.15
+            ],
+            "rotationDeg": [
+              0,
+              0,
+              90
+            ]
+          }
+        ],
+        "molecule": {
+          "schemaVersion": 2,
+          "id": "oxygen",
+          "name": "氧气",
+          "formula": "O2",
+          "description": "双原子分子，O=O 键长 1.21 埃。水中 2 个 −2 价氧在阳极共失去 4 个电子变为 0 价，并结合成 1 个氧分子；2 mol 水共生成 1 mol O₂。",
+          "units": "angstrom",
+          "netCharge": 0,
+          "atomDefaults": {
+            "radius": 0.35
+          },
+          "bondDefaults": {
+            "radius": 0.09
+          },
+          "atoms": [
+            {
+              "id": "O1",
+              "element": "O",
+              "label": "氧（0 价）",
+              "position": [
+                -0.605,
+                0,
+                0
+              ],
+              "radius": 0.45,
+              "oxidationState": 0,
+              "charge": 0
+            },
+            {
+              "id": "O2",
+              "element": "O",
+              "label": "氧（0 价）",
+              "position": [
+                0.605,
+                0,
+                0
+              ],
+              "radius": 0.45,
+              "oxidationState": 0,
+              "charge": 0
+            }
+          ],
+          "bonds": [
+            {
+              "id": "O1-O2",
+              "atoms": [
+                "O1",
+                "O2"
+              ],
+              "order": 2,
+              "length": 1.21,
+              "type": "covalent",
+              "style": "solid"
+            }
+          ]
+        }
+      }
+    ],
+    "process": {
+      "summary": "通电后水分子向两电极迁移并分别发生电子转移：阴极上水得到电子，氢由 +1 价降为 0 价并结合成 H₂；阳极上水失去电子，氧由 −2 价升为 0 价并结合成 O₂。阴极生成 2 mol H₂、阳极生成 1 mol O₂，体积比 2∶1。2 mol 水提供 4 mol H 与 2 mol O，全部进入气体；失电子总数与得电子总数均为 4 mol。电解质离子主要导电，不是被分解的主要反应物。",
+      "steps": [
+        {
+          "id": "s1",
+          "index": 1,
+          "type": "rearrange",
+          "title": "approach｜水分子靠近电极",
+          "description": "水分子在电场和电极界面作用下分别向阴极、阳极迁移；加入的少量电解质增强导电性。此阶段只是靠近，尚未发生电子转移。",
+          "atomRefs": [
+            "h2o-electrolyte:O1",
+            "h2o-electrolyte:H1"
+          ],
+          "durationMs": 1200
+        },
+        {
+          "id": "s2",
+          "index": 2,
+          "type": "break",
+          "title": "stretch｜电极界面上的 O—H 键被极化、拉长",
+          "description": "在电极界面，水分子取向并发生电子转移，O—H 键逐渐削弱、拉长；这是微观示意，不表示所有水分子先整体均匀断键。断键和随后界面电子转移所需能量由电能供给。",
+          "bondRefs": [
+            "h2o-electrolyte:O1-H1",
+            "h2o-electrolyte:O1-H2"
+          ],
+          "atomRefs": [
+            "h2o-electrolyte:O1",
+            "h2o-electrolyte:H1",
+            "h2o-electrolyte:H2"
+          ],
+          "durationMs": 900
+        },
+        {
+          "id": "s3",
+          "index": 3,
+          "type": "break",
+          "title": "break｜水分子中的 O—H 键断裂",
+          "description": "水分子在电极界面失去原有 O—H 键：氢在阴极被还原，氧在阳极被氧化。此过程不是简单的热分解，电能驱动电子转移；断键吸热，但总反应仍须持续输入电能。",
+          "bondRefs": [
+            "h2o-electrolyte:O1-H1",
+            "h2o-electrolyte:O1-H2"
+          ],
+          "atomRefs": [
+            "h2o-electrolyte:H1",
+            "h2o-electrolyte:H2",
+            "h2o-electrolyte:O1"
+          ],
+          "durationMs": 1100
+        },
+        {
+          "id": "s4",
+          "index": 4,
+          "type": "rearrange",
+          "title": "rearrange｜氢、氧原子按电极区域重组",
+          "description": "氢原子在阴极结合，氧原子在阳极结合。阴极 2H⁺ + 2e⁻ → H₂，阳极 2H₂O − 4e⁻ → O₂ + 4H⁺；两极电子得失相等。每个氢由 +1 价变 0 价，每个氧由 −2 价变 0 价。",
+          "atomRefs": [
+            "h2:H1",
+            "h2:H2",
+            "o2:O1",
+            "o2:O2"
+          ],
+          "durationMs": 1000
+        },
+        {
+          "id": "s5",
+          "index": 5,
+          "type": "form",
+          "title": "form｜形成 H—H 键和 O=O 键",
+          "description": "2 个氢原子形成 1 个 H—H 单键；2 个氧原子形成 1 个 O=O 双键。按方程式共生成 2 mol H₂ 和 1 mol O₂。成键释放能量，但不足以补偿液态水电离分解所需能量，总反应吸热并需持续通电。",
+          "bondRefs": [
+            "h2:H1-H2",
+            "o2:O1-O2"
+          ],
+          "atomRefs": [
+            "h2:H1",
+            "h2:H2",
+            "o2:O1",
+            "o2:O2"
+          ],
+          "durationMs": 1200
+        },
+        {
+          "id": "s6",
+          "index": 6,
+          "type": "rearrange",
+          "title": "separate｜氢气和氧气分别逸出",
+          "description": "氢气、氧气在各自电极表面形成气泡并逸出。同温同压下物质的量比 2∶1，因此氢气与氧气体积比约为 2∶1。两极气体分别收集，可用点燃和带火星木条检验。",
+          "atomRefs": [
+            "h2:H1",
+            "o2:O1"
+          ],
+          "durationMs": 900
+        }
+      ]
+    },
+    "knowledge": [
+      {
+        "id": "k-composition",
+        "title": "电解水说明水的元素组成",
+        "body": "水通电分解生成氢气和氧气：2H₂O → 2H₂↑ + O₂↑。氢气由氢元素组成，氧气由氧元素组成，说明水由氢元素和氧元素组成。\n注意：水是化合物，不是由氢气、氧气两种气体混合而成；宏观上水是纯净物，微观上每个水分子由 2 个氢原子和 1 个氧原子构成。",
+        "category": "concept",
+        "level": "core",
+        "anchor": {
+          "speciesId": "h2o-electrolyte"
+        },
+        "relatedIds": [
+          "k-ratio",
+          "k-redox"
+        ],
+        "bubbles": [
+          {
+            "phase": "approach",
+            "text": "水分子靠近电极，少量电解质帮助导电；水才是被分解的反应物"
+          },
+          {
+            "phase": "stretch",
+            "text": "电极界面上的 O—H 键被极化、拉长，电能驱动后续电子转移"
+          },
+          {
+            "phase": "break",
+            "text": "O—H 键断裂伴随电子转移：氢被还原，氧被氧化"
+          },
+          {
+            "phase": "rearrange",
+            "text": "氢原子向阴极集中，氧原子向阳极集中，两极分别重组"
+          },
+          {
+            "phase": "form",
+            "text": "形成 2 个 H—H 键和 1 个 O=O 键，对应 2H₂ + O₂"
+          },
+          {
+            "phase": "separate",
+            "text": "两极分别收集到无色气体，同温同压下体积比约为 2∶1"
+          }
+        ]
+      },
+      {
+        "id": "k-ratio",
+        "title": "现象：正负极气体与体积比",
+        "body": "与电源负极相连的阴极产生氢气，与正极相连的阳极产生氧气。同温同压下气体体积比等于物质的量之比，所以 V(H₂)∶V(O₂) = 2∶1。\n记忆：\"负氢正氧，氢二氧一\"。若气体体积比明显偏离 2∶1，应先检查装置气密性、电极产物和气体是否充分溶解，而不是直接认定水不是由氢、氧两种元素组成。",
+        "category": "experiment",
+        "level": "core",
+        "anchor": {
+          "stepId": "s6"
+        },
+        "relatedIds": [
+          "k-composition",
+          "k-test"
+        ]
+      },
+      {
+        "id": "k-redox",
+        "title": "氧化还原：氢、氧元素化合价双向改变",
+        "body": "水中 H 为 +1 价，电解后 H₂ 中 H 为 0 价，化合价降低，发生还原反应；O 为 −2 价，电解后 O₂ 中 O 为 0 价，化合价升高，发生氧化反应。\n按 2 mol 水计算，生成 2 mol H₂ 时 4 mol H 共得到 4 mol 电子；生成 1 mol O₂ 时 2 mol O 共失去 4 mol 电子。电子得失守恒，元素和原子数目也守恒。",
+        "category": "classification",
+        "level": "core",
+        "grade": "senior",
+        "anchor": {
+          "stepId": "s4"
+        },
+        "relatedIds": [
+          "k-composition",
+          "k-energy"
+        ]
+      },
+      {
+        "id": "k-energy",
+        "title": "能量：电能驱动的吸热分解",
+        "body": "298 K 标准态下：2H₂O(l) = 2H₂(g) + O₂(g)，ΔH = +571.6 kJ/mol。液态水分解需要吸收能量，不能自发进行，必须持续输入电能。\n这里的 +571.6 kJ/mol 是热化学口径，不是\"电表读数的理论最小电能\"。实际电解还要克服过电位、电阻和气体扩散等损失，消耗电能大于 571.6 kJ；加入电解质是为了增强导电性，不改变反应物和生成物的总焓差。",
+        "category": "law",
+        "level": "core",
+        "grade": "senior",
+        "anchor": {
+          "stepId": "s5"
+        },
+        "relatedIds": [
+          "k-redox",
+          "k-safety"
+        ],
+        "bubbles": [
+          {
+            "phase": "approach",
+            "text": "反应需要持续输入电能，不是常温下能自发进行的热分解"
+          },
+          {
+            "phase": "stretch",
+            "text": "电能用于驱动界面电子转移，并补偿 O—H 断裂所需的能量"
+          },
+          {
+            "phase": "break",
+            "text": "断键吸热；电解过程的总能量必须由电能供给"
+          },
+          {
+            "phase": "rearrange",
+            "text": "原子重组不改变总原子数：H 4 个、O 2 个全部进入产物"
+          },
+          {
+            "phase": "form",
+            "text": "成键会放热，但总反应仍吸热 +571.6 kJ/mol（按 2 mol 水计）"
+          },
+          {
+            "phase": "separate",
+            "text": "气体逸出后仍需持续通电；撤去电源，电极上的反应停止"
+          }
+        ]
+      },
+      {
+        "id": "k-test",
+        "title": "气体检验与实验操作",
+        "body": "氢气：用向下排空气法或排水法收集后，靠近燃着的木条会发出轻微爆鸣声（验纯后点燃呈淡蓝色火焰）。氧气：用带火星的木条检验，木条复燃。\n实验中先检查装置气密性，再加入少量稀硫酸或氢氧化钠溶液，接通直流电后观察两极气泡。不要用可燃性气体与氧气预先混合，以免点燃时发生危险。",
+        "category": "experiment",
+        "level": "important",
+        "anchor": {
+          "stepId": "s6"
+        },
+        "relatedIds": [
+          "k-ratio",
+          "k-safety"
+        ]
+      },
+      {
+        "id": "k-safety",
+        "title": "安全：为什么不能用食盐水代替电解质",
+        "body": "电解水实验常用少量稀硫酸或氢氧化钠增强导电性。若用食盐水，阳极可能把氯离子氧化生成氯气，使产生的气体不再是纯净氧气，并带来刺激和毒性风险。\n氢气具有可燃性，与空气混合后点燃可能爆炸；实验时远离明火，先验纯再点燃。氧气本身不燃烧，但能助燃，应远离油脂等易燃物。",
+        "category": "safety",
+        "level": "important",
+        "anchor": {
+          "speciesId": "o2"
+        },
+        "relatedIds": [
+          "k-test",
+          "k-energy"
+        ]
+      }
+    ],
+    "energy": {
+      "flow": "endothermic",
+      "reactionHeat": {
+        "value": 571.6,
+        "unit": "kJ/mol",
+        "basis": "1 mol 反应进度（2 mol 液态水完全分解为 2 mol 氢气与 1 mol 氧气，298 K 标准态）",
+        "note": "由标准生成焓核算：ΔrH° = 2ΔfH°(H₂,g) + ΔfH°(O₂,g) − 2ΔfH°(H₂O,l) = 0 + 0 − 2 × (−285.8) = +571.6 kJ/mol。采用 298 K 液态水口径；若水为气态，2 mol 水汽化还需额外吸热，数值会不同。实际电解输入电能还包括过电位与电阻损失。"
+      },
+      "activationEnergy": {
+        "uncatalyzed": {
+          "value": 600,
+          "unit": "kJ/mol",
+          "basis": "教学示意能量曲线：以反应物能量为 0，产物为 +571.6 kJ/mol",
+          "note": "教学示意值，不是可由热化学数据直接确定的电解动力学参数。曲线的最高点用于表达电能输入与电极过电位的综合门槛；实际表观电压随电极材料、电流密度和电解质而变，不能把 600 kJ/mol 当作热分解活化能。"
+        },
+        "reverse": {
+          "value": 28.4,
+          "unit": "kJ/mol",
+          "basis": "按 ΔH = Ea(正) − Ea(逆) 保持能量曲线自洽",
+          "note": "由 600 − 571.6 = 28.4 kJ/mol 得出，仅为同一示意曲线的反向能垒，不代表氢氧混合气体的实测燃烧活化能。"
+        }
+      },
+      "curves": [
+        {
+          "id": "electrolysis",
+          "label": "水电解的教学能量示意（按 2 mol H₂O 计）",
+          "isDefault": true,
+          "points": [
+            {
+              "progress": 0,
+              "energy": 0,
+              "label": "反应物：2 mol H₂O(l)"
+            },
+            {
+              "progress": 0.45,
+              "energy": 600,
+              "label": "电极界面能量门槛（含电能输入示意）"
+            },
+            {
+              "progress": 1,
+              "energy": 571.6,
+              "label": "生成物：2 mol H₂(g) + 1 mol O₂(g)，能量高 571.6 kJ/mol"
+            }
+          ]
+        }
+      ],
+      "bondLedger": [],
+      "observation": "两极均有气泡产生，阴极气体体积约为阳极的 2 倍；分别检验为氢气和氧气。撤去电源后气泡停止，说明反应需要持续输入电能。",
+      "source": "ΔfH°(H₂O,l) = −285.8 kJ/mol，H₂(g)、O₂(g) 为单质参考态生成焓 0，取普通化学通用表值；故 ΔrH° = +571.6 kJ/mol。H—H 键长 0.74 埃、O=O 键长 1.21 埃、H₂O 的 O—H 键长 0.958 埃及键角 104.5° 为结构化学通用值。活化能和曲线为教学示意，不用于定量计算；bondLedger 为空，因为电解涉及溶液、电极界面和电能输入，不能用简单气相键能收支替代生成焓核算。"
+    }
+  }
