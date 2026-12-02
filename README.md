@@ -114,4 +114,8 @@ chemviz/
 
 ## License
 
-MIT © 2026 shishuqin-11
+Copyright (C) 2026 shishuqin-11
+
+本项目源码以 [GNU General Public License v3.0 only](LICENSE) 授权（SPDX：`GPL-3.0-only`）。任何修改版或再分发必须以同一许可公开对应源码。
+
+第三方组件仍按各自许可运行，GPL 授权范围不覆盖它们：其中动画依赖 gsap 采用 [GSAP Standard "no charge" License](https://gsap.com/standard-license)（免费但专有），因此本仓库作为整体再分发时不含 gsap 的开源授权；若需要纯净的 GPL 分发，应先将 `src/animation` 与 `src/engine` 中的 GSAP Timeline 替换为 MIT 许可实现。
